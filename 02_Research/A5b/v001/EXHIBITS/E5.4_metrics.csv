@@ -1,0 +1,47 @@
+metric_id,group_id,period,metric,operator,value,unit,basis,limitation,claim_ids,source_ids,assumption_ids
+A5b-MET-001,A5a-CP-01,Jan–Sep 2026,Consolidated revenue,equal,1609.0073,CNY m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-201,A5b-SRC-CN09,A5b-ASM-003
+A5b-MET-002,A5a-CP-01,Jan–Sep 2026,Attributable net profit,equal,1023.8536,CNY m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-202,A5b-SRC-CN09,A5b-ASM-003
+A5b-MET-003,A5a-CP-01,Jan–Sep 2026,Net cash from operations,equal,862.8129,CNY m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-203,A5b-SRC-CN09,A5b-ASM-003
+A5b-MET-004,A5a-CP-01,Jan–Sep 2026,"Cash purchases fixed, intangible and other long-term assets",equal,1052.7672,CNY m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-204,A5b-SRC-CN09,A5b-ASM-003
+A5b-MET-005,A5a-CP-02,Jan–Sep 2026,Consolidated revenue,equal,2722.2822,CNY m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-205,A5b-SRC-SHQ,A5b-ASM-003
+A5b-MET-006,A5a-CP-02,Jan–Sep 2026,Attributable net profit,equal,585.7503,CNY m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-206,A5b-SRC-SHQ,A5b-ASM-003
+A5b-MET-007,A5a-CP-02,Jan–Sep 2026,Net cash from operations,equal,-439.2567,CNY m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-207,A5b-SRC-SHQ,A5b-ASM-003
+A5b-MET-008,A5a-CP-02,Jan–Sep 2026,"Cash purchases fixed, intangible and other long-term assets",equal,290.0005,CNY m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-208,A5b-SRC-SHQ,A5b-ASM-003
+A5b-MET-009,A5a-CP-06,Apr–Sep 2026,Consolidated revenue,equal,737691,JPY m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-209,A5b-SRC-JP32,A5b-ASM-003
+A5b-MET-010,A5a-CP-06,Apr–Sep 2026,Operating profit,equal,57618,JPY m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-210,A5b-SRC-JP32,A5b-ASM-003
+A5b-MET-011,A5a-CP-06,Apr–Sep 2026,Net cash from operations,equal,28692,JPY m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-211,A5b-SRC-JP32,A5b-ASM-003
+A5b-MET-012,A5a-CP-06,Apr–Sep 2026,Cash tangible purchases,equal,46831,JPY m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-212,A5b-SRC-JP32,A5b-ASM-003
+A5b-MET-013,A5a-CP-09,FY ended 27 Jun 2026,Consolidated revenue,equal,3014,USD m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-213,A5b-SRC-US01,A5b-ASM-003
+A5b-MET-014,A5a-CP-09,FY ended 27 Jun 2026,Operating profit,equal,524.8,USD m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-214,A5b-SRC-US01,A5b-ASM-003
+A5b-MET-015,A5a-CP-09,FY ended 27 Jun 2026,Net cash from operations,equal,751.4,USD m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-215,A5b-SRC-US01,A5b-ASM-003
+A5b-MET-016,A5a-CP-09,FY ended 27 Jun 2026,Cash PP&E,equal,451.3,USD m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-216,A5b-SRC-US01,A5b-ASM-003
+A5b-MET-017,A5a-CP-09,13 weeks ended 26 Sep 2026,Consolidated revenue,equal,1262.6,USD m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-217,A5b-SRC-US05,A5b-ASM-003
+A5b-MET-018,A5a-CP-09,13 weeks ended 26 Sep 2026,Operating profit,equal,359.8,USD m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-218,A5b-SRC-US05,A5b-ASM-003
+A5b-MET-019,A5a-CP-09,13 weeks ended 26 Sep 2026,Net cash from operations,equal,267.7,USD m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-219,A5b-SRC-US05,A5b-ASM-003
+A5b-MET-020,A5a-CP-09,13 weeks ended 26 Sep 2026,Cash PP&E,equal,229.8,USD m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-220,A5b-SRC-US05,A5b-ASM-003
+A5b-MET-021,A5a-CP-01,30 Sep 2026,Ningbo fund holding in Yuanjie,equal,3.84,% of shares,Issuer shareholder register,Economic exposure and voting rights require look-through. No allocation inferred.,A5b-CLM-221,A5b-SRC-CN09,A5b-ASM-003
+A5b-MET-022,A5a-CP-01,FY2025,Test utilization,equal,90.1,%,Mixed DFB-equivalent basis,No per-bin or present capacity inference.,A5b-CLM-222,A5b-SRC-CN10,A5b-ASM-003
+A5b-MET-023,A5a-CP-01,FY2025,Customer F concentration,equal,53.4,% of revenue,Draft filing,"Unidentified buyer. Do not associate with A, B or InnoLight.",A5b-CLM-223,A5b-SRC-CN10,A5b-ASM-003
+A5b-MET-024,A5a-CP-01,Dec 2026 announcement,Buyer A high-power order,~,1780,CNY m ex tax,Issuer disclosure,Model and ramp conditions. No physical split or identity.,A5b-CLM-224,A5b-SRC-CN14,A5b-ASM-003
+A5b-MET-025,A5a-CP-01,Nov 2026 announcement,Buyer B high-power order,equal,1744,CNY m ex tax,Issuer disclosure,No identity mapping or combination with other orders.,A5b-CLM-225,A5b-SRC-CN15,A5b-ASM-003
+A5b-MET-026,A5a-CP-02,H1 2026,DFB utilization,equal,92.73,%,Broad DFB line,No 100 mW allocation inference.,A5b-CLM-226,A5b-SRC-CN17,A5b-ASM-003
+A5b-MET-027,A5a-CP-02,T+1,Projected additional 100 mW CW DFB production,equal,7.2,million chips in project year,Management forecast,"Relative years only. Commissioning, yield, color and free capacity unresolved.",A5b-CLM-227,A5b-SRC-CN17,A5b-ASM-003
+A5b-MET-028,A5a-CP-02,T+2,Projected additional 100 mW CW DFB production,equal,21.6,million chips in project year,Management forecast,"Relative years only. Commissioning, yield, color and free capacity unresolved.",A5b-CLM-228,A5b-SRC-CN17,A5b-ASM-003
+A5b-MET-029,A5a-CP-02,T+3,Projected additional 100 mW CW DFB production,equal,36,million chips in project year,Management forecast,"Relative years only. Commissioning, yield, color and free capacity unresolved.",A5b-CLM-229,A5b-SRC-CN17,A5b-ASM-003
+A5b-MET-030,A5a-CP-02,T+4,Projected additional 100 mW CW DFB production,equal,57.6,million chips in project year,Management forecast,"Relative years only. Commissioning, yield, color and free capacity unresolved.",A5b-CLM-230,A5b-SRC-CN17,A5b-ASM-003
+A5b-MET-031,A5a-CP-02,T+5,Projected additional 100 mW CW DFB production,equal,72,million chips in project year,Management forecast,"Relative years only. Commissioning, yield, color and free capacity unresolved.",A5b-CLM-231,A5b-SRC-CN17,A5b-ASM-003
+A5b-MET-032,A5a-CP-02,2026-07,100 mW CW DFB sales,equal,7.46,CNY m,Issuer reported sales,No customer-specific data or price per unit.,A5b-CLM-232,A5b-SRC-CN18,A5b-ASM-003
+A5b-MET-033,A5a-CP-02,2026-08,100 mW CW DFB sales,equal,10.99,CNY m,Issuer reported sales,No customer-specific data or price per unit.,A5b-CLM-233,A5b-SRC-CN18,A5b-ASM-003
+A5b-MET-034,A5a-CP-02,2026-09,100 mW CW DFB sales,equal,22.58,CNY m,Issuer reported sales,No customer-specific data or price per unit.,A5b-CLM-234,A5b-SRC-CN18,A5b-ASM-003
+A5b-MET-035,A5a-CP-02,30 Nov 2026,Reported 100 mW CW DFB order book,equal,852.7471,CNY m,Issuer order book,Tax and realization basis unknown. Spans multiple years.,A5b-CLM-235,A5b-SRC-CN18,A5b-ASM-003|A5b-ASM-015
+A5b-MET-036,A5a-CP-02,30 Nov 2026,Order quantity relative to incremental annual design output,>,40,%,Issuer coverage ratio,No calendar-year comparison.,A5b-CLM-236,A5b-SRC-CN18,A5b-ASM-003|A5b-ASM-015
+A5b-MET-037,A5a-CP-02,30 Nov 2026,Order value relative to incremental mature-year revenue,>,80,%,Issuer coverage ratio,Use only corresponding 100 mW product.,A5b-CLM-237,A5b-SRC-CN18,A5b-ASM-003|A5b-ASM-015
+A5b-MET-038,A5a-CP-06,Dec 2025 announcement,DFB expansion program,equal,38,JPY bn,Announced program,Overlaps subsequent annual capital plans.,A5b-CLM-238,A5b-SRC-JP14,A5b-ASM-003
+A5b-MET-039,A5a-CP-06,FY2026 forecast,Estimated DFB capex,~,7,JPY bn,Management forecast,Part of group forecast.,A5b-CLM-239,A5b-SRC-JP16,A5b-ASM-003
+A5b-MET-040,A5a-CP-06,FY2028 H2,DFB supply target,equal,5,times start of FY2026,Management forecast,"No absolute, per-grade or free supply quantity.",A5b-CLM-240,A5b-SRC-JP16,A5b-ASM-003
+A5b-MET-041,A5a-CP-09,26 Sep 2026,Cash and short-term investments,equal,1979.6,USD m,Reported group amount,Consolidated context only. No laser margin or negotiated term.,A5b-CLM-241,A5b-SRC-US05,A5b-ASM-003
+A5b-MET-042,A5a-CP-09,September 2026 agreement,Initial reservation installment due,equal,100,USD m,Accrued receivable,"No confirmed collection, product, customer or repeatable deposit size.",A5b-CLM-242,A5b-SRC-US05,A5b-ASM-003
+A5b-MET-043,A5a-CP-09,2 Mar 2026,NVIDIA preferred investment,equal,2000,USD m,Issuer transaction,Separate contractual rights. No parity or precedent valuation.,A5b-CLM-243,A5b-SRC-US05,A5b-ASM-003
+A5b-MET-044,A5a-CP-09,9 Dec 2025 record,A8 advertised 1311 nm power,>,100,mW,Advertised output,Post-attach lifetime minimum unknown.,A5b-CLM-244,A5b-SRC-US02,A5b-ASM-003
+A5b-MET-045,A5a-CP-09,9 Dec 2025 record,A8 advertised four-wavelength output,>,70,mW,Advertised output,Post-attach lifetime minimum unknown.,A5b-CLM-245,A5b-SRC-US02,A5b-ASM-003
+A5b-MET-046,A5a-CP-09,15 Dec 2025 record,Single-ended 200G EML symbol rate,equal,115,GBd,Advertised specification,"Driver, site and lot approval unknown.",A5b-CLM-246,A5b-SRC-US03,A5b-ASM-003

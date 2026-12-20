@@ -1,0 +1,20 @@
+# Evidence needed to change A5b-D01
+
+**First request.** For the earliest expiring right, assemble one jointly signed order-to-lot schedule. Sales Operations, Planning, Engineering, Procurement, Quality and Finance must reconcile the same order, SKU revision, customer-approved plant, date and lots. Use existing records first. No inquiry to any third party has been made or authorized.
+
+| Priority and ID | Proposed internal owner | Question and evidence | Decision consequence |
+|---|---|---|---|
+| P0 · Q01 | Sales Operations and Finance | Which profitable firm order is at risk, with cancellation, net contribution after displacement, latest change date, recovery window and remaining delivery slack? | Remove guidance, duplicates and uneconomic orders. Price only timing if the sale catches up. |
+| P0 · Q02 | Product, Quality and Planning | Which BOM, operating temperature, aged power, splitting ratio, driver, source combination, final test constraint, approval and last intake date apply? | No build conversion without exact release. Close the laser case if another bottleneck binds all alternatives. |
+| P0 · Q03 | Procurement and Legal | What rights already exist, including indirect calls, stock, priority, prepayments, grade swaps, expiry and planned new suppliers? Which expire first? | Keep existing rights in M00. Close at zero upper residual. If only the low is zero, verify further. |
+| P0 · Q04 | Operations and Quality | Which lots survive common wafer, epitaxy, sorting, test, license and senior claims during the named shortage? | A positive low residual reopens only the affected route. Require approved output by grade to cover the defined high residual and add accepted sets. |
+| P1 · Q05 | Corporate records and sourcing | What later Yuanjie terms apply to the historical buyers? Can the 1310 nm line and contracted call move without another missed order? | ST-01 before ST-02. Exclude the void preference and common inventory. |
+| P1 · Q06 | Procurement and Treasury | Is a Shijia lot truly released, unencumbered and approved? What date, price or security changes if funded? | ST-03 before ST-04. Stop for unsecured recovery or no incremental cash. |
+| P1 · Q07 | Optical engineering | Is mixed sourcing allowed for all four wavelengths? Which color limits the module after aging? Can a permitted swap match a purchase? | Test ST-07/08 and ST-10 only for the remaining gap. Check ST-05/06 compatibility separately. |
+| P1 · Q08 | Product counsel and EML lead | Which Lumentum code, driver, line and call are released? Who binds deadlines, priority, evaluation data and merger succession? | Test ST-09–12 separately. Stop before samples if data or consent terms fail. |
+| P1 · Q09 | Trade, investment and competition counsel | Which legal persons, ownership chains, controlled items, data flows, end uses, licenses, state support, IP restrictions and approvals apply? | Unknown scope holds the transaction. An adverse outcome or late permit bars the route. |
+| P1 · Q10 | Treasury, Tax and Finance | What are the like-for-like quotes, incremental spend, recoveries, tax, FX, funding floor, monthly downside and board limits? | Require both incremental PVs positive after fees and acceptable month-by-month exposure. |
+| P2 · Q11 | Technology strategy | Is there a proprietary design with defensible license rights, reproducible good yield, a persistent loss and a qualified schedule later than the current stress? | Only then revisit M07/M08 or M13. No capacity credit for later standalone or joint foundry offerings. |
+| Release · Q12 | PMO and engagement partner | Have A3, A4 and A5a been released by version, with supporting A1, A2 and 00 controls, current input hashes and a defined A5b scope? | Until then keep this work provisional. GA2 follows a fresh comparison with A4. No automatic A6 or D3 transfer. |
+
+The [candidate objectives](EXHIBITS/E5.6_questions.csv) separate internal requests from possible future negotiations. [Threshold evidence](EXHIBITS/E5.6_break_even.csv) identifies the data needed by structure.

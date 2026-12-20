@@ -1,0 +1,2 @@
+group,order_date,amount_CNYm,mature_addition_m_chips_per_year,strict_order_share_gt,ordered_m_gt,average_book_value_CNY_per_chip_lt,C1_K_value_share_pct,mature_revenue_share_gt,implied_product_plan_revenue_CNYm_lt,limit,claim_ids,source_ids,assumption_ids
+A5a-CP-02,2026-11-30,852.7471,72,0.4,28.8,29.60927430555555555555555556,86.64,0.8,1065.933875,Same book only. Not a quote or calendar capacity.,A5b-CLM-009|A5b-CLM-110|A5b-CLM-111|A5b-CLM-231|A5b-CLM-235|A5b-CLM-236|A5b-CLM-237,A5b-SRC-CN17|A5b-SRC-CN18,A5b-ASM-015

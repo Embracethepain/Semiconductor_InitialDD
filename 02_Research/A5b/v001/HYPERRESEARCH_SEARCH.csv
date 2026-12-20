@@ -1,0 +1,25 @@
+term,hit_count,keys,additional_literal_keys,scope
+capacity reservation,6,AXT|NA05|S4|SP01|SP09|US01,None,Token versus whitespace-normalized substring. No inference from misses.
+prorate,3,JP10|US10|US11,None,Token versus whitespace-normalized substring. No inference from misses.
+sole source,6,NA05|S4|US01|US10|US11|US12,None,Token versus whitespace-normalized substring. No inference from misses.
+evaluation information,8,AXT|NA05|S4|SP01|US01|US10|US11|US12,None,Token versus whitespace-normalized substring. No inference from misses.
+orders,18,AXT|CN07|FEFTA|JP10|JP15|JP17|NA05|RG02|S4|SP01|SP09|US01|US10|US11|US12|core_sectors_fdi|designated_sectors_fdi|rules-and-regulations-FEFTA,None,Token versus whitespace-normalized substring. No inference from misses.
+sold out,8,AXT|NA05|S4|US01|US10|US11|US12|VOGT,None,Token versus whitespace-normalized substring. No inference from misses.
+wafer,9,AXT|CN11|CN16|JP15|NA05|NA22|SP01|SP09|US01,None,Token versus whitespace-normalized substring. No inference from misses.
+Sagamihara,2,NA05|US01,None,Token versus whitespace-normalized substring. No inference from misses.
+100mW,9,CN08|CN11|CN16|CN17|CN18|JP13|JP14|NA02|SP01,None,Token versus whitespace-normalized substring. No inference from misses.
+70 mW,5,CN08|CN11|CN12|NA02|SP01,CN17,Token versus whitespace-normalized substring. No inference from misses.
+115GBd,1,NA03,None,Token versus whitespace-normalized substring. No inference from misses.
+1271,3,JP13|NA02|NA03,SP19,Token versus whitespace-normalized substring. No inference from misses.
+InP,15,AXT|CN17|JP13|NA03|NA05|NA22|NA23|S4|SP01|SP09|SP19|US01|US12|VOGT|core_sectors_fdi,CN07|FEFTA|JP10|JP15|JP17|JP18|US10|US11|rules-and-regulations-FEFTA,Token versus whitespace-normalized substring. No inference from misses.
+phase,6,AXT|CN07|JP15|SP01|SP09|US01,NA05,Token versus whitespace-normalized substring. No inference from misses.
+2028,15,AXT|CN06|CN07|CN11|CN16|CN17|CN18|JP14|JP15|NA05|NA22|S4|SP01|US01|VOGT,JP17,Token versus whitespace-normalized substring. No inference from misses.
+GlobalFoundries,2,SP01|SP10,None,Token versus whitespace-normalized substring. No inference from misses.
+出货,5,CN05|CN08|CN11|CN17|CN18,CN06|CN16,Token versus whitespace-normalized substring. No inference from misses.
+预付,6,CN06|CN09|CN11|CN16|CN17|CN18,None,Token versus whitespace-normalized substring. No inference from misses.
+在手订单,3,CN08|CN17|CN18,None,Token versus whitespace-normalized substring. No inference from misses.
+延迟,1,CN11,CN06,Token versus whitespace-normalized substring. No inference from misses.
+激光器,5,CN08|CN11|CN16|CN17|CN18,CN120,Token versus whitespace-normalized substring. No inference from misses.
+自始无效,1,CN08,None,Token versus whitespace-normalized substring. No inference from misses.
+芯片,7,CN05|CN08|CN11|CN120|CN16|CN17|CN18,CN06|SP19,Token versus whitespace-normalized substring. No inference from misses.
+许可,2,RG01|SP19,CN08|CN120|CN16,Token versus whitespace-normalized substring. No inference from misses.
