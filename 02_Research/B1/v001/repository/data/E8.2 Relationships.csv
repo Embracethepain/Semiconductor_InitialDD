@@ -1,0 +1,25 @@
+﻿Map ID,Entity or label,Geography and role,Date or start,Period,Group revenue RMB m,Group share %,Relationship classification,Coherent procurement or supply,Baseline treatment and diligence,Source IDs,Claim IDs
+R01,Customer A,US platforms and cloud,2011,Q1 2026,4158.1,21.3,Confirmed transceiver account,Unknown,Check cloud sites and OEM duplicates,B1-S01,"B1-CLM-015, B1-CLM-020"
+R02,Customer B,US compute and AI solutions,2019,Q1 2026,4889.3,25.1,Confirmed transceiver account,Unknown,Check bundled equipment and end tenants,B1-S01,"B1-CLM-015, B1-CLM-020"
+R03,Customer C,US platforms and advertising,2016,Q1 2026,4250.7,21.8,Confirmed transceiver account,Unknown,Check hyperscaler site rights,B1-S01,"B1-CLM-015, B1-CLM-020"
+R04,Customer D,US IT distribution and solutions,2014,Q1 2026,1401.0,7.2,Confirmed transceiver account,Unknown,"Direct classification lower bound ≈RMB1,112.5m. No resale inference",B1-S01,"B1-CLM-015, B1-CLM-020, B1-CLM-037"
+R05,Customer E,US electronic components,2015,FY2023,639.3,6.0,Confirmed historical account,Unknown,Current activity unknown,B1-S01,"B1-CLM-015, B1-CLM-020"
+R06,Customer F and Supplier C,US memory products,2021,Q1 2026,1257.6,6.5,Confirmed customer and supplier,Unknown,Check economic loop independently,B1-S01,"B1-CLM-015, B1-CLM-020"
+R07,Customer G,Singapore optical products,2024,FY2025,3096.8,8.1,Confirmed transceiver account,Unknown,"Check white label, group overlaps and export sites",B1-S01,"B1-CLM-015, B1-CLM-020"
+R08,38 distributors,Footprint by territory unknown,31 Mar 2026,Q1 2026,288.5,1.5,Confirmed channel,Unknown,"Names, SKU mandate, registration and inventory unknown",B1-S01,"B1-CLM-015, B1-CLM-020"
+R09,Direct customers,Global group,31 Mar 2026,Q1 2026,19207.9,98.5,Confirmed channel,Unknown,Overlaps account rows. Not additive,B1-S01,"B1-CLM-015, B1-CLM-020"
+R10,Telecom equipment makers,OEM class,FY2025,FY2025,Unknown,Unknown,Confirmed class,Unknown,Check approved BOM and downstream sell-through,"B1-S01, B1-S05","B1-CLM-016, B1-CLM-020"
+R11,Marvell,"Merchant DSP, competing module vendor",23 Aug 2023,Orion release,Unknown,Unknown,Confirmed collaboration,Unknown,"Contract, code, allocation and exclusivity unknown. Ask if a shared DSP limits differentiation","B1-S36, B1-S37, B1-S38, B1-S39","B1-CLM-011, B1-CLM-012, B1-CLM-026"
+R12,Juniper,QFX5241-32OD host,ECOC 2025,Demo,Unknown,Unknown,Confirmed shared topology,Unknown,"Juniper also markets JCO800. Require written support, build and port clearance","B1-S19, B1-S68, B1-S71","B1-CLM-008, B1-CLM-017, B1-CLM-038, B1-CLM-039"
+R13,Cisco,1001 line system and rival modules,ECOC 2025,Demo,Unknown,Unknown,Confirmed shared topology,Unknown,Line system presence grants no reseller rights,"B1-S19, B1-S31","B1-CLM-008, B1-CLM-021"
+R14,Ciena and Accelink,Optics vendors on OIF drawing,ECOC 2025,Demo,Unknown,Unknown,Confirmed shared topology,Unknown,No universal interoperability assertion,"B1-S19, B1-S59","B1-CLM-008, B1-CLM-022"
+R15,OIF and OpenZR+,Demonstration and membership respectively,2023–26,Event and specification,Unknown,Unknown,Confirmed ecosystem,Unknown,Certification and actual end-user deployment unknown,"B1-S18, B1-S19, B1-S29, B1-S30","B1-CLM-008, B1-CLM-013"
+R16,Google Capital HK,Historical investment in Suzhou InnoLight,Sep 2014,Historical,Unknown,Unknown,Confirmed financial link,Unknown,Exclude as buyer identification,B1-S01,B1-CLM-020
+R17,Alibaba Investment and Tencent via Huang River,Cornerstone agreements,20 Jul 2026,IPO,Unknown,Unknown,Confirmed financial links,Unknown,No customer inference,B1-S01,B1-CLM-020
+R18,Meta,Name in investor question,24 Apr 2026,Q27,Unknown,Unknown,Unknown,Unknown,Management declined comment. Exclude from buyer list,B1-S13,B1-CLM-020
+R19,"Named carrier, integrator or deployed end user",Any country,To cut-off,Unknown,Unknown,Unknown,Unknown,Unknown,No confirmed commercial P01–P04 site in reviewed evidence. Do not treat as empty market,"B1-S01, B1-S02, B1-S08, B1-S19",B1-CLM-020
+R20,Existing equipment and solution channels,Indirect end demand,To cut-off,Unknown,Unknown,Unknown,Supported inference of possible overlap,Unknown,"Match end user, site, service and time across invoices before adding","B1-S01, B1-S05","B1-CLM-015, B1-CLM-016, B1-CLM-024"
+R21,Overseas data centers,Geography unspecified,By 30 Apr 2024,Historical,Unknown,Unknown,Confirmed issuer sales statement,Coherent DCI sales stated,"Capture in base. Buyer, rate and transaction seller unknown",B1-S66,B1-CLM-034
+R22,OIF protection switch study,ECOC plugfest,Sep 2025,Historical,Unknown,Unknown,Confirmed participation,Unknown,Ten anonymous 800ZR vendors. No individual result or procurement,B1-S67,B1-CLM-036
+R04a,Customer D • prior year,US IT distribution and solutions,2014,FY2025,4337.9,11.3,Confirmed transceiver account,Unknown,R04 historical comparison. No resale inference,B1-S01,"B1-CLM-015, B1-CLM-020, B1-CLM-061"
+R08a,Distributors • prior year,Footprint by territory unknown,2025,FY2025,501.0,1.3,Confirmed channel,Unknown,R08 historical comparison. Keep period totals separate,B1-S01,"B1-CLM-015, B1-CLM-020, B1-CLM-061"

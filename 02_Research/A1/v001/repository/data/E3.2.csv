@@ -1,0 +1,114 @@
+﻿Event ID,Event or observation,Company or vehicle,Milestone,"Cash, capital or value",Shares,Percent,Evidence,Governance or supply consequence,Claim IDs,Disclosure dates • ordered by claim,Source IDs
+A1-E001,2014–16,Suzhou / OEM,Google route and separate Finisar license,Finisar USD7m. Mixed Google totals disputed,U,U,Historical,Google held time-limited exclusivity,"A1-CLM-039, A1-CLM-098","2017-05-09, 2017-05-09","A1-SRC-32274, A1-SRC-32274"
+A1-E002,2015–16,Changrui,Goods before investment,RMB0.0936m then 0.9556m,U,U,Historical,No causal equity benefit,A1-CLM-040,2017-05-09,A1-SRC-32274
+A1-E003,2018-03-26,Suzhou → Ningbo,Proposal,RMB19.05m,U,76.5,Proposed,Guyu Haoting executes,A1-CLM-058,2018-03-27,A1-SRC-32118
+A1-E004,2018-03-29,Suzhou → Ningbo,Registration,RMB19.05m,U,76.54,Registered,March 26 vs 29 first tranches differ across filings,"A1-CLM-059, A1-CLM-063, A1-CLM-064","2018-06-20, 2021-03-10, 2021-07-20","A1-SRC-32057, A1-SRC-31387, A1-SRC-31239"
+A1-E005,2018-04-12,Suzhou → Yuanjie,CWDM4 engineering fee,USD0.5m,U,U,Paid,"Early samples, downstream delay",A1-CLM-051,2022-12-16,A1-SRC-6689
+A1-E006,2018-05-02,Ningbo → Changrui,1 of 4 investment dates,Individual amount U,U,U,Historical,"Table includes May, prose starts June",A1-CLM-088,2021-07-20,A1-SRC-31239
+A1-E007,2018-06-19,Suzhou → Ningbo,First top-up,RMB53m,U,78.42,Proposed,Confirmed in FY18,"A1-CLM-059, A1-CLM-060, A1-CLM-064","2018-06-20, 2019-04-24, 2021-07-20","A1-SRC-32057, A1-SRC-31909, A1-SRC-31239"
+A1-E008,2018-06-20,Ningbo → Changrui,2 of 4 dates,Individual amount U,U,U,Historical,See aggregate below,A1-CLM-088,2021-07-20,A1-SRC-31239
+A1-E009,2018-10-09,Ningbo → Yuanjie,Investment and clauses,RMB30m secondary + 11.25m issuance,U,U,Signed,"Conditional repurchase, priority and buyer minimum later void","A1-CLM-048, A1-CLM-064, A1-CLM-065","2022-09-21, 2021-07-20, 2022-12-16","A1-SRC-6721, A1-SRC-31239, A1-SRC-6689"
+A1-E010,2018-11-15,Ningbo → Feiang,Equity purchase,RMB7m,U,0.88,2021 stake,Component adjacency only,A1-CLM-097,2021-07-20,A1-SRC-31239
+A1-E011,2018-11-26,Ningbo → Yuanjie,Registration,Same RMB41.25m,U,9.8125,Registered,Historic director participation. No fab control,A1-CLM-065,2022-12-16,A1-SRC-6689
+A1-E012,2018-12-31,Suzhou → Ningbo,Fund holding,RMB72.05m,U,78.42,Reported,One of three committee seats,A1-CLM-060,2019-04-24,A1-SRC-31909
+A1-E013,2019-01,Suzhou → Ningbo,Other capital reduction,RMB72.05m unchanged,U,79.2856,Registered,Denominator change,A1-CLM-104,2019-01-18,A1-SRC-31951
+A1-E014,2019-03-28,Ningbo → Yuanjie,Dilution,U,U,9.5672,Reported,No inferred sale,A1-CLM-065,2022-12-16,A1-SRC-6689
+A1-E015,2019-06-10,Suzhou → Yuanjie,Separate chip framework,RMB27.0385m reported over term,U,U,Performed,To 9 Jun 2022,A1-CLM-052,2022-12-16,A1-SRC-6689
+A1-E016,2019-07-15,Ningbo → Changrui,3 of 4 dates,Individual amount U,U,U,Historical,See aggregate below,A1-CLM-088,2021-07-20,A1-SRC-31239
+A1-E017,2019-07-22,Suzhou → Ningbo,Increase,RMB34.6m increase to 106.65m,U,82.7874,Confirmed FY19,Still minority committee representation,"A1-CLM-061, A1-CLM-084, A1-CLM-064","2019-07-23, 2020-04-24, 2021-07-20","A1-SRC-31814, A1-SRC-31663, A1-SRC-31239"
+A1-E018,2019-08-12,Changrui (company source),Series A for VCSEL scale-up,Company round about RMB100m,U,U,Reported,"No investor identities, separate from fund schedule",A1-CLM-140,2019-08-19,A1-SRC-TT1
+A1-E019,2019-09-05,Leixin,Incorporated,U,U,U,Entity event,Actual Suzhou acquisition date U,A1-CLM-094,2021-07-20,A1-SRC-31239
+A1-E020,2019-11-08,ZJI → Rongteng,5G LP proposal,RMB30m,U,3.0,Unsigned,No investment veto,A1-CLM-116,2019-11-09,A1-SRC-31749
+A1-E021,2019-11-08,ZJI → Xiandao,Approval,RMB30m,U,3.0,Proposed,No investment veto,A1-CLM-083,2019-11-09,A1-SRC-31751
+A1-E022,2019-11-21,ZJI → Xiandao,Investment,RMB30m,U,3.0,Reported FY19,One of thirteen committee seats,"A1-CLM-084, A1-CLM-085","2020-04-24, 2021-07-20","A1-SRC-31663, A1-SRC-31239"
+A1-E023,2019-12,Suzhou → Yuanjie,DFB sales began,RMB0.030m FY19 all goods,U,U,Historical,"Separate from NRE, terminated 2019 with no refund","A1-CLM-051, A1-CLM-053, A1-CLM-054","2022-12-16, 2022-09-21, 2022-09-21","A1-SRC-6689, A1-SRC-6721, A1-SRC-6718"
+A1-E024,2020-01-21,ZJI → Rongteng,5G LP update,RMB21m paid of RMB30m by 2021 reply,U,U,Partial funding,Optoelectronic portfolio,"A1-CLM-116, A1-CLM-136","2019-11-09, 2021-07-20","A1-SRC-31749, A1-SRC-31239"
+A1-E025,2020-05-14/15,Xiandao → Yuanjie,Subscription and transfer,"RMB50m primary + 181,267 units × RMB39.08",U,3.9141,Post-round,Separate investment route,A1-CLM-086,2022-12-16,A1-SRC-6689
+A1-E026,2020-06,Ningbo → Yuanjie,Financing dilution,U,U,8.4874,Reported,No purchase change inferred,A1-CLM-065,2022-12-16,A1-SRC-6689
+A1-E027,2020-09,Xiandao → Yuanjie,Dilution,U,U,3.7575,Pre-IPO,No allocation disclosed,A1-CLM-086,2022-12-16,A1-SRC-6689
+A1-E028,2020-09-16,ZJI → Yaotu,Fund investment,RMB10m,U,U,Reported,No laser rights established,A1-CLM-136,2021-07-20,A1-SRC-31239
+A1-E029,2020-09-23,Ningbo → Yuanjie,Transfer and new round,RMB8.116m cost removed. RMB17.9684m Suzhou gain,U,6.7079,Reported,0.50 pp to Habo and 1.00 pp to CDB Fund before dilution,"A1-CLM-064, A1-CLM-065","2021-07-20, 2022-12-16","A1-SRC-31239, A1-SRC-6689"
+A1-E030,2020-09-30,Suzhou → Leixin,Carrying value,RMB3.5884m,U,U,Reported,Earliest value in this register,A1-CLM-063,2021-03-10,A1-SRC-31387
+A1-E031,2020-11-13,Suzhou → Ningbo,Board authorization,RMB35m,U,86.4647,Approved,Schedule dated 10 Nov,"A1-CLM-062, A1-CLM-063","2020-11-16, 2021-03-10","A1-SRC-31511, A1-SRC-31387"
+A1-E032,2020-12-03,Ningbo → Changrui,4 of 4 dates,RMB35m increase,U,U,Reported,Overlaps fund top-up and four-date USD total,A1-CLM-088,2021-07-20,A1-SRC-31239
+A1-E033,2020-12-10,Ningbo → Yuanjie,Governance reset,U,U,U,Terminated,Special rights subject to IPO failure provisions,A1-CLM-065,2022-12-16,A1-SRC-6689
+A1-E034,2020-12-18,Suzhou → Ningbo,Payment,"RMB35m, cumulative 141.65m",U,86.4647,Paid,Do not duplicate Changrui funding,"A1-CLM-062, A1-CLM-063, A1-CLM-064","2020-11-16, 2021-03-10, 2021-07-20","A1-SRC-31511, A1-SRC-31387, A1-SRC-31239"
+A1-E035,2020-12-31,Suzhou → Leixin,Year-end mark,"RMB8,097,776.79",U,2.1969,Reported,No operating decision influence,A1-CLM-093,2021-04-27,A1-SRC-31317
+A1-E036,2020-12-31,ZJI → Xiandao,Updated holding,U,U,2.97,Reported,Fund only,A1-CLM-093,2021-04-27,A1-SRC-31317
+A1-E037,2020-12-31,Suzhou → Yuanjie,5G MWDM12,RMB26.7956m FY20 subset,U,U,Sales,Stopped 2021. Returns in 2021,"A1-CLM-053, A1-CLM-054","2022-09-21, 2022-09-21","A1-SRC-6721, A1-SRC-6718"
+A1-E038,2021-03-31,Suzhou → Leixin,Direct stake,"USD1m paid, RMB16.1072m book",U,2.17,Reported,No specific supply right shown,A1-CLM-094,2021-07-20,A1-SRC-31239
+A1-E039,2021-03-31,Suzhou → Suomi,PCBA assembly,RMB5m paid,U,20.0,Reported,Historical scope only,A1-CLM-137,2021-07-20,A1-SRC-31239
+A1-E040,2021-03-31,Suzhou → Hangzhou Jiyiwei,Interface chips,RMB20m paid,U,4.76,Reported,Do not equate to 2024 Shanghai investment,A1-CLM-137,2021-07-20,A1-SRC-31239
+A1-E041,2021-04-09,ZJI → Yuanhe,Cooperation framework,U,U,U,Signed,Equal-term investment preference,A1-CLM-113,2021-04-13,A1-SRC-31366
+A1-E042,2021-05-20,ZJI → Hechuang I,Partnership signed,RMB60m incl GP vehicle,U,26.25,Subscribed,Direct LP reported unpaid by July reply,"A1-CLM-120, A1-CLM-136","2021-04-13, 2021-07-20","A1-SRC-31364, A1-SRC-31239"
+A1-E043,2021-06-15,Ningbo → Changrui,Aggregate holding,USD17.333m across four dates,U,33.34,Reported,Historical percentage only,A1-CLM-088,2021-07-20,A1-SRC-31239
+A1-E044,2021-07,Suzhou group → Shuming,TEC exposure,RMB10m paid,U,2.0,2021 reply,No output rights identified,A1-CLM-097,2021-07-20,A1-SRC-31239
+A1-E045,2021-07,Suzhou group → Jingyan,Tooling exposure,RMB5m paid / 10m committed,U,2.0,2021 reply,No output rights identified,A1-CLM-097,2021-07-20,A1-SRC-31239
+A1-E046,2021-07,ZJI → Hechuang I,Fund registration,RMB52.5m commitment plus RMB7.5m GP proposal,U,26.25,Registered,"75% GP, one of three directors","A1-CLM-110, A1-CLM-120","2021-07-27, 2021-04-13","A1-SRC-31229, A1-SRC-31364"
+A1-E047,2021-12-31,Suzhou → Leixin,Year-end mark,"RMB21,683,964.05",U,U,Reported,Last specific carrying value traced,A1-CLM-095,2022-04-25,A1-SRC-31064
+A1-E048,2021-12-31,Suzhou → Yuanjie,Returns,−RMB0.2342m FY21 sales,U,U,Reported,Chengdu separate order-based purchases,A1-CLM-054,2022-09-21,A1-SRC-6718
+A1-E049,2022-01,ZJI → Hetang,Compound semiconductor LP,RMB30m,U,16.67,Proposed,No firm laser link,A1-CLM-109,2022-01-20,A1-SRC-31121
+A1-E050,2022-01,Suzhou → Datai,Nanjing fund,RMB30m,U,5.08,Proposed,No proven Leixin linkage,A1-CLM-117,2022-01-20,A1-SRC-31120
+A1-E051,2022-03-21,Ningbo / Suzhou,Purchasing clauses,U,U,U,Disclaimed,No performance or claims,"A1-CLM-048, A1-CLM-049","2022-09-21, 2022-06-23","A1-SRC-6721, A1-SRC-6744"
+A1-E052,2022-06-09,Suzhou → Yuanjie,Chip framework ends,As above,U,U,Completed,No current entitlement under this term,"A1-CLM-052, A1-CLM-054","2022-12-16, 2022-09-21","A1-SRC-6689, A1-SRC-6718"
+A1-E053,2022-06-16,Ningbo / Suzhou / Yuanjie,Tripartite confirmation,U,U,U,Void ab initio,"Includes supply priority, preferred price and 15% buyer term","A1-CLM-048, A1-CLM-049, A1-CLM-050","2022-09-21, 2022-06-23, 2022-06-23","A1-SRC-6721, A1-SRC-6744, A1-SRC-6743"
+A1-E054,2022-06-30,Suzhou / Chuhan,Quality claims settled by June,RMB1.8m and RMB0.59m,U,U,Settled,Historical remedy only,"A1-CLM-052, A1-CLM-055","2022-12-16, 2023-04-26","A1-SRC-6689, A1-SRC-6612"
+A1-E055,2022-07-05,Toptrans • possible Changrui match,VCSEL scale report,U,U,U,Company interview,"25G volume, 50G batch orders. Customers unnamed",A1-CLM-141,2022-07-05,A1-SRC-TT2
+A1-E056,2022-12-21,Ningbo → Yuanjie,IPO dilution,U,3018555,5.0309,Listed,Twelve-month lockup,A1-CLM-066,2022-12-20,A1-SRC-6686
+A1-E057,2022-12-21,Xiandao → Yuanjie,IPO dilution,U,1690875,2.8181,Listed,Separate vehicle,A1-CLM-115,2022-12-20,A1-SRC-6686
+A1-E058,2022-12-31,Group → Yuanjie,Affiliate purchases,See named goods and fee,U,U,Reported,"Multiple buyers, product mix unknown",A1-CLM-055,2023-04-26,A1-SRC-6612
+A1-E059,2022-12-31,Suzhou → Leixin,Pooled line only,RMB26.684m mixed balance,U,U,Inferred grouping,Position unknown,A1-CLM-096,2023-04-24,A1-SRC-3842
+A1-E060,2023-03-10,Ningbo → Yuanjie,Option dilution,U,3018555,4.9812,Reported,Below 5%. Reporting tail remains,A1-CLM-067,2024-05-06,A1-SRC-6480
+A1-E061,2023-06-09,Ningbo → Yuanjie,Capitalization,0.4 extra share per share,4225977,U,Corporate action,Record date 8 Jun,"A1-CLM-068, A1-CLM-069, A1-CLM-114","2023-06-05, 2023-12-14, 2024-04-26","A1-SRC-6600, A1-SRC-6572, A1-SRC-6486"
+A1-E062,2023-12-21,Ningbo → Yuanjie,Unlock,U,4225977,4.98,Released,No disposal follows from release,"A1-CLM-069, A1-CLM-114","2023-12-14, 2024-04-26","A1-SRC-6572, A1-SRC-6486"
+A1-E063,2023-12-31,Group → Yuanjie,Named goods sales,RMB6.3886m,U,U,Reported,Mainly 2.5/10G. No priority proof,"A1-CLM-056, A1-CLM-126","2024-04-26, 2024-06-20","A1-SRC-6486, A1-SRC-6465"
+A1-E064,2023-12-31,Group / Changrui,Goods and equipment rental,"RMB4.2364m goods, 1.7835m income",U,U,Reported,Director link. Verify appointment rights,A1-CLM-089,2024-04-22,A1-SRC-3628
+A1-E065,2024-03-10,Group / Yuanjie,Related-party cutoff,RMB2.5652m Q1 group,U,U,Reported,Overlapping Q1 figures differ by RMB94.31. Cause unknown. Trade may continue,"A1-CLM-044, A1-CLM-057, A1-CLM-126","2026-03-25, 2025-04-26, 2024-06-20","A1-SRC-YHK, A1-SRC-6357, A1-SRC-6465"
+A1-E066,2024-03-14,Ningbo → Yuanjie,Option dilution,U,4225977,4.9449,Reported,No sale implied,A1-CLM-067,2024-05-06,A1-SRC-6480
+A1-E067,2024-04,ZJI → Kaifeng Chuangxin,Fund proposal,RMB19m,U,7.6,Proposed,Nonvoting observer possible,A1-CLM-118,2024-04-30,A1-SRC-3586
+A1-E068,2024-04-30,Ningbo → Yuanjie,"Block sale of 204,896",Proceeds U here,4021081,4.7051,Executed,Funding needs. Fengling executive partner by filing,"A1-CLM-067, A1-CLM-105, A1-CLM-125","2024-05-06, 2024-05-06, 2024-05-06","A1-SRC-6480, A1-SRC-6481, A1-SRC-6481"
+A1-E069,2024-06-30,Ningbo → Yuanjie,Register,U,3943081,4.61,Reported,Net decline. Trade dates U,A1-CLM-070,2024-08-30,A1-SRC-6458
+A1-E070,2024-09-30,Ningbo → Yuanjie,Register,U,3788081,4.43,Reported,Net decline,A1-CLM-071,2024-10-30,A1-SRC-6420
+A1-E071,2024-10,ZJI → Xurun,Single target fund,RMB59m,U,84.29,Proposed,Unanimity for target change,A1-CLM-112,2024-10-29,A1-SRC-3532
+A1-E072,2024-11-29,ZJI → Hechuang II,Fund and GP vehicle,RMB92m + 14m LP commitments proposed,U,28.75,Proposed,See separate GP economics,A1-CLM-108,2024-12-02,A1-SRC-3519
+A1-E073,2024-12-31,Ningbo → Yuanjie,Register,U,3389618,3.97,Reported,"836,359 fewer vs Dec 2023",A1-CLM-072,2025-04-26,A1-SRC-6357
+A1-E074,2024-12-31,ZJI → Xiandao,Influence lost,RMB67.5221m reclassification,U,U,FY24,No confirmed sale,A1-CLM-087,2025-04-21,A1-SRC-3437
+A1-E075,2024-12-31,Group / Changrui,Goods and equipment rental,RMB0.4557m goods and 0.2720m rental income,U,U,Reported,Equipment role U,A1-CLM-090,2025-04-21,A1-SRC-3437
+A1-E076,2024-12-31,Yuanjie → F,Unnamed buyer,RMB41.30m sales,U,U,Reported,Match inferred only,"A1-CLM-044, A1-CLM-045, A1-CLM-047","2026-03-25, 2026-03-31, 2025-04-26","A1-SRC-YHK, A1-SRC-3267, A1-SRC-6357"
+A1-E077,2025-03-31,Ningbo → Yuanjie,Register,U,3389618,3.94,Reported,Denominator change,A1-CLM-073,2025-04-26,A1-SRC-6346
+A1-E078,2025-05-08,Yuanjie → A,High-power laser chips,RMB61.8716m incl tax,U,U,Order reported,Anonymous counterparty,A1-CLM-130,2025-05-08,A1-SRC-6331
+A1-E079,2025-06-30,Ningbo → Yuanjie,Register,U,3389618,3.94,Reported,Stable vs March,A1-CLM-074,2025-08-30,A1-SRC-6295
+A1-E080,2025-06-30,Suzhou → Ningbo,Pre-control,RMB684.7135m book,U,86.46,Reported,Equity method,A1-CLM-122,2025-08-27,A1-SRC-3384
+A1-E081,2025-07-01,Group → Ningbo,Control after renegotiation,RMB901.0902m book reclassified,U,U,Effective,Changrui and unnamed A became associates,A1-CLM-121,2026-03-31,A1-SRC-3263
+A1-E082,2025-08-08,Yuanjie → A group,High-power laser chips,RMB141.4974m incl tax,U,U,Order reported,Anonymous group,A1-CLM-131,2025-08-08,A1-SRC-6299
+A1-E083,2025-09,Shanghai → Yuanfeng,Fund proposal,RMB20m,U,4.0,Proposed,Manager forms committee,A1-CLM-119,2025-09-10,A1-SRC-3373
+A1-E084,2025-09-26,ZJI → Kunshan fund,Industrial LP proposal,RMB354m,U,23.6,Board action,Conditional nominations,A1-CLM-106,2025-09-26,A1-SRC-3363
+A1-E085,2025-09-30,Ningbo → Yuanjie,Register,U,3294418,3.83,Reported,"95,200 fewer vs June",A1-CLM-075,2025-10-31,A1-SRC-6257
+A1-E086,2025-10-21,Yuanjie → A,High-power laser chips,RMB63.0206m incl tax,U,U,Order reported,Anonymous counterparty,A1-CLM-132,2025-10-21,A1-SRC-6261
+A1-E087,2025-11,ZJI → Kunshan fund,Registration,Same RMB354m,U,23.6,Registered,Deployment unknown,A1-CLM-107,2025-11-29,A1-SRC-3346
+A1-E088,2025-12-10,Suzhou → Ningbo,Capital reduction,RMB163.824m to 141.859m,U,99.85,Year-end share,Fengling GP 0.15%. Separate from July,"A1-CLM-080, A1-CLM-081, A1-CLM-121","2026-07-22, 2026-03-31, 2026-03-31","A1-SRC-X4, A1-SRC-3267, A1-SRC-3263"
+A1-E089,2025-12-31,Ningbo → Yuanjie,Register,U,3294418,3.83,Reported,Unchanged vs Sep,A1-CLM-076,2026-03-25,A1-SRC-6195
+A1-E090,2025-12-31,Xiandao → Yuanjie,Register,U,1503991,1.75,Reported,ZJI participation U,"A1-CLM-076, A1-CLM-087","2026-03-25, 2025-04-21","A1-SRC-6195, A1-SRC-3437"
+A1-E091,2025-12-31,Yuanjie → F,Unnamed buyer,RMB320.847m sales,U,U,Reported,53.4% of seller. ZJI identity inferred,"A1-CLM-044, A1-CLM-045, A1-CLM-046, A1-CLM-129","2026-03-25, 2026-03-31, 2026-03-25, 2026-07-22","A1-SRC-YHK, A1-SRC-3267, A1-SRC-6195, A1-SRC-X4"
+A1-E092,2026-01-31,Group / vendors,Capacity lock,U,U,U,Statement,2026–27 overall inputs,A1-CLM-023,2026-02-01,A1-SRC-3298
+A1-E093,2026-03-30,Group / vendors,Agreements and additions,U,U,U,Statement,Implementation by part unknown,A1-CLM-024,2026-03-30,A1-SRC-3288
+A1-E094,2026-04-24,Group / vendors,Scheduling preference,U,U,U,Statement,Priority ranking unknown,A1-CLM-025,2026-04-24,A1-SRC-3232
+A1-E095,2026-05-18,Ningbo → Yuanjie,Capitalization,0.45 added share and RMB0.70 cash per eligible share,U,U,Corporate action,15 May record. Check model,A1-CLM-077,2026-05-12,A1-SRC-6169
+A1-E096,2026-05-21,Group → Waivers C,Listed components,Approx RMB2bn,24000000,1.0,Block transaction,Approximate %. Laser relevance U,A1-CLM-037,2026-07-22,A1-SRC-X4
+A1-E097,2026-06-30,Ningbo → Yuanjie,Register,U,4776906,3.84,Reported,Consistent with capitalization,A1-CLM-078,2026-08-29,A1-SRC-6142
+A1-E098,2026-06-30,Group → Ningbo,Consolidated,U,U,99.85,Reported,Control of vehicle,A1-CLM-082,2026-08-22,A1-SRC-3181
+A1-E099,2026-06-30,Group / Changrui,Associate and equipment note,"RMB175,749.97 income",U,U,Reported,Confirm suffix and asset identity,"A1-CLM-082, A1-CLM-091, A1-CLM-092, A1-CLM-121","2026-08-22, 2026-03-31, 2026-09-11, 2026-03-31","A1-SRC-3181, A1-SRC-3267, A1-SRC-X10, A1-SRC-3263"
+A1-E100,2026-06-30,Group / vendors,Current and long advances,See model,U,U,Balances,No laser split,"A1-CLM-029, A1-CLM-030","2026-08-22, 2026-09-11","A1-SRC-3181, A1-SRC-X10"
+A1-E101,2026-07,Group → Waivers A,Optical chip subscription,USD20m,U,1.56,Signed,"Approx post-deal stake. Expected July, close U",A1-CLM-035,2026-07-22,A1-SRC-X4
+A1-E102,2026-07,Chengdu → Waivers B,Proposed interconnect route,RMB27.45m via LP,U,7.3,Proposed,Target stake vs LP stake below,"A1-CLM-035, A1-CLM-036","2026-07-22, 2026-08-12","A1-SRC-X4, A1-SRC-3185"
+A1-E103,2026-07,Group / vendors,Supply program,7% of planned net proceeds,U,U,Plan,"Frameworks, equipment and partnerships",A1-CLM-032,2026-07-22,A1-SRC-X4
+A1-E104,2026-08-12,Chengdu → Shengrun,LP participation announced,RMB27.45m of 30.50m,U,90.0,Signed papers cited,"GP call, manager committee. Same proposed B route","A1-CLM-035, A1-CLM-036","2026-07-22, 2026-08-12","A1-SRC-X4, A1-SRC-3185"
+A1-E105,2026-08-26,Group / H shares,Option exercised,"Estimated HKD7,938.7m incremental net",U,U,Exercise,Follow pro rata uses. Deployment U,"A1-CLM-033, A1-CLM-034","2026-09-11, 2026-08-27","A1-SRC-X10, A1-SRC-3172"
+A1-E106,2026-09-30,Ningbo → Yuanjie,Latest verified register,U,4776906,3.84,Unrestricted,Dec position U,A1-CLM-079,2026-10-31,A1-SRC-6120
+A1-E107,2026-09-30,Xiandao → Yuanjie,Latest verified register,U,1980787,1.59,Reported,No ZJI look-through assumed,"A1-CLM-079, A1-CLM-087","2026-10-31, 2025-04-21","A1-SRC-6120, A1-SRC-3437"
+A1-E108,2026-09-30,Group / vendors,Current advances,"RMB1,566.9855m",U,U,Reported,Other noncurrent composition U,A1-CLM-031,2026-10-30,A1-SRC-X3
+A1-E109,2026-10-29,Group / CW vendors,Domestic and overseas,U,U,U,Statement,Mix and approval U,A1-CLM-018,2026-10-29,A1-SRC-3136
+A1-E110,2026-11-06,Group / vendors,"Agreements, stock and prepayments",U,U,U,Board report,2027 preparations,A1-CLM-028,2026-11-06,A1-SRC-X7
+A1-E111,2026-11-13,Shanghai → Guanghe III,Proposed LP,RMB50m,U,3.28,Signed papers cited,Manager committee,A1-CLM-111,2026-11-13,A1-SRC-3124
+A1-E112,2026-11-14,Yuanjie → B,High-power laser chips,RMB1.744bn ex tax,U,U,Order reported,"Anonymous, delivery subject to ramp",A1-CLM-127,2026-11-14,A1-SRC-6113
+A1-E113,2026-12-16,Yuanjie → A,High-power laser chips,About RMB1.78bn ex tax,U,U,Order reported,"Anonymous, no mapping to ZJI",A1-CLM-128,2026-12-16,A1-SRC-6102

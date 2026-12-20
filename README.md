@@ -13,6 +13,7 @@ This private repository is the shared record for the 25 assignments. Use the lat
 | What is the decision? | [Project brief](PROJECT_BRIEF.md) and [operating instructions](AGENTS.md) |
 | What must each team deliver? | [Research plan](RESEARCH_PLAN.md), [assignment prompts](01_Prompts/) and [slide blueprint](SLIDE_BLUEPRINT.md) |
 | What did Assignment 00 submit? | [Brief](02_Research/00/v001/repository/ZJI_DD00_brief.pdf), [workbook](02_Research/00/v001/repository/ZJI_DD00.xlsx), [data archive](02_Research/00/v001/repository/ZJI_DD00_data.zip) and [individual tables](02_Research/00/v001/repository/data/) |
+| What did A1 and B1 submit? | [A1 laser baseline](02_Research/A1/v001/repository/), [B1 coherent baseline](02_Research/B1/v001/repository/) and [PMO intake and pending checks](05_Quality_Control/A1_B1_INTAKE.md) |
 | What did PMO check? | [G0 review](05_Quality_Control/G0_REVIEW.md), [numerical checks](05_Quality_Control/G0_CHECKS.txt) and [open issues](03_Registers/ISSUE_REGISTER.csv) |
 | Which files can the next assignment use? | [Gate log](05_Quality_Control/GATE_LOG.csv), [register guide](03_Registers/README.md) and the assignment-specific PMO release |
 

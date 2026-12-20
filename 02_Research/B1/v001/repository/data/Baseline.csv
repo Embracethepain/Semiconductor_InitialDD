@@ -1,0 +1,26 @@
+﻿Parameter ID,Measure,Period,Value,Units,Scope and derivation,Status,Use limit,Source IDs,Claim IDs
+B01,Designed capacity,Q1 2026,9.891,m modules,Group transceiver period capacity,Issuer report,No qualified availability,B1-S01,"B1-CLM-020, B1-CLM-025"
+B02,Output,Q1 2026,8.524,m modules,Group all transceivers,Issuer report,No coherent split,B1-S01,"B1-CLM-020, B1-CLM-025"
+B03,Overseas capacity,Q1 2026,8.288,m modules,Transceivers. Subset B01,Issuer report,No origin allocation,B1-S01,"B1-CLM-020, B1-CLM-025"
+B04,Overseas output,Q1 2026,7.234,m modules,Transceivers. Subset B02,Issuer report,No yield inference,B1-S01,"B1-CLM-020, B1-CLM-025"
+B05,Capacity,H1 2026,22.15,m modules,Transceivers across speeds,Issuer report,Period basis. Never multiply by architecture estimate,B1-S03,B1-CLM-025
+B06,Production,H1 2026,18.86,m modules,Transceivers across speeds,Issuer report,No spare slot inference,B1-S03,B1-CLM-025
+B07,Sales volume,H1 2026,18.99,m modules,Transceivers across speeds,Issuer report,Not coherent shipments,B1-S03,B1-CLM-025
+B08,Transceiver revenue,H1 2026,41355.212,RMB m,All speeds,Issuer report,No SKU allocation,B1-S03,B1-CLM-025
+B09,Transceiver gross margin,H1 2026,46.59,%,"All speeds, PRC basis only. See B25",Issuer report,No project margin,"B1-S03, B1-S02","B1-CLM-020, B1-CLM-025, B1-CLM-046"
+B10,Overseas transceiver sales,H1 2026,16.85,m modules,All speeds,Issuer report,No end-site inference,B1-S03,"B1-CLM-016, B1-CLM-025"
+B11,Overseas transceiver revenue,H1 2026,39598.694,RMB m,All speeds,Issuer report,Different perimeter from B12,B1-S03,"B1-CLM-016, B1-CLM-025"
+B12,Non-mainland delivery,H1 2026,39614.661,RMB m,Group total 41777.862. Share 94.8%,Issuer report,Different perimeter from B11,B1-S02,B1-CLM-016
+B13,Sales and marketing staff,31 Mar 2026,135,people,Group,Issuer report,No field allocation,B1-S01,B1-CLM-015
+B14,Distribution-selling counterparty D direct floor,Q1 2026,1112.5,RMB m,"max(0,R04 − R08) rounded inputs",Supported inference,Resale unknown,B1-S01,B1-CLM-037
+B15,Direct terms,Prospectus,30–75,days,Typical from invoice,Issuer report,Use actual collections,B1-S01,B1-CLM-015
+B16,Distributor terms,Prospectus,30–100,days,Typical from invoice receipt,Issuer report,Use actual collections,B1-S01,B1-CLM-015
+B17,Marketing and support allocation,Jul 2026 plan,3,% net proceeds,Part of 10% supply and commercialization bucket,Plan,Verify actual authorization and overlap,"B1-S01, B1-S02, B1-S56",B1-CLM-018
+B18,Sales expense,9M 2026,231.238,RMB m,Group. Use as context only,Issuer report,No assignment to IPO uses,B1-S73,B1-CLM-041
+B19,Warranty,Prospectus and interim,1–2 or 2–3,years,Sales narrative vs 24/36 months accounting. CN optical warranty two years,Issuer descriptions,"Verify contract, period start, exclusions and claim costs","B1-S01, B1-S03",B1-CLM-025
+B20,Coherent market share,Through cut-off,Unknown,%,"Product, geography and period need definition",Unknown,No use of group rank,"B1-S01, B1-S02, B1-S03",B1-CLM-020
+B21,Annual sales and output by code,2024–26 actual and forward,Unknown,modules and USD,"Need sales ledger, lots and allocation",Unknown,No inference from B01–B12,"B1-S64, B1-S66, B1-S08","B1-CLM-020, B1-CLM-033, B1-CLM-034"
+B22,Revenue and contribution by code,2024–26 actual and forward,Unknown,USD and %,"Need net price, cash costs, returns and transfer pricing",Unknown,No use of B09,"B1-S01, B1-S03, B1-S66","B1-CLM-020, B1-CLM-034"
+B23,Buyer release and launch timing,Forward,Unknown,date by code,"Need acceptance, host, site, allocated lot and readiness",Unknown,No release date assumed,"B1-S02, B1-S09, B1-S71","B1-CLM-017, B1-CLM-039"
+B24,Quality and support,Forward,Unknown,"failures per million device-hours, RMA %, hours","Need fleet denominator, exposure, confidence interval and SLA",Unknown,No extrapolation from burn-in,"B1-S01, B1-S71","B1-CLM-020, B1-CLM-025, B1-CLM-039"
+B25,Transceiver gross margin,H1 2026,46.2,%,HK interim product table. Reconciliation to B09 not supplied here,Issuer report,Do not average or use as coherent proxy,"B1-S02, B1-S03",B1-CLM-046

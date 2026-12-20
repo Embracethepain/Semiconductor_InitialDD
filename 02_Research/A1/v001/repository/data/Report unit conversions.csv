@@ -1,0 +1,18 @@
+﻿Conversion ID,Metric,Event or reporting scope,Source inputs,Calculation in source units,Result,Output units,Claim IDs,Use restriction
+A1-U01,Current advances,30 Jun 2026,RMB,953622834.48 ÷ 1000000,953.623,RMB million,A1-CLM-029,Combine only within June reconciliation.
+A1-U02,Long-term material advances,30 Jun 2026,RMB,1605456503.58 ÷ 1000000,1605.457,RMB million,A1-CLM-029,Combine only within June reconciliation.
+A1-U03,Long-term fixed-asset advances,30 Jun 2026,RMB,178653217.63 ÷ 1000000,178.653,RMB million,A1-CLM-029,Combine only within June reconciliation.
+A1-U04,Consolidated prepayments,30 Jun 2026,RMB thousand,2737733 ÷ 1000,2737.733,RMB million,"A1-CLM-029, A1-CLM-030",Same balances. No separate volume.
+A1-U05,Current advances,30 Sep 2026,RMB,1566985499.08 ÷ 1000000,1566.985,RMB million,A1-CLM-031,Breakdown unknown. Do not equate to supplier allocations.
+A1-U06,Other noncurrent assets,30 Sep 2026,RMB,1954026171.49 ÷ 1000000,1954.026,RMB million,A1-CLM-031,Breakdown unknown. Do not equate to supplier allocations.
+A1-U07,Designed capacity,Yuanjie FY2025,Thousand standard units,115306 ÷ 1000,115.306,million DFB-equivalent units,A1-CLM-043,Chip test. Cannot infer a marketable laser mix.
+A1-U08,Production,Yuanjie FY2025,Thousand standard units,103934 ÷ 1000,103.934,million DFB-equivalent units,A1-CLM-043,Chip test. Cannot infer a marketable laser mix.
+A1-U09,Related transactions,Jan–Mar 2024,RMB,260270 + 200000 + 2105024.31,2565294.31,RMB,A1-CLM-057,Overlap with the exchange reply. The RMB94.31 difference is unresolved.
+A1-U10,Identified group purchases,Q1 2024,RMB ten thousand,256.52 ÷ 100,2.5652,RMB million,A1-CLM-126,No inference of later volumes.
+A1-U11,Identified group purchases,FY2023,RMB ten thousand,638.86 ÷ 100,6.3886,RMB million,A1-CLM-126,No inference of later volumes.
+A1-U12,Leixin book value,31 Dec 2021,RMB,21683964.05 ÷ 1000000,21.684,RMB million,A1-CLM-095,No proof of later ownership.
+A1-U13,Customer F sales,Yuanjie FY2025,RMB thousand,320847 ÷ 1000,320.847,RMB million,A1-CLM-044,Unidentified customer. No allocation credited.
+A1-U14,Pro rata supply plan,2026 initial plus option,"HKD million, fraction",(52891 + 7938.7) × 0.07,4258.079,HKD million,"A1-CLM-032, A1-CLM-033, A1-CLM-034",Model assumption. No claim of spend or free funds.
+A1-U15,Suzhou HQ and R&D center,FY25 filing through completion,RMB ten thousand,58106.08 ÷ 100,581.0608,RMB million,A1-CLM-006,No evidence of specific tool qualification.
+A1-U16,Combined associate costs,1 Jul 2025,RMB,846644747.45 ÷ 1000000,846.645,RMB million,A1-CLM-121,No separate new spending. No summation.
+A1-U17,Ningbo reclassification,1 Jul 2025,RMB,901090227.85 ÷ 1000000,901.09,RMB million,A1-CLM-121,No separate new spending. No summation.

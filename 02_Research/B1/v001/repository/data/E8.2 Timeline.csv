@@ -1,0 +1,25 @@
+﻿Event ID,Event or measurement period,Disclosure or anchor,Product ID or scope,Milestone stated,Highest status supported by this event,Limit,Source IDs,Claim IDs
+EV01,2018 onward,22 Jul 2026,Group,Dedicated coherent R&D,Development,No product output inferred,B1-S01,B1-CLM-003
+EV00B,Jan 2021,24 Apr 2023 retrospective,P11,CFP2 DCO award per issuer,Historical product,No live qualification evidence,B1-S64,B1-CLM-035
+EV00C,FY2022 and FY2023,24 Apr 2023 and 22 Apr 2024,P00 P08 P09 P10,100/200/400G shipments and distinct +5 dBm product statement,Family volume shipments and product introduction,No attribution of shipments to high-power code,"B1-S64, B1-S65","B1-CLM-033, B1-CLM-035"
+EV02,OFC 2023,27 Aug 2025 and 31 Mar 2026,P01,400G ZR demonstration,Demo,Adjacent 400D ZR+ text cannot identify P02,"B1-S55, B1-S05",B1-CLM-004
+EV03,23 Aug 2023,Same day,Partner,Marvell names InnoLight in Orion release,Collaboration,Design-in unknown,B1-S36,B1-CLM-011
+EV00D,By 30 Apr 2024,30 Apr 2024,Overseas coherent DCI,Issuer states overseas sales realized,Sales by application,"Speed, end site and value unknown",B1-S66,B1-CLM-034
+EV04,OFC 2024,27 Aug 2025 and 31 Mar 2026,P03,SiPh 800ZR OSFP,Demo,Revision unknown,"B1-S55, B1-S05",B1-CLM-004
+EV05,FY2024,21 Apr 2025,Overseas group,"Singapore, Thai and US names changed",Corporate lineage,Seller by SKU unknown,B1-S04,B1-CLM-001
+EV06,OFC 2025,27 Aug 2025 and 31 Mar 2026,P04,800G LR2 OSFP,Demo,Line mode undisclosed,"B1-S55, B1-S05",B1-CLM-004
+EV07,27 Aug 2025,Same day,P01 P03,400ZR developed and 800ZR promoted to buyers,Customer promotion,Sampling and acceptance unknown,B1-S07,B1-CLM-005
+EV08,ECOC 29 Sep–1 Oct 2025,26 Sep 2025,P04,Planned >20 km LR2 showcase,Announcement,No route test report,B1-S15,B1-CLM-010
+EV09,ECOC 29 Sep–1 Oct 2025,Event materials,P03,OIF topology depicts 100 km,Demo,120 km is a separate vendor ceiling,"B1-S18, B1-S19, B1-S20","B1-CLM-008, B1-CLM-009"
+EV10,OFC 17–19 Mar 2026,"14 Mar preview, 22 Aug and 11 Sep reports",P04,Live LR2 demo per issuer,Demo,Duration and loss unknown,"B1-S16, B1-S03, B1-S02",B1-CLM-010
+EV11,30 Mar 2026,Signed record same date,DCI,Management reports existing shipments,Use-case shipments,Date per Q9 record over interim calendar. No code,"B1-S08, B1-S03",B1-CLM-007
+EV12,30 Jun 2026,22 Aug and 11 Sep 2026,Group,TeraHop stake 66.31%,Reported interest,Second tranche conditional,"B1-S02, B1-S03, B1-S06",B1-CLM-002
+EV21,24 Jun to 14 Jul 2026,22 Jul 2026,TeraHop,2026 financing closed. Second 2025 tranche unresolved at 14 Jul,Closed and conditional portions differ,No December extrapolation,"B1-S01, B1-S02, B1-S76",B1-CLM-045
+EV13,Jul 2026 prospectus,22 Jul 2026,P00 P02 P03,"400G production, separate 400G ZR+ and 800G ZR offer",Production family and listed offerings,No variant linkage or revenue,"B1-S01, B1-S54",B1-CLM-006
+EV14,Jul 2026 plan,"22 Jul, 27 Aug and 11 Sep 2026",Group,Support hiring and R&D planned. Greenshoe proceeds follow initial update,Stated use,Spend by coherent product unknown,"B1-S01, B1-S02, B1-S56",B1-CLM-018
+EV15,28 Jul 2026,Same day,Group,Mixed-module tests require buyer resources,Qualification process,"Customer, date and result unknown",B1-S09,B1-CLM-017
+EV16,23 Aug 2026,Same day,Lite,Overseas production expansion intended,Plan,Site and approved slots unknown,B1-S10,B1-CLM-018
+EV17,ECOC 21–23 Sep 2026,Event materials,Adjacent,OIF TeraHop path shows MCF,Other demo,No P03 upgrade,"B1-S22, B1-S46",B1-CLM-014
+EV18,29 Oct and 6 Nov 2026,Same dates,Group,2027 PO coverage and 2028 guidance,Reported orders vs outlook,No coherent split or enforceability,"B1-S11, B1-S14",B1-CLM-019
+EV19,20 Dec 2026 observation,Undated pages,T01–T06,Further catalog leads,Excluded from base,Require dated originals,"B1-S47, B1-S48, B1-S49",B1-CLM-028
+EV20,Q3 2026,30 Oct 2026,Group,Approx HK$60.9bn raised including over-allotment,Financing corroborated,Marketing drawdown and SKU spend unknown,"B1-S73, B1-S56, B1-S02",B1-CLM-042

@@ -1,6 +1,6 @@
 # PMO — InnoLight Research Manager
 
-**20 December 2026 · Confidential · Assignment 00 submitted · G0 awaiting Franz’s decision**
+**20 December 2026 · Confidential · 00, A1 and B1 submitted · G0 awaiting Franz’s decision**
 
 PMO recommends conditional acceptance of the corporate baseline for A1 and B1 only. The [repository copies](../02_Research/00/v001/repository/) omit private links. PMO retains the originals offline. No downstream task, model or shared evidence has been released.
 
@@ -10,13 +10,13 @@ PMO recommends conditional acceptance of the corporate baseline for A1 and B1 on
 
 | Control | Result | Implication |
 | --- | --- | --- |
-| Assignment queue | 00 submitted, 24 downstream tasks blocked | No accepted submission or gate release. |
+| Assignment queue | 00, A1 and B1 submitted, 22 assignments blocked | No accepted submission or gate release. |
 | Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline | All 14 passed file access checks. Verify evidence and availability dates during authorized work. |
 | Scope and ownership | 25 v2.0 prompts, 14 slide leads, 79 unique exhibit requirements | All IDs map to the plan. No material conflict requiring a change to 00. |
-| Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. A1 and B1 first become eligible after G0. |
-| Publication | 8 register schemas, 8 open issues, 2 closed, 0 substantive entries | The shared model dictionary follows accepted 00. No shared evidence or model has been approved. |
+| Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. Both submissions used preliminary slides. Reconcile them after G0. |
+| Publication | 8 register schemas, 9 open issues, 2 closed, 0 substantive entries | The shared model dictionary follows accepted 00. No shared evidence or model has been approved. |
 
-**Next decision** — Franz decides whether to approve the limited G0 handover subject to the review conditions. A1 and B1 remain on hold.
+**Next decision** — Franz decides whether to approve the limited G0 handover subject to the review conditions. The [A1 and B1 intake](A1_B1_INTAKE.md) records the checks needed before A2 or B2 can start.
 
 ## What was checked
 
@@ -36,6 +36,7 @@ The [assignment cross-check](ASSIGNMENT_CHECKS.csv) pairs each prompt question, 
 | PMO-006 | Public portal access was partial. | Use original filings or document gaps. Check source-specific access only on authorized work. |
 | PMO-007 | Closed. PMO received all three files. | See [review](G0_REVIEW.md). |
 | PMO-008–010 | Private proposal scope, handover format and MD09 wording. | Follow the limits and corrective actions in the G0 review. |
+| PMO-011 | A1 and B1 lacked the formal 00 handover. | Reconcile each submission with the released baseline and review each separately before downstream use. |
 
 Additional reconciliations preserve the prompts. The README’s abbreviated C sequence cannot be used to start C4 before C3. C5 needs A7 even if A4 is complete. A5 and B4 denote families, each split into a and b. E4.3 and E8.8 still require the specified method and data even where unsupported plotted coordinates must be omitted. D1 owns Slide 1 and integrates C5 on Slide 13. D2 challenges every slide independently. D3 produces specifications and datasets only. Any material change in scope, owners, cutoff or gates requires Franz’s approval before propagation.
 

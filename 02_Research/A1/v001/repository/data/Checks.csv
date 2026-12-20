@@ -1,0 +1,47 @@
+﻿Data ID,Measure,Value,Units,Period and scope,Input or Excel logic,Evidence ID or condition
+A1-F01,Current advances,953622834.48,RMB,30 Jun 2026 • consolidated,Source input,A1-CLM-029
+A1-F02,Long-term material advances,1605456503.58,RMB,30 Jun 2026 • consolidated,Source input,A1-CLM-029
+A1-F03,Long-term fixed-asset advances,178653217.63,RMB,30 Jun 2026 • consolidated,Source input,A1-CLM-029
+A1-F04,Combined prepayments,2737732555.69,RMB,30 Jun 2026 • consolidated,Formula =SUM(C5:C7),"A1-CLM-029, A1-CLM-030"
+A1-F05,Hong Kong prepayments,2737733,RMB thousands,30 Jun 2026 • consolidated,Source input,A1-CLM-030
+A1-F06,Rounded variance,0,RMB thousands,30 Jun 2026 • consolidated,"Formula =ROUND(C8/1000,0)-C9",Expected zero after rounding
+A1-F07,Prepayments excluding fixed asset line,2559079338.06,RMB,30 Jun 2026 • consolidated,Formula =C5+C6,Current line has mixed purposes. No laser attribution.
+A1-F08,Top five subtotal as published,3183862401.46,RMB,30 Jun 2026 • consolidated • quarantined,Source input,A1-CLM-029
+A1-F09,Excess over combined prepayments,446129845.77,RMB,30 Jun 2026 • consolidated • investigate,Formula =C12-C8,Scope difference unresolved. Never add.
+A1-F10,Current advances,1566985499.08,RMB,30 Sep 2026 • consolidated,Source input,A1-CLM-031
+A1-F11,Other noncurrent assets,1954026171.49,RMB,30 Sep 2026 • split unknown,Source input,A1-CLM-031
+A1-F12,Initial net proceeds,52891,HKD m,Initial offering • rounded,Source input,A1-CLM-033
+A1-F13,Additional net proceeds,7938.7,HKD m,Option exercise • estimate,Source input,A1-CLM-034
+A1-F14,Pro forma proceeds,60829.7,HKD m,2026 • pro rata use assumed,Formula =C16+C17,"A1-CLM-033, A1-CLM-034"
+A1-F15,Supply program share,0.07,ratio,Inside broader 10% line,Source input,A1-CLM-032
+A1-F16,Implied supply program,4258.079,HKD m,Plan • indicative only,Formula =C18*C19,"A1-CLM-032, A1-CLM-033, A1-CLM-034"
+A1-F17,Long frameworks weight,0.4,ratio,Supply program plan,Source input,A1-CLM-032
+A1-F18,Long frameworks,1703.2316,HKD m,Implied • no deployment assumption,Formula =C20*C21,A1-CLM-032
+A1-F19,Supplier equipment weight,0.3,ratio,Supply program plan,Source input,A1-CLM-032
+A1-F20,Supplier equipment,1277.4237,HKD m,Implied • no deployment assumption,Formula =C20*C23,A1-CLM-032
+A1-F21,Technology partnerships weight,0.3,ratio,Supply program plan,Source input,A1-CLM-032
+A1-F22,Technology partnerships,1277.4237,HKD m,Implied • no deployment assumption,Formula =C20*C25,A1-CLM-032
+A1-F23,Allocation check,0,HKD m,Approximate split,"Formula =ROUND(C20-C22-C24-C26,4)",Expected zero
+A1-F24,Ningbo year-end shares,3294418,shares,31 Dec 2025 • Yuanjie,Source input,A1-CLM-076
+A1-F25,Capitalization ratio,0.45,ratio,15 May 2026 record,Source input,A1-CLM-077
+A1-F26,Expected rounded holding,4776906,shares,18 May 2026 • no net trade scenario,"Formula =ROUND(C28*(1+C29),0)",Assumes unchanged eligible shares
+A1-F27,Reported holding,4776906,shares,30 Sep 2026 • Ningbo,Source input,A1-CLM-079
+A1-F28,Reported less expected,0,shares,30 Sep 2026,Formula =C31-C30,Net change only. No gross trade inference.
+A1-F29,Total issued shares,124500377,shares,30 Sep 2026 • Yuanjie,Source input,"A1-CLM-077, A1-CLM-079"
+A1-F30,Ningbo reported account share,0.03836860670711061,ratio,30 Sep 2026 • no look-through,Formula =C31/C33,A1-CLM-079
+A1-F31,Q1 2024 group purchases,2565200,RMB,Q1 2024 exchange reply,Source input,A1-CLM-126
+A1-F32,Suzhou goods,260270,RMB,Jan–Mar 2024 related note,Source input,A1-CLM-057
+A1-F33,Chengdu goods,200000,RMB,Jan–Mar 2024 related note,Source input,A1-CLM-057
+A1-F34,Chuhan goods,2105024.31,RMB,Jan–Mar 2024 related note,Source input,A1-CLM-057
+A1-F35,Window difference,94.31,RMB,Jan–Mar 2024,"Formula =ROUND(SUM(C36:C38)-C35,2)","Unresolved, overlapping, no addition"
+A1-F36,Vehicle opening carrying amount,684713464.39,RMB,31 Dec 2024 • unchanged Jun 2025,Source input,"A1-CLM-121, A1-CLM-122"
+A1-F37,Equity method income,216376763.46,RMB,FY25 note 11 table,Source input,A1-CLM-121
+A1-F38,Transferred amount,901090227.85,RMB,1 Jul 2025 • accounting,Formula =C40+C41,A1-CLM-121
+A1-F39,"Yuanjie, Ningbo secondary",30000000,RMB,Oct 2018,Source input,A1-CLM-065
+A1-F40,"Yuanjie, Ningbo issuance",11250000,RMB,Oct 2018,Source input,A1-CLM-065
+A1-F41,Investment cost,41250000,RMB,Oct 2018 • paid by Ningbo,Formula =C43+C44,"A1-CLM-064, A1-CLM-065"
+A1-F42,Under one year,948705015.17,RMB,30 Jun 2026 • consolidated,Source input,A1-CLM-029
+A1-F43,Aged one year or longer • table,4917819.31,RMB,30 Jun 2026 • consolidated,Formula =C5-C46,A1-CLM-029
+A1-F44,Over one year • narrative,813565692.24,RMB,30 Jun 2026 • consolidated • quarantined,Source input,A1-CLM-029
+A1-F45,Narrative less table,808647872.93,RMB,30 Jun 2026 • consolidated • investigate,Formula =C48-C47,Do not use the unmatched narrative.
+A1-F46,Qualified units,Unknown,lasers / quarter,All rows subject to A1-M01,Source input,See Allocation. No public firm unit schedule.
