@@ -1,0 +1,47 @@
+﻿assumption_id,model_id,input_name,submitted_class,submitted_value,unit,evidence_gap,outputs,pmo_treatment,release
+A5b-ASM-001,A5b-M01,Bridge clock,MODEL_ASSUMPTION,H1 2027,calendar,N/A,E5.4|E5.5|E5.6,TEST_OR_CONTEXT_ONLY,NO
+A5b-ASM-002,A5b-M01,Intensity,MODEL_ASSUMPTION,Independent ENG_DN/REF/UP,active sites per module,N/A,E5.4|E5.5|E5.6,TEST_OR_CONTEXT_ONLY,NO
+A5b-ASM-003,A5b-M01,Residual,UNKNOWN,Unknown,accepted units/bin/week,No reconciled current calls or BOM.,E5.4|E5.5|E5.6,MISSING_RECORD,NO
+A5b-ASM-004,A5b-M01,Static test,MODEL_ASSUMPTION,100 unit exchange or add,emitters and sets,N/A,E5.4|E5.5|E5.6,TEST_OR_CONTEXT_ONLY,NO
+A5b-ASM-005,A5b-M01,Rate,MODEL_ASSUMPTION,8%|10%|12%|15%,annual nominal CNY,N/A,E5.4|E5.5|E5.6,TEST_OR_CONTEXT_ONLY,NO
+A5b-ASM-006,A5b-M01,Unit coefficient,MODEL_ASSUMPTION,1,CNY,N/A,E5.4|E5.5|E5.6,TEST_OR_CONTEXT_ONLY,NO
+A5b-ASM-007,A5b-M01,Approved production,UNKNOWN,Unknown,good die or active sites/week,"No released, available net lot.",E5.4|E5.5|E5.6,MISSING_RECORD,NO
+A5b-ASM-008,A5b-M01,Landed price,UNKNOWN,Unknown,CNY per accepted die or site,"No quote, yield or FX schedule.",E5.4|E5.5|E5.6,MISSING_RECORD,NO
+A5b-ASM-009,A5b-M01,Qualification and capex,UNKNOWN,Unknown,CNY m,"No dated engineering, tooling or approval plan.",E5.4|E5.5|E5.6,MISSING_RECORD,NO
+A5b-ASM-010,A5b-M01,Change in operating working capital,UNKNOWN,Unknown,CNY m,"No dated stock, advances, AR or AP.",E5.4|E5.5|E5.6,MISSING_RECORD,NO
+A5b-ASM-011,A5b-M01,Net shipment value,UNKNOWN,Unknown,CNY per module,"No variable cost, catch-up, tax or displaced margin bridge.",E5.4|E5.5|E5.6,MISSING_RECORD,NO
+A5b-ASM-012,A5b-M01,Fixed fee and downside,UNKNOWN,Unknown,CNY m,Full term and termination cash missing.,E5.4|E5.5|E5.6,MISSING_RECORD,NO
+A5b-ASM-013,A5b-M01,Timing,UNKNOWN,Unknown,date,"No customer freeze, expiry or safe intake.",E5.4|E5.5|E5.6,MISSING_RECORD,NO
+A5b-ASM-014,A5b-M01,Consolidated cash,UNKNOWN,Unknown,CNY m,"No verified SQ, ALT or INIT cash schedules.",E5.4|E5.5|E5.6,MISSING_RECORD,NO
+A5b-ASM-015,A5b-M01,Backlog diagnostic,MODEL_ASSUMPTION,<29.61,CNY per chip,N/A,E5.4|E5.5|E5.6,TEST_OR_CONTEXT_ONLY,NO
+A5b-ASM-016,A5b-M01,Bin comparison,MODEL_ASSUMPTION,equal performance,synthetic offers,N/A,E5.4|E5.5|E5.6,TEST_OR_CONTEXT_ONLY,NO
+B5-ASM-001,B5-M01,Identity,MODEL_ASSUMPTION,Union by service,one obligation,N/A,E10.3|B6 after release,TEST_OR_CONTEXT_ONLY,NO
+B5-ASM-002,B5-M01,Clock,MODEL_ASSUMPTION,2026-12-19,ACT/365 fixed,N/A,E10.3|B6 after release,TEST_OR_CONTEXT_ONLY,NO
+B5-ASM-003,B5-M01,Discount set,MODEL_ASSUMPTION,0.08|0.10|0.12|0.15,annual nominal fraction,N/A,E10.3|B6 after release,TEST_OR_CONTEXT_ONLY,NO
+B5-ASM-004,B5-M01,Unit recovery,MODEL_ASSUMPTION,1,million upfront,N/A,E10.3|B6 after release,TEST_OR_CONTEXT_ONLY,NO
+B5-ASM-005,B5-M01,Direct credit,VERIFIED_FACT,Context,days,N/A,E10.3|B6 after release,TEST_OR_CONTEXT_ONLY,NO
+B5-ASM-006,B5-M01,Distributor credit,VERIFIED_FACT,Context,days,N/A,E10.3|B6 after release,TEST_OR_CONTEXT_ONLY,NO
+B5-ASM-007,B5-M01,Receivables stress,MODEL_ASSUMPTION,1,million per year,N/A,E10.3|B6 after release,TEST_OR_CONTEXT_ONLY,NO
+B5-ASM-008,B5-M01,Eligible demand,UNKNOWN,Unknown,modules,"No new call-off, residual or allocation",E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-009,B5-M01,Conversion,UNKNOWN,Unknown,fraction,No comparable funnel or enforceable award,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-010,B5-M01,Realized price,UNKNOWN,Unknown,native/module,No quote or valid price schedule,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-011,B5-M01,Variable COGS,UNKNOWN,Unknown,native/module,"Approved BOM, yield and site absent",E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-012,B5-M01,Full absorption,UNKNOWN,Unknown,native/module,Ledger and allocation driver needed,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-013,B5-M01,Partner fee,UNKNOWN,Unknown,native or fraction,No commission or fee contract,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-014,B5-M01,Qualification,UNKNOWN,Unknown,native per design/site,No release plan or bench cost,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-015,B5-M01,Acquisition,UNKNOWN,Unknown,native per pursuit,Qualified pursuit cost unknown,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-016,B5-M01,Support,UNKNOWN,Unknown,native/module or incident,No service terms or service history,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-017,B5-M01,Warranty,UNKNOWN,Unknown,native by vintage,Contract duration and rates unresolved,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-018,B5-M01,Personnel,UNKNOWN,Unknown,FTE and native/year,"No roster, shifts, utilization or budget",E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-019,B5-M01,Other fixed,UNKNOWN,Unknown,native/year,Service boundary unknown,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-020,B5-M01,Capital,UNKNOWN,Unknown,native per event,No capacity or vendor bids,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-021,B5-M01,Working capital,UNKNOWN,Unknown,native balance,"Title, ageing, DSO, DIO, DPO and deposits missing",E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-022,B5-M01,Displacement,UNKNOWN,Unknown,native/year,Current plan and serial aliases missing,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-023,B5-M01,Timing,UNKNOWN,Unknown,calendar days and date,Schedules and freeze unresolved,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-024,B5-M01,Tax and FX,UNKNOWN,Unknown,native cash and CNY/native,No entity tax or curve,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-025,B5-M01,Service premium,UNKNOWN,Unknown,native/contract period,No paid scope or recourse,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-026,B5-M01,Shared cost and hurdle,UNKNOWN,Unknown,CNY m PV,"No board minimum, signed envelopes or transferable cash",E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-027,B5-M01,Buyer parity,UNKNOWN,Unknown,native/module,No same-scope bid or equivalent performance,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-028,B5-M01,Release,UNKNOWN,Unknown,evidence status,B5 release and signed lot missing,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-029,B5-M01,Exposure after horizon,UNKNOWN,Unknown,native by date,No run-off schedule,E10.3|B6 after release,MISSING_RECORD,NO
+B5-ASM-030,B5-M01,Unit contribution frontier,MODEL_ASSUMPTION,1|2|3|4|5,total volume / retained volume,N/A,E10.3|B6 after release,TEST_OR_CONTEXT_ONLY,NO

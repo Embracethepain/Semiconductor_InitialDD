@@ -1,8 +1,10 @@
 # PMO — InnoLight Research Manager
 
-**20 December 2026 · Confidential · Interim evidence integrated · A5a, B4b and GB2 decisions pending**
+**20 December 2026 · Confidential · A5b and B5 reviewed provisionally · Partner decisions pending**
 
-[Gap review](Interim_Gap_Review_v001/REVIEW.md) · [112 questions](../03_Registers/RESEARCH_GAP_REGISTER.csv) · [Priority records](Interim_Gap_Review_v001/PRIORITY_ACTIONS.csv) · [Wave 5 recommendations](WAVE5_REVIEW/REVIEW.md) · [Last approved release](Release_A5a_B4b_v001/README.md)
+[Integrated review](WAVE6_REVIEW/REVIEW.md) · [Decision brief](WAVE6_REVIEW/DECISION_BRIEF.pdf) · [Approval sequence](WAVE6_REVIEW/PARTNER_DECISIONS.csv) · [Readiness](WAVE6_REVIEW/READINESS.md) · [Five findings](WAVE6_REVIEW/FINDINGS.csv)
+
+A5b and B5 v001 are merged as provisional work. PMO recommends conditional acceptance of the bounded comparisons once the earlier [A5a and B4b decisions](WAVE5_REVIEW/REVIEW.md) and permitted use are confirmed. Keep current sourcing and commercial coverage. Defer GA2, narrow GB2 to the B5 comparison and withhold both underwriting launches. [Reconciliation of all 112 gaps](WAVE6_REVIEW/INTERIM_RECONCILIATION.csv) leaves 39 unresolved high-priority items.
 
 The interim evidence answers four narrow questions. Of the 108 unresolved, 39 are high priority. Keep the buyer model withheld and use the [corrected anonymous OIF table](Interim_Gap_Review_v001/B1_E8.1_OSNR_corrected.csv) for reference. No new supply, purchase, model or assignment has been approved.
 
@@ -14,13 +16,13 @@ Franz approved conditional acceptance of A4 and B4a v001 and two scoped research
 
 | Control | Result | Implication |
 | --- | --- | --- |
-| Assignment queue | 9 conditionally accepted, 2 submitted for decision, 14 blocked | The approved tracker still shows the A5a and B4b launch state. A5b and B5 remain blocked. |
+| Assignment queue | Approved snapshot has 9 conditionally accepted, 2 ready and 14 blocked | A5a and B4b have returned. A5b and B5 returned provisionally while blocked. A6 and B6 have no release. |
 | Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline, 4 public notices local | Original 14 inventory entries plus [four checked B2 notices](WAVE2_REVIEW/FEDERAL_REGISTER.csv). |
 | Scope and ownership | 25 v2.0 prompts, 14 slide leads, 79 unique exhibit requirements | All IDs map to the plan. No material conflict requiring a change to 00. |
 | Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. All 11 preliminary handover rows reconciled by PMO. |
 | Publication | 8 formal registers, 22 open issues, 7 closed | 792 claim dispositions, 596 bounded claims. All three opportunity records remain held. |
 
-**Next decision.** Consider conditional acceptance of A5a and B4b and the proposed narrow GB2 scope. An actual uncovered order and a discretionary optics lot are unproven. The [interim gap register](../03_Registers/RESEARCH_GAP_REGISTER.csv) records evidence progress separately from the [formal issues](../03_Registers/ISSUE_REGISTER.csv). The [claim dispositions](CLAIM_DISPOSITIONS.csv) and [25 treatments](WAVE4_REVIEW/RECONCILIATION.csv) govern inherited use.
+**Next decision.** Franz can rule on both branches independently using the [decision sequence](WAVE6_REVIEW/READINESS.md). The approved tracker, eight formal registers and gate log retain their prior status until decisions are recorded. The [last release](Release_A5a_B4b_v001/README.md) covered A5a and B4b only.
 
 ## What was checked
 
