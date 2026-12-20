@@ -1,0 +1,2 @@
+model_id,assignment_id,version,accepted_model_path,input_register_version,valuation_date,currency,forecast_period,scenario_ids,cash_flow_perimeter,baseline_id,formula_or_script_path,validation_status,reviewer,limitations
+B5-M01,B5,v001,,B5 ASSUMPTIONS v001,2026-12-19,CNY m,2027–31 unit demonstration,DN|REF|UP,Unlevered incremental sensitivity only,SQ / M0,MODELS/recalculate.py and MODELS/B5_thresholds.xlsx,Internal checks only,Independent PMO review pending,"No account forecasts, probabilities, control rights or release"
