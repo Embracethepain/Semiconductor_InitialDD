@@ -1,0 +1,45 @@
+source_id,project_path,sha256,scope,authority
+A5b-SRC-I01,05_Quality_Control/TASK_TRACKER.csv,755f217842d6309677a17385370f3eb10337077204d0a70b31ed6573d65bc6a4,"A5b, A6 status",Context only • no A5b release
+A5b-SRC-I02,05_Quality_Control/WAVE5_REVIEW/READINESS.md,221a87453e07ee0c235916111d605db327b4a325312172111a0b544e8927f93f,"A5b dependencies, first record and threshold",Context only • no A5b release
+A5b-SRC-I03,05_Quality_Control/WAVE5_REVIEW/A5B_SCREEN.csv,d00272810c8d8c4b5aac2ad9c9ee6d273ddc5895847db58faf2219d00b6511da,38 statuses and sensitivity,Context only • no A5b release
+A5b-SRC-I04,05_Quality_Control/WAVE5_REVIEW/REVIEW.md,44d892e4bcc21195ae73cc0f86a456cd03d0f2a543171a2e2694d3842923d77a,A5a assessment and scope,Context only • no A5b release
+A5b-SRC-I05,05_Quality_Control/WAVE5_REVIEW/FINDINGS.csv,9dc9053ba940bd11309244078bc6bdb5c66a9a0ac5d192232f89899d240349d5,W5-01/02,Context only • no A5b release
+A5b-SRC-I06,05_Quality_Control/WAVE5_REVIEW/RECONCILIATION.csv,5b5f7be5b3a455ce12ef2a17d491908dae65bc3b4cde927484514f719e55120f,W5-R01–09/19/21,Context only • no A5b release
+A5b-SRC-I07,04_Financial_Models/MODEL_DICTIONARY.md,5fe33b390b74db80338a551e3a163a32fa8480ba22fd9bd20e2609655b5d728a,MD01–18,Context only • no A5b release
+A5b-SRC-I08,02_Research/A1/v001/repository/A1_Handover_v2.0.md,a221d9ef0972adf472977a0d8bb9aca3e3f961e3067d9165fa95834367edf680,Historical rights context,Context only • no A5b release
+A5b-SRC-I09,02_Research/A2/v001/HANDOVER.md,cb52878229a7cf476da1fe546de4a188a9305906eeb6f716f6a409649d9788f7,Engineering context,Context only • no A5b release
+A5b-SRC-I10,02_Research/A3/v001/HANDOVER.md,945b17a7f42f66910391eedf7fc1cb64bf2f705b98ad118209f1ea67bfe4db68,Conditional exposure,Context only • no A5b release
+A5b-SRC-I11,02_Research/A3/v001/EXHIBITS/E3.9_heatmap.csv,3aaf7eedbb1ca77a771e7b6e9f17837a72d3361c3f3128518a97bb5a1e9fb434,All residual fields,Context only • no A5b release
+A5b-SRC-I12,02_Research/A3/v001/EXHIBITS/E3.10_decisions.csv,269648e38ac2136c369b9b658bb73088e2e9c8ad286cfb8f48aa3ebfe21f53ff,Eight profiles,Context only • no A5b release
+A5b-SRC-I13,02_Research/A4/v001/HANDOVER.md,46d528889014c9f64993e29a77d62c908f0507fe83e977896dfd2d2a3b13c47f,Mechanism order and dominance,Context only • no A5b release
+A5b-SRC-I14,02_Research/A4/v001/EXHIBITS/E4.1_rights.csv,001916c44830756e1dd07aa7f8527040e2d91ff95c9f6e7cbd3df66ca52a5824,R1–R9,Context only • no A5b release
+A5b-SRC-I15,02_Research/A4/v001/EXHIBITS/E4.1_requirements.csv,8fb7d95e3d57d566a7f92a38b504988bfa850abfacba5c9d524bcb55d7f3e9a0,Engineering scope and trigger,Context only • no A5b release
+A5b-SRC-I16,02_Research/A4/v001/EXHIBITS/E4.2_mechanisms.csv,f1fdaae044f9026edc1df6a594d4e960a3548a3144f1ead23511cdebbc23bc55,M00–14,Context only • no A5b release
+A5b-SRC-I17,02_Research/A4/v001/EXHIBITS/E4.2_dominance.csv,ccba731d7414e184fa7a94b1334abbdaa8c2be19e2f31099fc9196ff0ee79d5f,D1–6,Context only • no A5b release
+A5b-SRC-I18,02_Research/A5a/v001/HANDOVER.md,e2c8e3a18e366dab49227b87ea22b00684e7f79d1f69fcfce88d48831e59a10d,"No nominations, first checks",Context only • no A5b release
+A5b-SRC-I19,02_Research/A5a/v001/REPORT.md,df1b85aa7ddd91549f5508c84b9ed8a488a378af71848ef64d1c9c8db184d334,Selected baseline and conflicts,Context only • no A5b release
+A5b-SRC-I20,02_Research/A5a/v001/QA_REPORT.md,9339272b7b49b6bfc35c736d10fd8b553a27340be7f330bb160789bfcb1455b4,Limitations and source checks,Context only • no A5b release
+A5b-SRC-I21,02_Research/A5a/v001/SOURCES.csv,9a7d9a604af273f805854eeea3e9bf85fdc02634a511464a88ed6bd0906c5222,"Source aliases, publisher metadata and date limits",Context only • no A5b release
+A5b-SRC-I22,02_Research/A5a/v001/EXHIBITS/E5.1_register.csv,30c3984fd0ba0d3dba0d1b1dd4a8709de83eff85d8963563b7560fbe3b693399,24 groups and ownership leads,Context only • no A5b release
+A5b-SRC-I23,02_Research/A5a/v001/EXHIBITS/E5.1_paths.csv,4d24f17d3081ea42d5c6e85043db2b714b8abfe543af8cbd83579e12138b5a7a,"38 routes, original IDs",Context only • no A5b release
+A5b-SRC-I24,02_Research/A5a/v001/EXHIBITS/E5.1_profiles.csv,0e8db294a210800eea065658754d3731c69c9f922efbb671c9d4793fe99394dd,Eight requirement IDs,Context only • no A5b release
+A5b-SRC-I25,02_Research/A5a/v001/EXHIBITS/E5.2_funnel.csv,af02b7ab2e247305a807bb36d21d8b41c5df05641e20b8557be3e4111f91ab83,Three bases and five stages,Context only • no A5b release
+A5b-SRC-I26,02_Research/A5a/v001/EXHIBITS/E5.2_spec.md,3bf4531cffbc059e56a5be1b3920f0b0bda758cb6ef7c4d50faf505f2cfed89a,Aggregation and stops,Context only • no A5b release
+A5b-SRC-I27,02_Research/A5a/v001/EXHIBITS/E5.2_definitions.csv,f62cc06facdd134e22353049dc715ae9eba08610efb954c9b9c297136cacc1f9,"P,C,F,U definitions",Context only • no A5b release
+A5b-SRC-I28,02_Research/A5a/v001/EXHIBITS/E5.2_gates.csv,a3fdbeec08c62257be73e8a39d8d7a2496061bcf3cb5d3f288b9afe7c4064747,190 gates,Context only • no A5b release
+A5b-SRC-I29,02_Research/A5a/v001/EXHIBITS/E5.3_matrix.csv,a8c5353c17854dd0f358e779741573f7ed6941a5f89f194254dd1ddbe127faf8,Eight screening checks,Context only • no A5b release
+A5b-SRC-I30,02_Research/A5a/v001/EXHIBITS/E5.3_parked.csv,b5bfa82cffbdab6d2c746030a48d8297a83ef02c8f6c6b1b4a0c4aa499fdaf43,30 earlier stops,Context only • no A5b release
+A5b-SRC-I31,02_Research/A5a/v001/EXHIBITS/E5.3_sets.csv,f6a69ca3f3361f7ff511a1426d0ca233f35c04d46d65eaa8fc89d3fc2a336a72,Six static diagnostics,Context only • no A5b release
+A5b-SRC-I32,05_Quality_Control/Release_A4_B4a_v001/CONTROLS.csv,5ac8590599736b48946443699bb8fddc543523b2fcf1abdfd3f49e2ed40c1ca7,PMO-020 through 022,Context only • no A5b release
+A5b-SRC-I33,AGENTS.md,5862b657bc6dbb1dbf081f52301e28340b7cddef1b7699feb5110d15034f6b8b,"Conduct, ownership and output rules",Context only • no A5b release
+A5b-SRC-I34,PROJECT_BRIEF.md,583a2c8861ddf0d6ed0bffad3973a8a3324497a4f1abf21f227cfe2b942239fc,Scope and constraints,Context only • no A5b release
+A5b-SRC-I35,RESEARCH_PLAN.md,96b94190e81d192a5cbbda5cad00b65c50131f1b03f26e6f97c23e9f3d4fb81e,"Dependencies, handover and record schemas",Context only • no A5b release
+A5b-SRC-I36,SLIDE_BLUEPRINT.md,ea9ee6c4c5e5bcbfafaf296432049596e27703c4a0c9dcc23492f0c2e49c2bd9,"Slide 5, 6 and 7 interfaces",Context only • no A5b release
+A5b-SRC-I37,01_Prompts/ZJI_DD_A5b_detailed_strategic_counterparty_and_partnership_assessments.txt,49f8ee5895bb545cdd17d2210524150935feaa85f0fedb9bb6b0bc3f486fa99d,Complete v2 brief,Context only • no A5b release
+A5b-SRC-I38,05_Quality_Control/THREAD_WORKFLOW.md,2ef2816f019abd7d8cbda5a2998c683126539a4171a135072229ab6306d298dd,Submission and review controls,Context only • no A5b release
+A5b-SRC-I39,05_Quality_Control/GATE_LOG.csv,fe5e95de5130dca4f32abb966f18c4f276067fdc71a254e07b14eae3cda6102c,A releases and GA2 status,Context only • no A5b release
+A5b-SRC-I40,02_Research/A5a/v001/EXHIBITS/E5.2_members.csv,557c2a11d42ac04562e9063560ad9625ce60a9e702a68aaa391e2d226d5e6d81,Reconciliation checks,Context only • no A5b release
+A5b-SRC-I41,02_Research/A5a/v001/EXHIBITS/E5.2_sensitivity.csv,49296a92f250af2d81b2ad862c0ce66d0071ded1d5bd611a3d767602f3652208,Original alternative gates,Context only • no A5b release
+A5b-SRC-CN01,00_Sources/2025_FY_Report.pdf,0290f380253dde79613d43a1c6203674ae36cb89f849f063668ccde9a8789b5e,§III p.11,Issuer original • CN02/03 match CNINFO
+A5b-SRC-CN02,00_Sources/2026_HY1_Report.pdf,e0ecd7c365c65e90b1fa4b4616ba3f4649449d64451e0ba0b1b78ba9ce3170bf,"§III p.10, subsidiaries p.158, definitions p.5",Issuer original • CN02/03 match CNINFO
+A5b-SRC-CN03,00_Sources/2026_Q3_Report.pdf,7a133d74da02f470eea4bd237b1f9285b3656368fee247dc3bdfacf55ee495c8,"pp.3–4, changes in balances",Issuer original • CN02/03 match CNINFO
