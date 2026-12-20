@@ -1,0 +1,10 @@
+A4 PASS 36 payload hashes, 82 inputs, 24 claim dispositions {'SUBSTANTIATED': 13, 'INSUFFICIENT': 2, 'CONTRADICTED': 1, 'CONDITIONAL': 8}
+B4a PASS 37 payload hashes, 60 inputs, 219 claim dispositions {'SUBSTANTIATED': 165, 'CONDITIONAL': 50, 'INSUFFICIENT': 2, 'CONTRADICTED': 2}
+B4a PASS all five uploads, all 38 archived files match
+A4 PASS 8 profiles × 7 branches and 15 mechanisms, 22 unknown residuals, 63 scale cases, color recovery [0, 0, 25, 100, 100]
+A4 PASS 10% permanent vs timing PV 0.9062 0.0826 25% permanent 0.2885
+A4 PASS 119 formulas inventoried, four ACT/365 sensitivities, synthetic fee ties rejected. Proof gates manual.
+B4a PASS Project / programme 46 {'HOLD': 39, 'EXCLUDE': 7} all four marginal totals and joint test
+B4a PASS Provisional purchase key 45 {'HOLD': 38, 'EXCLUDE': 7} all four marginal totals and joint test
+B4a PASS 331 formulas inventoried. Empty shortlist, eight holds. Reopening 012/013 or splitting 003/004 cannot establish a pass.
+PASS 25 reconciliations, five limitations, 32 selected passage records, four recorded access gaps.
