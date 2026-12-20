@@ -1,6 +1,8 @@
 # PMO register guide
 
-The eight registers follow RESEARCH_PLAN.md §7.2. [Franz’s decisions](DECISION_REGISTER.csv) release scoped A1–A4 v001 for A5a and B1–B4a v001 for B4b. See the [current handovers](../05_Quality_Control/Release_A5a_B4b_v001/README.md) and [common definitions](../04_Financial_Models/MODEL_DICTIONARY.md).
+**[Supplemental research gap register](RESEARCH_GAP_REGISTER.csv)** · 112 questions from the original independent review, in original order. Use the [PMO review](../05_Quality_Control/Interim_Gap_Review_v001/REVIEW.md) and [control mapping](../05_Quality_Control/Interim_Gap_Review_v001/CONTROL_CROSSWALK.csv) to distinguish a research answer from an approved correction or release. A CLOSED row answers only its stated question. PARTIAL and OPEN still require evidence. Owners are proposed and reported confidence is the submitter’s. Import IDs as text. Multiple IDs are separated by a vertical bar. Workpaper paths start at [InnoLight_workpapers](../02_Research/Interim_Gap_Closing/v001/InnoLight_workpapers/) and source keys resolve in the [interim source map](../05_Quality_Control/Interim_Gap_Review_v001/SOURCE_MAP.csv).
+
+The eight formal registers follow RESEARCH_PLAN.md §7.2. [Franz’s decisions](DECISION_REGISTER.csv) release scoped A1–A4 v001 for A5a and B1–B4a v001 for B4b. See the [current handovers](../05_Quality_Control/Release_A5a_B4b_v001/README.md) and [common definitions](../04_Financial_Models/MODEL_DICTIONARY.md).
 
 [792 dispositions](../05_Quality_Control/CLAIM_DISPOSITIONS.csv) cover 549 previous and 243 new claims. The ledger contains 596 bounded records. Review the inference and limitations with each claim. Three rejected and four unresolved propositions from A4 and B4a retain their original status. A3-D01 is a prior specialist proposal referenced in the A4-CLM-001 limitations. Earlier reference-only and excluded rows cannot substantiate downstream claims.
 

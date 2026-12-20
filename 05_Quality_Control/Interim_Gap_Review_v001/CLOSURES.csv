@@ -1,0 +1,5 @@
+﻿gap_id,report_page,scoped_answer,control_reference,original_control_status
+A3-09,17,"Method verified on 11 synthetic cases including partial stock, overlap, prior allocation and the binding process cap. No production engine or actual recovery is certified.",PMO-020|PMO-026|W5-01,PMO-020 OPEN|PMO-026 OPEN
+A4-04,42,"Eligibility test verified on 20 scenarios. A tie, missing gate or insufficient weekly cash suppresses a fee. The original workbook remains withheld.",PMO-026,PMO-026 OPEN
+B2-07,48,Negative finding established. The buyer model can publish invalid outputs. Keep the workbook withheld pending repair and retest. This does not resolve B4b-M01 rounding.,PMO-019|W5-05,PMO-019 OPEN
+A2-10,60,Provenance verified for 78 fields across three routes and 45 annual rows. Carry the field-level footnotes. Product performance and adoption remain separate questions.,PMO-016,PMO-016 CLOSED

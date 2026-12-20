@@ -1,0 +1,9 @@
+## Supplier checks
+
+A1-01 through A1-11 and A3-03 through A3-08 refer to the 94d4ebb review baseline. Three remain open and fourteen are partly resolved. Supplier delivery rights, prepayment outcomes and named merchant exposure remain unmeasurable in the requested detail.
+
+The inherited A3 E3.7 inventory and source references guided retrieval. Later A5a files were discovery leads only. The supplier workpapers list 74 distinct direct downloads and byte hashes, including four supplemental checks absent from the main register. Re-read selected passages of original Chinese filings, exchange responses, English SEC filings, issuer product pages and official grant images. The 27 L references in the extended source register include re-indexed issuer documents as well as additions. They do not represent 27 independent issuers.
+
+Hyperresearch fetch batches created 6 and 7 notes. Four initial attempts failed on three Google Patents mirrors and the Chinese Toptrans homepage. Retrieved and rendered all three official USPTO grants and reopened Chinese and English subpages directly. Other original PDFs and SEC exhibits were retrieved directly and searched locally. No authenticated assignment history, current private registry, signed buyer schedules, bank confirmations or confidential allocations were accessible. US terminal-disclaimer consequences are conditional on instrument language.
+
+The supplementary tables test all 41 original A3 records across 19 inherited pool labels and provide 58 calculations. All free customer lots remain unknown. Key incremental work includes three public upstream capacity agreements, a Yuanjie workload conversion using two annual physical series, a Shijia cancellation split and post-plan yield stress, two stronger historic company identity links and a third provisional one. Check the README for date and scope limitations.

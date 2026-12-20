@@ -1,0 +1,11 @@
+﻿prior_source_id,prior_access,supplied_http,supplied_screen,same_url_cited_keys,same_url_extended_keys,checked_alternative_keys,treatment
+A5a-SRC-NA22,HTTP Error 403: Forbidden,200,text candidate only,LNC,A5a-SRC-NA22|LNC,,LNC supports issuer timing as a reported plan only. No qualified production inference.
+B4b-SRC-NW,HTTP Error 403: Forbidden,200,text candidate only,E01,B4b-SRC-NW|E01|J128,,E01 supports a reported service. Preserve the dateline caveat and one origin with L01 and L02.
+B4a-SRC-C23,HTTP Error 403: Forbidden,200,text candidate only,B4a-SRC-C23,B4a-SRC-C23,,Retain attributed PTX and coordination claims. No new supplier permission.
+B4a-SRC-C28,HTTP Error 403: Forbidden,200,text candidate only,B4a-SRC-C28,B4a-SRC-C28,,Keep the same framework origin. No additional procurement.
+B4a-SRC-L01,HTTP Error 403: Forbidden,200,text candidate only,B4a-SRC-L01,B4a-SRC-L01,,One reported event with E01. No extra purchase.
+B4a-SRC-L02,HTTP Error 403: Forbidden,200,text candidate only,B4a-SRC-L02,B4a-SRC-L02,,One reported event with E01. No extra purchase.
+A5a-SRC-NA23,HTTP Error 403: Forbidden,200,text candidate only,,A5a-SRC-NA23,,Retrieval candidate only. No grade or allocation upgrade.
+B4b-SRC-SM,HTTP Error 403: Forbidden,200,text candidate only,,B4b-SRC-SM,,Index metadata only. No independent proof of a commercial role.
+B3-SRC-EU,HTTP 202,202,short / unavailable / check format manually,,B3-SRC-EU,J43|J239,PMO checked text via J43 and Dutch correction J239. Retain party-specific legal review.
+B4b-SRC-EU2,HTTP 202,202,short / unavailable / check format manually,,B4b-SRC-EU2,J136,PMO checked the governing provision via J136. Executed call-off terms are missing.

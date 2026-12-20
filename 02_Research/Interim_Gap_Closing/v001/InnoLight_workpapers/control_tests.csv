@@ -1,0 +1,34 @@
+﻿gap,case,observed,required,check
+A3-09,"399 plus 1 at 4 per order, cap 100",1,1,PASS
+A3-09,"396 plus 3 at 4 per order, cap 100",0,0,PASS
+A3-09,"400 plus 8 at 4 per order, cap 100",0,0,PASS
+A3-09,60 timely and 60 approved with 20 overlapping,20,20,PASS
+A3-09,unknown joint eligibility,None,None,PASS
+A3-09,duplicate serial in separate purchases rejected,True,True,PASS
+A3-09,wrong bin,0,0,PASS
+A3-09,even split,25,25,PASS
+A3-09,right bin,100,100,PASS
+A3-09,downstream cap,40,40,PASS
+A3-09,already reserved,0,0,PASS
+A3-11,loss / delay / switch collision True,True,True,PASS
+A3-11,loss / delay / switch collision False,False,False,PASS
+A4-04,missing firm_order,BLOCK,BLOCK,PASS
+A4-04,missing positive_contribution,BLOCK,BLOCK,PASS
+A4-04,missing joint_supply,BLOCK,BLOCK,PASS
+A4-04,missing approved_revision,BLOCK,BLOCK,PASS
+A4-04,missing signed_priority,BLOCK,BLOCK,PASS
+A4-04,missing legal_release,BLOCK,BLOCK,PASS
+A4-04,missing timely_delivery,BLOCK,BLOCK,PASS
+A4-04,missing comparator,BLOCK,BLOCK,PASS
+A4-04,missing displaced_margin,BLOCK,BLOCK,PASS
+A4-04,missing after_tax_cash,BLOCK,BLOCK,PASS
+A4-04,missing tail_cost,BLOCK,BLOCK,PASS
+A4-04,missing provenance,BLOCK,BLOCK,PASS
+A4-04,missing validated_floor,BLOCK,BLOCK,PASS
+A4-04,missing downside,BLOCK,BLOCK,PASS
+A4-04,strict surplus,PASS,PASS,PASS
+A4-04,equality,REJECT,REJECT,PASS
+A4-04,loses to alternative,REJECT,REJECT,PASS
+A4-04,fee rebate loop,BLOCK,BLOCK,PASS
+A4-04,cash floor week 9,BLOCK,BLOCK,PASS
+A4-04,missing week,BLOCK,BLOCK,PASS

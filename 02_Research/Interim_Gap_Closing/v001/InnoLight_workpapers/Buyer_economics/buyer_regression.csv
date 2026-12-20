@@ -1,0 +1,14 @@
+case,edits,unit ceiling C6,savings C7,2027 saving C32,parity check C38,incumbent modules B11,candidate modules B12,incumbent total G11,candidate total G12
+control,{},1934.18272,468.365440000001,13.6656,0,4,2,5878.63936,5410.27392
+invalid-currency,{'E8': 'ZZZ'},1934.18272,468.365440000001,13.6656,0,4,2,5878.63936,5410.27392
+missing-benchmark-price,{'C11': None},Unknown,Unknown,13.6656,Unknown,4,2,Unknown,5410.27392
+missing-candidate-price,{'C12': None},1934.18272,Unknown,13.6656,0,4,2,5878.63936,Unknown
+zero-line-rate,{'Link cases!E12': 0},Unknown,Unknown,13.6656,Unknown,4,#DIV/0!,5878.63936,Unknown
+zero-demand,{'Link cases!B20': 0},#DIV/0!,Unknown,13.6656,Unknown,0,0,1878.63936,2010.27392
+failed-eligibility,{'C8': 'NO'},Unknown,Unknown,13.6656,Unknown,4,2,5878.63936,5410.27392
+double-path-only,{'G8': 2},1967.09136,1068.36544,13.6656,0,8,4,9878.63936,8810.27392
+double-path-matched,"{'G8': 2, 'D11': 2000, 'D12': 2800, 'C18:G18': 144, 'C26:G26': 118, 'E11': 1000, 'E12': 600}",1934.18272,936.730880000001,27.3312,0,8,4,11757.27872,10820.54784
+blank-energy,{'C18': None},Unknown,Unknown,Unknown,Unknown,4,2,Unknown,5410.27392
+zero-price,{'C12': 0},1934.18272,3868.36544,13.6656,0,4,2,5878.63936,2010.27392
+negative-quote,{'C12': -1},1934.18272,3870.36544,13.6656,0,4,2,5878.63936,2008.27392
+invalid-path,{'G8': 3},Unknown,Unknown,13.6656,Unknown,Unknown,Unknown,Unknown,Unknown

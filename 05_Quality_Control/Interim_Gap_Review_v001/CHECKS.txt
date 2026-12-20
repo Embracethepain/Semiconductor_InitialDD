@@ -1,0 +1,9 @@
+PASS  Two uploads and original register · 66 archive files · 65 manifest digests · 10 prior inputs
+PASS  All 112 questions, sequence, priorities, findings, limits and workpaper links reconciled
+PASS  4 scoped closures · 98 partial · 10 open · 39 unresolved high priority · 24 unchanged controls
+PASS  513 gap–source pairs · 308 cited keys · 4 directory-only keys · 10 previous access exceptions mapped
+PASS  A2-10 · 78 fields and 45 annual rows traced. B1-04 · 1 of 49 anonymous cells corrected
+PASS  B2-07 · Original workbook matched. Checked formulas and sample arithmetic against supplied 13-case log
+PASS  33 synthetic checks · 630 blocked transfers including 72 substitutions of unknown cost
+PASS  45 purchase tests · 38 held cases with no incremental credit · 596 claim texts matched
+LIMIT  Snapshot checks only. No live workbook certification, external revalidation or decision release.

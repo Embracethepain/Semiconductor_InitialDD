@@ -1,10 +1,12 @@
 # PMO — InnoLight Research Manager
 
-**20 December 2026 · Confidential · A4 and B4a accepted conditionally · A5a and B4b ready**
+**20 December 2026 · Confidential · Interim evidence integrated · A5a, B4b and GB2 decisions pending**
 
-[Start A5a and B4b](START_A5a_B4b_v001.md) · [Partner decisions](Release_A5a_B4b_v001/README.md) · [Release controls](Release_A5a_B4b_v001/CONTROLS.csv) · [Integrated review](WAVE4_REVIEW/REVIEW.md)
+[Gap review](Interim_Gap_Review_v001/REVIEW.md) · [112 questions](../03_Registers/RESEARCH_GAP_REGISTER.csv) · [Priority records](Interim_Gap_Review_v001/PRIORITY_ACTIONS.csv) · [Wave 5 recommendations](WAVE5_REVIEW/REVIEW.md) · [Last approved release](Release_A5a_B4b_v001/README.md)
 
-Franz approved conditional acceptance of both v001 submissions and two scoped research releases. A4-D02 permits supplier screening. B4a-D02 permits public evidence checks. GA1-W01 was specific to A4 and GB1-D01 to B4a. No qualified opportunity, model, investment, external contact, staffing or pilot is approved.
+The interim evidence answers four narrow questions. Of the 108 unresolved, 39 are high priority. Keep the buyer model withheld and use the [corrected anonymous OIF table](Interim_Gap_Review_v001/B1_E8.1_OSNR_corrected.csv) for reference. No new supply, purchase, model or assignment has been approved.
+
+Franz approved conditional acceptance of A4 and B4a v001 and two scoped research releases. A4-D02 permits supplier screening. B4a-D02 permits public evidence checks. GA1-W01 was specific to A4 and GB1-D01 to B4a. No qualified opportunity, model, investment, external contact, staffing or pilot is approved.
 
 [G0 recommendation](G0_REVIEW.md) · [Thread workflow](THREAD_WORKFLOW.md) · [Tracker](TASK_TRACKER.csv) · [Gate log](GATE_LOG.csv) · [Open issues](../03_Registers/ISSUE_REGISTER.csv) · [Change log](CHANGE_LOG.csv)
 
@@ -12,13 +14,13 @@ Franz approved conditional acceptance of both v001 submissions and two scoped re
 
 | Control | Result | Implication |
 | --- | --- | --- |
-| Assignment queue | 9 conditionally accepted, 2 ready, 14 blocked | A5a and B4b may start independently. A5b and B5 remain blocked. |
+| Assignment queue | 9 conditionally accepted, 2 submitted for decision, 14 blocked | The approved tracker still shows the A5a and B4b launch state. A5b and B5 remain blocked. |
 | Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline, 4 public notices local | Original 14 inventory entries plus [four checked B2 notices](WAVE2_REVIEW/FEDERAL_REGISTER.csv). |
 | Scope and ownership | 25 v2.0 prompts, 14 slide leads, 79 unique exhibit requirements | All IDs map to the plan. No material conflict requiring a change to 00. |
 | Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. All 11 preliminary handover rows reconciled by PMO. |
-| Publication | 8 registers, 22 open issues, 7 closed | 792 claim dispositions, 596 bounded claims. All three opportunity records remain held. |
+| Publication | 8 formal registers, 22 open issues, 7 closed | 792 claim dispositions, 596 bounded claims. All three opportunity records remain held. |
 
-**Next review.** Reassess the exact requirement, missing right and best feasible sourcing alternative after A5a. Before GB2, recheck every asserted buyer, release date, product match, existing coverage and unique purchase in B4b. The [claim dispositions](CLAIM_DISPOSITIONS.csv) and [25 treatments](WAVE4_REVIEW/RECONCILIATION.csv) govern inherited use.
+**Next decision.** Consider conditional acceptance of A5a and B4b and the proposed narrow GB2 scope. An actual uncovered order and a discretionary optics lot are unproven. The [interim gap register](../03_Registers/RESEARCH_GAP_REGISTER.csv) records evidence progress separately from the [formal issues](../03_Registers/ISSUE_REGISTER.csv). The [claim dispositions](CLAIM_DISPOSITIONS.csv) and [25 treatments](WAVE4_REVIEW/RECONCILIATION.csv) govern inherited use.
 
 ## What was checked
 

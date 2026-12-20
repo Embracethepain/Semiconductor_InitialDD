@@ -1,0 +1,132 @@
+gap,source_or_fixture,scenario,unit,value,interpretation
+B2-08,E02,"USD 6400 per unit, switching 0/unit, channel retains 5% of buyer price",USD/unit,6080.0,Maximum InnoLight net receipt for equal service
+B2-08,E02,"USD 6400 per unit, switching 0/unit, channel retains 5% of buyer price",USD/pair,-1852.631579,Additional buyer benefit to break even at assumed USD 5200 cost. Negative means headroom
+B2-08,E02,"USD 6400 per unit, switching 0/unit, channel retains 15% of buyer price",USD/unit,5440.0,Maximum InnoLight net receipt for equal service
+B2-08,E02,"USD 6400 per unit, switching 0/unit, channel retains 15% of buyer price",USD/pair,-564.705882,Additional buyer benefit to break even at assumed USD 5200 cost. Negative means headroom
+B2-08,E02,"USD 6400 per unit, switching 0/unit, channel retains 25% of buyer price",USD/unit,4800.0,Maximum InnoLight net receipt for equal service
+B2-08,E02,"USD 6400 per unit, switching 0/unit, channel retains 25% of buyer price",USD/pair,1066.666667,Additional buyer benefit to break even at assumed USD 5200 cost. Negative means headroom
+B2-08,E02,"USD 6400 per unit, switching 400/unit, channel retains 5% of buyer price",USD/unit,5700.0,Maximum InnoLight net receipt for equal service
+B2-08,E02,"USD 6400 per unit, switching 400/unit, channel retains 5% of buyer price",USD/pair,-1052.631579,Additional buyer benefit to break even at assumed USD 5200 cost. Negative means headroom
+B2-08,E02,"USD 6400 per unit, switching 400/unit, channel retains 15% of buyer price",USD/unit,5100.0,Maximum InnoLight net receipt for equal service
+B2-08,E02,"USD 6400 per unit, switching 400/unit, channel retains 15% of buyer price",USD/pair,235.294118,Additional buyer benefit to break even at assumed USD 5200 cost. Negative means headroom
+B2-08,E02,"USD 6400 per unit, switching 400/unit, channel retains 25% of buyer price",USD/unit,4500.0,Maximum InnoLight net receipt for equal service
+B2-08,E02,"USD 6400 per unit, switching 400/unit, channel retains 25% of buyer price",USD/pair,1866.666667,Additional buyer benefit to break even at assumed USD 5200 cost. Negative means headroom
+B2-08,E02,"USD 6400 per unit, switching 800/unit, channel retains 5% of buyer price",USD/unit,5320.0,Maximum InnoLight net receipt for equal service
+B2-08,E02,"USD 6400 per unit, switching 800/unit, channel retains 5% of buyer price",USD/pair,-252.631579,Additional buyer benefit to break even at assumed USD 5200 cost. Negative means headroom
+B2-08,E02,"USD 6400 per unit, switching 800/unit, channel retains 15% of buyer price",USD/unit,4760.0,Maximum InnoLight net receipt for equal service
+B2-08,E02,"USD 6400 per unit, switching 800/unit, channel retains 15% of buyer price",USD/pair,1035.294118,Additional buyer benefit to break even at assumed USD 5200 cost. Negative means headroom
+B2-08,E02,"USD 6400 per unit, switching 800/unit, channel retains 25% of buyer price",USD/unit,4200.0,Maximum InnoLight net receipt for equal service
+B2-08,E02,"USD 6400 per unit, switching 800/unit, channel retains 25% of buyer price",USD/pair,2666.666667,Additional buyer benefit to break even at assumed USD 5200 cost. Negative means headroom
+B2-04,"E03, B1-S43 and N11","1 full path(s), split 400ZR, 0 extra candidate cost per service, 25 W per candidate",EUR/module,13337.4448,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), split 400ZR, 0 extra candidate cost per service, 29.5 W per candidate",EUR/module,13199.3992,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), split 400ZR, 0 extra candidate cost per service, 30 W per candidate",EUR/module,13184.0608,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), split 400ZR, 4000 extra candidate cost per service, 25 W per candidate",EUR/module,11337.4448,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), split 400ZR, 4000 extra candidate cost per service, 29.5 W per candidate",EUR/module,11199.3992,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), split 400ZR, 4000 extra candidate cost per service, 30 W per candidate",EUR/module,11184.0608,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), split 400ZR, 8000 extra candidate cost per service, 25 W per candidate",EUR/module,9337.4448,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), split 400ZR, 8000 extra candidate cost per service, 29.5 W per candidate",EUR/module,9199.3992,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), split 400ZR, 8000 extra candidate cost per service, 30 W per candidate",EUR/module,9184.0608,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), aggregate 800ZR, 0 extra candidate cost per service, 25 W per candidate",EUR/module,10000.0,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), aggregate 800ZR, 0 extra candidate cost per service, 29.5 W per candidate",EUR/module,9861.9544,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), aggregate 800ZR, 0 extra candidate cost per service, 30 W per candidate",EUR/module,9846.616,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), aggregate 800ZR, 4000 extra candidate cost per service, 25 W per candidate",EUR/module,8000.0,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), aggregate 800ZR, 4000 extra candidate cost per service, 29.5 W per candidate",EUR/module,7861.9544,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), aggregate 800ZR, 4000 extra candidate cost per service, 30 W per candidate",EUR/module,7846.616,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), aggregate 800ZR, 8000 extra candidate cost per service, 25 W per candidate",EUR/module,6000.0,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), aggregate 800ZR, 8000 extra candidate cost per service, 29.5 W per candidate",EUR/module,5861.9544,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","1 full path(s), aggregate 800ZR, 8000 extra candidate cost per service, 30 W per candidate",EUR/module,5846.616,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,E03,"1 path(s), split versus aggregate, both endpoints",EUR/service,6674.8896,Five-year undiscounted vendor price illustration at EUR 0.50/kWh and PUE 1.4
+B2-04,"E03, B1-S43 and N11","2 full path(s), split 400ZR, 0 extra candidate cost per service, 25 W per candidate",EUR/module,13337.4448,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), split 400ZR, 0 extra candidate cost per service, 29.5 W per candidate",EUR/module,13199.3992,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), split 400ZR, 0 extra candidate cost per service, 30 W per candidate",EUR/module,13184.0608,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), split 400ZR, 4000 extra candidate cost per service, 25 W per candidate",EUR/module,12337.4448,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), split 400ZR, 4000 extra candidate cost per service, 29.5 W per candidate",EUR/module,12199.3992,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), split 400ZR, 4000 extra candidate cost per service, 30 W per candidate",EUR/module,12184.0608,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), split 400ZR, 8000 extra candidate cost per service, 25 W per candidate",EUR/module,11337.4448,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), split 400ZR, 8000 extra candidate cost per service, 29.5 W per candidate",EUR/module,11199.3992,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), split 400ZR, 8000 extra candidate cost per service, 30 W per candidate",EUR/module,11184.0608,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), aggregate 800ZR, 0 extra candidate cost per service, 25 W per candidate",EUR/module,10000.0,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), aggregate 800ZR, 0 extra candidate cost per service, 29.5 W per candidate",EUR/module,9861.9544,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), aggregate 800ZR, 0 extra candidate cost per service, 30 W per candidate",EUR/module,9846.616,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), aggregate 800ZR, 4000 extra candidate cost per service, 25 W per candidate",EUR/module,9000.0,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), aggregate 800ZR, 4000 extra candidate cost per service, 29.5 W per candidate",EUR/module,8861.9544,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), aggregate 800ZR, 4000 extra candidate cost per service, 30 W per candidate",EUR/module,8846.616,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), aggregate 800ZR, 8000 extra candidate cost per service, 25 W per candidate",EUR/module,8000.0,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), aggregate 800ZR, 8000 extra candidate cost per service, 29.5 W per candidate",EUR/module,7861.9544,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,"E03, B1-S43 and N11","2 full path(s), aggregate 800ZR, 8000 extra candidate cost per service, 30 W per candidate",EUR/module,7846.616,"Conditional buyer parity, EUR 0.50/kWh and PUE 1.4. Excludes unmatched lease and terminal"
+B2-04,E03,"2 path(s), split versus aggregate, both endpoints",EUR/service,13349.7792,Five-year undiscounted vendor price illustration at EUR 0.50/kWh and PUE 1.4
+B2-06,E04,"FY2025, form_471_line_item_number, 1205 groups, 25th percentile",USD/month,350.0,Each group contributes its median. Inclusive quantiles. Unit count 1 does not prove a fiber pair.
+B2-06,E04,"FY2025, form_471_line_item_number, 1205 groups, 50th percentile",USD/month,541.01,Each group contributes its median. Inclusive quantiles. Unit count 1 does not prove a fiber pair.
+B2-06,E04,"FY2025, form_471_line_item_number, 1205 groups, 75th percentile",USD/month,1287.3,Each group contributes its median. Inclusive quantiles. Unit count 1 does not prove a fiber pair.
+B2-06,E04,"form_471_line_item_number, 1205 groups. 0 rent fraction avoidable",USD/LR2,0.0,Additional per-end premium versus split solely from avoided rent over 60 months. Zero against equivalent one-pair optics.
+B2-06,E04,"form_471_line_item_number, 1205 groups. 0.25 rent fraction avoidable",USD/LR2,4057.575,Additional per-end premium versus split solely from avoided rent over 60 months. Zero against equivalent one-pair optics.
+B2-06,E04,"form_471_line_item_number, 1205 groups. 1 rent fraction avoidable",USD/LR2,16230.3,Additional per-end premium versus split solely from avoided rent over 60 months. Zero against equivalent one-pair optics.
+B2-06,E04,"FY2025, funding_request_number, 778 groups, 25th percentile",USD/month,388.125,Each group contributes its median. Inclusive quantiles. Unit count 1 does not prove a fiber pair.
+B2-06,E04,"FY2025, funding_request_number, 778 groups, 50th percentile",USD/month,800.0,Each group contributes its median. Inclusive quantiles. Unit count 1 does not prove a fiber pair.
+B2-06,E04,"FY2025, funding_request_number, 778 groups, 75th percentile",USD/month,1800.0,Each group contributes its median. Inclusive quantiles. Unit count 1 does not prove a fiber pair.
+B2-06,E04,"funding_request_number, 778 groups. 0 rent fraction avoidable",USD/LR2,0.0,Additional per-end premium versus split solely from avoided rent over 60 months. Zero against equivalent one-pair optics.
+B2-06,E04,"funding_request_number, 778 groups. 0.25 rent fraction avoidable",USD/LR2,6000.0,Additional per-end premium versus split solely from avoided rent over 60 months. Zero against equivalent one-pair optics.
+B2-06,E04,"funding_request_number, 778 groups. 1 rent fraction avoidable",USD/LR2,24000.0,Additional per-end premium versus split solely from avoided rent over 60 months. Zero against equivalent one-pair optics.
+B2-06,E04,"FY2025, ben, 559 groups, 25th percentile",USD/month,416.25,Each group contributes its median. Inclusive quantiles. Unit count 1 does not prove a fiber pair.
+B2-06,E04,"FY2025, ben, 559 groups, 50th percentile",USD/month,897.0,Each group contributes its median. Inclusive quantiles. Unit count 1 does not prove a fiber pair.
+B2-06,E04,"FY2025, ben, 559 groups, 75th percentile",USD/month,2315.0,Each group contributes its median. Inclusive quantiles. Unit count 1 does not prove a fiber pair.
+B2-06,E04,"ben, 559 groups. 0 rent fraction avoidable",USD/LR2,0.0,Additional per-end premium versus split solely from avoided rent over 60 months. Zero against equivalent one-pair optics.
+B2-06,E04,"ben, 559 groups. 0.25 rent fraction avoidable",USD/LR2,6727.5,Additional per-end premium versus split solely from avoided rent over 60 months. Zero against equivalent one-pair optics.
+B2-06,E04,"ben, 559 groups. 1 rent fraction avoidable",USD/LR2,26910.0,Additional per-end premium versus split solely from avoided rent over 60 months. Zero against equivalent one-pair optics.
+B2-06,E04 E05,"10 km +/-10%, 2 requests, min",USD/request,58560.0,Special construction. Different years and sites. Site-specific charges are not pair savings.
+B2-06,E04 E05,"10 km +/-10%, 2 requests, max",USD/request,478910.0,Special construction. Different years and sites. Site-specific charges are not pair savings.
+B2-06,E04 E05,"20 km +/-10%, 4 requests, min",USD/request,45417.56,Special construction. Different years and sites. Site-specific charges are not pair savings.
+B2-06,E04 E05,"20 km +/-10%, 4 requests, max",USD/request,250000.0,Special construction. Different years and sites. Site-specific charges are not pair savings.
+B2-06,E04 E05,2699038199.010 400G-LR4-QSFPDD10KM,USD/line before discounts,15040.8,Funding status Funded. Do not substitute eligible fraction or assume fulfillment.
+B2-08,E04 E05,2699054911.006 QDD-400G-ZR-M-HP,USD/line before discounts,434000.0,Funding status Denied. Do not substitute eligible fraction or assume fulfillment.
+B2-08,E04 E05,2699054911.012 SVC-ND-Q400ZRMHP,USD/line before discounts,101209.5,Funding status Denied. Do not substitute eligible fraction or assume fulfillment.
+B2-05,B1-S43,"One path, 800ZR 29.5 W per end, EUR 0.1/kWh, energized share 0.5",EUR/service,39.87984,"Delta in optics electricity only. PUE 1.4 assumed, zero use when de-energized."
+B2-05,B1-S43,"One path, 800ZR 29.5 W per end, EUR 0.1/kWh, energized share 1",EUR/service,79.75968,"Delta in optics electricity only. PUE 1.4 assumed, zero use when de-energized."
+B2-05,B1-S43,"One path, 800ZR 29.5 W per end, EUR 0.5/kWh, energized share 0.5",EUR/service,199.3992,"Delta in optics electricity only. PUE 1.4 assumed, zero use when de-energized."
+B2-05,B1-S43,"One path, 800ZR 29.5 W per end, EUR 0.5/kWh, energized share 1",EUR/service,398.7984,"Delta in optics electricity only. PUE 1.4 assumed, zero use when de-energized."
+B2-05,E03,"One path, 800ZR 25 W per end, EUR 0.1/kWh, energized share 0.5",EUR/service,67.48896,"Delta in optics electricity only. PUE 1.4 assumed, zero use when de-energized."
+B2-05,E03,"One path, 800ZR 25 W per end, EUR 0.1/kWh, energized share 1",EUR/service,134.97792,"Delta in optics electricity only. PUE 1.4 assumed, zero use when de-energized."
+B2-05,E03,"One path, 800ZR 25 W per end, EUR 0.5/kWh, energized share 0.5",EUR/service,337.4448,"Delta in optics electricity only. PUE 1.4 assumed, zero use when de-energized."
+B2-05,E03,"One path, 800ZR 25 W per end, EUR 0.5/kWh, energized share 1",EUR/service,674.8896,"Delta in optics electricity only. PUE 1.4 assumed, zero use when de-energized."
+B2-05,N11,"One path, 800ZR 30 W per end, EUR 0.1/kWh, energized share 0.5",EUR/service,36.81216,"Delta in optics electricity only. PUE 1.4 assumed, zero use when de-energized."
+B2-05,N11,"One path, 800ZR 30 W per end, EUR 0.1/kWh, energized share 1",EUR/service,73.62432,"Delta in optics electricity only. PUE 1.4 assumed, zero use when de-energized."
+B2-05,N11,"One path, 800ZR 30 W per end, EUR 0.5/kWh, energized share 0.5",EUR/service,184.0608,"Delta in optics electricity only. PUE 1.4 assumed, zero use when de-energized."
+B2-05,N11,"One path, 800ZR 30 W per end, EUR 0.5/kWh, energized share 1",EUR/service,368.1216,"Delta in optics electricity only. PUE 1.4 assumed, zero use when de-energized."
+B1-06,S081 H45,H1 2026 HK less PRC transceiver product cost,CNY m,179.964618,Product revenue minus HK gross profit minus PRC product cost
+B1-06,S081 H45,H1 2026 product margin gap,bp,43.516793,Calculated before presentation rounding
+B1-06,S081 H45,H1 2026 segment cost difference,CNY m,169.937182,Segment perimeter differs from product
+B1-06,S081 H45,2026 H1 group bridge residual,CNY m,9.7e-05,"HK cost less PRC cost, taxes and surcharges, inventory/contract impairment. Arithmetic only."
+B1-06,S081 H45,2025 H1 group bridge residual,CNY m,-0.00022,"HK cost less PRC cost, taxes and surcharges, inventory/contract impairment. Arithmetic only."
+B1-06,Assumptions,"Gross buyer price 100, channel 15%, attempt cost 60, support plus displacement 10, yield 0.7",index/accepted unit,-10.714286,"Repeat separately for P02, P03, P04. Illustrative only. No assignment to actual products."
+B1-06,Assumptions,"Gross buyer price 100, channel 15%, attempt cost 60, support plus displacement 10, yield 0.8",index/accepted unit,0.0,"Repeat separately for P02, P03, P04. Illustrative only. No assignment to actual products."
+B1-06,Assumptions,"Gross buyer price 100, channel 15%, attempt cost 60, support plus displacement 10, yield 0.9",index/accepted unit,8.333333,"Repeat separately for P02, P03, P04. Illustrative only. No assignment to actual products."
+B1-06,Assumptions,"Gross buyer price 100, channel 15%, attempt cost 60, support plus displacement 10, yield 0.95",index/accepted unit,11.842105,"Repeat separately for P02, P03, P04. Illustrative only. No assignment to actual products."
+B2-01,B2-SRC-019,"OPT-66B, 10 requests/second, remote byte fraction 0",Gbit/s,0.0,Illustration only. P99 overlap and directional rates unknown.
+B2-01,B2-SRC-019,"OPT-66B, 10 requests/second, remote byte fraction 0.25",Gbit/s,22.6,Illustration only. P99 overlap and directional rates unknown.
+B2-01,B2-SRC-019,"OPT-66B, 10 requests/second, remote byte fraction 0.5",Gbit/s,45.2,Illustration only. P99 overlap and directional rates unknown.
+B2-01,B2-SRC-019,"OPT-66B, 10 requests/second, remote byte fraction 1",Gbit/s,90.4,Illustration only. P99 overlap and directional rates unknown.
+B2-02,B2-SRC-019 E06,"10 km one way, 1.13 GB at 400 Gbit/s plus 1 round trip",ms,22.7,"No congestion, processing or loss. Single flow must be able to use line rate."
+B2-02,E06,10 km one way at 400 Gbit/s,MB in flight,5.0,Bandwidth-delay product at propagation-only RTT of 10 microseconds/km
+B2-02,B2-SRC-019 E06,"10 km one way, 1.13 GB at 800 Gbit/s plus 1 round trip",ms,11.4,"No congestion, processing or loss. Single flow must be able to use line rate."
+B2-02,E06,10 km one way at 800 Gbit/s,MB in flight,10.0,Bandwidth-delay product at propagation-only RTT of 10 microseconds/km
+B2-02,B2-SRC-019 E06,"20 km one way, 1.13 GB at 400 Gbit/s plus 1 round trip",ms,22.8,"No congestion, processing or loss. Single flow must be able to use line rate."
+B2-02,E06,20 km one way at 400 Gbit/s,MB in flight,10.0,Bandwidth-delay product at propagation-only RTT of 10 microseconds/km
+B2-02,B2-SRC-019 E06,"20 km one way, 1.13 GB at 800 Gbit/s plus 1 round trip",ms,11.5,"No congestion, processing or loss. Single flow must be able to use line rate."
+B2-02,E06,20 km one way at 800 Gbit/s,MB in flight,20.0,Bandwidth-delay product at propagation-only RTT of 10 microseconds/km
+B2-02,B2-SRC-019 E06,"100 km one way, 1.13 GB at 400 Gbit/s plus 1 round trip",ms,23.6,"No congestion, processing or loss. Single flow must be able to use line rate."
+B2-02,E06,100 km one way at 400 Gbit/s,MB in flight,50.0,Bandwidth-delay product at propagation-only RTT of 10 microseconds/km
+B2-02,B2-SRC-019 E06,"100 km one way, 1.13 GB at 800 Gbit/s plus 1 round trip",ms,12.3,"No congestion, processing or loss. Single flow must be able to use line rate."
+B2-02,E06,100 km one way at 800 Gbit/s,MB in flight,100.0,Bandwidth-delay product at propagation-only RTT of 10 microseconds/km
+B2-03,E07,Dedicated protection. 400 Gbit/s per direction. Uncommitted symmetric spares 0 and 0 Gbit/s,400G plugs,4,Two distinct disjoint full paths. Infeasible if a shared outage disables both. Do not aggregate unrelated pairs.
+B2-03,E07,Dedicated protection. 400 Gbit/s per direction. Uncommitted symmetric spares 400 and 0 Gbit/s,400G plugs,2,Two distinct disjoint full paths. Infeasible if a shared outage disables both. Do not aggregate unrelated pairs.
+B2-03,E07,Dedicated protection. 400 Gbit/s per direction. Uncommitted symmetric spares 400 and 400 Gbit/s,400G plugs,0,Two distinct disjoint full paths. Infeasible if a shared outage disables both. Do not aggregate unrelated pairs.
+B2-03,E07,Dedicated protection. 400 Gbit/s per direction. Uncommitted symmetric spares 800 and 800 Gbit/s,400G plugs,0,Two distinct disjoint full paths. Infeasible if a shared outage disables both. Do not aggregate unrelated pairs.
+B2-03,E07,Dedicated protection. 800 Gbit/s per direction. Uncommitted symmetric spares 0 and 0 Gbit/s,400G plugs,8,Two distinct disjoint full paths. Infeasible if a shared outage disables both. Do not aggregate unrelated pairs.
+B2-03,E07,Dedicated protection. 800 Gbit/s per direction. Uncommitted symmetric spares 400 and 0 Gbit/s,400G plugs,6,Two distinct disjoint full paths. Infeasible if a shared outage disables both. Do not aggregate unrelated pairs.
+B2-03,E07,Dedicated protection. 800 Gbit/s per direction. Uncommitted symmetric spares 400 and 400 Gbit/s,400G plugs,4,Two distinct disjoint full paths. Infeasible if a shared outage disables both. Do not aggregate unrelated pairs.
+B2-03,E07,Dedicated protection. 800 Gbit/s per direction. Uncommitted symmetric spares 800 and 800 Gbit/s,400G plugs,0,Two distinct disjoint full paths. Infeasible if a shared outage disables both. Do not aggregate unrelated pairs.
+B1-05,Assumptions,"100 orders plus 4 spares, 30 min per start, yield 0.8",hours,65.0,Expected-yield sizing. One approved DSP and laser kit per start. Actual output can be below plan.
+B1-05,Assumptions,"100 orders plus 4 spares, 30 min per start, yield 0.95",hours,55.0,Expected-yield sizing. One approved DSP and laser kit per start. Actual output can be below plan.
+B2-09,H82,"CNY 36.5m/year invoiced evenly, collection at day 30",CNY m,3.0,"Steady receivables, excludes acceptance and batch effects"
+B2-09,H82,"CNY 36.5m/year invoiced evenly, collection at day 75",CNY m,7.5,"Steady receivables, excludes acceptance and batch effects"
+B2-09,H82,"CNY 36.5m/year invoiced evenly, collection at day 100",CNY m,10.0,"Steady receivables, excludes acceptance and batch effects"
