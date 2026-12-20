@@ -1,0 +1,23 @@
+search_term,hyperresearch_hits,index_keys,additional_literal_keys,source_ids,scope
+SemiNex,6,SP01|SP04|SP05|SP06|SP07|SP27,None,A5a-SRC-SP01|A5a-SRC-SP04|A5a-SRC-SP05|A5a-SRC-SP06|A5a-SRC-SP07|A5a-SRC-SP27,Public abstracts only. Search audit. No evidence inference from misses.
+NVIDIA,5,NA04|NA05|NA10|NA12|NA22,None,A5a-SRC-NA04|A5a-SRC-NA05|A5a-SRC-NA10|A5a-SRC-NA12|A5a-SRC-NA22,Public abstracts only. Search audit. No evidence inference from misses.
+Furukawa,7,JP13|JP14|JP15|JP16|JP17|JP18|JP26,None,A5a-SRC-JP13|A5a-SRC-JP14|A5a-SRC-JP15|A5a-SRC-JP16|A5a-SRC-JP17|A5a-SRC-JP18|A5a-SRC-JP26,Public abstracts only. Search audit. No evidence inference from misses.
+Greensboro,2,NA05|NA22,None,A5a-SRC-NA05|A5a-SRC-NA22,Public abstracts only. Search audit. No evidence inference from misses.
+CWDM,7,CN11|EA02|EA03|JP01|JP02|NA02|NA03,None,A5a-SRC-CN11|A5a-SRC-EA02|A5a-SRC-EA03|A5a-SRC-JP01|A5a-SRC-JP02|A5a-SRC-NA02|A5a-SRC-NA03,Public abstracts only. Search audit. No evidence inference from misses.
+Shijia,1,CN16,None,A5a-SRC-CN16,Public abstracts only. Search audit. No evidence inference from misses.
+仕佳光子,3,CN16|CN18|CN19,CN17,A5a-SRC-CN16|A5a-SRC-CN17|A5a-SRC-CN18|A5a-SRC-CN19,Public abstracts only. Search audit. No evidence inference from misses.
+磷化铟,0,None,None,,Public abstracts only. Search audit. No evidence inference from misses.
+100mW,12,CN11|CN12|CN17|CN18|CN19|CN20|EA02|JP13|JP14|NA02|NA20|SP01,None,A5a-SRC-CN11|A5a-SRC-CN12|A5a-SRC-CN17|A5a-SRC-CN18|A5a-SRC-CN19|A5a-SRC-CN20|A5a-SRC-EA02|A5a-SRC-JP13|A5a-SRC-JP14|A5a-SRC-NA02|A5a-SRC-NA20|A5a-SRC-SP01,Public abstracts only. Search audit. No evidence inference from misses.
+MACOM,2,SP13|SP16,None,A5a-SRC-SP13|A5a-SRC-SP16,Public abstracts only. Search audit. No evidence inference from misses.
+wafer,11,CN19|JP15|JP19|NA01|NA05|NA14|NA20|SP06|SP09|SP11|US01,SP14|SP15,A5a-SRC-CN19|A5a-SRC-JP15|A5a-SRC-JP19|A5a-SRC-NA01|A5a-SRC-NA05|A5a-SRC-NA14|A5a-SRC-NA20|A5a-SRC-SP06|A5a-SRC-SP09|A5a-SRC-SP11|A5a-SRC-SP14|A5a-SRC-SP15|A5a-SRC-US01,Public abstracts only. Search audit. No evidence inference from misses.
+prorate,1,JP10,None,A5a-SRC-JP10,Public abstracts only. Search audit. No evidence inference from misses.
+GCS,1,NA20,None,A5a-SRC-NA20,Public abstracts only. Search audit. No evidence inference from misses.
+Wellywave,1,NA20,None,A5a-SRC-NA20,Public abstracts only. Search audit. No evidence inference from misses.
+GlobalFoundries,1,SP10,None,A5a-SRC-SP10,Public abstracts only. Search audit. No evidence inference from misses.
+Yuanjie,5,CN08|CN09|CN10|CN11|JP25,None,A5a-SRC-CN08|A5a-SRC-CN09|A5a-SRC-CN10|A5a-SRC-CN11|A5a-SRC-JP25,Public abstracts only. Search audit. No evidence inference from misses.
+Sumitomo,7,JP06|JP07|JP08|JP09|JP10|JP25|JP26,None,A5a-SRC-JP06|A5a-SRC-JP07|A5a-SRC-JP08|A5a-SRC-JP09|A5a-SRC-JP10|A5a-SRC-JP25|A5a-SRC-JP26,Public abstracts only. Search audit. No evidence inference from misses.
+Tower,1,SP15,None,A5a-SRC-SP15,Public abstracts only. Search audit. No evidence inference from misses.
+Almae,2,SP19|SP22,None,A5a-SRC-SP19|A5a-SRC-SP22,Public abstracts only. Search audit. No evidence inference from misses.
+Optoway,6,EA01|EA02|EA03|EA12|EA17|EA18,None,A5a-SRC-EA01|A5a-SRC-EA02|A5a-SRC-EA03|A5a-SRC-EA12|A5a-SRC-EA17|A5a-SRC-EA18,Public abstracts only. Search audit. No evidence inference from misses.
+validation,2,CN11|CN12,None,A5a-SRC-CN11|A5a-SRC-CN12,Public abstracts only. Search audit. No evidence inference from misses.
+priority,0,None,None,,Public abstracts only. Search audit. No evidence inference from misses.

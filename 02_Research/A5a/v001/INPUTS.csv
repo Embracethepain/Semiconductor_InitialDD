@@ -1,0 +1,116 @@
+path,sha256,scope,manifest
+01_Prompts/ZJI_DD_A5a_global_laser_and_inp_counterparty_screening.txt,cac2d1e74f7987c3efea92ac893a07bef4af8af3555c692ce5e9f5c28c325065,Full A5a mandate,INPUTS_A5a_v001
+05_Quality_Control/LAUNCH_A5a_v001.md,02dacc2f8084175f882422c691b38cb975cd73f9ddca7e94fe2af4e6b3dc404b,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+AGENTS.md,5862b657bc6dbb1dbf081f52301e28340b7cddef1b7699feb5110d15034f6b8b,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+PROJECT_BRIEF.md,583a2c8861ddf0d6ed0bffad3973a8a3324497a4f1abf21f227cfe2b942239fc,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+RESEARCH_PLAN.md,96b94190e81d192a5cbbda5cad00b65c50131f1b03f26e6f97c23e9f3d4fb81e,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+SLIDE_BLUEPRINT.md,ea9ee6c4c5e5bcbfafaf296432049596e27703c4a0c9dcc23492f0c2e49c2bd9,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+04_Financial_Models/MODEL_DICTIONARY.md,5fe33b390b74db80338a551e3a163a32fa8480ba22fd9bd20e2609655b5d728a,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+00_Sources/2025_FY_Report.pdf,0290f380253dde79613d43a1c6203674ae36cb89f849f063668ccde9a8789b5e,Original sections only. See SOURCES.csv,INPUTS_A5a_v001
+00_Sources/2026_HY1_Report.pdf,e0ecd7c365c65e90b1fa4b4616ba3f4649449d64451e0ba0b1b78ba9ce3170bf,Original sections only. See SOURCES.csv,INPUTS_A5a_v001
+00_Sources/2026_Q3_Report.pdf,7a133d74da02f470eea4bd237b1f9285b3656368fee247dc3bdfacf55ee495c8,Original sections only. See SOURCES.csv,INPUTS_A5a_v001
+05_Quality_Control/thread_check.py,9d72e53a5294c3d6c130dccba461796cd19f6db1321175fa6588084dd1992fcb,PMO script executed against isolated release inputs,INPUTS_A5a_v001
+05_Quality_Control/validate_setup.py,20ec0565abed57289858379856673e793bd50ecc765a1deb90db3369ba20d110,PMO script executed against isolated release inputs,INPUTS_A5a_v001
+05_Quality_Control/THREAD_WORKFLOW.md,2ef2816f019abd7d8cbda5a2998c683126539a4171a135072229ab6306d298dd,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+05_Quality_Control/Inputs_v001/A2_requests.csv,2c3f63aeb71e30d975cfad9fbfc561ae3b9f4840316216aa6c00af086cfb0236,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+05_Quality_Control/Inputs_v001/A2_reconciliation.csv,00ccf84dba2c680068a87831c79a7bc575b3bcc83b69a50afa8e2c20f9b16965,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+05_Quality_Control/Inputs_v001/A2_E3.1.csv,f4c8446e229a1b5c2649bf63ce30eff9915e411af20f3b17dc6f8acce54ebfe0,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A1/v001/repository/data/E3.2.csv,476b3a77ffbe7867782f5c80c5e9fd68dc8093c931486d2a94bfd87feb596a13,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A1/v001/repository/data/E3.2 supplier supplement.csv,34e8ca50962e8fe8a3c2e62a3d862fd9fc6d91088352892492c1539678fca5f3,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A1/v001/repository/data/E3.3.csv,03e63dcdd6ff26a4dbbed3cfc30e05b13078a5383b660d1c4248b2401d0d7848,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A1/v001/repository/data/Requests.csv,2c09ccb36374589a046c63a6c5fc1b7f6d56674f372cc6e756161ae0bd420571,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A1/v001/repository/data/Allocation.csv,efc2e7640c01ad0f239d0d9e0952f1ebbfef6387720e7f66f709290aa08ed4a3,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+05_Quality_Control/Release_A3_B3_v001/A3/E3.6_annual.csv,4e62eaf33941fa16e1e4cb19802fde28db24fc20edd241d7cf32c45aed323ea1,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+05_Quality_Control/Release_A3_B3_v001/A3/E3.6_migration.csv,fd9fb58bebda35579a6fcb00592d1875a72e8195972ba3a767725b642a291d25,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+05_Quality_Control/Release_A3_B3_v001/A3/case_inputs.csv,dfc04fa8786809a191b0b3ccce15eddd967c7e2bb8bdaa03ba88d851e412aed7,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+05_Quality_Control/Release_A3_B3_v001/A3/citation_paths.csv,28dfd20df36fda9178ee1d6c7a6f550edaa00df13a790a0155c78743f27948cd,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+05_Quality_Control/Release_A3_B3_v001/A3/prior_source_lookup.csv,309153a00a5aa75279ac1d50cef29d7cbab13a29c3eca0f486f7d25b4e0327ab,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+05_Quality_Control/Release_A3_B3_v001/A3/scenario_map.csv,ccec0ecab16587ed7992b3eff7efbf8e123bfcc3648d184ad3968bba04d898d8,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+05_Quality_Control/Release_A3_B3_v001/A3/treatments.csv,06f1582dfd87eca989f03d81c99f8cd7d1f536131be284044218d9b44522c3be,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A2/v001/OPEN_QUESTIONS.md,74f6b59453195f03be60056c9c2ec2d748d66db27ff8df3c2fee606bcb2d261a,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A2/v001/EXHIBITS/E3.4_coherent_limits.csv,fb4a31fe761a84ed4e8a5328e4e1f64c9718f4e54cfa543198e86bf05392d98c,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A2/v001/EXHIBITS/E3.4_comparators.csv,5adcccf1b4547ff76d251e9cdbcfa6bc51816f81a4366846d576b56a2522b391,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A2/v001/EXHIBITS/E3.4_data.csv,7fff134ec40a1413fd4139b085d41dce3f16844365bc630da9627d4259dd0083,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A2/v001/EXHIBITS/E3.4_substitution.csv,3854b7f2040dc1efbb478c3292b16744877b178347e0462c81a7769d095736c9,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A2/v001/EXHIBITS/E3.5_data.csv,682142475031a45763c5135a132affbd8cedfb607ba7f76aaf507702bca7a1b4,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A2/v001/EXHIBITS/E3.6_power.csv,67df278f5721621570c7b8c33bfda1f240b8280a642678ccf17a370d7a6ddb84,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A2/v001/EXHIBITS/E3.6_split.csv,a5e5393b3586c9072f6ff600465d0bd4dbe09183fbc11c08daa8f84212660349,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A2/v001/EXHIBITS/E3.6_tree.csv,a6b7d58c6c72209c1f9953d990aa5f923e45d5c40a4b388c1db610e1a2508fc0,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A2/v001/EXHIBITS/E3.4_spec.md,b75a554655a5cccc7f16f0f1ca6c3ba0ed2dae5c0ac5fb9efe2f4b36fc14a2bf,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A2/v001/EXHIBITS/E3.5_spec.md,ddde8353fa4296181d4cf769e596f99e90c86bdaa57f81612ff49774ac33b329,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A2/v001/EXHIBITS/E3.6_spec.md,1591e97b601e469f960b55e0d29d281dfaa6f48ae5d4c5921674acd721b8baca,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A2/v001/MODELS/coverage_fields.csv,44d6bb7eecdc994f1a2b7d6e155a4bcc31b82a75e96c819f5b7afe50b26be22b,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A2/v001/MODELS/power_inputs.csv,dc570891e1cac61ee0cc8a1c52760744f28864d33d6da005ee5d335afbabd23b,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+05_Quality_Control/Release_A4_B4a_v001/A4/controls.csv,12829451751c727dc5ca3bf0fbe1245c6aa40d37e3faaf0f55c258a83399cc6b,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+05_Quality_Control/Release_A4_B4a_v001/A4/treatments.csv,9e70badef38a46291986417612c6dc54b613f6529bcf21ff9af8128598bb8ba6,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+05_Quality_Control/Release_A4_B4a_v001/A4/verification.csv,5353b8fae63cb1be6f2a1808aed4da7c6a9950b27e1b4af96460b8c87184160c,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A3/v001/OPEN_QUESTIONS.md,c1a7c73133e4a244583401de9dcdf651b68c08f4fecfb4c5111586dcccf0a802,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A3/v001/CORRECTIONS.csv,21bf555943f5622e02b6c9f84becfdea3ce9aa1919742228197dcdbe742d5d70,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.10_color.csv,776f63ad8f19b7f6bd6fe98202bc535942c08567030755f6bc131b03b869da2b,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.10_crosscheck.csv,42ebc444177d24e8f264ba5dfd863be2d4af0e447da6becc3e5f6ab398868a72,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.10_decisions.csv,269648e38ac2136c369b9b658bb73088e2e9c8ad286cfb8f48aa3ebfe21f53ff,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.10_plot.csv,a7108bd5238bf1a612a117f793ae6f2ad4b5ffcdcae6ab6455ba83b3eb29f14b,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.10_thresholds.csv,3419ba58906b9bb533e73a9edef1ef25552292f01a36992ac47b0c6a9796b2b2,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.10_timeline.csv,4afc91aa77fde51c5953b2c65d45043559478f9f3bb69fcff7db35f084c44454,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.7_capacity.csv,df0f40cea9fbc40b076a536804514516d40db3f3b063d21555e24d73e6ccc0b1,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.7_dates.csv,6b361c32fa1c318d697560e5d828ff53985a4525a81b7e61700407dcc9a96c50,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.7_observations.csv,875b079e67941d10831545bf1d4032d9aa54a564a6c270146190778b973943b0,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.8_Global.csv,0aa113ccffcc76988755d389b5cf33198dad872b0934b82bb063d15e29420e0f,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.8_InnoLight.csv,b7df90d6a57147fa815080d36a947dc23a38342e4746187b633350989b46d475,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.8_anchor_bounds.csv,e04f9f97609ed8fc5617bfc929d6360a376f1e89cded1c500d03bdba6d81f649,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.8_chart_readings.csv,96c61c22930e2366a0aaac5d84e5fba74df6f28fa14f45e3c5141228c9e8ab9d,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.8_scenarios.csv,824657d94ec4fca68864c0befe4775faece0f8eb6413b2cb5db95e97c69eeef5,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.8_stresses.csv,2d6eb2b497877082500bfc3ead148783a8f2488d94448764237e7588996264d0,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.8_supply.csv,6d2e47caaafd5d4c9b66b46380e34216b84c758d138a619e1a3bd717a89a4747,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.8_switches.csv,2a4ee210b8ec5ae84701f7f5b5ae0c1c3178fc9a8f5215340b9293d28a29f42b,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.9_controls.csv,e1a8178659a09ae2637ba931a52ff00c780eb0746ad1b8ca3484f68c14349094,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.9_heatmap.csv,3aaf7eedbb1ca77a771e7b6e9f17837a72d3361c3f3128518a97bb5a1e9fb434,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.9_slide.csv,05d14c13cb7da98fdeade1091c265923d5b3cd83f00f35836edc6b0f681b0de6,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.10_spec.md,46e3b9d5c7d923685769661da149fac3c4a5e92005041c9ed79046c4c7d786cc,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.7_spec.md,c3b617899c64a462f1e2c2c5b67ce54231a308497c8ce6a1f6fb46fb8d75b5f6,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.8_spec.md,1d2c48a2fdb9e930705ae6bd525f4c0e19838eec99514e4a0616e897e66cc26b,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/EXHIBITS/E3.9_spec.md,86b4a1699c3006d967126aa418e098fe813c7ef30580144babedac7873697d9f,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/MODELS/coverage_fields.csv,44d6bb7eecdc994f1a2b7d6e155a4bcc31b82a75e96c819f5b7afe50b26be22b,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A3/v001/MODELS/source_keys.csv,fd0d939323e0fe884cce75f9467228664799621723f26c48a6eba441e1467913,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+05_Quality_Control/Release_A5a_B4b_v001/A5a/assumptions.csv,dd9f73da3a80f6da4584bb8475b983a44fbbefdf498b19698a7813072af926e8,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+05_Quality_Control/Release_A5a_B4b_v001/A5a/claims.csv,834504e3c1d0768aef7f057a953c5ed537303306c2fa5a8a259c86a4578db6d6,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+05_Quality_Control/Release_A5a_B4b_v001/A5a/controls.csv,df4171933fab90cb56e1f361412a55cfb8cdbb74677975313726c35699bca211,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+05_Quality_Control/Release_A5a_B4b_v001/A5a/decisions.csv,f5de4915d647a2fe2952afa7f664dacd618e34579b66764be736f78e03fe73f2,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+05_Quality_Control/Release_A5a_B4b_v001/A5a/facts.csv,387ae5abcb12a77c3013135c977e22763be4469ad369254accdfe308ff634b05,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+05_Quality_Control/Release_A5a_B4b_v001/A5a/opportunity_holds.csv,3112a63ed99fa57e1aecef92065cc1fdb1108df284636a79ff17465f888fdcff,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+05_Quality_Control/Release_A5a_B4b_v001/A5a/questions.csv,1e6f81fc922821483260d31f6f06e539078961758610cf769a18478e667d11c7,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+05_Quality_Control/Release_A5a_B4b_v001/A5a/source_aliases.csv,88f697218aa8b8c4f29da024405cb2da8260ba664d986b1f8ba82ad2c6b4b22f,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+05_Quality_Control/Release_A5a_B4b_v001/A5a/sources.csv,f70b6d4be54fcd17537f1ef9228793a888fd127ab761776ba56cc8564ce60e56,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+05_Quality_Control/Release_A5a_B4b_v001/A5a/treatments.csv,754553dc72065cc2728fc4d14f59e88266a922ed3cb12b43208ad614962e0814,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+05_Quality_Control/Release_A5a_B4b_v001/A5a/verification.csv,ffc41788cf1283b84594ee99f59f355ecb4f6f81026f77ceffc63451ada3e787,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A4/v001/OPEN_QUESTIONS.md,c2f759ee21fd005581393894cdbd66ccc3bdea7854d0926274571d25cd7a7321,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A4/v001/CORRECTIONS.csv,3857e324628162e7b0d7152c85ddb9154994d0afa6faf64927a1b7900133da6a,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/A5a_criteria.csv,4407008df12f07b6ee0d2a2640c884c38023cd8db773c6e6a6cfe75cbd006c2b,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/E4.1_color.csv,ac632fe3d5ce383572fd5672370b16f503249e1a4867b42c86f24a9b46ae127f,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/E4.1_control_map.csv,148f678a1e07a748550330c278b8b7f0c68035b1a6eadc487069f705907f4af7,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/E4.1_requirements.csv,8fb7d95e3d57d566a7f92a38b504988bfa850abfacba5c9d524bcb55d7f3e9a0,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/E4.1_rights.csv,001916c44830756e1dd07aa7f8527040e2d91ff95c9f6e7cbd3df66ca52a5824,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/E4.1_scale.csv,5ab92636f2f5325ea3e5205cf6effbe719fda34caaf908912472ccfa1c03459a,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/E4.1_tree.csv,81fab0c85ace3d8a61ab4e59dd6b6239a3b7fee807db14e8fc206444b26a242d,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/E4.2_benchmarks.csv,1a7473b5fa52d56256affb9037a3da007ed8f789ca9ac06234d768f5f2378e7b,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/E4.2_dominance.csv,ccba731d7414e184fa7a94b1334abbdaa8c2be19e2f31099fc9196ff0ee79d5f,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/E4.2_matrix.csv,58eef07b613a0d52c9cf23f1ac490406981de88d58e5b954891dac76c79ea0d4,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/E4.2_mechanisms.csv,f1fdaae044f9026edc1df6a594d4e960a3548a3144f1ead23511cdebbc23bc55,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/E4.3_slide4.csv,4fa2a44b3eed8e636d2d6ad4fb20ae0156496314031647f550f76f122273904c,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/slide_evidence.csv,8eeee251f1f844f728d5c8efb9722be1dd9a8bd9d764d04abf75c456427d8fc9,"Relevant controls, profiles, source records or selected rows for reconciliation",INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/E4.1_spec.md,8fd29dcee8b5ea73aa8bffd0f4d8dc2a059fb3843811dc6e3b43585d2d515e56,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/E4.2_spec.md,06f1fe00425c19a96a6d1b06d287bfecdddfd0c0202352ec1f548231ea39c2a6,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A4/v001/EXHIBITS/E4.3_spec.md,0abc1e8068f3baa4d00f50d8443088916a7dac8b2048c5aab77ca222915c9431,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A4/v001/MODELS/unit_thresholds.csv,58a370e6e54c61e19690e3fa27e99a42199f52a8457292f30a54ce29fc74dc9c,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A4/v001/HYPOTHESES.csv,dc4e03afdc6b5e766471a9fd59ad7516941d9b1713ff728345d56a6f43f2c1ed,Manifest and digest only. No substantive reliance,INPUTS_A5a_v001
+02_Research/A1/v001/repository/A1_Handover_v2.0.md,a221d9ef0972adf472977a0d8bb9aca3e3f961e3067d9165fa95834367edf680,Navigation or governance only. Apply scoped releases and independently checked originals.,Supplemental
+02_Research/A2/v001/HANDOVER.md,cb52878229a7cf476da1fe546de4a188a9305906eeb6f716f6a409649d9788f7,Navigation or governance only. Apply scoped releases and independently checked originals.,Supplemental
+02_Research/A3/v001/HANDOVER.md,945b17a7f42f66910391eedf7fc1cb64bf2f705b98ad118209f1ea67bfe4db68,Navigation or governance only. Apply scoped releases and independently checked originals.,Supplemental
+02_Research/A4/v001/HANDOVER.md,46d528889014c9f64993e29a77d62c908f0507fe83e977896dfd2d2a3b13c47f,Navigation or governance only. Apply scoped releases and independently checked originals.,Supplemental
+05_Quality_Control/TASK_TRACKER.csv,755f217842d6309677a17385370f3eb10337077204d0a70b31ed6573d65bc6a4,Navigation or governance only. Apply scoped releases and independently checked originals.,Supplemental
+05_Quality_Control/GATE_LOG.csv,fe5e95de5130dca4f32abb966f18c4f276067fdc71a254e07b14eae3cda6102c,Navigation or governance only. Apply scoped releases and independently checked originals.,Supplemental
+05_Quality_Control/START_A5a_B4b_v001.md,15d7ab9016ff4a80e8ebcffd63f3284c30b0ba02dcfe73ba6b1154c910daa460,Navigation or governance only. Apply scoped releases and independently checked originals.,Supplemental
+05_Quality_Control/INPUTS_A5a_v001.csv,c98e85887963d0ec76f5c4afa559627961bbfb8f7d5b26d4ff9970f1af2133d8,Navigation or governance only. Apply scoped releases and independently checked originals.,Supplemental
+02_Research/A1/v001/repository/data/Claims.csv,eb3a0bf22366b1e90786a389bf4153b82f178458317fe9ad3e2ad5a8712038ce,Navigation or governance only. Apply scoped releases and independently checked originals.,Supplemental
+02_Research/A1/v001/repository/data/Sources.csv,522426e2043b48f5266ef6cc028af3dc8460e21983c17e00d724de930ce0b0e6,Navigation or governance only. Apply scoped releases and independently checked originals.,Supplemental
+02_Research/A3/v001/SOURCES.csv,e615f6ac10ff919c97038fdaead381aa1c9271fd36ca41091de7994c9cf3febe,Navigation or governance only. Apply scoped releases and independently checked originals.,Supplemental

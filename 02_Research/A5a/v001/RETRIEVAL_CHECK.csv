@@ -1,0 +1,16 @@
+source_ids,method,markers,match,context_checked,scope
+A5a-SRC-CN08,Hyperresearch fetch-batch and case/spacing normalized text test,8.14.1|2022 年6 月16 日|自始无效,All present,Clause and June termination language. Verify purchase provision in context.,Cross-check only. Use original sections in SOURCES.csv.
+A5a-SRC-CN11,Hyperresearch fetch-batch and case/spacing normalized text test,100mW|200G PAM4,All present,Product table and development stage must be read separately.,Cross-check only. Use original sections in SOURCES.csv.
+A5a-SRC-CN17,Hyperresearch fetch-batch and case/spacing normalized text test,"2,160.00|5,760.00|7,200.00",All present,"Ramp table, units of ten thousand chips.",Cross-check only. Use original sections in SOURCES.csv.
+A5a-SRC-CN18,Hyperresearch fetch-batch and case/spacing normalized text test,超过40%|在手订单数量,All present,Order quantity threshold. Different from order value percentage.,Cross-check only. Use original sections in SOURCES.csv.
+A5a-SRC-SP01,Hyperresearch fetch-batch and case/spacing normalized text test,100 mW|H2 2027|Q1 2028,All present,"Evaluation, hoped-for conversion and expanded production are separate stages.",Cross-check only. Use original sections in SOURCES.csv.
+A5a-SRC-SP07,Hyperresearch fetch-batch and case/spacing normalized text test,inadequate yield|reasonable efforts,All present,Seller exceptions present. Check actual override.,Cross-check only. Use original sections in SOURCES.csv.
+A5a-SRC-SP09,Hyperresearch fetch-batch and case/spacing normalized text test,dedicated|O-band,All present,Standalone process option.,Cross-check only. Use original sections in SOURCES.csv.
+A5a-SRC-SP10,Hyperresearch fetch-batch and case/spacing normalized text test,second half of 2027|GlobalFoundries,All present,Integrated service target.,Cross-check only. Use original sections in SOURCES.csv.
+A5a-SRC-SP26,Hyperresearch fetch-batch and case/spacing normalized text test,100 million|fourth quarter of 2027,All present,Site-level plan. Operating milestone distinct from later production target.,Cross-check only. Use original sections in SOURCES.csv.
+A5a-SRC-SP27,Hyperresearch fetch-batch and case/spacing normalized text test,SemiNex|3.4M,All present,Same program as later Sivers quarter reference.,Cross-check only. Use original sections in SOURCES.csv.
+A5a-SRC-JP13,Hyperresearch fetch-batch and case/spacing normalized text test,1271/1291/1311/1331|+75,All present,Peak grid and operating range.,Cross-check only. Use original sections in SOURCES.csv.
+A5a-SRC-JP14,Hyperresearch fetch-batch and case/spacing normalized text test,transceiver manufacturers|delivered,All present,Family-level delivery claim.,Cross-check only. Use original sections in SOURCES.csv.
+A5a-SRC-NA02,Hyperresearch fetch-batch and case/spacing normalized text test,>100 mW|1311 nm|>70 mW,All present,A8 center versus grid thresholds.,Cross-check only. Use original sections in SOURCES.csv.
+A5a-SRC-NA03,Hyperresearch fetch-batch and case/spacing normalized text test,115GBd|HL13E1CP00-Ln,All present,Single-ended coded device.,Cross-check only. Use original sections in SOURCES.csv.
+A5a-SRC-NA22,Hyperresearch fetch-batch and case/spacing normalized text test,mid-2028|Greensboro,All present,Issuer production target only.,Cross-check only. Use original sections in SOURCES.csv.

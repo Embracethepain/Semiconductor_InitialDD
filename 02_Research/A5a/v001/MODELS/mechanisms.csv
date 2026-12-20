@@ -1,0 +1,16 @@
+mechanism_id,mechanism,rights_if_signed
+M00,Forward plan (SQ),"Existing stocking, calls, sourcing, capital plans and internal development"
+M01,Approved call-off amendment or mix exchange,"Dated substitution, expedite or rotation of exact released lot"
+M02,Diversification or second-source qualification,Validated independent alternative and switching option
+M03,Callable long-term offtake,"Rolling floor and shortage priority by revision, grade and week if signed"
+M04,Expiring capacity reservation,"Named good output with priority, exercise window and fallback"
+M05,Secured prepayment plus M03 or M04,Earlier slot only if advanced funds unlock an enforceable service increment
+M06,Equipment financing plus M03,"Dedicated incremental throughput with access, maintenance and allocation covenants"
+M07,Targeted development agreement or process license,"Field and site use, know-how, samples, test data and improvements as specified"
+M08,Independent foundry with license and delivery rider,"Process slot, mask custody and yield reporting on specified route"
+M09,Short bridge plus independent qualification,Bridge covers early window. Alternative protects later demand only after release.
+M10,Minority stake plus separate rights,Negotiated oversight and enforceable side agreement for capacity or IP
+M11,Joint venture with reserved output,Shared governance and capacity waterfall only under operator agreements
+M12,Acquisition,Control over purchased assets subject to existing obligations
+M13,Internal build,Process and schedule decisions on own qualified line
+M14,Unattached financial stake,Financial exposure only

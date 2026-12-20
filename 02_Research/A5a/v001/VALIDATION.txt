@@ -1,0 +1,7 @@
+PASS | 141 source rows, 199 claim rows, 10 assumptions. Internal hashes, links, cutoff fields and discovery exclusions.
+PASS | Scoped snapshot, 104 manifest matches and 11 context files. All 22 residuals unknown. Eight profile joins and five inherited cases matched.
+PASS | 24 groups, 38 routes, 190 unique judgments. 6 first-stop fails, 32 unknowns, 8 records checks, 30 other stops, 0 advances.
+PASS | Independent cumulative and all-route reconstructions matched 30 count rows and continuing memberships on all three bases.
+PASS | Four-color gains 0 / 0 / 25 / 100 / 100 / 50. Shijia reference denominator 72m x 40% = 28.8m, strict inequality preserved.
+PASS | All 630 formula caches agree with independent results. Eight worksheet panes and zero stored cell errors.
+PASS | 5 sensitivities, 15 original retrieval tests and 22 search queries logged. No sensitivity yields an advance.

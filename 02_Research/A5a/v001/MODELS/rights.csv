@@ -1,0 +1,10 @@
+test,dimension,minimum_effective_condition
+R1,Mandate and economic need,"Firm positive-value customer quantity by order, revision, site and date. Determine change freeze, permitted recovery and last safe input date."
+R2,Good quantity and identity,"For each missing bin cover the upper residual against conservative SQ for the protected cohort. Respect full sets, spares, yield, lot overlap and scarce shared pools."
+R3,Allocation during shortage,"Named plant and grade, ranked priority or minimum pro rata share surviving the named shock. Deduct senior, captive and duplicate claims. Limit force majeure and diversion."
+R4,Timing and reliability,"Written site and code approval by freeze, accepted good sets by each need date. Contract on-time-in-full and defect ceilings at least as strict as downstream obligations. Tested backup cures within slack."
+R5,Price and economic certainty,"Cap landed price per accepted bin including freight, currency, test loss and premium. Specify index, reset, collar and rejection. Price must leave both incremental PVs positive after fixed commitments."
+R6,Technology and milestones,"For established supply require approved specification, qualification data and change veto or exit. For transfer add background and improvement licenses by field, site, duration and permitted users. Stage payment at samples, reliability, release and repeatable output."
+R7,Remedies and continuity,"Immediate warning, alternate performance or cover purchase inside slack. Refund or credit on shortfall, security, cost recovery, termination and transition. No duplicate cash and unit recovery."
+R8,Feasible execution,"Confirm supplier incentives, credible free capacity, customer consent, legal access for hardware, software, process and support, competition and available people."
+R9,Capital and decision,"Both net present value differences positive in accepted decision case. Demonstrate survivable failure, monthly headroom and approved downside limits."

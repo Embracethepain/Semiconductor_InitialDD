@@ -1,0 +1,7 @@
+case_id,test,delta_A,delta_B,delta_C,delta_D,available_A,available_B,available_C,available_D,total_emitters,order_sets,test_cap_sets,before,after,incremental_sets,uncovered_sets,actual_right,origin,claim_ids,source_ids,assumption_ids
+A5a-T01,No change,0,0,0,0,9900,10100,10000,10000,40000,10000,10000,9900,9900,0,100,Unknown,A4 static replication,A5a-CLM-006|A5a-CLM-016,A5a-SRC-I07|A5a-SRC-I14,A5a-ASM-006
+A5a-T02,Add surplus B,0,100,0,0,9900,10200,10000,10000,40100,10000,10000,9900,9900,0,100,Unknown,A4 static replication,A5a-CLM-006|A5a-CLM-016,A5a-SRC-I07|A5a-SRC-I14,A5a-ASM-006
+A5a-T03,Add 25 each,25,25,25,25,9925,10125,10025,10025,40100,10000,10000,9900,9925,25,75,Unknown,A4 static replication,A5a-CLM-006|A5a-CLM-016,A5a-SRC-I07|A5a-SRC-I14,A5a-ASM-006
+A5a-T04,Add scarce A,100,0,0,0,10000,10100,10000,10000,40100,10000,10000,9900,10000,100,0,Unknown,A4 static replication,A5a-CLM-006|A5a-CLM-016,A5a-SRC-I07|A5a-SRC-I14,A5a-ASM-006
+A5a-T05,Exchange B for A,100,-100,0,0,10000,10000,10000,10000,40000,10000,10000,9900,10000,100,0,Unknown,A4 static replication,A5a-CLM-006|A5a-CLM-016,A5a-SRC-I07|A5a-SRC-I14,A5a-ASM-006
+A5a-T06,Exchange with binding test cap,100,-100,0,0,10000,10000,10000,10000,40000,10000,9950,9900,9950,50,50,Unknown,A5a additional stress,A5a-CLM-006|A5a-CLM-016,A5a-SRC-I07|A5a-SRC-I14,A5a-ASM-006|A5a-ASM-007
