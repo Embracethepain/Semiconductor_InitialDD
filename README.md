@@ -6,6 +6,10 @@
 
 This private repository is the shared record for the 25 assignments. Use the latest reviewed revision of `main` to start a new task. Check the tracker and gate log for exactly which inputs Franz has released. A merge records work and does not authorize an investment, research assignment or gate.
 
+## Current decision
+
+Franz approved G0 for baseline reconciliation. [Read the integrated review](05_Quality_Control/INTEGRATED_REVIEW.md) and [shared financial definitions](04_Financial_Models/MODEL_DICTIONARY.md). Both [A2](05_Quality_Control/LAUNCH_A2_v001.md) and [B2](05_Quality_Control/LAUNCH_B2_v001.md) have draft input packages. Both await authorization.
+
 ## Start here
 
 | Question | Where to look |
@@ -34,6 +38,7 @@ From the repository root, use Python 3.9 or later and Git.
 ```sh
 python3 05_Quality_Control/validate_setup.py
 python3 05_Quality_Control/review_index.py
+python3 05_Quality_Control/check_integration.py
 ```
 
 The optional `python3 05_Quality_Control/check_00.py` reproduces the initial numerical comparisons with PyMuPDF installed. The [change log](05_Quality_Control/CHANGE_LOG.csv) records version and publication changes.

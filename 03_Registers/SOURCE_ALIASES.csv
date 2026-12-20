@@ -1,0 +1,36 @@
+assignment_id,specialist_id,source_id,basis,count_once
+00,S034,S034,Original URL,YES
+00,P14,S034,"Same issuer, document and period. Alternate copy.",YES
+A1,A1-SRC-X3,S034,Original URL,YES
+B1,B1-S73,S034,Original URL,YES
+00,S081,S081,Original URL,YES
+00,P12,S081,"Same issuer, document and period. Alternate copy.",YES
+A1,A1-SRC-3181,S081,"Same issuer, document and period. Alternate copy.",YES
+B1,B1-S03,S081,Original URL,YES
+00,H82,H82,Original URL,YES
+A1,A1-SRC-X4,H82,Original URL,YES
+B1,B1-S01,H82,Original URL,YES
+00,H45,H45,Original URL,YES
+A1,A1-SRC-X10,H45,Original URL,YES
+B1,B1-S02,H45,Original URL,YES
+00,H73,H73,Original URL,YES
+00,H63,H63,Original URL,YES
+B1,B1-S56,H63,Original URL,YES
+00,S036,S036,Original URL,YES
+A1,A1-SRC-3136,S036,Original URL,YES
+B1,B1-S11,S036,Original URL,YES
+00,S090,S090,Original URL,YES
+A1,A1-SRC-3190,S090,Original URL,YES
+B1,B1-S09,S090,Original URL,YES
+00,H23,H23,Original URL,YES
+A1,A1-SRC-X7,H23,Original URL,YES
+B1,B1-S14,H23,Original URL,YES
+A1,A1-SRC-3298,A1-SRC-3298,Original URL,YES
+A1,A1-SRC-3263,A1-SRC-3263,Original URL,YES
+A1,A1-SRC-6120,A1-SRC-6120,Original URL,YES
+A1,A1-SRC-6721,A1-SRC-6721,Original URL,YES
+A1,A1-SRC-3842,B1-S64,Original URL,YES
+B1,B1-S64,B1-S64,Original URL,YES
+B1,B1-S66,B1-S66,Original URL,YES
+B1,B1-S19,B1-S19,Original URL,YES
+B1,B1-S23,B1-S23,Original URL,YES

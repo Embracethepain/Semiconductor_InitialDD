@@ -1,1 +1,2 @@
 model_id,assignment_id,version,accepted_model_path,input_register_version,valuation_date,currency,forecast_period,scenario_ids,cash_flow_perimeter,baseline_id,formula_or_script_path,validation_status,reviewer,limitations
+00-M01,00,v001,,v001,2026-12-19,CNY m,2027–2031,DN|REF|UP,Consolidated unlevered FCFF and separate parent cash,SQ,04_Financial_Models/MODEL_DICTIONARY.md,DICTIONARY_ONLY,PMO,No workbook approved. Baseline arithmetic checked in 05_Quality_Control/check_00.py.

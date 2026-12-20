@@ -1,6 +1,8 @@
 # PMO register guide
 
-The eight CSVs follow RESEARCH_PLAN.md §7.2. Only ISSUE_REGISTER.csv contains setup records. PMO adds consolidated evidence, decisions and model pointers after explicit approval. The shared MODEL_DICTIONARY.md follows acceptance of 00. Until then, no shared model assumptions are approved.
+The eight CSVs follow RESEARCH_PLAN.md §7.2. G0 permits 00 v001 for A1/B1 reconciliation only. A1 and B1 entries marked PMO_REVIEWED_PENDING_APPROVAL are review candidates. Blank acceptance fields confer no release. Use the [decision record](DECISION_REGISTER.csv), [shared rules](../04_Financial_Models/MODEL_DICTIONARY.md) and [review](../05_Quality_Control/INTEGRATED_REVIEW.md) together.
+
+The claim ledger retains specialist IDs with narrower PMO wording. [All 225 dispositions](../05_Quality_Control/CLAIM_DISPOSITIONS.csv) point back to the full records. Reference-only and excluded rows cannot substantiate downstream claims. [Source aliases](SOURCE_ALIASES.csv) count repeated filings once. The date of access is the PMO review date. Missing exact publication dates stay blank with the event or publication anchor in notes. ENT00 is Zhongji InnoLight and ENT33 is the Ningbo investment vehicle. Qualify product and matrix IDs by assignment. The opportunity rows are hypotheses, with no identified procurement or booked value.
 
 | File | Unit of record |
 | --- | --- |

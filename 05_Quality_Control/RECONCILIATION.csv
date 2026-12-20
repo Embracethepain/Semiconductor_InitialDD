@@ -1,0 +1,12 @@
+receipt,row_id,baseline_claims,additional_claims,disposition,controlled_treatment,owner,impact,slides
+v001,A1-B01,00-CLM-001|00-CLM-002|00-CLM-003,,RETAIN,Use forward SQ. Historical cash proxy cannot fund a project.,PMO / A1,A2|A3|A4|A6,2|3|4|6
+v001,A1-B02,00-CLM-006|00-CLM-011|00-CLM-014,A1-CLM-021|A1-CLM-023|A1-CLM-138,NARROW,Aggregate agreements coexist with concentration. Protected units remain unknown.,PMO / A1,A2|A3|A4|A6,2|3|4|6
+v001,A1-B03,00-CLM-007,A1-CLM-001|B1-CLM-006,NARROW,"Separate coherent laser capability from wafer production, 400G production and 800ZR offer.",PMO / A1,A2|A3|A4|A6,2|3|4|6
+v001,A1-B04,00-CLM-008,A1-CLM-001,RETAIN,Pooled XPO/NPO/CPO revenue gives no external light-source mix or intensity.,PMO / A1,A2|A3|A4|A6,2|3|4|6
+v001,A1-B05,00-CLM-004,A1-CLM-032,SPLIT,7% plus 3% within 10%. Separate 15%. Never add the sub-lines again.,PMO / A1,A2|A3|A4|A6,2|3|4|6
+v001,A1-B06,00-CLM-003,A1-CLM-029|A1-CLM-030,QUARANTINE,"H1 mixed advances reconcile. Exclude top-five, disputed ageing and any extrapolation of Q3 noncurrent mix.",PMO / A1,A2|A3|A4|A6,2|3|4|6
+v001,A1-B07,00-CLM-006|00-CLM-010,A1-CLM-121|A1-CLM-082|A1-CLM-079|A1-CLM-048,EXTEND,INV07 covers vehicle consolidation. Separate account holdings from the void procurement clause. Require new rights independently.,PMO / A1,A2|A3|A4|A6,2|3|4|6
+v001,A1-B08,00-CLM-006,A1-CLM-021|A1-CLM-138,LIMIT,Use supplier technology evidence as leads only. Exclude analyst identities and assumed customer links. No coverage inferred.,PMO / A1,A2|A3|A4|A6,2|3|4|6
+v001,COR1,00-CLM-007,B1-CLM-033|B1-CLM-034|B1-CLM-006|B1-CLM-008,EXTEND,Include prior overseas DCI sales in SQ. Keep 800ZR offer and demo separate from recognized revenue.,PMO / B1,B2|B3|B4b|B6,2|8|9|11
+v001,COR2,00-CLM-007|00-CLM-014,B1-CLM-037|B1-CLM-061,NARROW,"Direct classification includes customers active in distribution. Deduplicate ultimate service, site pair and time.",PMO / B1,B2|B3|B4b|B6,2|8|9|11
+v001,COR3,00-CLM-009|00-CLM-011|00-CLM-013|00-CLM-016,B1-CLM-046,SUPERSEDE,"No inherited forecast. Apply MD01–18. Separate currency, path and scenario. Block both aggregate margin proxies.",PMO / B1,B2|B3|B4b|B6,2|8|9|11

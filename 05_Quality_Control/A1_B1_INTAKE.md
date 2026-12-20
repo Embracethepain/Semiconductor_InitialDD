@@ -1,5 +1,7 @@
 # A1 and B1 submission review
 
+> Historical review. Franz subsequently approved G0 conditionally on 20 December 2026. See the [current review and decisions](INTEGRATED_REVIEW.md).
+
 **20 December 2026 · Confidential · Both submissions await review**
 
 Both authors used the preliminary three-slide corporate baseline. Neither had the formal Assignment 00 handover or the inherited claim IDs. [PMO-011](../03_Registers/ISSUE_REGISTER.csv) records the missing comparison. The [G0 decision](GATE_LOG.csv) remains with Franz. A2 and B2 are on hold.

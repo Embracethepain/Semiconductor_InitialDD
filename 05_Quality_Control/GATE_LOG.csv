@@ -1,5 +1,5 @@
 gate_id,trigger_assignment,required_review_ids,decision,status,conditions,release_assignment_ids,approved_by,approval_date,accepted_input_versions,open_issue_ids
-G0,00,00,,SUBMITTED,"Approve corporate fact book, existing vs incremental baseline, 2027–2031 planning window, scenario names, model/FX/tax/FCF dictionary and key unknowns. Release A1/B1.",A1|B1,,,,PMO-002|PMO-003|PMO-006|PMO-008|PMO-009|PMO-010|PMO-011
+G0,00,00,Conditional release for A1 and B1 reconciliation only,ACCEPTED_CONDITIONAL,"G0_REVIEW.md conditions apply. Use scoped fact book and shared dictionary including positive savings once. Exclude P07, P08, role claims, funding limits and all subsequent launches.",A1|B1,Franz,2026-12-20,00 v001,PMO-002|PMO-003|PMO-006|PMO-008|PMO-009
 GA1,A3,A1|A2|A3,,NOT_STARTED,"Is there a credible residual technology/capacity requirement after existing mitigation? Advance A4/A5 only for credible exposures; otherwise narrow, conditionalize or stop.",A4,,,,
 GA2,A5b,A3|A4|A5a|A5b,,NOT_STARTED,"Verify plausible counterpart capability, commercial rights and implementation feasibility; revisit A4's provisional ranking; release only credible conditional structures to A6.",A6,,,,
 GA3,A6,A4|A5b|A6,,NOT_STARTED,Reconcile A4/A5b with comparative economics and sensitivities. Approve preferred/next-best mechanism or stop/deferral logic before A7.,A7,,,,

@@ -1,5 +1,7 @@
 # G0 management review · Assignment 00
 
+> Historical review. Franz subsequently approved G0 conditionally on 20 December 2026. See the [current review and decisions](INTEGRATED_REVIEW.md).
+
 **20 December 2026 · Recommendation to Franz — ACCEPTED_CONDITIONAL for A1 and B1 only**
 
 The corporate baseline supports investigation of what the company already controls and sells. It does not establish an unmet procurement need, incremental customer access or an investment budget. Keep 00 at SUBMITTED pending Franz’s decision. No shared register or model has been released.
