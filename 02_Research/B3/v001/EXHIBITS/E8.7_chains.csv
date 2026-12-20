@@ -1,0 +1,17 @@
+﻿edge_id,screen,chain,origin,action,destination,edge,boundary,claim_ids,source_ids,assumption_ids
+B3-L-01,E1,C03,Arelion,Describes separate sourcing and router-based metro migration,Open network architecture,Solid,"General architecture, not a component order",B3-CLM-111,B3-SRC-EN11,B3-ASM-001|B3-ASM-003
+B3-L-02,E1,C03,Arelion,Announces new points of presence,"Lisbon, Frankfurt and Munich",Solid,No link to the trial or specific optics,B3-CLM-109,B3-SRC-EN09,B3-ASM-001|B3-ASM-003
+B3-L-03,E1,C03,Carrier transport desk,May seek qualifying alternative with,Host and line approver,Dashed,Require current technical schedule and discretion,B3-CLM-020|B3-CLM-006,B3-CTL-2|B1-S71,B3-ASM-001|B3-ASM-003
+B3-L-04,E1,C03,Optics purchasing department,Would issue a module order,Unknown,None,No invitation or legal buyer,B3-CLM-023,B3-CTL-3,B3-ASM-001|B3-ASM-003
+B3-L-05,E2,C03,EXATEL,Selected WL5n across router suppliers per Ciena,Ciena,Solid,"Named technical selection only, actual PO unresolved",B3-CLM-101,B2-SRC-023,B3-ASM-001|B3-ASM-003
+B3-L-06,S1,C04,Telin Singapore,Selected DCI platform per vendor,Nokia,Solid,Pluggables named alongside 1830 GX and open line system,B3-CLM-201,B3-SRC-AM01,B3-ASM-001|B3-ASM-003
+B3-L-07,S1,C04,OEM or designated manufacturer,May approve alternate source,Module vendor,Dashed,"Needs substitution, approved code and end-user acceptance",B3-CLM-021|B3-CLM-032,B3-SRC-AM01|B3-CTL-3,B3-ASM-001|B3-ASM-003
+B3-L-08,S1,C04,Module order,Issuer and jurisdiction,Unknown,None,Cannot assume local or Finnish procurement,B3-CLM-023,B3-CTL-3,B3-ASM-001|B3-ASM-003
+B3-L-09,N2,C01,Microsoft,Can request hardware updates under cited agreement,CoreWeave,Solid,Do not apply another contract or assign to Denmark,B3-CLM-007,B2-SRC-007,B3-ASM-001|B3-ASM-003
+B3-L-10,N2,C01,CoreWeave,Must provision diverse dedicated fiber,Agreed edge locations,Solid,Not a purchased DCI line specification,B3-CLM-007,B2-SRC-007,B3-ASM-001|B3-ASM-003
+B3-L-11,N2,C01,CoreWeave,Negotiates hardware terms and spares,Vendors as a class,Solid,Parties to optical order unknown,B3-CLM-007,B2-SRC-007,B3-ASM-001|B3-ASM-003
+B3-L-12,N2,Separate order,CoreWeave,Can make bounded like-kind changes under separate MSA,OpenAI OpCo,Solid,"Performance, timing and specification constraints",B3-CLM-007,B2-SRC-028,B3-ASM-001|B3-ASM-003
+B3-L-13,N2,C01,Optical order authority,Actual release or payment,Unknown,None,No right to substitute established for proposed module,B3-CLM-023,B3-CTL-3,B3-ASM-001|B3-ASM-003
+B3-L-14,S2,C05,Tenant,May order managed capacity,Carrier,Dashed,Conditional S10 premise excludes the tenant order,B3-CLM-030,B3-CTL-2,B3-ASM-001|B3-ASM-003
+B3-L-15,E4,C06,Authority,May tender transport separately,Prime or host,Dashed,Compute program alone cannot identify lot,B3-CLM-009,B2-SRC-021,B3-ASM-001|B3-ASM-003
+B3-L-16,X1,C04,Telxius,Announces multi-region optical deployment with,Nokia,Solid,Reconcile program before assigning distinct services,B3-CLM-102|B3-CLM-025,B3-SRC-EN02,B3-ASM-001|B3-ASM-003
