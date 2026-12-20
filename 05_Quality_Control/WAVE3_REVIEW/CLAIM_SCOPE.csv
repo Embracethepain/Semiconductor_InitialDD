@@ -1,0 +1,157 @@
+claim_id,version,submitted_inference,proposed_use,required_limit,source_ids,source_table,release
+A3-CLM-001,v001,INSUFFICIENT,HOLD,Neither shortage nor adequate protection proved.,H82|H23|S036|A3-INT-06|A3-INT-03,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-002,v001,SUBSTANTIATED,SQ_CONTEXT,"Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",A2-SRC-001|S081|S090,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-003,v001,SUBSTANTIATED,SQ_CONTEXT,"Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",A1-SRC-3298|A2-SRC-006|S036|H23,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-004,v001,SUBSTANTIATED,SQ_CONTEXT,"Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",H82|S036,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-005,v001,SUBSTANTIATED,SQ_CONTEXT,"Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",A2-SRC-017|A1-SRC-3298|S036,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-006,v001,SUBSTANTIATED,SQ_CONTEXT,"Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",S034|S090,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-007,v001,CONTRADICTED,NEGATIVE_ONLY,Old preference cannot establish a current right. Test new contracts separately.,A1-SRC-6721|A1-SRC-6120,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-008,v001,CONDITIONAL,DIAGNOSTIC,"Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",A2-SRC-001|A2-SRC-008|A3-SRC-136|A2-SRC-031|A2-SRC-032|A3-INT-01,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-009,v001,SUBSTANTIATED,DIAGNOSTIC,"Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",A2-SRC-008|A3-INT-01,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-010,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-101|A3-SRC-107,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-011,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-105,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-012,v001,CONDITIONAL,DIAGNOSTIC,"Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",A3-SRC-101|A3-SRC-105,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-013,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-101|A3-SRC-105|A3-SRC-108,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-014,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A2-SRC-008|A2-SRC-009|A3-SRC-114|A3-SRC-116|A3-SRC-119,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-015,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-131,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-016,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-139|A3-SRC-140,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-017,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-137|A3-SRC-139|A3-SRC-144|A3-SRC-145|A3-SRC-003,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-018,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-004|A3-SRC-005|A3-SRC-007|A3-SRC-009,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-019,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-123|A3-SRC-124,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-020,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-010|A3-SRC-109,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-021,v001,SUBSTANTIATED,SQ_CONTEXT,"Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",A2-SRC-005|S036|A2-SRC-024,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-022,v001,SUBSTANTIATED,SQ_CONTEXT,"Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",H82,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-023,v001,CONDITIONAL,DIAGNOSTIC,"Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",A2-SRC-021|A2-SRC-027|A3-SRC-147,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-024,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-101,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-025,v001,SUBSTANTIATED,SQ_CONTEXT,"Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",S081|H82,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-026,v001,CONDITIONAL,DIAGNOSTIC,"Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",A3-SRC-101|A2-SRC-008|A3-INT-01,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-027,v001,CONDITIONAL,DIAGNOSTIC,"Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",A3-INT-01|A3-INT-02|A3-INT-03|A3-INT-06|H23,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-028,v001,CONDITIONAL,DIAGNOSTIC,"Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",A3-INT-01|A3-INT-02,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-029,v001,CONDITIONAL,DIAGNOSTIC,"Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",A2-SRC-001|A2-SRC-008|A3-INT-01,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-030,v001,CONDITIONAL,DIAGNOSTIC,"Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",A3-SRC-139|A3-SRC-140,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-031,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-131,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-032,v001,CONDITIONAL,DIAGNOSTIC,"Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",A3-INT-06|A3-INT-03|S036,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-033,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-001|A3-SRC-002|A3-SRC-003,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-034,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-006|A3-SRC-007|A3-SRC-008,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-035,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-121|A3-SRC-122,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-036,v001,CONDITIONAL,DIAGNOSTIC,"Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",A3-INT-01|A3-INT-03|A3-SRC-131|A3-SRC-136,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-037,v001,SUBSTANTIATED,SQ_CONTEXT,"Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",H23|S036,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-038,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-101,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-039,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-011,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-040,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-127|A3-SRC-128,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-041,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-129|A3-SRC-130,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-042,v001,CONDITIONAL,DIAGNOSTIC,"Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",A3-SRC-101|A3-INT-01,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-043,v001,CONDITIONAL,DIAGNOSTIC,"Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",H82|A3-SRC-101|A3-INT-01,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-044,v001,SUBSTANTIATED,SQ_CONTEXT,"Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",H82|A2-SRC-019,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-045,v001,SUBSTANTIATED,SQ_CONTEXT,"Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",A2-SRC-017|A2-SRC-018,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-046,v001,SUBSTANTIATED,SUPPLY_CONTEXT,"Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",A3-SRC-101,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+A3-CLM-047,v001,SUBSTANTIATED,SQ_CONTEXT,"Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",A2-SRC-005,02_Research/A3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-001,v001,SUBSTANTIATED,SQ_CONTEXT,"Existing business or group-level context. No attributed product, resale or purchasing geography.",B1-S64|B1-S66,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-002,v001,SUBSTANTIATED,SQ_CONTEXT,"Existing business or group-level context. No attributed product, resale or purchasing geography.",H82,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-003,v001,CONDITIONAL,SQ_CONTEXT,"Existing business or group-level context. No attributed product, resale or purchasing geography.",H82,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-004,v001,SUBSTANTIATED,SQ_CONTEXT,"Existing business or group-level context. No attributed product, resale or purchasing geography.",H82|S034,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-005,v001,SUBSTANTIATED,STATIC_ONLY,"No part release, physical port claim, P03 watts or customer savings. Hold B2 workbook.",S081|H45|H82|B1-S19|A2-SRC-001,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-006,v001,SUBSTANTIATED,STATIC_ONLY,"No part release, physical port claim, P03 watts or customer savings. Hold B2 workbook.",B1-S71|B2-SRC-030,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-007,v001,SUBSTANTIATED,SCREEN_RULE,"Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",B2-SRC-007|B2-SRC-028,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-008,v001,SUBSTANTIATED,SCREEN_RULE,"Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",B2-SRC-027|B2-SRC-029,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-009,v001,SUBSTANTIATED,SCREEN_RULE,"Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",B2-SRC-021,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-010,v001,SUBSTANTIATED,SCREEN_RULE,"Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",B2-SRC-024,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-011,v001,SUBSTANTIATED,SCREEN_RULE,"Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",B2-SRC-025,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-012,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,FR-2026-11571|H82,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-013,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,FR-2026-22840|FR-2026-25537,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-014,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B1-S83|B2-SRC-031|B1-S84,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-015,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,FR-2026-09821|FR-2026-09822|FR-2026-22080,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-016,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-PL,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-017,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-SA,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-018,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference. EU original not independently recovered by PMO.,B3-SRC-EU,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-019,v001,CONTRADICTED,NEGATIVE_ONLY,Reject a universal section 805 ban. Do not infer permission.,B1-S83|B2-SRC-031|B1-S84|H82,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-020,v001,CONDITIONAL,SEARCH_ONLY,"Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",B3-SRC-EN09|B3-SRC-EN10|B3-SRC-EN11|B2-SRC-023|B3-SRC-EN17|B1-S19|B3-CTL-2,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-021,v001,CONDITIONAL,SEARCH_ONLY,"Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",B3-SRC-AM01|B3-SRC-AM14|B3-SRC-AM15|H82,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-022,v001,CONDITIONAL,SEARCH_ONLY,"Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",B3-SRC-EN12|B3-SRC-EN14|B2-SRC-007|B2-SRC-028|H82,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-023,v001,SUBSTANTIATED,SCREEN_RULE,"Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",B3-CTL-3|B3-CTL-8|H82|B3-SRC-EN02|B3-SRC-AM01|B3-SRC-EN04,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-024,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-CTL-3|B3-CTL-5|H82,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-025,v001,CONDITIONAL,SCREEN_RULE,"Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",B3-SRC-EN02|B3-SRC-EN04|B3-SRC-EN05|B2-SRC-007|B2-SRC-028|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-026,v001,CONDITIONAL,STATIC_ONLY,"No part release, physical port claim, P03 watts or customer savings. Hold B2 workbook.",B3-CTL-4|B1-S43|B1-S19,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-027,v001,CONDITIONAL,SCREEN_RULE,"Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",B3-CTL-1|B3-CTL-2|B3-CTL-3|B3-CTL-6,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-028,v001,CONDITIONAL,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR19|B3-SRC-LR07|B3-SRC-LR06,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-029,v001,CONDITIONAL,SEARCH_ONLY,"Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",H82|B3-CTL-5|B2-SRC-007|B1-S71,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-030,v001,SUBSTANTIATED,SCREEN_RULE,"Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",B3-CTL-2|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-031,v001,CONDITIONAL,SEARCH_ONLY,"Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",B3-SRC-AM06|B3-SRC-AM07|B3-SRC-AM08|B3-SRC-AM09|B3-SRC-AM10|B3-SRC-AM11,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-032,v001,SUBSTANTIATED,SCREEN_RULE,"Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",B3-SRC-EN02|B3-SRC-AM01|B3-SRC-EN14|B2-SRC-025,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-033,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-UK|B3-SRC-UK2,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-034,v001,SUBSTANTIATED,SQ_CONTEXT,"Existing business or group-level context. No attributed product, resale or purchasing geography.",H82,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-101,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B2-SRC-023,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-102,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN02,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-103,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN03,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-104,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN04,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-105,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN05,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-106,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B2-SRC-035,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-107,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN07,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-108,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN08,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-109,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN09,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-110,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN10,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-111,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN11,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-112,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN12,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-113,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN13,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-114,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN14,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-115,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN15,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-116,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN16,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-117,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN17,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-118,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN18,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-119,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN19,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-120,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-EN20,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-201,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM01,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-202,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM02,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-203,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM03,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-204,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM04,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-205,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM05,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-206,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM06,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-207,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM07,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-208,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM08,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-209,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM09,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-210,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM10,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-211,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM11,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-212,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM12,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-213,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM13,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-214,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM14,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-215,v001,SUBSTANTIATED,PRECEDENT,"Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",B3-SRC-AM15,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-301,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR01,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-302,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR02,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-303,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR03,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-304,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR04,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-305,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR05,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-306,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR06,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-307,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR07,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-308,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR08,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-309,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR09,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-310,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR10,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-311,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR11,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-312,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR12,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-313,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-LR13,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-314,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-LR14,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-315,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR15,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-316,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR16,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-317,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR17,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-318,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR18,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-319,v001,SUBSTANTIATED,COUNSEL_QUESTION,Check controlling text and actual transaction. No eligibility inference.,B3-SRC-LR19,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-401,v001,CONDITIONAL,SEARCH_ONLY,"Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",B3-SRC-EN09|B3-SRC-EN10|B3-SRC-EN11|B3-SRC-EN17|B3-SRC-EN18|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-402,v001,CONDITIONAL,SEARCH_ONLY,"Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",B2-SRC-023|B3-SRC-EN19|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-403,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-EN03|B3-SRC-EN04|B3-SRC-EN05|B3-SRC-EN16|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-404,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B2-SRC-021|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-405,v001,CONDITIONAL,SEARCH_ONLY,"Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",B3-SRC-EN07|B3-SRC-EN12|B3-SRC-EN13|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-406,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-EN03|B3-SRC-EN05|B3-SRC-EN15|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-407,v001,CONTRADICTED,NEGATIVE_ONLY,Reject unchanged single 800G for the reported 1.2T.,B3-SRC-EN14|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-408,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-EN08|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-409,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-AM01|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-410,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-AM02|B3-SRC-AM03|B3-SRC-AM12|B3-SRC-AM13|B3-SRC-AM14|B3-SRC-AM15|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-411,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-AM04|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-412,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-AM05|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-413,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-AM08|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-414,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-AM07|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-415,v001,CONTRADICTED,NEGATIVE_ONLY,Reject unchanged single 800G for the reported 1T.,B3-SRC-AM06|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-416,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-AM11|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-417,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-AM09|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-418,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-AM10|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-419,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B2-SRC-024|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-420,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-EN02|B3-SRC-EN20|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD
+B3-CLM-421,v001,INSUFFICIENT,HOLD,"Keep unresolved. No clearance, budget, volume or forecast.",B3-SRC-EN03|B3-SRC-EN04|B3-SRC-EN05|B3-CTL-3,02_Research/B3/v001/CLAIMS.csv,WITHHELD

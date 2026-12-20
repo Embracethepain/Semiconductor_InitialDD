@@ -1,0 +1,19 @@
+PASS A3 | 51 released inputs and 60 archive members match. 47 claims, 127 source entries, 23 assumptions.
+PASS B3 | 46 released inputs and 29 archive members match. 109 claims, 96 source entries, 10 assumptions.
+PASS A3-M01 | 14 sheets, 691 populated formula caches, five built-in passes, two evidence checks pending.
+LIMIT W3-01 | Coverage H13:H17 counts complete additions alone. 399 + 1 gives 0 standalone versus 1 restored.
+LIMIT W3-01 | 60 approved and 60 timely in 100 can overlap in 20. Require intersection before netting.
+PASS PMO-015/016 | 405 annual rows × 3 loads in each scope. AR08/10 8, AR09 8/4/2, AR11 8/4/4. 49 paths.
+PASS E3.7–9 | 41 records, 19 pool IDs, 1,025 supply rows, 50 numeric project cases. 22 unresolved controls, 8 shown.
+PASS E3.10 | 270 thresholds. 55.56% of plan, 400,000 elsewhere at half retention, 440,405 with 1% loss.
+PASS with W3-02 | 630 physical/cash joins. Preserve input and stress IDs. No standalone A6 import.
+PASS E8.7–8 | 77 role cells, 21 screens, 16 edges, 20 rule tests. 3 plotted on HOLD, 16 other holds, 2 narrow exclusions.
+LIMIT GB1 | Require a dated selectable lot and 0 remain. 21 unknown PO issuers, countries and windows.
+PASS PMO-014/017–019 | 4 notices unchanged. Conditional floors 1,112.5 / 3,836.9 CNY m. 6 static cases, no buyer saving.
+PASS B3-M01 | 20 ACT/365 cases, 19 Dec 2026 base. 2027, 2028 annual CNY m per CNY 1m. Uplift, fixed vs rolling.
+   8% | 0.251132  0.326969    30.198%   8.009%
+  10% | 0.264678  0.348198    31.555%   10.012%
+  12% | 0.278510  0.370234    32.934%   12.014%
+  15% | 0.299774  0.404815    35.040%   15.018%
+PASS Review | 46 original records logged (manual checks). 156 dispositions withheld. Two proposals only.
+PASS Pending decision | 5 conditionally accepted, 2 submitted, 18 blocked. A4 and B4a closed.

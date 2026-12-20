@@ -1,10 +1,10 @@
 # PMO — InnoLight Research Manager
 
-**20 December 2026 · Confidential · A2 and B2 accepted conditionally · A3 and B3 ready**
+**20 December 2026 · Confidential · A3 and B3 submitted · GA1 and GB1 pending Franz**
 
-[Start A3 and B3](START_A3_B3_v001.md) · [A3 launch](LAUNCH_A3_v001.md) · [B3 launch](LAUNCH_B3_v001.md) · [Approval and corrections](Release_A3_B3_v001/README.md) · [Integrated review](WAVE2_REVIEW/REVIEW.md)
+[Integrated review](WAVE3_REVIEW/REVIEW.md) · [Two proposed decisions](WAVE3_REVIEW/GATE_RECOMMENDATIONS.csv) · [Findings](WAVE3_REVIEW/FINDINGS.csv) · [Reconciliation](WAVE3_REVIEW/RECONCILIATION.csv) · [A3/B3 input authorization](Release_A3_B3_v001/README.md)
 
-Franz conditionally accepted A2 and B2 v001. G0-D03, A1-D02 and A2-D01 permit scoped 00, A1 and A2 inputs for A3. G0-D03, B1-D02 and B2-D01 permit scoped 00, B1 and B2 inputs for B3. No live model, spending, outreach or later gate is approved.
+PMO recommends conditional acceptance of both v001 submissions. Hold GA1 for a dated residual requirement. Limit GB1 to a preliminary global search after separate approval and controlled release. No authorization for A4, B4a, outreach, capital, live models or a regional pilot.
 
 [G0 recommendation](G0_REVIEW.md) · [Thread workflow](THREAD_WORKFLOW.md) · [Tracker](TASK_TRACKER.csv) · [Gate log](GATE_LOG.csv) · [Open issues](../03_Registers/ISSUE_REGISTER.csv) · [Change log](CHANGE_LOG.csv)
 
@@ -12,13 +12,13 @@ Franz conditionally accepted A2 and B2 v001. G0-D03, A1-D02 and A2-D01 permit sc
 
 | Control | Result | Implication |
 | --- | --- | --- |
-| Assignment queue | 5 conditionally accepted, 2 ready, 18 blocked | Start A3 and B3 independently. Neither has commenced. |
+| Assignment queue | 5 conditionally accepted, 2 submitted, 18 blocked | Both v001 archives and 97 input entries checked. No assignment ready. |
 | Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline, 4 public notices local | Original 14 inventory entries plus [four checked B2 notices](WAVE2_REVIEW/FEDERAL_REGISTER.csv). |
 | Scope and ownership | 25 v2.0 prompts, 14 slide leads, 79 unique exhibit requirements | All IDs map to the plan. No material conflict requiring a change to 00. |
 | Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. All 11 preliminary handover rows reconciled by PMO. |
 | Publication | 8 registers, 13 open issues, 6 closed | 393 claim dispositions, 197 conditional ledger entries. No qualified opportunity. |
 
-**Next decisions** — Bring A3 to GA1 for residual exposure and B3 to GB1 for preliminary geographic access. [Five controls](Release_A3_B3_v001/CONTROLS.csv) apply. The prerelease review and original receipts remain historical.
+**Awaiting decisions.** [156 proposed claim dispositions](WAVE3_REVIEW/CLAIM_SCOPE.csv) stay outside the approved registers. [Prior controls](Release_A3_B3_v001/CONTROLS.csv) continue to apply. See the [submission checks](WAVE3_REVIEW/CHECKS.txt).
 
 ## What was checked
 
@@ -40,7 +40,7 @@ The [assignment cross-check](ASSIGNMENT_CHECKS.csv) pairs each prompt question, 
 | PMO-008–009 | Private proposal scope and handover format. | Follow the limits and corrective actions in the G0 review. |
 | PMO-010–011 | Closed for scoped use. PMO corrected the savings sign and mapped all eleven inherited rows. | Apply the shared dictionary and reconciliation table. |
 | PMO-012–014 | Advances, product margins, cash-flow conventions and channel overlap. | See [material findings and owners](INTEGRATED_REVIEW.md). |
-| PMO-015–019 | Scenario separation, source mapping, diagram correction, regulatory applicability and buyer model. | PMO-016 and PMO-017 closed for scoped use. Test market cases in A3, verify actual eligibility in B3 and keep the workbook on hold. |
+| PMO-015–019 | Scenario separation, source mapping, diagram correction, regulatory applicability and buyer model. | PMO-016 and PMO-017 closed for scoped use. A3 scenario grid passed. PMO-015 closure awaits approval. PMO-018 and PMO-019 stay open. Hold live use of both buyer and A3 coverage models. |
 
 Additional reconciliations preserve the prompts. The README’s abbreviated C sequence cannot be used to start C4 before C3. C5 needs A7 even if A4 is complete. A5 and B4 denote families, each split into a and b. E4.3 and E8.8 still require the specified method and data even where unsupported plotted coordinates must be omitted. D1 owns Slide 1 and integrates C5 on Slide 13. D2 challenges every slide independently. D3 produces specifications and datasets only. Any material change in scope, owners, cutoff or gates requires Franz’s approval before propagation.
 

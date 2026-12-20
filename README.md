@@ -8,9 +8,9 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## Current decision
 
-**[Launch A3 and B3 in separate threads](05_Quality_Control/START_A3_B3_v001.md).** Franz conditionally accepted A2 and B2 v001 on 20 December 2026. [A3](05_Quality_Control/LAUNCH_A3_v001.md) receives the scoped 00, A1 and A2 inputs. [B3](05_Quality_Control/LAUNCH_B3_v001.md) receives the scoped 00, B1 and B2 inputs. Both assignments are ready. GA1 and GB1 follow their respective reviews.
+**[Review A3 and B3 and decide GA1 and GB1](05_Quality_Control/WAVE3_REVIEW/REVIEW.md).** Both v001 submissions await Franz’s decision. PMO recommends holding A4 and allowing only a preliminary B4a search after approval and a scoped release. Both assignments remain blocked.
 
-[Integrated review](05_Quality_Control/WAVE2_REVIEW/REVIEW.md) · [Approved corrections and limits](05_Quality_Control/Release_A3_B3_v001/) · [Earlier baseline](05_Quality_Control/INTEGRATED_REVIEW.md) · [Common definitions](04_Financial_Models/MODEL_DICTIONARY.md)
+[Gate recommendations](05_Quality_Control/WAVE3_REVIEW/GATE_RECOMMENDATIONS.csv) · [Findings and owners](05_Quality_Control/WAVE3_REVIEW/FINDINGS.csv) · [Prior review](05_Quality_Control/WAVE2_REVIEW/REVIEW.md) · [A3/B3 input limits](05_Quality_Control/Release_A3_B3_v001/) · [Common definitions](04_Financial_Models/MODEL_DICTIONARY.md)
 
 ## Start here
 
@@ -21,6 +21,7 @@ This private repository is the shared record for the 25 assignments. Use the lat
 | What did Assignment 00 submit? | [Brief](02_Research/00/v001/repository/ZJI_DD00_brief.pdf), [workbook](02_Research/00/v001/repository/ZJI_DD00.xlsx), [data archive](02_Research/00/v001/repository/ZJI_DD00_data.zip) and [individual tables](02_Research/00/v001/repository/data/) |
 | What did A1 and B1 submit? | [A1 laser baseline](02_Research/A1/v001/repository/), [B1 coherent baseline](02_Research/B1/v001/repository/) and [PMO intake](05_Quality_Control/A1_B1_INTAKE.md) |
 | What did A2 and B2 submit? | [A2 v001](02_Research/A2/v001/) and [B2 v001](02_Research/B2/v001/). Use the scoped manifests above for inherited evidence. |
+| What did A3 and B3 submit? | [A3 v001](02_Research/A3/v001/) and [B3 v001](02_Research/B3/v001/) · [Independent checks](05_Quality_Control/WAVE3_REVIEW/CHECKS.txt) |
 | What did PMO check? | [G0 review](05_Quality_Control/G0_REVIEW.md), [numerical checks](05_Quality_Control/G0_CHECKS.txt) and [open issues](03_Registers/ISSUE_REGISTER.csv) |
 | Which files can the next assignment use? | [Gate log](05_Quality_Control/GATE_LOG.csv), [register guide](03_Registers/README.md) and the assignment-specific PMO release |
 
@@ -43,8 +44,9 @@ python3 05_Quality_Control/validate_setup.py
 python3 05_Quality_Control/review_index.py
 python3 05_Quality_Control/check_integration.py
 python3 05_Quality_Control/WAVE2_REVIEW/check_review.py
+python3 05_Quality_Control/WAVE3_REVIEW/check_review.py
 ```
 
-On the clean A3/B3 release revision, run `python3 05_Quality_Control/check_release_a3_b3.py` before creating either output folder. It checks both fingerprints, the separate handovers and their decision records.
+For historical verification on a clean copy of A3/B3 release `97f45ff`, run `python3 05_Quality_Control/check_release_a3_b3.py` before creating either output folder. It checks both fingerprints, the separate handovers and their decision records.
 
 The optional `python3 05_Quality_Control/check_00.py` reproduces the initial numerical comparisons with PyMuPDF installed. The [change log](05_Quality_Control/CHANGE_LOG.csv) records version and publication changes.
