@@ -263,8 +263,16 @@ def commercial():
     assert all(r['gate_status']=='HOLD' for t in ('A3','B3') for r in read(RELEASE/t/'opportunity_holds.csv'))
     print('PASS E8.7–8 | 77 role cells, 21 screens, 16 edges, 20 rule tests. 3 plotted on HOLD, 16 other holds, 2 narrow exclusions.')
     print('LIMIT GB1 | Require a dated selectable lot and 0 remain. 21 unknown PO issuers, countries and windows.')
+    checked = by(W/'ORIGINAL_CHECKS.csv','source_id')
+    local_notices = 0
     for r in read(Q/'WAVE2_REVIEW/FEDERAL_REGISTER.csv'):
-        assert digest(ROOT/r['workspace_path'])==r['sha256']
+        assert checked['FR-'+r['fr_document']]['sha256'] == r['sha256']
+        file = ROOT/r['workspace_path']
+        if file.is_file():
+            assert digest(file)==r['sha256']
+            local_notices += 1
+    if local_notices != 4:
+        print(f'OFFLINE | {4-local_notices} local notice PDFs absent. Only recorded hashes compared for these notices.')
     assert len(read(Q/'WAVE2_REVIEW/FEDERAL_REGISTER.csv'))==4
     for amt,distrib,minimum in [(1401,288.5,1112.5),(4337.9,501,3836.9)]:
         near(amt-distrib,minimum)
@@ -280,7 +288,7 @@ def commercial():
             unknown(r,'module_only_ceiling_W')
         else:
             near(r['module_only_ceiling_W'],count*(18 if k.startswith('K2') else 29.5))
-    print('PASS PMO-014/017–019 | 4 notices unchanged. Conditional floors 1,112.5 / 3,836.9 CNY m. 6 static cases, no buyer saving.')
+    print('PASS PMO-014/017–019 | 4 notice hashes agree. Conditional floors 1,112.5 / 3,836.9 CNY m. 6 static cases, no buyer saving.')
     days = lambda y: (date(y,12,31)-date(2026,12,19)).days
     df = lambda y,i: (1+i)**(-days(y)/365)
     be = lambda start,end,i: 1/sum(df(y,i) for y in range(start,end+1))
@@ -312,7 +320,7 @@ def review_files(claims,sources):
     assert len(by(W/'FINDINGS.csv','review_id'))==5
     gates = by(W/'GATE_RECOMMENDATIONS.csv','gate_id')
     assert gates.keys()=={'GA1','GB1'} and all(r['status']=='PROPOSED' and not r['approved_by'] for r in gates.values())
-    print(f'PASS Review | {len(checks)} original records logged (manual checks). 156 dispositions withheld. Two proposals only.')
+    print(f'PASS Review | {len(checks)} original records logged (manual checks). 156 historical dispositions and two original proposals. See the current gate log.')
     # The tracker and gate log are live. Verify the review snapshot until superseded by a formal decision.
     tracker = by(Q/'TASK_TRACKER.csv','assignment_id')
     log = by(Q/'GATE_LOG.csv','gate_id')

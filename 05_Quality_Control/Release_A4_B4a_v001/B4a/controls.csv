@@ -1,0 +1,3 @@
+review_id,issue_id,recipient,restriction,closure_test,owner,status
+W3-04,PMO-023,B4a,Screen only. Preserve unplotted and excluded records.,"Every candidate explicitly passes, fails or holds G01–04. Merge confirmed duplicates. Hold possible duplicates. No winner required. Rerank after B4b evidence at GB2.",B4a research owner with sales operations and account controller on approval,OPEN
+W3-05,PMO-024,B4a,Use rule questions only. Retain PMO-018 open.,"Dated B3-EL-01–06 and B2-F07 record by jurisdiction and transaction, or HOLD. Confirmed prohibition without relief excludes that route only.",B4a flags and counsel plus B4b verify if authorized,OPEN

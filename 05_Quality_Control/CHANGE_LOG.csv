@@ -31,3 +31,8 @@ CHG-029,2026-12-20,PMO,Gate scope,G0-D03|A1-D02|B1-D02,v001,Scoped to A2 and B2,
 CHG-030,2026-12-20,PMO,Release,A3|B3,v001,BLOCKED,v001,READY,Separate v001 input sets for fresh threads. No research started. No downstream gate granted.,,A3|B3,3|6|8|9,RECORDED,Franz 2026-12-20
 CHG-031,2026-12-20,PMO,Intake,A3|B3,v001,READY,v001,SUBMITTED,Integrated review of PR 7 and PR 6 against 97f45ff. Original archives match both trees.,,A3|B3,3|6|8|9,RECORDED,Administrative intake only
 CHG-032,2026-12-20,PMO,Review,GA1|GB1,v001,Undecided,v001,Recommendations only,"WAVE3_REVIEW. Propose conditional acceptance, GA1 hold and GB1 limited screen. No register or gate release.",A3-D01|B3-DEC-001,A3|A4|B3|B4a,3|6|8|9,PENDING,Await Franz
+CHG-033,2026-12-20,PMO,Acceptance,A3-D02|B3-D01,v001,SUBMITTED,v001,ACCEPTED_CONDITIONAL,Accept v001 within review limits. Original recommendations preserved.,,A3|B3,3|6|8|9,RECORDED,Franz 2026-12-20
+CHG-034,2026-12-20,PMO,Publication,PMO-015|PMO-020|PMO-021|PMO-022|PMO-023|PMO-024,v001,Proposed,v001,Scoped,"156 claim dispositions, 33 assumptions, controls and source links. Close PMO-015 for grid only. Five new open issues.",,A3|B3|A4|B4a,3|4|6|8|9,RECORDED,Franz 2026-12-20
+CHG-035,2026-12-20,PMO,Gate exception,GA1-W01,v001,HOLD proposed,v001,SKIPPED for A4,Franz skips GA1. RELEASED records permission to research A4 only. No exposure finding.,,A3|A4,3|4,RECORDED,Franz 2026-12-20
+CHG-036,2026-12-20,PMO,Gate,GB1-D01,v001,Proposed,v001,ACCEPTED_CONDITIONAL,Approve global search for B4a only.,,B3|B4a,8|9,RECORDED,Franz 2026-12-20
+CHG-037,2026-12-20,PMO,Release,G0-D04|A1-D03|A2-D02|A3-D02|B1-D03|B2-D02|B3-D01,v001,BLOCKED,v001,READY,Separate v001 handovers for A4 and B4a. No research started.,,A4|B4a,4|5|6|9,RECORDED,Franz 2026-12-20

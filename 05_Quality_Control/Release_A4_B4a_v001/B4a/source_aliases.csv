@@ -1,0 +1,189 @@
+assignment_id,specialist_id,source_id,basis,count_once
+00,S034,S034,Original URL,YES
+00,P14,S034,"Same issuer, document and period. Alternate copy.",YES
+B1,B1-S73,S034,Original URL,YES
+00,S081,S081,Original URL,YES
+00,P12,S081,"Same issuer, document and period. Alternate copy.",YES
+B1,B1-S03,S081,Original URL,YES
+00,H82,H82,Original URL,YES
+B1,B1-S01,H82,Original URL,YES
+00,H45,H45,Original URL,YES
+B1,B1-S02,H45,Original URL,YES
+00,H73,H73,Original URL,YES
+00,H63,H63,Original URL,YES
+B1,B1-S56,H63,Original URL,YES
+00,S036,S036,Original URL,YES
+B1,B1-S11,S036,Original URL,YES
+00,S090,S090,Original URL,YES
+B1,B1-S09,S090,Original URL,YES
+00,H23,H23,Original URL,YES
+B1,B1-S14,H23,Original URL,YES
+B1,B1-S64,B1-S64,Original URL,YES
+B1,B1-S66,B1-S66,Original URL,YES
+B1,B1-S19,B1-S19,Original URL,YES
+B1,B1-S23,B1-S23,Original URL,YES
+B2,H82,H82,Submitted ID,YES
+B2,H45,H45,Submitted ID,YES
+B2,S081,S081,Submitted ID,YES
+B2,S036,S036,Submitted ID,YES
+B2,B1-S64,B1-S64,Submitted ID,YES
+B2,B1-S66,B1-S66,Submitted ID,YES
+B2,B1-S19,B1-S19,Submitted ID,YES
+B2,B1-S23,B1-S23,Submitted ID,YES
+B2,B1-S05,A2-SRC-001,Same publication or issuer copy,YES
+B2,B1-S07,B1-S07,Submitted ID,YES
+B2,B1-S08,A2-SRC-007,Same publication or issuer copy,YES
+B2,B1-S15,A2-SRC-015,Same publication or issuer copy,YES
+B2,B1-S20,A2-SRC-053,Same publication or issuer copy,YES
+B2,B1-S24,A2-SRC-013,Same publication or issuer copy,YES
+B2,B1-S25,A2-SRC-045,Same publication or issuer copy,YES
+B2,B1-S26,A2-SRC-029,Same publication or issuer copy,YES
+B2,B1-S30,B1-S30,Submitted ID,YES
+B2,B1-S31,A2-SRC-036,Same publication or issuer copy,YES
+B2,B1-S32,B1-S32,Submitted ID,YES
+B2,B1-S33,B1-S33,Submitted ID,YES
+B2,B1-S34,A2-SRC-035,Same publication or issuer copy,YES
+B2,B1-S41,B1-S41,Submitted ID,YES
+B2,B1-S43,B1-S43,Submitted ID,YES
+B2,B1-S67,B1-S67,Submitted ID,YES
+B2,B1-S69,B1-S69,Submitted ID,YES
+B2,B1-S70,B1-S70,Submitted ID,YES
+B2,B1-S71,B1-S71,Submitted ID,YES
+B2,B1-S75,B1-S75,Submitted ID,YES
+B2,B1-S83,B1-S83,Submitted ID,YES
+B2,B2-SRC-001,B2-SRC-001,Submitted ID,YES
+B2,B2-SRC-002,B2-SRC-002,Submitted ID,YES
+B2,B2-SRC-003,B2-SRC-003,Submitted ID,YES
+B2,B2-SRC-004,B2-SRC-004,Submitted ID,YES
+B2,B2-SRC-005,B2-SRC-005,Submitted ID,YES
+B2,B2-SRC-006,B2-SRC-006,Submitted ID,YES
+B2,B2-SRC-007,B2-SRC-007,Submitted ID,YES
+B2,B2-SRC-008,B2-SRC-008,Submitted ID,YES
+B2,B2-SRC-009,B2-SRC-009,Submitted ID,YES
+B2,B2-SRC-010,B2-SRC-010,Submitted ID,YES
+B2,B2-SRC-011,B2-SRC-011,Submitted ID,YES
+B2,B2-SRC-012,B2-SRC-012,Submitted ID,YES
+B2,B2-SRC-013,B2-SRC-013,Submitted ID,YES
+B2,B2-SRC-014,B2-SRC-014,Submitted ID,YES
+B2,B2-SRC-015,B2-SRC-015,Submitted ID,YES
+B2,B2-SRC-016,B2-SRC-016,Submitted ID,YES
+B2,B2-SRC-017,B2-SRC-017,Submitted ID,YES
+B2,B2-SRC-018,B2-SRC-018,Submitted ID,YES
+B2,B1-S29,B1-S29,Submitted ID,YES
+B2,B1-S37,B1-S37,Submitted ID,YES
+B2,B2-SRC-019,B2-SRC-019,Submitted ID,YES
+B2,B2-SRC-020,B2-SRC-020,Submitted ID,YES
+B2,B2-SRC-021,B2-SRC-021,Submitted ID,YES
+B2,B2-SRC-022,B2-SRC-022,Submitted ID,YES
+B2,B2-SRC-023,B2-SRC-023,Submitted ID,YES
+B2,B2-SRC-024,B2-SRC-024,Submitted ID,YES
+B2,B2-SRC-025,B2-SRC-025,Submitted ID,YES
+B2,B2-SRC-026,B2-SRC-026,Submitted ID,YES
+B2,B2-SRC-027,B2-SRC-027,Submitted ID,YES
+B2,B2-SRC-028,B2-SRC-028,Submitted ID,YES
+B2,B2-SRC-029,B2-SRC-029,Submitted ID,YES
+B2,B2-SRC-030,B2-SRC-030,Submitted ID,YES
+B2,B2-SRC-031,B2-SRC-031,Submitted ID,YES
+B2,B2-SRC-032,FR-2026-11571,Original notice in place of API excerpt,YES
+B2,B2-SRC-033,FR-2026-22840,One of two distinct notices in a single API reference,YES
+B2,B2-SRC-033,FR-2026-25537,One of two distinct notices in a single API reference,YES
+B2,B2-SRC-034,B2-SRC-034,Submitted ID,YES
+B2,B2-SRC-035,B2-SRC-035,Submitted ID,YES
+B2,B2-SRC-036,B2-SRC-036,Submitted ID,YES
+PMO,INV-015,FR-2026-09821,"FCC proposal, separate legal screen",YES
+B3,H82,H82,Same original under retained ID,YES
+B3,S081,S081,Same original under retained ID,YES
+B3,H45,H45,Same original under retained ID,YES
+B3,S034,S034,Same original under retained ID,YES
+B3,A2-SRC-001,A2-SRC-001,Same original under retained ID,YES
+B3,B1-S64,B1-S64,Same original under retained ID,YES
+B3,B1-S66,B1-S66,Same original under retained ID,YES
+B3,B1-S19,B1-S19,Same original under retained ID,YES
+B3,B1-S43,B1-S43,Same original under retained ID,YES
+B3,B1-S71,B1-S71,Same original under retained ID,YES
+B3,B1-S83,B1-S83,Same original under retained ID,YES
+B3,B2-SRC-031,B2-SRC-031,Same original under retained ID,YES
+B3,B2-SRC-030,B2-SRC-030,Same original under retained ID,YES
+B3,B2-SRC-007,B2-SRC-007,Same original under retained ID,YES
+B3,B2-SRC-028,B2-SRC-028,Same original under retained ID,YES
+B3,B2-SRC-027,B2-SRC-027,Same original under retained ID,YES
+B3,B2-SRC-029,B2-SRC-029,Same original under retained ID,YES
+B3,B2-SRC-021,B2-SRC-021,Same original under retained ID,YES
+B3,B2-SRC-024,B2-SRC-024,Same original under retained ID,YES
+B3,B2-SRC-025,B2-SRC-025,Same original under retained ID,YES
+B3,FR-2026-09821,FR-2026-09821,Same original under retained ID,YES
+B3,FR-2026-11571,FR-2026-11571,Same original under retained ID,YES
+B3,FR-2026-22840,FR-2026-22840,Same original under retained ID,YES
+B3,FR-2026-25537,FR-2026-25537,Same original under retained ID,YES
+B3,B1-S84,B1-S84,Same original under retained ID,YES
+B3,B3-SRC-PL,B3-SRC-PL,Same original under retained ID,YES
+B3,B3-SRC-SA,B3-SRC-SA,Same original under retained ID,YES
+B3,B3-SRC-EU,B3-SRC-EU,Same original under retained ID,YES
+B3,FR-2026-09822,FR-2026-09822,Same original under retained ID,YES
+B3,FR-2026-22080,FR-2026-22080,Same original under retained ID,YES
+B3,B3-SRC-SG,B3-SRC-SG,Same original under retained ID,YES
+B3,B3-CTL-1,B3-CTL-1,Same original under retained ID,YES
+B3,B3-CTL-2,B3-CTL-2,Same original under retained ID,YES
+B3,B3-CTL-3,B3-CTL-3,Same original under retained ID,YES
+B3,B3-CTL-4,B3-CTL-4,Same original under retained ID,YES
+B3,B3-CTL-5,B3-CTL-5,Same original under retained ID,YES
+B3,B3-CTL-6,B3-CTL-6,Same original under retained ID,YES
+B3,B3-CTL-7,B3-CTL-7,Same original under retained ID,YES
+B3,B3-CTL-8,B3-CTL-8,Same original under retained ID,YES
+B3,B2-SRC-023,B2-SRC-023,Same original under retained ID,YES
+B3,B3-SRC-EN02,B3-SRC-EN02,Same original under retained ID,YES
+B3,B3-SRC-EN03,B3-SRC-EN03,Same original under retained ID,YES
+B3,B3-SRC-EN04,B3-SRC-EN04,Same original under retained ID,YES
+B3,B3-SRC-EN05,B3-SRC-EN05,Same original under retained ID,YES
+B3,B2-SRC-035,B2-SRC-035,Same original under retained ID,YES
+B3,B3-SRC-EN07,B3-SRC-EN07,Same original under retained ID,YES
+B3,B3-SRC-EN08,B3-SRC-EN08,Same original under retained ID,YES
+B3,B3-SRC-EN09,B3-SRC-EN09,Same original under retained ID,YES
+B3,B3-SRC-EN10,B3-SRC-EN10,Same original under retained ID,YES
+B3,B3-SRC-EN11,B3-SRC-EN11,Same original under retained ID,YES
+B3,B3-SRC-EN12,B3-SRC-EN12,Same original under retained ID,YES
+B3,B3-SRC-EN13,B3-SRC-EN13,Same original under retained ID,YES
+B3,B3-SRC-EN14,B3-SRC-EN14,Same original under retained ID,YES
+B3,B3-SRC-EN15,B3-SRC-EN15,Same original under retained ID,YES
+B3,B3-SRC-EN16,B3-SRC-EN16,Same original under retained ID,YES
+B3,B3-SRC-EN17,B3-SRC-EN17,Same original under retained ID,YES
+B3,B3-SRC-EN18,B3-SRC-EN18,Same original under retained ID,YES
+B3,B3-SRC-EN19,B3-SRC-EN19,Same original under retained ID,YES
+B3,B3-SRC-EN20,B3-SRC-EN20,Same original under retained ID,YES
+B3,B3-SRC-AM01,B3-SRC-AM01,Same original under retained ID,YES
+B3,B3-SRC-AM02,B3-SRC-AM02,Same original under retained ID,YES
+B3,B3-SRC-AM03,B3-SRC-AM03,Same original under retained ID,YES
+B3,B3-SRC-AM04,B3-SRC-AM04,Same original under retained ID,YES
+B3,B3-SRC-AM05,B3-SRC-AM05,Same original under retained ID,YES
+B3,B3-SRC-AM06,B3-SRC-AM06,Same original under retained ID,YES
+B3,B3-SRC-AM07,B3-SRC-AM07,Same original under retained ID,YES
+B3,B3-SRC-AM08,B3-SRC-AM08,Same original under retained ID,YES
+B3,B3-SRC-AM09,B3-SRC-AM09,Same original under retained ID,YES
+B3,B3-SRC-AM10,B3-SRC-AM10,Same original under retained ID,YES
+B3,B3-SRC-AM11,B3-SRC-AM11,Same original under retained ID,YES
+B3,B3-SRC-AM12,B3-SRC-AM12,Same original under retained ID,YES
+B3,B3-SRC-AM13,B3-SRC-AM13,Same original under retained ID,YES
+B3,B3-SRC-AM14,B3-SRC-AM14,Same original under retained ID,YES
+B3,B3-SRC-AM15,B3-SRC-AM15,Same original under retained ID,YES
+B3,B3-SRC-LR01,B3-SRC-LR01,Same original under retained ID,YES
+B3,B3-SRC-LR02,B3-SRC-LR02,Same original under retained ID,YES
+B3,B3-SRC-LR03,B3-SRC-LR03,Same original under retained ID,YES
+B3,B3-SRC-LR04,B3-SRC-LR04,Same original under retained ID,YES
+B3,B3-SRC-LR05,B3-SRC-LR05,Same original under retained ID,YES
+B3,B3-SRC-LR06,B3-SRC-LR06,Same original under retained ID,YES
+B3,B3-SRC-LR07,B3-SRC-LR07,Same original under retained ID,YES
+B3,B3-SRC-LR08,B3-SRC-LR08,Same original under retained ID,YES
+B3,B3-SRC-LR09,B3-SRC-LR09,Same original under retained ID,YES
+B3,B3-SRC-LR10,B3-SRC-LR10,Same original under retained ID,YES
+B3,B3-SRC-LR11,B3-SRC-LR11,Same original under retained ID,YES
+B3,B3-SRC-LR12,B3-SRC-LR12,Same original under retained ID,YES
+B3,B3-SRC-LR13,B3-SRC-LR13,Same original under retained ID,YES
+B3,B3-SRC-LR14,B3-SRC-LR14,Same original under retained ID,YES
+B3,B3-SRC-LR15,B3-SRC-LR15,Same original under retained ID,YES
+B3,B3-SRC-LR16,B3-SRC-LR16,Same original under retained ID,YES
+B3,B3-SRC-LR17,B3-SRC-LR17,Same original under retained ID,YES
+B3,B3-SRC-LR18,B3-SRC-LR18,Same original under retained ID,YES
+B3,B3-SRC-LR19,B3-SRC-LR19,Same original under retained ID,YES
+B3,B3-SRC-UK,B3-SRC-UK,Same original under retained ID,YES
+B3,B3-SRC-UK2,B3-SRC-UK2,Same original under retained ID,YES
+B3,B2-SRC-006,B2-SRC-006,Same original under retained ID,YES

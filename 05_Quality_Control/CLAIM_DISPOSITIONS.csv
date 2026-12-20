@@ -392,3 +392,159 @@ B2,v001,B2-CLM-065,ACCEPTED_CONDITIONAL,"BOUNDED_CONTEXT — Existing business a
 B2,v001,B2-CLM-066,ACCEPTED_CONDITIONAL,"BOUNDED_CONTEXT — Documented obligations or precedents only. No assumed optical order, exclusive rights, current demand or separate award.",02_Research/B2/v001/CLAIMS.csv
 B2,v001,B2-CLM-067,ACCEPTED_CONDITIONAL,"BOUNDED_CONTEXT — Match exact mode, rate, distance, revision and support. Propagation alone understates service latency.",02_Research/B2/v001/CLAIMS.csv
 B2,v001,B2-CLM-068,ACCEPTED_CONDITIONAL,"HYPOTHESIS_OR_SENSITIVITY — Two service endpoints stay fixed. Only equipped module positions vary. Peer caps, vendor comparisons and parity thresholds yield no realized saving.",02_Research/B2/v001/CLAIMS.csv
+A3,v001,A3-CLM-001,ACCEPTED_CONDITIONAL,A4 only. HOLD — Neither shortage nor adequate protection proved.,02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-002,ACCEPTED_CONDITIONAL,"A4 only. SQ_CONTEXT — Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-003,ACCEPTED_CONDITIONAL,"A4 only. SQ_CONTEXT — Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-004,ACCEPTED_CONDITIONAL,"A4 only. SQ_CONTEXT — Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-005,ACCEPTED_CONDITIONAL,"A4 only. SQ_CONTEXT — Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-006,ACCEPTED_CONDITIONAL,"A4 only. SQ_CONTEXT — Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-007,ACCEPTED_CONDITIONAL,A4 only. NEGATIVE_ONLY — Old preference cannot establish a current right. Test new contracts separately.,02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-008,ACCEPTED_CONDITIONAL,"A4 only. DIAGNOSTIC — Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-009,ACCEPTED_CONDITIONAL,"A4 only. DIAGNOSTIC — Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-010,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-011,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-012,ACCEPTED_CONDITIONAL,"A4 only. DIAGNOSTIC — Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-013,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-014,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-015,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-016,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-017,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-018,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-019,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-020,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-021,ACCEPTED_CONDITIONAL,"A4 only. SQ_CONTEXT — Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-022,ACCEPTED_CONDITIONAL,"A4 only. SQ_CONTEXT — Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-023,ACCEPTED_CONDITIONAL,"A4 only. DIAGNOSTIC — Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-024,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-025,ACCEPTED_CONDITIONAL,"A4 only. SQ_CONTEXT — Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-026,ACCEPTED_CONDITIONAL,"A4 only. DIAGNOSTIC — Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-027,ACCEPTED_CONDITIONAL,"A4 only. DIAGNOSTIC — Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-028,ACCEPTED_CONDITIONAL,"A4 only. DIAGNOSTIC — Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-029,ACCEPTED_CONDITIONAL,"A4 only. DIAGNOSTIC — Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-030,ACCEPTED_CONDITIONAL,"A4 only. DIAGNOSTIC — Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-031,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-032,ACCEPTED_CONDITIONAL,"A4 only. DIAGNOSTIC — Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-033,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-034,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-035,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-036,ACCEPTED_CONDITIONAL,"A4 only. DIAGNOSTIC — Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-037,ACCEPTED_CONDITIONAL,"A4 only. SQ_CONTEXT — Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-038,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-039,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-040,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-041,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-042,ACCEPTED_CONDITIONAL,"A4 only. DIAGNOSTIC — Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-043,ACCEPTED_CONDITIONAL,"A4 only. DIAGNOSTIC — Preserve route, unit, calendar, load, yield and approval conditions. No actual volume or financial credit.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-044,ACCEPTED_CONDITIONAL,"A4 only. SQ_CONTEXT — Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-045,ACCEPTED_CONDITIONAL,"A4 only. SQ_CONTEXT — Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-046,ACCEPTED_CONDITIONAL,"A4 only. SUPPLY_CONTEXT — Respect source date, plan versus shipments and third-party estimates. No fungibility, allocation or additive pools.",02_Research/A3/v001/CLAIMS.csv
+A3,v001,A3-CLM-047,ACCEPTED_CONDITIONAL,"A4 only. SQ_CONTEXT — Issuer statement at stated date. No extrapolation to contracted cover, shipment mix, route release or incremental sales.",02_Research/A3/v001/CLAIMS.csv
+B3,v001,B3-CLM-001,ACCEPTED_CONDITIONAL,"B4a only. SQ_CONTEXT — Existing business or group-level context. No attributed product, resale or purchasing geography.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-002,ACCEPTED_CONDITIONAL,"B4a only. SQ_CONTEXT — Existing business or group-level context. No attributed product, resale or purchasing geography.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-003,ACCEPTED_CONDITIONAL,"B4a only. SQ_CONTEXT — Existing business or group-level context. No attributed product, resale or purchasing geography.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-004,ACCEPTED_CONDITIONAL,"B4a only. SQ_CONTEXT — Existing business or group-level context. No attributed product, resale or purchasing geography.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-005,ACCEPTED_CONDITIONAL,"B4a only. STATIC_ONLY — No part release, physical port claim, P03 watts or customer savings. Hold B2 workbook.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-006,ACCEPTED_CONDITIONAL,"B4a only. STATIC_ONLY — No part release, physical port claim, P03 watts or customer savings. Hold B2 workbook.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-007,ACCEPTED_CONDITIONAL,"B4a only. SCREEN_RULE — Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-008,ACCEPTED_CONDITIONAL,"B4a only. SCREEN_RULE — Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-009,ACCEPTED_CONDITIONAL,"B4a only. SCREEN_RULE — Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-010,ACCEPTED_CONDITIONAL,"B4a only. SCREEN_RULE — Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-011,ACCEPTED_CONDITIONAL,"B4a only. SCREEN_RULE — Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-012,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-013,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-014,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-015,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-016,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-017,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-018,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference. EU original not independently recovered by PMO.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-019,ACCEPTED_CONDITIONAL,B4a only. NEGATIVE_ONLY — Reject a universal section 805 ban. Do not infer permission.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-020,ACCEPTED_CONDITIONAL,"B4a only. SEARCH_ONLY — Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-021,ACCEPTED_CONDITIONAL,"B4a only. SEARCH_ONLY — Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-022,ACCEPTED_CONDITIONAL,"B4a only. SEARCH_ONLY — Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-023,ACCEPTED_CONDITIONAL,"B4a only. SCREEN_RULE — Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-024,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-025,ACCEPTED_CONDITIONAL,"B4a only. SCREEN_RULE — Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-026,ACCEPTED_CONDITIONAL,"B4a only. STATIC_ONLY — No part release, physical port claim, P03 watts or customer savings. Hold B2 workbook.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-027,ACCEPTED_CONDITIONAL,"B4a only. SCREEN_RULE — Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-028,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-029,ACCEPTED_CONDITIONAL,"B4a only. SEARCH_ONLY — Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-030,ACCEPTED_CONDITIONAL,"B4a only. SCREEN_RULE — Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-031,ACCEPTED_CONDITIONAL,"B4a only. SEARCH_ONLY — Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-032,ACCEPTED_CONDITIONAL,"B4a only. SCREEN_RULE — Screen and deduplicate only. No inferred selection rights, incremental order, price or pipeline.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-033,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-034,ACCEPTED_CONDITIONAL,"B4a only. SQ_CONTEXT — Existing business or group-level context. No attributed product, resale or purchasing geography.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-101,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-102,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-103,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-104,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-105,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-106,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-107,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-108,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-109,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-110,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-111,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-112,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-113,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-114,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-115,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-116,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-117,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-118,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-119,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-120,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-201,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-202,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-203,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-204,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-205,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-206,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-207,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-208,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-209,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-210,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-211,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-212,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-213,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-214,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-215,ACCEPTED_CONDITIONAL,"B4a only. PRECEDENT — Keep actual actor, source, date and maturity. No automatic transfer to a new service. Use Nov update for S2.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-301,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-302,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-303,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-304,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-305,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-306,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-307,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-308,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-309,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-310,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-311,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-312,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-313,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-314,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-315,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-316,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-317,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-318,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-319,ACCEPTED_CONDITIONAL,B4a only. COUNSEL_QUESTION — Check controlling text and actual transaction. No eligibility inference.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-401,ACCEPTED_CONDITIONAL,"B4a only. SEARCH_ONLY — Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-402,ACCEPTED_CONDITIONAL,"B4a only. SEARCH_ONLY — Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-403,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-404,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-405,ACCEPTED_CONDITIONAL,"B4a only. SEARCH_ONLY — Order of evidence checks only. Rerank on better records. No purchaser, pilot or regional score.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-406,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-407,ACCEPTED_CONDITIONAL,B4a only. NEGATIVE_ONLY — Reject unchanged single 800G for the reported 1.2T.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-408,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-409,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-410,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-411,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-412,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-413,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-414,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-415,ACCEPTED_CONDITIONAL,B4a only. NEGATIVE_ONLY — Reject unchanged single 800G for the reported 1T.,02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-416,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-417,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-418,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-419,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-420,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+B3,v001,B3-CLM-421,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv

@@ -8,9 +8,9 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## Current decision
 
-**[Review A3 and B3 and decide GA1 and GB1](05_Quality_Control/WAVE3_REVIEW/REVIEW.md).** Both v001 submissions await Franz’s decision. PMO recommends holding A4 and allowing only a preliminary B4a search after approval and a scoped release. Both assignments remain blocked.
+**[Start A4 and B4a in separate threads](05_Quality_Control/START_A4_B4a_v001.md).** Franz accepted A3 and B3 v001 within the reviewed limits. He skipped GA1 for conditional A4 research and approved GB1 for the B4a global screen. The underlying laser exposure and incremental purchases remain unproven.
 
-[Gate recommendations](05_Quality_Control/WAVE3_REVIEW/GATE_RECOMMENDATIONS.csv) · [Findings and owners](05_Quality_Control/WAVE3_REVIEW/FINDINGS.csv) · [Prior review](05_Quality_Control/WAVE2_REVIEW/REVIEW.md) · [A3/B3 input limits](05_Quality_Control/Release_A3_B3_v001/) · [Common definitions](04_Financial_Models/MODEL_DICTIONARY.md)
+[A4 launch](05_Quality_Control/LAUNCH_A4_v001.md) · [B4a launch](05_Quality_Control/LAUNCH_B4a_v001.md) · [Release decisions](05_Quality_Control/Release_A4_B4a_v001/README.md) · [Prior PMO review](05_Quality_Control/WAVE3_REVIEW/REVIEW.md) · [Common definitions](04_Financial_Models/MODEL_DICTIONARY.md)
 
 ## Start here
 
@@ -45,8 +45,9 @@ python3 05_Quality_Control/review_index.py
 python3 05_Quality_Control/check_integration.py
 python3 05_Quality_Control/WAVE2_REVIEW/check_review.py
 python3 05_Quality_Control/WAVE3_REVIEW/check_review.py
+python3 05_Quality_Control/check_release_a4_b4a.py
 ```
 
-For historical verification on a clean copy of A3/B3 release `97f45ff`, run `python3 05_Quality_Control/check_release_a3_b3.py` before creating either output folder. It checks both fingerprints, the separate handovers and their decision records.
+Run the release check on the clean launch commit before creating output folders. For historical verification on a clean copy of A3/B3 release `97f45ff`, run `python3 05_Quality_Control/check_release_a3_b3.py` before creating either output folder. It checks both fingerprints, the separate handovers and their decision records.
 
 The optional `python3 05_Quality_Control/check_00.py` reproduces the initial numerical comparisons with PyMuPDF installed. The [change log](05_Quality_Control/CHANGE_LOG.csv) records version and publication changes.
