@@ -1,0 +1,11 @@
+year_implied,ordinal,issuer,project,class,unit_design_mn_per_year,planned_output_mn_per_year,implied_rate,measured_output,buyer_qualified,uncommitted,source_id,timing_basis
+2027,T+1,Shijia,Hebi CW,100mW CW DFB chip,72.0,7.2,0.1,UNKNOWN,UNKNOWN,UNKNOWN,A3-CN-01,"2030=T+4 from p7-1-62 matching both with p7-1-88. Use printed quantities, not rounded rates."
+2028,T+2,Shijia,Hebi CW,100mW CW DFB chip,72.0,21.6,0.3,UNKNOWN,UNKNOWN,UNKNOWN,A3-CN-01,"2030=T+4 from p7-1-62 matching both with p7-1-88. Use printed quantities, not rounded rates."
+2029,T+3,Shijia,Hebi CW,100mW CW DFB chip,72.0,36.0,0.5,UNKNOWN,UNKNOWN,UNKNOWN,A3-CN-01,"2030=T+4 from p7-1-62 matching both with p7-1-88. Use printed quantities, not rounded rates."
+2030,T+4,Shijia,Hebi CW,100mW CW DFB chip,72.0,57.6,0.8,UNKNOWN,UNKNOWN,UNKNOWN,A3-CN-01,"2030=T+4 from p7-1-62 matching both with p7-1-88. Use printed quantities, not rounded rates."
+2031,T+5,Shijia,Hebi CW,100mW CW DFB chip,72.0,72.0,1.0,UNKNOWN,UNKNOWN,UNKNOWN,A3-CN-01,"2030=T+4 from p7-1-62 matching both with p7-1-88. Use printed quantities, not rounded rates."
+2027,T+1,Shijia,Hebi CW,400mW CW DFB chip on carrier,12.0,0.05,0.004166666666666667,UNKNOWN,UNKNOWN,UNKNOWN,A3-CN-01,"2030=T+4 from p7-1-62 matching both with p7-1-88. Use printed quantities, not rounded rates."
+2028,T+2,Shijia,Hebi CW,400mW CW DFB chip on carrier,12.0,1.8,0.15,UNKNOWN,UNKNOWN,UNKNOWN,A3-CN-01,"2030=T+4 from p7-1-62 matching both with p7-1-88. Use printed quantities, not rounded rates."
+2029,T+3,Shijia,Hebi CW,400mW CW DFB chip on carrier,12.0,4.8,0.4,UNKNOWN,UNKNOWN,UNKNOWN,A3-CN-01,"2030=T+4 from p7-1-62 matching both with p7-1-88. Use printed quantities, not rounded rates."
+2030,T+4,Shijia,Hebi CW,400mW CW DFB chip on carrier,12.0,8.4,0.7,UNKNOWN,UNKNOWN,UNKNOWN,A3-CN-01,"2030=T+4 from p7-1-62 matching both with p7-1-88. Use printed quantities, not rounded rates."
+2031,T+5,Shijia,Hebi CW,400mW CW DFB chip on carrier,12.0,12.0,1.0,UNKNOWN,UNKNOWN,UNKNOWN,A3-CN-01,"2030=T+4 from p7-1-62 matching both with p7-1-88. Use printed quantities, not rounded rates."

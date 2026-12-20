@@ -1,0 +1,10 @@
+engineering_case,market_scenario,case_definition,comparison_paths,use
+ENG_DN,DN,Constrained qualified sharing,SQ|ALT|INIT,Apply the same market shock across paths. No automatic pairing or scenario weights.
+ENG_DN,REF,Constrained qualified sharing,SQ|ALT|INIT,Apply the same market shock across paths. No automatic pairing or scenario weights.
+ENG_DN,UP,Constrained qualified sharing,SQ|ALT|INIT,Apply the same market shock across paths. No automatic pairing or scenario weights.
+ENG_REF,DN,Reference topology,SQ|ALT|INIT,Apply the same market shock across paths. No automatic pairing or scenario weights.
+ENG_REF,REF,Reference topology,SQ|ALT|INIT,Apply the same market shock across paths. No automatic pairing or scenario weights.
+ENG_REF,UP,Reference topology,SQ|ALT|INIT,Apply the same market shock across paths. No automatic pairing or scenario weights.
+ENG_UP,DN,Greater sharing subject to qualification,SQ|ALT|INIT,Apply the same market shock across paths. No automatic pairing or scenario weights.
+ENG_UP,REF,Greater sharing subject to qualification,SQ|ALT|INIT,Apply the same market shock across paths. No automatic pairing or scenario weights.
+ENG_UP,UP,Greater sharing subject to qualification,SQ|ALT|INIT,Apply the same market shock across paths. No automatic pairing or scenario weights.
