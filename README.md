@@ -8,7 +8,7 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## Current decision
 
-[Start A2 and B2 in separate threads](05_Quality_Control/START_A2_B2_v001.md). Franz approved the scoped v001 releases on 20 December 2026. The [integrated review](05_Quality_Control/INTEGRATED_REVIEW.md) and [shared definitions](04_Financial_Models/MODEL_DICTIONARY.md) govern both packages.
+[A2 and B2 integrated PMO review](05_Quality_Control/WAVE2_REVIEW/REVIEW.md) recommends conditional acceptance for screening. Both v001 submissions await Franz’s decision. A3 and B3 are blocked pending explicit release. The [earlier baseline review](05_Quality_Control/INTEGRATED_REVIEW.md) and [shared definitions](04_Financial_Models/MODEL_DICTIONARY.md) remain in force.
 
 ## Start here
 

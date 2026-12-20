@@ -1,0 +1,14 @@
+a2_source_id,b2_source_id,a2_date_label,b2_date_label,common_url_or_path,treatment
+A2-SRC-001,B1-S05,2026-03-31,2026-03-31,https://pdf.dfcfw.com/pdf/H2_AN202603301820868469_1.pdf,Keep one origin. Preserve both locators.
+A2-SRC-002,S081,"2026-08 (index 22, signature 24)",2026-08-22,00_Sources/2026_HY1_Report.pdf,H1 index date and signature differ. Carry month and both date labels until exchange timestamp verified.
+A2-SRC-003,H82,2026-07-22,2026-07-22,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0722/2026072200013.pdf,Keep one origin. Preserve both locators.
+A2-SRC-004,S036,2026-10-29,2026-10-29,https://pdf.dfcfw.com/pdf/H2_AN202610291831188830_1.pdf,Keep one origin. Preserve both locators.
+A2-SRC-007,B1-S08,2026-03-30,2026-03-30,https://pdf.dfcfw.com/pdf/H2_AN202603301820884446_1.pdf,Keep one origin. Preserve both locators.
+A2-SRC-013,B1-S24,2024-10-08,2024-10-08,https://www.oiforum.com/wp-content/uploads/OIF-800ZR-01.0.pdf,Keep one origin. Preserve both locators.
+A2-SRC-015,B1-S15,2025-09-26,2025-09-26,https://terahop.com/newsinfo/143.html,Keep one origin. Preserve both locators.
+A2-SRC-016,H45,2026-09-11,2026-09-11,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0911/2026091100356.pdf,Keep one origin. Preserve both locators.
+A2-SRC-029,B1-S26,2025-04-01,2025-04-01,https://www.oiforum.com/wp-content/uploads/OIF-800LR-01.0.pdf,Keep one origin. Preserve both locators.
+A2-SRC-035,B1-S34,2026-01-05,2026-01-05,https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/osfp-800g-transceiver-modules-ds.html,Keep one origin. Preserve both locators.
+A2-SRC-036,B1-S31,2026-07-13,2026-07-13,https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/qsfp-dd-osfp-800g-zr-zr-plus-coherent-optics.html,Keep one origin. Preserve both locators.
+A2-SRC-045,B1-S25,2024-10-08,2024-10-08,https://www.oiforum.com/wp-content/uploads/OIF-400ZR-03.0.1.pdf,Keep one origin. Preserve both locators.
+A2-SRC-053,B1-S20,2025-09,Unknown,https://www.oiforum.com/wp-content/uploads/OIF_PLL_Demo_promo_ECOC2025_Terahop.pdf,ECOC 2025 is an event anchor. Exact release day remains unverified.

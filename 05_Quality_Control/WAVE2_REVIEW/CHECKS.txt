@@ -1,0 +1,17 @@
+A2 PASS | uploads, members, launch files: 11 30 28 | sources, claims, assumptions: 67 100 20
+A2 submitted inference labels: {'SUBSTANTIATED': 81, 'CONTRADICTED': 2, 'INSUFFICIENT': 3, 'CONDITIONAL': 14}
+B2 PASS | uploads, members, launch files: 12 28 30 | sources, claims, assumptions: 67 68 14
+B2 submitted inference labels: {'SUBSTANTIATED': 54, 'CONDITIONAL': 10, 'INSUFFICIENT': 2, 'CONTRADICTED': 2}
+A2 PASS | A1 context and matrix IDs, 27 routes, 22 controls, 81 cases, 405 annual rows, 21 switches, 82 coverage fields
+A2 REVIEW | differing row and linked claim source sets: {'E3.4': 25, 'E3.5': 19}
+A2-PWR-01 static floor/ceiling dB 0.5 -0.5 | floor with full 1 dB peak 1.5
+A2-PWR-02 static floor/ceiling dB 0 0.0 | floor with full 1 dB peak 0
+A2-PWR-03 static floor/ceiling dB 3.5 2.5 | floor with full 1 dB peak 4.5
+A2-PWR-04 static floor/ceiling dB 0.5 3.0 | floor with full 1 dB peak 1.5
+A2 PASS | 10 split tests, 4 external tests, 130 formula caches present. Split deficit dB 1.461
+B2 PASS | 78 exhibit rows. 7 conditional, 1 unknown, 3 exclude. 12 benchmarks. 135 formula caches present. 8 illustrative joins.
+PMO PASS | 168 proposed claim scopes, 13 shared source paths, 30 original check records, 12 reconciliations, 5 findings
+INV-015 PASS | local original matches inventory
+INV-016 PASS | local original matches inventory
+INV-017 PASS | local original matches inventory
+INV-018 PASS | local original matches inventory

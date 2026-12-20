@@ -1,8 +1,8 @@
 # PMO — InnoLight Research Manager
 
-**20 December 2026 · Confidential · A2 and B2 ready for separate research threads**
+**20 December 2026 · Confidential · A2 and B2 reviewed, awaiting Franz’s decision**
 
-[Start instructions](START_A2_B2_v001.md) · [Integrated review](INTEGRATED_REVIEW.md) · [A2 release](LAUNCH_A2_v001.md) · [B2 release](LAUNCH_B2_v001.md) · [Registers](../03_Registers/README.md)
+[A2 and B2 review](WAVE2_REVIEW/REVIEW.md) · [Prior baseline review](INTEGRATED_REVIEW.md) · [A2 release](LAUNCH_A2_v001.md) · [B2 release](LAUNCH_B2_v001.md) · [Registers](../03_Registers/README.md)
 
 Franz conditionally accepted A1 and B1. G0-D02 releases 00 v001 with A1 v001 to A2 and with B1 v001 to B2. No financial model, spending or external engagement is approved.
 
@@ -12,13 +12,13 @@ Franz conditionally accepted A1 and B1. G0-D02 releases 00 v001 with A1 v001 to 
 
 | Control | Result | Implication |
 | --- | --- | --- |
-| Assignment queue | 3 conditionally accepted, 2 ready, 20 blocked | A2 and B2 can run in parallel. Neither has started. |
-| Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline | All 14 passed file access checks. Verify evidence and availability dates during authorized work. |
+| Assignment queue | 3 conditionally accepted, 2 submitted, 20 blocked | A2 and B2 v001 reviewed. A3 and B3 await scoped releases. |
+| Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline, 4 public notices local | Original 14 inventory entries plus [four checked B2 notices](WAVE2_REVIEW/FEDERAL_REGISTER.csv). |
 | Scope and ownership | 25 v2.0 prompts, 14 slide leads, 79 unique exhibit requirements | All IDs map to the plan. No material conflict requiring a change to 00. |
 | Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. All 11 preliminary handover rows reconciled by PMO. |
 | Publication | 8 populated registers, 10 open issues, 4 closed | Releases cover the scoped extracts only. PMO-012 through PMO-014 remain open. |
 
-**Next review** — Evaluate each submission against its prompt, original evidence and open conditions before considering A3 or B3.
+**Decision requested** — Conditional acceptance for each v001 submission and authority for separate A3 and B3 releases subject to [five conditions](WAVE2_REVIEW/FINDINGS.csv). The [proposed reconciliations](WAVE2_REVIEW/RECONCILIATION.csv) have no effect on existing approvals until confirmed.
 
 ## What was checked
 
