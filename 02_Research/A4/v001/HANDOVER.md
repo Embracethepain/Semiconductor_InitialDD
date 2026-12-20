@@ -42,3 +42,5 @@ A4 contributes the matched rights tests, decision branches, comparisons, dominan
 **Corrections and outstanding evidence.** [A4-R01–08](CORRECTIONS.csv) identify prior IDs, changed use and affected outputs. Preserve PMO-012 exclusions and resource / overlap controls. Keep the A3 live workbook and coverage engine on hold under PMO-020. Keep the standalone E3.10_A6 transfer quarantined under PMO-021. PMO-022 requires signed bounds before a shortage conclusion. [A4-Q01–07](OPEN_QUESTIONS.md) assign proposed functions and stop rules. First resolve orders, BOM, priority and the marginal delivery consequence. No later assignment, solicitation or resource commitment is authorized here.
 
 **Submission** • Private branch `assignment/A4-v001` against `main`. PMO, partner disposition and subsequent revalidation remain outstanding.
+
+**Review record** • [Private pull request #8](https://github.com/Embracethepain/InnoLight_InitialDD/pull/8) opened against the authorized base with research commit `7d64752312686f7857c4b8be73353f01677bca5c`. The follow-up records the PR and refreshes the handover fingerprint. The PR head identifies the complete submission.
