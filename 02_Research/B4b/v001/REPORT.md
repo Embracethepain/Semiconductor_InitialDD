@@ -1,0 +1,101 @@
+# Hold incremental sales credit. Check SURF’s order book and Newport’s line owners first
+
+**ZJI DD B4b · brief 2.0 · v001 · confidential · research through 19 December 2026 · provisional for PMO**
+
+The best documented path to a supplier decision is **SURF in the Netherlands**. SURF selected optics separately from routers. Nomios coordinates buying, Salumanus already supplies coherent optics and nobody has established who can issue the next component order. The strongest evidence of AI-related transport is **Nebius at Newport**. Neos is delivering a managed service. A wholesale carrier could own one or both underlying terminals. Only a new order outside current supply and plans would change the investment case. [019–026, 040–046, 078–079]
+
+**Keep the existing commercial plan.** Of 46 projects consolidated into 45 prospective purchase tests, 38 remain held, seven are excluded within scope and none qualifies for underwriting. Five in-depth investigations and three narrower controls sit inside those holds. No customer intent, new staffing, contact, spending or pilot follows. The absence of an eligible case leaves the amount of potential sales unknown. [001–002, 078, DEC-001]
+
+| First record to check internally | Who can influence the decision | Finding that would change the answer |
+|---|---|---|
+| 019 · SURF signed orders, option and authorized supplier list | SURF engineering and sourcing, Nomios, platform support | A distinct 400GE procurement open to an alternate ahead of specification freeze |
+| 001 · Newport service change and underlying line assignments | Neos transport engineering or the underlying line provider | A protected capacity shortfall, with a named equipment buyer and a separate unplaced order |
+| 008 · EXATEL approved bill of materials | EXATEL network engineering and its authorized signatory | An extension or required second source beyond Ciena supply |
+| 009 · RETN route acceptance record | Backbone engineering, local purchasing affiliate and router support | A new supported route inside a repeatable qualification envelope |
+| 031 · Telxius terrestrial line schedule | Transport design and Nokia platform integration | Two matching clients on one eligible path with written permission to substitute |
+
+Bracketed numbers denote **B4b-CLM-** suffixes in [CLAIMS.csv](CLAIMS.csv). Short keys point to [SOURCES.csv](SOURCES.csv) with date, issuer, title, URL, original section and origin. Each dossier pairs documentary facts with a conditional buying hypothesis. Exact legal component issuers, net price and allocations remain unknown across all eight [091–098]. The [visual appendix](EXHIBITS/B4b_Slide9_and_dossiers.pdf) shows role links. The [edge list](EXHIBITS/E9.4_edges.csv) retains each relationship separately.
+
+## What changed in the screen
+
+B4a supplied an empty shortlist. B4b independently tested the eight permitted watches against timing, residual demand, engineering, purchasing discretion, eligibility, release, overlap and value. Only 019, 008 and 015 show sufficient **role** evidence at G04. None passes G01–03 together or G05–08. The 30 remaining holds and seven exclusions carry forward without a fresh deep dive. One Finnish test groups Mäntsälä I and II pending proof of distinct obligations. Splitting it adds a test only. The Groningen service shares a European contract reference with 017. No extra order was created. [001–002, 030, 078 · DEN, SCR, GT]
+
+The fifth investigation, Telxius, tests the strongest 800G counterargument to prioritizing 400G evidence. Telin, CoreWeave and Arelion each address a narrower ambiguity. Ranking reflects the usefulness of the next record, with no assigned win probability. A real network and an inaccessible purchase can coexist. Only evidence of a separate, technically supported and economically superior lot can overturn the hold.
+
+## 1 · SURF / Nomios, Netherlands · B4a-OPP-019
+
+**The opening, if any, lies with a future approved supply lot.** The TenderNed notice identifies SURF B.V. as buyer, signatory and payer and Nomios Netherlands B.V. as framework winner. Selected 13 August, signed 20 August and published 6 September 2024, it covers network equipment and services. EUR 40m is the framework ceiling. EUR 35.5m is a revised estimate. Neither measures remaining spend. A three-year base plus one optional year suggests August 2027 or 2028 only if effectiveness followed signature. The executed start, option and commitments remain unknown. [019–020 · C33 §§5–6, TG]
+
+SURF reports purchasing core and border equipment. It names HPE routing, independent OpenZR+ supply from Salumanus and implementation and network operations with Quanza. Nomios describes coordinating hardware purchases and helping run a mini-competition. It names PTX10008 and PTX10002-36QDD. A manufacturer behind the supplied optic, its invoice buyer and the next award authority cannot be read from these names. [021–022 · C22–24, C28]
+
+The award names one winner and also records mixed reopening language. Reconcile this with the executed framework. Dutch procurement law and EU Directive 2014/24/EU restrict framework orders to the participating parties. An underlying equipment competition could let a prime assess an alternate. It confers no direct bidder right on InnoLight. Individual call-offs need not all be publicly announced and their execution can extend beyond expiry. A published renewal horizon therefore leaves open the possibility of fully committed equipment. [023–024 · DLA arts 2.135, 2.140, 2.142–143, EU2 recital 62 and arts 33, 50]
+
+**There are three separate demand boundaries.**
+
+- Core migration spans 55 sites into early 2027. Routers were installed at Nikhef by October 2026, with a summer 2027 relocation target. The later optical phase after 2027 might replace the line system alone. The 400G and 800G IP-over-DWDM architecture and separate access transition establish no new terminal count. On shared spectrum, SURF and DFN keep their own terminals and Frankfurt offers backup. No assigned new path, loss, additional wavelength, latency or protection state is disclosed. [025–026 · C23–26]
+- The Groningen AI factory has a reported EUR 200m programme including EUR 70m European funding. EuroHPC JU is the planned computer owner and Stichting NLAIF the planned manager. The separate EUR 75m Eurofiber Cloud Infra hosting award was signed 3 December and published 19 December 2026. Use the September plan for installation in 2027 and full operation in early 2028 over the older 2027 target. Programme funding and contract values have different scopes and cannot be summed. [027–029 · C30–32, NL]
+- The planned GÉANT attachment sits under a pan-European service framework of up to EUR 60m over 48 months. Verify demarcation with local facilities and GÉANT before allocating national equipment. International trials, the Kajaani transfer test and Montreal upgrade supply no Groningen circuit. Distributed training across the proposed pair remains unproven. [030–031 · C12, C14, C29, HS, T, N1]
+
+**Decision test.** Check the signed order register first. For an uncovered 400GE line, test P02 through the existing channel with SURF, PTX support and Quanza fault isolation. Direct insertion of P03 OSFP into the named QSFP-DD800 cage fails mechanically. Juniper limits third-party module support and cautions on thermal damage. Written support could change an alternate design. The incumbent already offers sourcing independence, so an alternate needs a demonstrable supported cost or lead-time advantage. Stop on full allocation, line-system-only scope or missing release by freeze. [032–033, 081, 091, 101 · C27 PDF p16 and printed pp45–46]
+
+## 2 · Nebius / Neos, United Kingdom · B4a-OPP-001
+
+**The original release establishes a managed service in deployment.** Neos’ 9 December 2026 London dateline precedes the 10 and 16 December reports. Count one disclosure origin. Nebius’ roughly GBP 1.7bn UK commitment across four sites and 65 MW combined 2027 plan do not isolate Newport funding. The earlier London-area InfiniBand installation describes a different network. AI cloud connectivity is supported. Workload placement, collective traffic between clusters and service acceptance remain unknown. [040–043 · NW, L01–04]
+
+At Vantage Newport, Neos reports multiple 400 Gbps wavelengths plus dedicated Internet access over diverse routes to Slough and London Docklands points of presence. “Multiple” implies at least two service labels, hence at least 800 Gbps in summed nominal labels if each is a separate 400 Gbps service. This arithmetic neither allocates a direction nor establishes carried traffic or ordered line optics. The multi-terabit objective lacks allocation by leg, phase and service. No measured distance, fibre survey, latency, common duct risk, restoration class or 1+1 commitment. The two destinations prevent casually pooling a client from each. Dark fibre and Project Reach are options. [041–042, 077 · NW]
+
+Neos Networks Limited, SC213457, is a group match. Its FY March 2025 accounts allow on-net, off-net and mixed delivery. Equipment control may sit with a wholesale tail provider. Tier-one supplier policy matters. Group service automation and Nebius’ owned-site component coverage cannot identify this hosted line’s terminal or vendor. [044–046 · NAccounts pp2,4,22, L05, L17 p10, NCharter, Cienapi]
+
+**Decision test.** Match a dated change order to each leg and subtract spare capacity after simultaneous restoration. Identify who lights it, which party nominates the part and whether an existing lease or line card satisfies the change. Only then test P02 or aggregate P03 on a single compatible span. Compare expansion through the approved provider with lease renewal at equal diversity and delivery date. Stop if already served, covered by an approved order or no supported alternative is permitted. [082, 092, 102]
+
+## 3 · EXATEL / Ciena, Poland · B4a-OPP-008
+
+**EXATEL has demonstrated supplier discretion.** In April 2025 Ciena reported a WL5n 400G ZR+ deployment on multiple router brands over an open photonic layer. EXATEL’s CTO described choosing the stack. This is general carrier transport. No future financed pair, link budget, committed engineering load, protection class or AI job is identified. Ciena’s claim of less than 20 W per plug is a useful parity challenge only under the same traffic, temperature, reach and measurement boundary. [050 · 023]
+
+The Polish Treasury is sole shareholder. The statute requires two management board members or one with a commercial proxy for representation. Check delegated signing power on the actual order. April 2026 K18 sought cable construction between Miechów and Kraków, with 45 km and approximately 4.6 km sections and requested completion by 30 December. The PDF says 29 April and the webpage 5 May for bidding. Neither date opens an optical lot. The EXFO test kits and technical containers are separate purchases. [051–053 · statut §16(6), X3, T3 Annex 1, E06–07]
+
+**Decision test.** Check one dated expansion outside the installed award or a binding dual-source requirement. Require authorization for an alternate through EXATEL’s equipment channel, full router-by-router P02 release, field support and a measured delivery or net cost gap. Verify local supplier-risk scope. If WL5n remains adequate or the tender is for passive works, stop. A reusable qualification would need identical hosts and optical limits on each later order. [075, 083, 093, 103]
+
+## 4 · RETN / Juniper, Europe · B4a-OPP-009
+
+**The architecture repeats. The buying authority may change by route.** RETN reports hundreds of 400G coherent plugs on links of 300–950 km across its programme. In July 2026 it reported half of IP/MPLS traffic on 400G coherent infrastructure and described plugs as standard for new backbone routes. Chinese and English releases share an origin. The Kaunas–Suwałki–Białystok fibre addition was announced in June, before the July statement. A separate Lithuanian ring used 100G transponders. None identifies this corridor’s mode, optical length or next purchase. [060–062 · E08–11, E20, R10]
+
+RETN says 80–90% of AI requests involve private connectivity, dark fibre or dedicated interconnects. Requests and IP traffic use different denominators. Private fibre can move terminal control to the tenant. Elsewhere RETN reports rerouting over 40 DWDM channels within 60 minutes during a late-2025 incident. A restoration interval cannot establish one-way latency or available headroom in Lithuania or Poland. [063–064 · R0, New-Tallinn, R7]
+
+The FY2025 group accounts identify UK, Polish, Lithuanian and US subsidiaries. Determine the issuing affiliate from the actual route schedule. A US determination was published 1 December. RETN reported on 18 December that a court vacated it on 17 December. Independent docket review, actual FCC list status, entity scope and effect on this transaction remain outstanding. Hold pending counsel review. [065–066 · FS note 27(a), ukf, reg pp77459–60, R6]
+
+**Decision test.** Check one future line with an unallocated purchase, permitted second source and supported Juniper card. Selected MX10008 codes carry temperature limits. Verify the installed card, software, spectrum, margin after cascaded filters and need for regeneration against the approved shelf. A 950 km result cannot transfer to P02. Stop on tenant ownership without a separate buying path, restricted supply or inadequate restoration support. [067, 084, 094, 104 · E21 pp153–162, 215–216]
+
+## 5 · Telxius / Nokia, multi-region · B4a-OPP-031
+
+**A named 800G incumbent raises the switching hurdle.** On 15 September 2026 Telxius described terrestrial ICE-X ZR/ZR+ rollout in Europe, the US and Latin America with coordinated provisioning, monitoring and fault management. The announcement names AI, cloud and data-centre interconnection as demand drivers. It does not disclose a new pair, guaranteed service level, specific client map, remaining financing or next supplier window. Separately, BRUSA carried 400 Gb/s per wavelength over more than 5,600 km in a subsea trial. Exclude unchanged substitution there. [070–071 · TX]
+
+**Decision test.** Use the platform channel only if a terrestrial lot remains open and Telxius can authorize it. Require two co-routed 400GE clients, an OSFP host, a qualifying single amplified span, accepted failure behavior, integrated telemetry and an accountable support owner. Compare retaining ICE-X and two approved 400G circuits at equal protection. Reject an unchanged P03 proposal where extended reach, native M04 or vendor-bound lifecycle management is required. Reuse approval across affiliates only with a documented common release and separate purchase records. [008–009, 085, 095, 105 · IA, OIF, OF26]
+
+## Three controls that prevent false positives
+
+| Test | What the record supports | Remaining blocker |
+|---|---|---|
+| 020 · Telin Singapore [072, 086] | Nokia pluggables, 1830 GX and open line equipment for island-wide DCI. The Singapore data-centre business moved to NeutraDC. | Verify transport licence, pair, Batam boundary and supplier permissions. Facility title gives no nomination right. |
+| 015 · CoreWeave / Microsoft US [073, 087] | The 2023 MSA filed in 2025 assigns diverse fibre and agreed hardware duties to CoreWeave. | Recover the specific edge schedule, consent and line owner. Microsoft’s cloud purchase supplies no module quantity. |
+| 007 · Arelion Lisbon [074, 088] | LS1 and Altice are separate reported points of presence. | Establish a direct service first. The proposed pair has unknown demand and architecture. Preserve the broader hold. |
+
+## Does InnoLight have a right to win?
+
+**The forward baseline already includes coherent sales and international coverage.** The April 2024 Chinese investor record reports overseas coherent DCI sales. The 2026 interim report lists 400G ZR+ QSFP-DD and 800G ZR OSFP. HKEX materials discuss coherent production, direct and distributor business, US and Singapore offices and planned support expansion. Production at family level establishes neither the offered revision’s design-in nor a qualified lot. Distinguish plans from staffed local support and available output. The anonymized customer labels, including D and G, cannot resolve these account names. [003–007 · IR question 3, HY pp10–11 and 24, HK pp158,169,172,181–185,274–275, CN, FY, Q3, SQ]
+
+**Test the 400G release first.** A generic ZR+ label cannot establish OpenZR+ equivalence. Cisco’s DP04QSDD-E36-A1 documents a 400GE 16-QAM mode, illustrating the precision required. Obtain the actual incumbent, MSA revision, modulation, oFEC or applicable FEC, client mapping, frequency grid, launch and receive range, measured loss and OSNR with reference bandwidth, filtering penalties, temperature and loaded-cage power. Require written support, interoperable startup and recovery, error logs at both ends, software and firmware locks, telemetry, spare stock, replacement times and warranty allocation. No test establishes a superior InnoLight price, power or lead time. [004–005, 010, 033, 067 · CS Tables 2–3]
+
+OIF’s 100 km demonstration shows TeraHop OSFP in aggregate 800ZR configurations. Diagram positions 6 and 11 are labels. A shortened plugfest study cannot extend that evidence to a native buyer release. Keep B-COH-001 / B-REQ-001 conditional. No reviewed case proves the 10 or 20 km passive campus pair needed to advance B-LIT-001 / B-REQ-002. Separate active intercity service from passive campus fibre economics. [008–011, 079 · OIF slide 9, IA, OF26, HY, MD, BT]
+
+**Coverage and eligibility precede economics.** Match operator, unordered endpoints, service and time to direct sales, OEM private labels, distributors, integrators, carrier inventory, tenant and hyperscaler nominations, invoices, plans and cancellations. Join using serials, bill-of-material aliases and service references. Reconcile Salumanus and Nomios upstream supply and Neos wholesale tails before proposing another channel. If already captured on equivalent terms, the purchase adds no incremental opportunity. A channel transfer also risks displacing supported margin. [006–007, 091–098]
+
+For each lot verify the buyer, beneficial owners, consignee, bank, seller, factory, software, origin, re-export, end use and return path. Check covered entities and critical ICT scope under applicable national rules, EU supplier risk duties where covered, UK subcontractor controls, and US public or defence flow-downs by contract date. Review PRC dual-use scope and EAR jurisdiction before classification. No blanket geographic clearance or ban follows. See the [jurisdiction matrix](EXHIBITS/E9.4_jurisdictions.csv). [075–076]
+
+## Underwriting boundary and decision
+
+For a single new, unregenerated full-duplex wavelength with one plug at each end, **two line-side positions** are required. Separate active protection doubles positions only when two distinct paths each require new equipment. Existing spare capacity can satisfy a service without a new line. A dated replacement or mandatory second source needs its own record. No account has enough information for a positive minimum or finite maximum of new accessible units. [077, ASM-001–007]
+
+At fixed 100 km, two 400GE clients and 800 Gbit/s in each direction, two 400ZR circuits occupy four positions against two for aggregate 800ZR. Fully duplicated paths use eight versus four. This comparison uses the B2 static cases. Two clients on one wavelength share a failure domain. Equivalent protected delivery and supported operations are prerequisites to any price comparison. No cost or power advantage is credited. [BT, ASM-008–009, B4b-M01]
+
+A later decision requires both an affordable equal-service price and positive supplier economics after support, displacement and credit costs. [E9.6](EXHIBITS/E9.6_spec.md) defines the thresholds and timing. There is no approved account, cash-flow schedule or executable buyer model in this assignment. Keep the existing plan. Reopen only on a documented net requirement or mandatory replacement with a named eligible buyer, a timely qualified lot outside baseline supply and a measured advantage over both standard fulfilment and the best feasible alternative. GB2 owns the release decision. [078–079, DEC-001]

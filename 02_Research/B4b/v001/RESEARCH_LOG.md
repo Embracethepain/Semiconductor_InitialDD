@@ -1,0 +1,28 @@
+# B4b research record · v001
+
+**Evidence through 19 December 2026 inclusive.** Access and administration on 20 December 2026. Project controls, retrieval timestamps and fingerprints are separate from base-period market evidence. No later market event entered the assessment.
+
+## Inputs and search
+
+The release named four scoped decisions and 85 files. [INPUTS.csv](INPUTS.csv) records the precise files, digests and level of review. It includes the three released issuer originals, common definitions, approved B1, B2, B3 and B4a handover extracts and earlier reconciliations. A schema or keyword screen is distinct from full-text reading. Original document review focused on decision-critical passages. The complete B4b v2 prompt, launch note and project controls governed scope. Licensed reports and restricted personal material outside the release were not used.
+
+The research followed legal names, local-language tender numbers, dated press archives, company filings, product guides, agreements and operator references. Public URLs only went to retrieval tools. Research notes, raw pages, licensed materials and access logs are outside this submission. No customer, carrier or OEM was contacted.
+
+| Method | Actual execution | Limits |
+|---|---|---|
+| HyperResearch CLI v0.13.3 | Two research attempts in English and Chinese returned NO_SEARCH. Three public URL batches created 16, 6 and 2 notes from 17, 9 and 2 targets. Local note search included Newport, Salumanus, PTX10002, 400G, 相干 and 供應商. | The built-in provider lacks open-web search. The 24 notes include metadata, duplicates and unusable results. These are retrieval counts, with no evidentiary weight. |
+| Direct public retrieval | Compared original UK and Dutch pages, TenderNed notices, Companies House filings, European and national texts, Polish company and tender documents, SEC contracts, OIF and host guides. Recovered L01, L02, C23 and C28. | Some pages use dynamic text or mirrors. Exact page anchors, source families and status are in SOURCES.csv. Direct access to a page cannot show unpublished procurement. |
+| Chinese and English reconciliation | Checked 中际旭创 2025 annual, 2026 interim and Q3 material, investor Q&A, Chinese and English HKEX offering documents, RETN English and Chinese releases and 中国政府网 Order 792. | HyperResearch failed on the CNINFO interim PDF. Directly retrieved S081 and S034 hashes matched supplied originals. A parallel translation cannot corroborate another transaction. |
+| Source precedence | Used primary dates and contracting scopes ahead of duplicates. Technical tests use actual mode or interface evidence. Where the product announcement conflicts with a host limit, use the specific host. | All future order and release judgments remain provisional. A primary press statement verifies what its issuer said. |
+
+## Material source checks
+
+- **Newport.** NW uses the body headline and London dateline of 9 December 2026. HyperResearch also returned an unrelated metadata title. Compare the substantive text, names and locations to L01 on 10 December and L02 on 16 December. One event, same claims. Preserve the difference between announced deployment and acceptance. NAccounts is a group accounting policy, with no link-level allocation.
+- **SURF.** C33 names the framework purchaser, financial scope and winner. C22 and C24 report the selection and timing. C23 and C28 confirm coordination. Their date fields use released publication metadata. Nomios’ sitemap SM shows respective last modifications on 22 October 2026 and 26 August 2024. Modification establishes availability by cutoff, without proving first publication. The 19 December hosting award C32 falls inside the cutoff. The detailed tender room returned an access restriction and an associated wiki required authentication. No unpublished order schedule was obtained.
+- **Technical.** HY supplies explicit QSFP-DD and OSFP descriptions. FY p22 contains a retrospective “400D” reference. That text was not interpreted as a part code. The ECOC diagram supports aggregate mapping only. Direct retrieval of the OpenZR+ v3 specification was blocked. Cisco’s profile is an independently identifiable comparator. It cannot certify P02 or set a field OSNR threshold. Diagrams, demo positions and port compatibility remain distinct.
+- **RETN.** Count E09 and E11 once. A regulatory notice and the company’s subsequent litigation account have different authority. No independent dispositive court order or final FCC list check was available. Counsel must check status at each transaction date.
+- **Financial perimeter.** Funding, hosting, network service budgets and supplier selection have different scopes. No optical capacity, sales, selling price or order value was calculated from them. InnoLight internal account aliases, end invoices, sales plans, operating tests, legal reviews, quote history and good-unit availability were unavailable.
+
+## Audit trail
+
+[SOURCES.csv](SOURCES.csv) contains 83 public records reviewed, ten release or method records and one filing-container index reference. The latter is metadata only. Public records include translations, mirrors and technical records. Hashes identify retrieved bytes or the extracted note for HyperResearch records. A mutable page may yield different bytes later. Source IDs preserved from upstream work keep their original namespaces. The short key is local to this package. The 79 [claim records](CLAIMS.csv) pair the inference with its evidence and limitations. A contradicted proposition is written as the hypothesis tested. Counterevidence IDs may identify alternative or limiting source documents. Claims of non-disclosure are confined to the reviewed record.

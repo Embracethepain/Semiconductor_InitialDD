@@ -1,0 +1,11 @@
+population,test,count,passed,conditional_or_held,failed_or_excluded,unknown,claim_ids,source_ids,assumption_ids
+Projects,G01,46,0,33,3,10,B4b-CLM-001|B4b-CLM-002,B4b-CTL-DEN|B4b-CTL-SCR,B4b-ASM-001
+Projects,G02,46,0,37,2,7,B4b-CLM-001|B4b-CLM-002,B4b-CTL-DEN|B4b-CTL-SCR,B4b-ASM-001
+Projects,G03,46,0,18,4,24,B4b-CLM-001|B4b-CLM-002,B4b-CTL-DEN|B4b-CTL-SCR,B4b-ASM-001
+Projects,G04,46,3,33,2,8,B4b-CLM-001|B4b-CLM-002,B4b-CTL-DEN|B4b-CTL-SCR,B4b-ASM-001
+Projects,decision,46,0,39,7,N/A,B4b-CLM-001|B4b-CLM-002,B4b-CTL-DEN|B4b-CTL-SCR,B4b-ASM-001
+Purchase keys,G01,45,0,32,3,10,B4b-CLM-001|B4b-CLM-002,B4b-CTL-DEN|B4b-CTL-SCR,B4b-ASM-001
+Purchase keys,G02,45,0,37,2,6,B4b-CLM-001|B4b-CLM-002,B4b-CTL-DEN|B4b-CTL-SCR,B4b-ASM-001
+Purchase keys,G03,45,0,18,4,23,B4b-CLM-001|B4b-CLM-002,B4b-CTL-DEN|B4b-CTL-SCR,B4b-ASM-001
+Purchase keys,G04,45,3,33,2,7,B4b-CLM-001|B4b-CLM-002,B4b-CTL-DEN|B4b-CTL-SCR,B4b-ASM-001
+Purchase keys,decision,45,0,38,7,N/A,B4b-CLM-001|B4b-CLM-002,B4b-CTL-DEN|B4b-CTL-SCR,B4b-ASM-001

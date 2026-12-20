@@ -1,0 +1,2 @@
+model_id,assignment_id,version,accepted_model_path,input_register_version,valuation_date,currency,forecast_period,scenario_ids,cash_flow_perimeter,baseline_id,formula_or_script_path,validation_status,reviewer,limitations
+B4b-M01,B4b,v001,N/A. Submitted only.,B2 static control BT v001 and B4b-ASM-002 to 005,N/A,N/A,No forecast. Reference as of 2026-12-19.,K2|K3|K4|T1 for P1 and P2,None,B2 K2 engineering comparator,MODELS/recalculate.py,Static replay checked. No buyer model.,Independent review pending,Engineering positions only. No account or supplier allocation.
