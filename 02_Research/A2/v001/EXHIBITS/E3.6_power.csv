@@ -1,0 +1,5 @@
+test_id,feeds,fanout,ELSFP_class,nominal_dBm,tolerance_dB,required_dBm,abs_max_dBm,source_ids,claim_ids,assumption_ids,min_mW_at_TPL3,nominal_mW_total_TPL2,nominal_loss_ceiling_dB,low_corner_loss_ceiling_dB,min_attenuation_high_corner_dB,unregulated_static_window,actual_net_loss_dB,compliance
+A2-PWR-01,4,8,UHP,23,1.5,22,24,A2-SRC-021|A2-SRC-027,A2-CLM-020|A2-CLM-041|A2-CLM-042|A2-CLM-085|A2-CLM-096,A2-ASM-013,158.489,798.105,1.0,-0.5,0.5,None,Unknown,Unknown
+A2-PWR-02,8,4,VHP,20,1.5,18.5,24,A2-SRC-021|A2-SRC-027,A2-CLM-020|A2-CLM-041|A2-CLM-042|A2-CLM-085|A2-CLM-096,A2-ASM-013,70.795,800.0,1.5,0.0,0,Zero only,Unknown,Unknown
+A2-PWR-03,4,8,SHP,26,1.5,22,24,A2-SRC-021|A2-SRC-027,A2-CLM-020|A2-CLM-041|A2-CLM-042|A2-CLM-085|A2-CLM-096,A2-ASM-013,158.489,1592.429,4.0,2.5,3.5,None,Unknown,Unknown
+A2-PWR-04,8,4,UHP,23,1.5,18.5,24,A2-SRC-021|A2-SRC-027,A2-CLM-020|A2-CLM-041|A2-CLM-042|A2-CLM-085|A2-CLM-096,A2-ASM-013,70.795,1596.21,4.5,3.0,0.5,Screen further,Unknown,Unknown

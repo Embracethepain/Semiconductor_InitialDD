@@ -1,0 +1,83 @@
+field_id,field_name,process_stage,unit_or_type,current_value,validation_rule,request_id,claim_ids
+A2-FLD-001,buyer_entity,Eligibility,identifier,Unknown,Join approved optical product first,A2-Q01,A2-CLM-001|A2-CLM-005|A2-CLM-006
+A2-FLD-002,customer_program,Eligibility,identifier,Unknown,Join approved optical product first,A2-Q01,A2-CLM-001|A2-CLM-005|A2-CLM-006
+A2-FLD-003,customer_code,Eligibility,identifier,Unknown,Join approved optical product first,A2-Q01,A2-CLM-001|A2-CLM-005|A2-CLM-006
+A2-FLD-004,product_revision,Eligibility,identifier,Unknown,Join approved optical product first,A2-Q01,A2-CLM-001|A2-CLM-005|A2-CLM-006
+A2-FLD-005,receiving_site,Eligibility,identifier,Unknown,Join approved optical product first,A2-Q01,A2-CLM-001|A2-CLM-005|A2-CLM-006
+A2-FLD-006,architecture_id,Eligibility,identifier,Unknown,Join approved optical product first,A2-Q01,A2-CLM-001|A2-CLM-005|A2-CLM-006
+A2-FLD-007,line_mode,Eligibility,identifier,Unknown,Join approved optical product first,A2-Q01,A2-CLM-001|A2-CLM-005|A2-CLM-006
+A2-FLD-008,PMD_reach,Eligibility,identifier,Unknown,Join approved optical product first,A2-Q01,A2-CLM-001|A2-CLM-005|A2-CLM-006
+A2-FLD-009,laser_part,Source identity,identifier,Unknown,One physical dependency per shared lot,A2-Q02,A2-CLM-026|A2-CLM-027|A2-CLM-052
+A2-FLD-010,part_revision,Source identity,identifier,Unknown,One physical dependency per shared lot,A2-Q02,A2-CLM-026|A2-CLM-027|A2-CLM-052
+A2-FLD-011,source_site,Source identity,identifier,Unknown,One physical dependency per shared lot,A2-Q02,A2-CLM-026|A2-CLM-027|A2-CLM-052
+A2-FLD-012,die_origin,Source identity,identifier,Unknown,One physical dependency per shared lot,A2-Q02,A2-CLM-026|A2-CLM-027|A2-CLM-052
+A2-FLD-013,package_type,Source identity,identifier,Unknown,One physical dependency per shared lot,A2-Q02,A2-CLM-026|A2-CLM-027|A2-CLM-052
+A2-FLD-014,wafer_route,Source identity,identifier,Unknown,One physical dependency per shared lot,A2-Q02,A2-CLM-026|A2-CLM-027|A2-CLM-052
+A2-FLD-015,epitaxy_recipe,Source identity,identifier,Unknown,One physical dependency per shared lot,A2-Q02,A2-CLM-026|A2-CLM-027|A2-CLM-052
+A2-FLD-016,common_fault_domain,Source identity,identifier,Unknown,One physical dependency per shared lot,A2-Q02,A2-CLM-026|A2-CLM-027|A2-CLM-052
+A2-FLD-017,lane_id,Optical map,identifier,Unknown,Deduplicate shared units before rounding,A2-Q02,A2-CLM-032|A2-CLM-040|A2-CLM-041|A2-CLM-056
+A2-FLD-018,wavelength_bin,Optical map,identifier,Unknown,Deduplicate shared units before rounding,A2-Q02,A2-CLM-032|A2-CLM-040|A2-CLM-041|A2-CLM-056
+A2-FLD-019,source_plane,Optical map,identifier,Unknown,Deduplicate shared units before rounding,A2-Q02,A2-CLM-032|A2-CLM-040|A2-CLM-041|A2-CLM-056
+A2-FLD-020,facet_id,Optical map,identifier,Unknown,Deduplicate shared units before rounding,A2-Q02,A2-CLM-032|A2-CLM-040|A2-CLM-041|A2-CLM-056
+A2-FLD-021,cavity_id,Optical map,identifier,Unknown,Deduplicate shared units before rounding,A2-Q02,A2-CLM-032|A2-CLM-040|A2-CLM-041|A2-CLM-056
+A2-FLD-022,die_id,Optical map,identifier,Unknown,Deduplicate shared units before rounding,A2-Q02,A2-CLM-032|A2-CLM-040|A2-CLM-041|A2-CLM-056
+A2-FLD-023,array_id,Optical map,identifier,Unknown,Deduplicate shared units before rounding,A2-Q02,A2-CLM-032|A2-CLM-040|A2-CLM-041|A2-CLM-056
+A2-FLD-024,feed_id,Optical map,identifier,Unknown,Deduplicate shared units before rounding,A2-Q02,A2-CLM-032|A2-CLM-040|A2-CLM-041|A2-CLM-056
+A2-FLD-025,ELS_id,Optical map,identifier,Unknown,Deduplicate shared units before rounding,A2-Q02,A2-CLM-032|A2-CLM-040|A2-CLM-041|A2-CLM-056
+A2-FLD-026,wavelength_nm,Power,suffix or ratio,Unknown,Verify same reference plane and operating corner,A2-Q02,A2-CLM-004|A2-CLM-012|A2-CLM-020|A2-CLM-042|A2-CLM-073|A2-CLM-076|A2-CLM-082
+A2-FLD-027,min_hot_aged_mW,Power,suffix or ratio,Unknown,Verify same reference plane and operating corner,A2-Q02,A2-CLM-004|A2-CLM-012|A2-CLM-020|A2-CLM-042|A2-CLM-073|A2-CLM-076|A2-CLM-082
+A2-FLD-028,operating_temp_C,Power,suffix or ratio,Unknown,Verify same reference plane and operating corner,A2-Q02,A2-CLM-004|A2-CLM-012|A2-CLM-020|A2-CLM-042|A2-CLM-073|A2-CLM-076|A2-CLM-082
+A2-FLD-029,max_dBm,Power,suffix or ratio,Unknown,Verify same reference plane and operating corner,A2-Q02,A2-CLM-004|A2-CLM-012|A2-CLM-020|A2-CLM-042|A2-CLM-073|A2-CLM-076|A2-CLM-082
+A2-FLD-030,split_ratio,Power,suffix or ratio,Unknown,Verify same reference plane and operating corner,A2-Q02,A2-CLM-004|A2-CLM-012|A2-CLM-020|A2-CLM-042|A2-CLM-073|A2-CLM-076|A2-CLM-082
+A2-FLD-031,net_path_loss_dB,Power,suffix or ratio,Unknown,Verify same reference plane and operating corner,A2-Q02,A2-CLM-004|A2-CLM-012|A2-CLM-020|A2-CLM-042|A2-CLM-073|A2-CLM-076|A2-CLM-082
+A2-FLD-032,required_OMA_dBm,Power,suffix or ratio,Unknown,Verify same reference plane and operating corner,A2-Q02,A2-CLM-004|A2-CLM-012|A2-CLM-020|A2-CLM-042|A2-CLM-073|A2-CLM-076|A2-CLM-082
+A2-FLD-033,need_date,Timing,ISO date,Unknown,Both time margins must be nonnegative,A2-Q03,A2-CLM-005|A2-CLM-006|A2-CLM-025|A2-CLM-048
+A2-FLD-034,freeze_date,Timing,ISO date,Unknown,Both time margins must be nonnegative,A2-Q03,A2-CLM-005|A2-CLM-006|A2-CLM-025|A2-CLM-048
+A2-FLD-035,approved_from,Timing,ISO date,Unknown,Both time margins must be nonnegative,A2-Q03,A2-CLM-005|A2-CLM-006|A2-CLM-025|A2-CLM-048
+A2-FLD-036,approved_to,Timing,ISO date,Unknown,Both time margins must be nonnegative,A2-Q03,A2-CLM-005|A2-CLM-006|A2-CLM-025|A2-CLM-048
+A2-FLD-037,alternate_clearance_date,Timing,ISO date,Unknown,Both time margins must be nonnegative,A2-Q03,A2-CLM-005|A2-CLM-006|A2-CLM-025|A2-CLM-048
+A2-FLD-038,earliest_delivery,Timing,ISO date,Unknown,Both time margins must be nonnegative,A2-Q03,A2-CLM-005|A2-CLM-006|A2-CLM-025|A2-CLM-048
+A2-FLD-039,order_id,Demand,identifier,Unknown,Separate released orders from guidance,A2-Q03,A2-CLM-005|A2-CLM-006|A2-CLM-048
+A2-FLD-040,demand_stage,Demand,identifier,Unknown,Separate released orders from guidance,A2-Q03,A2-CLM-005|A2-CLM-006|A2-CLM-048
+A2-FLD-041,exclusive_group,Demand,identifier,Unknown,Separate released orders from guidance,A2-Q03,A2-CLM-005|A2-CLM-006|A2-CLM-048
+A2-FLD-042,alternate_code,Demand,identifier,Unknown,Separate released orders from guidance,A2-Q03,A2-CLM-005|A2-CLM-006|A2-CLM-048
+A2-FLD-043,waiver_id,Demand,identifier,Unknown,Separate released orders from guidance,A2-Q03,A2-CLM-005|A2-CLM-006|A2-CLM-048
+A2-FLD-044,accepted_products,Demand,local products per period,Unknown,Document order and redundancy before multiplying,A2-Q03,A2-CLM-031|A2-CLM-032
+A2-FLD-045,spare_products,Demand,local products per period,Unknown,Document order and redundancy before multiplying,A2-Q03,A2-CLM-031|A2-CLM-032
+A2-FLD-046,agreement_id,Rights,identifier,Unknown,Verify priority and common claims with A1,A2-Q04,A2-CLM-007|A2-CLM-008|A2-CLM-029|A2-CLM-031|A2-CLM-048
+A2-FLD-047,rights_buyer,Rights,identifier,Unknown,Verify priority and common claims with A1,A2-Q04,A2-CLM-007|A2-CLM-008|A2-CLM-029|A2-CLM-031|A2-CLM-048
+A2-FLD-048,approved_part,Rights,identifier,Unknown,Verify priority and common claims with A1,A2-Q04,A2-CLM-007|A2-CLM-008|A2-CLM-029|A2-CLM-031|A2-CLM-048
+A2-FLD-049,matched_lot_id,Rights,identifier,Unknown,Verify priority and common claims with A1,A2-Q04,A2-CLM-007|A2-CLM-008|A2-CLM-029|A2-CLM-031|A2-CLM-048
+A2-FLD-050,competing_claim_id,Rights,identifier,Unknown,Verify priority and common claims with A1,A2-Q04,A2-CLM-007|A2-CLM-008|A2-CLM-029|A2-CLM-031|A2-CLM-048
+A2-FLD-051,timely_protected_units,Rights,matched purchase unit per period,Unknown,No deduction or credit for unverified quantities,A2-Q04,A2-CLM-029|A2-CLM-031
+A2-FLD-052,on_hand_usable,Rights,matched purchase unit per period,Unknown,No deduction or credit for unverified quantities,A2-Q04,A2-CLM-029|A2-CLM-031
+A2-FLD-053,other_committed_units,Rights,matched purchase unit per period,Unknown,No deduction or credit for unverified quantities,A2-Q04,A2-CLM-029|A2-CLM-031
+A2-FLD-054,good_die_fraction,Yield,fraction,Unknown,Use one loss basis. Do not apply a net yield to already adjusted quantities,A2-Q05,A2-CLM-026|A2-CLM-027|A2-CLM-031
+A2-FLD-055,target_bin_fraction,Yield,fraction,Unknown,Use one loss basis. Do not apply a net yield to already adjusted quantities,A2-Q05,A2-CLM-026|A2-CLM-027|A2-CLM-031
+A2-FLD-056,attach_yield,Yield,fraction,Unknown,Use one loss basis. Do not apply a net yield to already adjusted quantities,A2-Q05,A2-CLM-026|A2-CLM-027|A2-CLM-031
+A2-FLD-057,final_acceptance_yield,Yield,fraction,Unknown,Use one loss basis. Do not apply a net yield to already adjusted quantities,A2-Q05,A2-CLM-026|A2-CLM-027|A2-CLM-031
+A2-FLD-058,net_consumption_yield,Yield,fraction,Unknown,Use one loss basis. Do not apply a net yield to already adjusted quantities,A2-Q05,A2-CLM-026|A2-CLM-027|A2-CLM-031
+A2-FLD-059,purchase_unit,Yield,identifier,Unknown,"Keep channel, die, array and external source distinct",A2-Q05,A2-CLM-031|A2-CLM-052|A2-CLM-059
+A2-FLD-060,conversion_map_id,Yield,identifier,Unknown,"Keep channel, die, array and external source distinct",A2-Q05,A2-CLM-031|A2-CLM-052|A2-CLM-059
+A2-FLD-061,measured_failure_cause,Yield,identifier,Unknown,"Keep channel, die, array and external source distinct",A2-Q05,A2-CLM-031|A2-CLM-052|A2-CLM-059
+A2-FLD-062,test_revision,Yield,identifier,Unknown,"Keep channel, die, array and external source distinct",A2-Q05,A2-CLM-031|A2-CLM-052|A2-CLM-059
+A2-FLD-063,host_id,NPO or CPO,identifier,Unknown,Separate built-in from external illumination,A2-Q06,A2-CLM-016|A2-CLM-017|A2-CLM-018|A2-CLM-065|A2-CLM-066|A2-CLM-070|A2-CLM-071
+A2-FLD-064,approved_socket,NPO or CPO,identifier,Unknown,Separate built-in from external illumination,A2-Q06,A2-CLM-016|A2-CLM-017|A2-CLM-018|A2-CLM-065|A2-CLM-066|A2-CLM-070|A2-CLM-071
+A2-FLD-065,source_location,NPO or CPO,identifier,Unknown,Separate built-in from external illumination,A2-Q06,A2-CLM-016|A2-CLM-017|A2-CLM-018|A2-CLM-065|A2-CLM-066|A2-CLM-070|A2-CLM-071
+A2-FLD-066,safety_test,NPO or CPO,identifier,Unknown,Separate built-in from external illumination,A2-Q06,A2-CLM-016|A2-CLM-017|A2-CLM-018|A2-CLM-065|A2-CLM-066|A2-CLM-070|A2-CLM-071
+A2-FLD-067,failover_test,NPO or CPO,identifier,Unknown,Separate built-in from external illumination,A2-Q06,A2-CLM-016|A2-CLM-017|A2-CLM-018|A2-CLM-065|A2-CLM-066|A2-CLM-070|A2-CLM-071
+A2-FLD-068,cooling_test,NPO or CPO,identifier,Unknown,Separate built-in from external illumination,A2-Q06,A2-CLM-016|A2-CLM-017|A2-CLM-018|A2-CLM-065|A2-CLM-066|A2-CLM-070|A2-CLM-071
+A2-FLD-069,nomination_id,NPO or CPO,identifier,Unknown,Separate built-in from external illumination,A2-Q06,A2-CLM-016|A2-CLM-017|A2-CLM-018|A2-CLM-065|A2-CLM-066|A2-CLM-070|A2-CLM-071
+A2-FLD-070,simultaneous_carriers,Coherent,count per local endpoint,Unknown,Require Tx and LO sharing map,A2-Q07,A2-CLM-021|A2-CLM-023|A2-CLM-043|A2-CLM-044|A2-CLM-069
+A2-FLD-071,unique_oscillators,Coherent,count per local endpoint,Unknown,Require Tx and LO sharing map,A2-Q07,A2-CLM-021|A2-CLM-023|A2-CLM-043|A2-CLM-044|A2-CLM-069
+A2-FLD-072,test_report_id,Development,identifier,Unknown,Do not count unselected roadmap variants,A2-Q08,A2-CLM-024|A2-CLM-038|A2-CLM-078|A2-CLM-080
+A2-FLD-073,FEC_profile,Development,identifier,Unknown,Do not count unselected roadmap variants,A2-Q08,A2-CLM-024|A2-CLM-038|A2-CLM-078|A2-CLM-080
+A2-FLD-074,thermal_profile,Development,identifier,Unknown,Do not count unselected roadmap variants,A2-Q08,A2-CLM-024|A2-CLM-038|A2-CLM-078|A2-CLM-080
+A2-FLD-075,qualification_status,Development,identifier,Unknown,Do not count unselected roadmap variants,A2-Q08,A2-CLM-024|A2-CLM-038|A2-CLM-078|A2-CLM-080
+A2-FLD-076,attempt_cost_CNY,Cost,"CNY, matched basis",Unknown,For handoff only. A6 owns incremental economics,A2-Q09,A2-CLM-031|A2-CLM-037
+A2-FLD-077,fixed_cost_CNY,Cost,"CNY, matched basis",Unknown,For handoff only. A6 owns incremental economics,A2-Q09,A2-CLM-031|A2-CLM-037
+A2-FLD-078,recovery_CNY,Cost,"CNY, matched basis",Unknown,For handoff only. A6 owns incremental economics,A2-Q09,A2-CLM-031|A2-CLM-037
+A2-FLD-079,source_document,Provenance,text or ISO date,Unknown,Preserve audit trail,A2-Q01,A2-CLM-031
+A2-FLD-080,owner,Provenance,text or ISO date,Unknown,Preserve audit trail,A2-Q01,A2-CLM-031
+A2-FLD-081,observation_date,Provenance,text or ISO date,Unknown,Preserve audit trail,A2-Q01,A2-CLM-031
+A2-FLD-082,review_status,Provenance,text or ISO date,Unknown,Preserve audit trail,A2-Q01,A2-CLM-031
