@@ -1,0 +1,7 @@
+﻿test_id,mode,client,Gbps_per_direction,km,endpoints,hot_paths,module_positions,part,ceiling_W_per_unit,module_only_ceiling_W,new_units,buyer_savings,inherited_ids,assumption_ids,claim_ids,source_ids,status
+K2-1,M03,2×400GE,800,100,2,1,4,A03 peer,18,72,Unknown,Unknown,B2-ASM-003|B2-ASM-005|B2-ASM-011,B3-ASM-004,B3-CLM-026,B3-CTL-4|B1-S43|B1-S19,Static reference. No service equivalence or buyer acceptance established.
+K3-1,M03,2×400GE,800,100,2,1,2,A04 peer,29.5,59.0,Unknown,Unknown,B2-ASM-003|B2-ASM-005|B2-ASM-011,B3-ASM-004,B3-CLM-026,B3-CTL-4|B1-S43|B1-S19,Static reference. No service equivalence or buyer acceptance established.
+K4-1,M03,2×400GE,800,100,2,1,2,P03 candidate,Unknown,Unknown,Unknown,Unknown,B2-ASM-003|B2-ASM-005|B2-ASM-011,B3-ASM-004,B3-CLM-026,B3-CTL-4|B1-S43|B1-S19,Static reference. No service equivalence or buyer acceptance established.
+K2-2,M03,2×400GE,800,100,2,2,8,A03 peer,18,144,Unknown,Unknown,B2-ASM-003|B2-ASM-005|B2-ASM-011,B3-ASM-004,B3-CLM-026,B3-CTL-4|B1-S43|B1-S19,Static reference. No service equivalence or buyer acceptance established.
+K3-2,M03,2×400GE,800,100,2,2,4,A04 peer,29.5,118.0,Unknown,Unknown,B2-ASM-003|B2-ASM-005|B2-ASM-011,B3-ASM-004,B3-CLM-026,B3-CTL-4|B1-S43|B1-S19,Static reference. No service equivalence or buyer acceptance established.
+K4-2,M03,2×400GE,800,100,2,2,4,P03 candidate,Unknown,Unknown,Unknown,Unknown,B2-ASM-003|B2-ASM-005|B2-ASM-011,B3-ASM-004,B3-CLM-026,B3-CTL-4|B1-S43|B1-S19,Static reference. No service equivalence or buyer acceptance established.

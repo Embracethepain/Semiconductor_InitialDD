@@ -1,0 +1,47 @@
+﻿path,sha256,review_scope,records_if_csv
+AGENTS.md,5862b657bc6dbb1dbf081f52301e28340b7cddef1b7699feb5110d15034f6b8b,Control / readiness and provenance,n/a
+PROJECT_BRIEF.md,583a2c8861ddf0d6ed0bffad3973a8a3324497a4f1abf21f227cfe2b942239fc,Control / readiness and provenance,n/a
+RESEARCH_PLAN.md,96b94190e81d192a5cbbda5cad00b65c50131f1b03f26e6f97c23e9f3d4fb81e,Control / readiness and provenance,n/a
+SLIDE_BLUEPRINT.md,ea9ee6c4c5e5bcbfafaf296432049596e27703c4a0c9dcc23492f0c2e49c2bd9,Control / readiness and provenance,n/a
+04_Financial_Models/MODEL_DICTIONARY.md,5fe33b390b74db80338a551e3a163a32fa8480ba22fd9bd20e2609655b5d728a,Control / readiness and provenance,n/a
+00_Sources/2025_FY_Report.pdf,0290f380253dde79613d43a1c6203674ae36cb89f849f063668ccde9a8789b5e,p22 demonstration record,n/a
+00_Sources/2026_HY1_Report.pdf,e0ecd7c365c65e90b1fa4b4616ba3f4649449d64451e0ba0b1b78ba9ce3170bf,"pp11,24 offers and LR2 demonstration",n/a
+00_Sources/2026_Q3_Report.pdf,7a133d74da02f470eea4bd237b1f9285b3656368fee247dc3bdfacf55ee495c8,"pp4–5 financing and FX, no program allocation",n/a
+01_Prompts/ZJI_DD_B3_geographic_market_prioritization_and_procurement_accessibility.txt,4e60386b7bd85ad6875d1a902aaf74f4444a785ea9cfdfb5b882a6facf5841b0,Control / readiness and provenance,n/a
+05_Quality_Control/LAUNCH_B3_v001.md,2ffdc6c0f9924b5336a94038893028cc010458d6d4110154ee9538ced82b8377,Control / readiness and provenance,n/a
+05_Quality_Control/thread_check.py,9d72e53a5294c3d6c130dccba461796cd19f6db1321175fa6588084dd1992fcb,Control / readiness and provenance,n/a
+05_Quality_Control/validate_setup.py,20ec0565abed57289858379856673e793bd50ecc765a1deb90db3369ba20d110,Control / readiness and provenance,n/a
+05_Quality_Control/THREAD_WORKFLOW.md,2ef2816f019abd7d8cbda5a2998c683126539a4171a135072229ab6306d298dd,Control / readiness and provenance,n/a
+02_Research/00/v001/repository/data/E00.1_Proceeds.csv,17d39a3cfdb4767cc813e27f89d4bc384d8ea07177ee2d05d3b826cd56142b0a,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",6
+02_Research/00/v001/repository/data/E00.1_Flows.csv,7431cef64f52adf26e757e7aa398250d1e0db641de91ccc348dd7c541b24173b,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",38
+05_Quality_Control/Inputs_v001/B2_requests.csv,414a3bcb49b5c3f6109dc0b767a99391c0bbbfc32d47dd8a37b80a622b35a36b,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",6
+05_Quality_Control/Inputs_v001/B2_reconciliation.csv,1d3d7e88c9b10e9a7b0ff06de27b5ac54aefbf1a1e04bc4fedeeb3b23499e516,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",3
+05_Quality_Control/Inputs_v001/B2_E8.1.csv,a1643eacd3c20a33b9a328cfa36868260b0f694a85225c6a90ef94ebfa64aadb,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",38
+02_Research/B1/v001/repository/data/E8.1 Tests.csv,6f18d21de75e533d9c7ef3e2ee012ca942e1679a3fc1b32bc22c3dac9cc1f329,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",8
+02_Research/B1/v001/repository/data/E8.1 Stages.csv,626742bf389a482c464b5286d25bf793e497308abe5aeb496bd5fdc2c921a636,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",13
+02_Research/B1/v001/repository/data/E8.2 Relationships.csv,e3e549ff945546d991806c3e74375c49916d1c4432cfc341d800bf493245c6f3,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",24
+02_Research/B1/v001/repository/data/E8.2 Timeline.csv,8ba1344e4864cfd18245e742f2ea4734886026152d21f8817d186c4aa42f5a7b,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",24
+02_Research/B1/v001/repository/data/E8.2 Coverage.csv,49c003c14ee0d1b1f0efaa7f033e9a318a9102cdc59f873be8746d49fb4d197c,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",9
+02_Research/B1/v001/repository/data/E8.3 Fit.csv,371e6c2b7fa6702fe5a4935405bf502d56e8e36891a2d78866f71d11c9ac0ee3,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",8
+02_Research/B1/v001/repository/data/Handover.csv,c110efdd83c74a05c01631402367d52ed6dcc25e2fd13f5d103622ab76a86747,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",15
+05_Quality_Control/Release_A3_B3_v001/B3/BUYER_SCREEN.md,4f612deeb5386bc1d6df4652667aa274e3b1bd2fcee4600d7e84fec98a5fcdfb,"Static cases only, no B2 workbook",n/a
+05_Quality_Control/Release_A3_B3_v001/B3/E8.5_segments.csv,b55768b8ba009fcf06b05f95d1a7c04480665d5379a43c6052324c9b991c0cb8,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",11
+05_Quality_Control/Release_A3_B3_v001/B3/E8.6_gates.csv,82ef1bfbe9a4aa030df6c05af7f39873909040ffb5d94ab7781f7b75a800214a,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",9
+05_Quality_Control/Release_A3_B3_v001/B3/E8.6_record_requirements.csv,002f4c435b306df25e381a3f88d5c2262d58580fee1cb12a128bc294cee526ab,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",12
+05_Quality_Control/Release_A3_B3_v001/B3/assumptions.csv,a21385937349ba3b43a33e42aafdf9b43c8bfc9885b39baeab17eca487581dd6,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",21
+05_Quality_Control/Release_A3_B3_v001/B3/claims.csv,faee2eebda65cf3d9fe86b7e8aa3a88d4873aafc034c4fd22324b22166a024d9,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",86
+05_Quality_Control/Release_A3_B3_v001/B3/decisions.csv,b1659d47076722a313bb57b496dd22ce61078d88ae5a712f9fb3934fcd790d5a,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",3
+05_Quality_Control/Release_A3_B3_v001/B3/eligibility.csv,843054eb0b6fbf25c8a5c9d9cef366147429167f2c793b2fe1832a93f2e0e41d,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",6
+05_Quality_Control/Release_A3_B3_v001/B3/facts.csv,6c2f4153c6a77d3965863df8fcfd851486dc698cc2073dc3b5ef3a760aa96417,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",18
+05_Quality_Control/Release_A3_B3_v001/B3/opportunity_holds.csv,c062dabcf7dce47e416527786eecb3798ec233911f574dbfd01f8279421064c2,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",2
+05_Quality_Control/Release_A3_B3_v001/B3/prior_source_lookup.csv,d904509890d3641e7a47cf847bab204e5959d375507afb90aff19bf1ddf5784f,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",161
+05_Quality_Control/Release_A3_B3_v001/B3/source_aliases.csv,f805e06f56cbdde6337eca58d91bc1289fabf0494a0580abf38fe3284bcdbaed,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",92
+05_Quality_Control/Release_A3_B3_v001/B3/sources.csv,4f48cb5c123eaba66b79d2307488a524e1ba507d9c4bb6f16458483fd91987fd,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",74
+05_Quality_Control/Release_A3_B3_v001/B3/treatments.csv,e9dfdb28bc1f52c74bfbed83da36eef1f4c126837b332ef69dcdd0595f14a72a,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",8
+02_Research/B2/v001/OPEN_QUESTIONS.md,82abbe51f489f0720e85f093059e89422e251020c3b69c8f93f3c32fe799718b,Control / readiness and provenance,n/a
+02_Research/B2/v001/EXHIBITS/E8.4_applications.csv,013894858d9dc48ca4fc241fc19cf8b71f2fbdf729f7af4bce918a816790fd10,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",14
+02_Research/B2/v001/EXHIBITS/E8.4_modes.csv,d441f62d16bb38f792d2fb57f5882984312d5722b2b6b0a244915b544113157c,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",6
+02_Research/B2/v001/EXHIBITS/E8.6_benchmarks.csv,59db68b3e81a0a767333bcb8a548f9ceaa433f68a578764410e66753b34a4bb9,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",12
+02_Research/B2/v001/EXHIBITS/E8.6_edges.csv,f5d9591cc3f12301b26ed2d3a940861db52973180564813a8eae1169c3eb60ea,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",14
+05_Quality_Control/WAVE2_REVIEW/FEDERAL_REGISTER.csv,33d20482c013bde33ef69f471e4ec5374c2373f7889fd67ad7f9ace800a3387d,"Scoped table examined for definitions, evidence or exclusions. No wholesale adoption.",4
+02_Research/B2/v001/EXHIBITS/E8.4_spec.md,ea46cff46bd1f3d29f8b5467f911f3bb93339bef7d1fc43763b6ff06eaaa6459,Control / readiness and provenance,n/a

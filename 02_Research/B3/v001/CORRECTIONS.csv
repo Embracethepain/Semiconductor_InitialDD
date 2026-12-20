@@ -1,0 +1,10 @@
+﻿change_id,inherited_ids,verified_evidence,treatment,downstream,claim_ids,source_ids
+B3-C01,00-CLM-007|COR1|W2-R05,"B1-S66 Q3 and B1-S64 pp17–18,31",Carry prior coherent activity in SQ. No new historical restatement.,B4a|B4b|B6,B3-CLM-001,B1-S64|B1-S66
+B3-C02,B1-CLM-008|B1-CLM-036|W2-R06,OIF slide 9 and Juniper p179,Retain diagram positions only and keep anonymous receivers separate. Retest adjacent ports.,B4b|B6,B3-CLM-005|B3-CLM-006,B1-S19|B2-SRC-030|B1-S71
+B3-C03,B1-CLM-061|B2-CLM-008|W2-R07|PMO-014,"H82 pp181,184, I-29","Both floors recomputed. Never assign to customer resale, product or purchasing region.",B4a|B4b|B6,B3-CLM-002|B3-CLM-003,H82
+B3-C04,B1-CLM-046|W2-R08|PMO-013|PMO-014,MD01–18,Retain CNY m group clock. Neither pooled margin is a coherent product input.,B5|B6,B3-CLM-024|B3-CLM-029,B3-CTL-5|B3-CTL-6
+B3-C05,B2-SRC-032|B2-SRC-033|B2-CLM-061|B2-CLM-063|W2-R09,"Three GovInfo notices, dated separately",Keep June listing and two unrelated removals. Check operative transaction status.,B4a|B4b,B3-CLM-012|B3-CLM-013,FR-2026-11571|FR-2026-22840|FR-2026-25537
+B3-C06,W2-R10|B2-CLM-035|B1-S86,"91 FR 27843 and 27884, Oct agenda item 4",B3 adds companion final rule and agenda check. Verify later action. No change to eligibility status.,B4b,B3-CLM-015,FR-2026-09821|FR-2026-09822|FR-2026-22080
+B3-C07,B2-CLM-040|B2-CLM-041|W2-R11,S01–S11 and Telxius deployment,Pair host and operator. One platform can serve several regions. B3 changes no generic rating.,B4a|B4b|GB2,B3-CLM-025|B3-CLM-027|B3-CLM-102,B3-CTL-2|B3-SRC-EN02
+B3-C08,B2-CLM-037|B2-ASM-003|W2-R12|PMO-019,Released K2–K4 and B1-S43,"Two fixed endpoints, four versus two positions per path. Peer ceilings only. No editable buyer workbook.",B4b|B6,B3-CLM-026,B3-CTL-4|B1-S43
+B3-C09,B3-SRC-AM02,Nov 2026 Singtel release and slides 7–9,Within B3 replace earlier H2 target with wider by-March 2027 outlook. No finding of delay or delivery.,B4a,B3-CLM-202|B3-CLM-214|B3-CLM-215,B3-SRC-AM02|B3-SRC-AM14|B3-SRC-AM15

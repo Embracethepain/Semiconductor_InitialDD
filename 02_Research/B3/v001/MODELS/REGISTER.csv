@@ -1,0 +1,2 @@
+﻿model_id,assignment_id,version,accepted_model_path,input_register_version,valuation_date,currency,forecast_period,scenario_ids,cash_flow_perimeter,baseline_id,formula_or_script_path,validation_status,reviewer,limitations
+B3-M01,B3,v001,,00|B1|B2 scoped v001 plus B3 v001,2026-12-19,CNY m unit normalization,2027–31,DN|REF|UP,"Differential unlevered cash threshold, no actual amounts",SQ|ALT|INIT,MODELS/recalculate.py,"Arithmetic checked, provisional",B3 self-check,"No approved case. Static engineering, no buyer workbook."
