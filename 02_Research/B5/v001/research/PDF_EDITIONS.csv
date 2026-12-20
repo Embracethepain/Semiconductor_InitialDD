@@ -1,0 +1,15 @@
+source_id,sha256,method,match,locator
+H82,ae233a173d2cf06a949013589191dabe5028036b9e793e0da061ddfaf670437e,"Public PDF, direct retrieval",Not compared,"pp158,181–182,184,274, I-30 §5(f), I-59 provisions"
+H45,227d0aa6e49a9e4ccd485ef03a4d344d0a5630014bc24baa655f41d6a8470760,"Public PDF, direct retrieval",Not compared,p9 Sales model and pp29–30 Use of Proceeds
+S081,e0ecd7c365c65e90b1fa4b4616ba3f4649449d64451e0ba0b1b78ba9ce3170bf,"Public PDF, direct retrieval",Same SHA-256 as supplied file,"pp11–12 product grid and §3 sales model, p24 demonstration"
+S034,7a133d74da02f470eea4bd237b1f9285b3656368fee247dc3bdfacf55ee495c8,"Public PDF, direct retrieval",Same SHA-256 as supplied file,pp4–5 IPO proceeds and exchange effects
+A2-SRC-001,0290f380253dde79613d43a1c6203674ae36cb89f849f063668ccde9a8789b5e,Supplied original only,Not compared,"pp12,24 sales model and FY revenue by channel"
+B4a-SRC-CN,e7b1f0237617713c5cc7c818abbb1992a6060217f47384a16eb52311a4ddc83d,"Public PDF, direct retrieval",Not compared,"pp181–182, I-59"
+B1-S66,b740d723cea5836d86195d98e0f81375d85b7d37a52683996b31f34948ca026f,"Public PDF, direct retrieval",Not compared,"Question 3, pp1–2. Issuer record at public mirror"
+B1-S19,db50c94dca455e2886259746f8fafd9d27e9fa7a3f809b9578a5cbefa1976338,"Public PDF, direct retrieval",Not compared,"ECOC 2025, slide 9 positions 6 and 11. Diagram labels only."
+B4a-SRC-C33,aeb4e1aec3e036cee058fb9f8367f1385b628cd88b4316a0be6c364017247ebb,"Public PDF, direct retrieval",Not compared,"TN-484390 pp1–4, §§5.1.4, 5.1.15, 6.1 and organisations"
+B4a-SRC-C27,c7cf4d208655858708d687405a28c08193d454d2551d12dc7ac7bd12c8f16e64,"Public PDF, direct retrieval",Not compared,"PDF p16, printed pp45–46 third-party support caution"
+B4b-SRC-NAccounts,a9e3176b6868a01f550cba989f9d7f07dee9d5fe9a2d824e4775ed6020424b60,"Public PDF, direct retrieval",Not compared,"Printed p22 Note 2 Telecoms – Install and rental contracts, PDF p24"
+B4b-SRC-reg,b375a6aef96fa5070fc712832dd88c5a4953369db618bc41d296a3ce4a7a43fe,"Public PDF, direct retrieval",Not compared,"91 FR 77459–77460, esp. fn 1"
+B5-SRC-01,18d9ce0ec8033bf9b042ab44c86eb8fd220b18dddf87780dfdcad99686f8e75e,"Public PDF, direct retrieval",Not compared,"pp6–7,21–22,45–46,56"
+B5-SRC-06,4faf2ae0e9f826aace3e09b460c07f9c56316cab2c3d65858b74544d4c853ee4,"Public PDF, direct retrieval",Not compared,pp1–2 framework referencing IFRS 15 B34–B38
