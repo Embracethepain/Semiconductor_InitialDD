@@ -1,0 +1,30 @@
+﻿ID,Scope / period,Metric,Amount,Unit,Share,Denominator and exclusions,Evidence
+FB01,FY24,All modules,22885.756728,CNY m,0.9591,All sales,S167 p24
+FB02,FY24,Overseas,20715.714496,CNY m,0.8681,"All sales, issuer geography",S167 p24
+FB03,FY25,All modules,37456.518746,CNY m,0.9795,"All sales, module gross margin 42.61%",S167 pp24–25
+FB04,FY25,Overseas,34636.523292,CNY m,0.9058,All sales,S167 pp24–25
+FB05,FY25,US,21896.974,CNY m,0.573,"Delivery geography, not ultimate customer",H82 pp233–234
+FB06,FY25,High speed,34092.442,CNY m,0.892,"All sales, 400G / 800G / 1.6T",H82 pp233–234
+FB07,FY25,Largest five customers,29055.5708,CNY m,0.7598,"All sales, identities withheld",S167 p26
+FB08,FY25,Largest customer,9201.495756,CNY m,0.2406,All sales,S167 p26
+FB09,FY25,Top five suppliers,12796.85869,CNY m,0.515,"Purchases, table used. See Basis.","S167 p26, H82 purchases"
+FB10,FY25,R&D personnel,2169,people,n/a,Reported headcount,S167 pp27–28
+FB11,Q1:26,High speed,18447.604,CNY m,0.946,"All sales, no coherent split",H82 pp233–234
+FB12,Q1:26,US,12031.844,CNY m,0.617,All sales by delivery,H82 pp233–234
+FB13,Q1:26,Direct sales,19207.9,CNY m,0.985,All sales,H82 p181
+FB14,Q1:26,Largest five customers,15956.7,CNY m,0.819,"All sales, no account matching",H82 pp183–184
+FB15,Q1:26,Largest customer,4889.3,CNY m,0.251,All sales,H82 pp183–184
+FB16,Q1:26,Largest supplier,4854.8,CNY m,0.383,Total purchases. No laser attribution.,H82 p178 suppliers
+FB17,Q1:26,Top five suppliers,6638.6,CNY m,0.524,Total purchases,H82 p178 suppliers
+FB18,Q1:26,US suppliers,Unknown,CNY m,0.098,"All purchases, multiple chip categories",H82 p178 suppliers
+FB19,31 Mar 26,R&D personnel,2292,people,n/a,"Full time, 1,700+ specialists. Four centers disclosed separately.","H82 pp158,171"
+FB20,H1:26,All modules,41355.212182,CNY m,0.99,"All sales, PRC module GM 46.59%","S081 pp21,26"
+FB21,H1:26,Outside mainland,39614.661,CNY m,0.948,"All products by delivery, share rounded",H45 p56
+FB22,H1:26,Overseas modules,39598.693916,CNY m,n/a,"Module subset, 16.85m units. Distinct from all overseas.",S081 p27
+FB23,H1:26,Patents,530,grants held,n/a,253 inventions. 47 added of which 20 inventions.,S081 p22
+FB24,H1:26,TeraHop sales,40797.351,CNY m,n/a,Material subsidiary disclosure. Intragroup elimination required.,S081 pp158–159
+FB25,H1:26,TeraHop profit,3170.474,CNY m,n/a,Subsidiary level. Exclude from consolidated addition.,S081 pp158–159
+FB26,H1:26,TeraHop OCF,-5307.312,CNY m,n/a,Subsidiary level. Review separate funding sources.,S081 pp158–159
+FB27,H1:26,TeraHop minority profit,1014.559801,CNY m,n/a,Profit allocated to minority follows dated rights.,S081 p158
+FB28,30 Sep 26,Shandong Zhongji Investment Holdings,121440135,shares,0.1031,Top parent holder. 10.89% at June before H issuance.,"S034 §II, S081 related parties"
+FB29,30 Sep 26,Wang Weixiu,69731451,shares,0.0592,Ultimate controller. Concert party. Distinguish executive chairman.,"S034 §II, S081 related parties"

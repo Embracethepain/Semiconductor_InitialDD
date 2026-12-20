@@ -1,0 +1,799 @@
+﻿Data ID,Period,Key,Metric,Original PRC CNY if directly reported,Comparable or house value,Unit,Status,Definition or derivation,Input IDs,Sources,Claim,Workbook locator
+00-FY23-Rev,FY23,Rev,Revenue,10717984471.03,10717.98447103,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Rev,S337 pp92–101,00-CLM-001,Flows!B5
+00-FY23-Cost,FY23,Cost,Cost of sales,7181877357.45,7181.87735745,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Cost,S337 pp92–101,00-CLM-001,Flows!B6
+00-FY23-Sell,FY23,Sell,Selling,124839872.23,124.83987223,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Sell,S337 pp92–101,00-CLM-001,Flows!B7
+00-FY23-Admin,FY23,Admin,Administrative,433592451.52,433.59245152,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Admin,S337 pp92–101,00-CLM-001,Flows!B8
+00-FY23-RD,FY23,RD,R&D expense,739367582.4,739.3675824,CNY m,Reported actual,"Reported, unit conversion",00-FY23-RD,S337 pp92–101,00-CLM-001,Flows!B9
+00-FY23-Fin,FY23,Fin,Finance expense,-83570188.6,-83.5701886,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Fin,S337 pp92–101,00-CLM-001,Flows!B10
+00-FY23-IG,FY23,IG,Investment income,323167090.79,323.16709079,CNY m,Reported actual,"Reported, unit conversion",00-FY23-IG,S337 pp92–101,00-CLM-001,Flows!B11
+00-FY23-FV,FY23,FV,Fair value change,-3482729.14,-3.48272914,CNY m,Reported actual,"Reported, unit conversion",00-FY23-FV,S337 pp92–101,00-CLM-001,Flows!B12
+00-FY23-OP,FY23,OP,PRC operating profit,2494096234.44,2494.09623444,CNY m,Reported actual,"Reported, unit conversion",00-FY23-OP,S337 pp92–101,00-CLM-001,Flows!B13
+00-FY23-PBT,FY23,PBT,Profit before tax,2492463352.08,2492.46335208,CNY m,Reported actual,"Reported, unit conversion",00-FY23-PBT,S337 pp92–101,00-CLM-001,Flows!B14
+00-FY23-Tax,FY23,Tax,Income tax expense,284813195.68,284.81319568,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Tax,S337 pp92–101,00-CLM-001,Flows!B15
+00-FY23-NI,FY23,NI,Consolidated net income,2207650156.4,2207.6501564,CNY m,Reported actual,"Reported, unit conversion",00-FY23-NI,S337 pp92–101,00-CLM-001,Flows!B16
+00-FY23-PAT,FY23,PAT,Attributable profit,2173527747.77,2173.52774777,CNY m,Reported actual,"Reported, unit conversion",00-FY23-PAT,S337 pp92–101,00-CLM-001,Flows!B17
+00-FY23-Core,FY23,Core,Parent profit ex nonrecurring items,2123669234.59,2123.66923459,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Core,S155 §II metrics,00-CLM-001,Flows!B18
+00-FY23-Ninc,FY23,Ninc,Profit to minority,34122408.63,34.12240863,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Ninc,S337 pp92–101,00-CLM-001,Flows!B19
+00-FY23-CFO,FY23,CFO,Operating cash flow,1897126918.71,1897.12691871,CNY m,Reported actual,"Reported, unit conversion",00-FY23-CFO,S337 pp92–101,00-CLM-002,Flows!B20
+00-FY23-Rec,FY23,Rec,Investment cash recovered,4434500000,4434.5,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Rec,S337 pp92–101,00-CLM-002,Flows!B21
+00-FY23-Cap,FY23,Cap,Long-asset cash purchases,1704456354.82,1704.45635482,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Cap,S337 pp92–101,00-CLM-002,Flows!B22
+00-FY23-IP,FY23,IP,Cash paid for investments,3933245023,3933.245023,CNY m,Reported actual,"Reported, unit conversion",00-FY23-IP,S337 pp92–101,00-CLM-002,Flows!B23
+00-FY23-CFI,FY23,CFI,Investing cash flow,-1176170661.18,-1176.17066118,CNY m,Reported actual,"Reported, unit conversion",00-FY23-CFI,S337 pp92–101,00-CLM-002,Flows!B24
+00-FY23-Raise,FY23,Raise,Cash from equity contributions,260051713.87,260.05171387,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Raise,S337 pp92–101,00-CLM-002,Flows!B25
+00-FY23-Draw,FY23,Draw,Cash borrowed,1522929800,1522.9298,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Draw,S337 pp92–101,00-CLM-002,Flows!B26
+00-FY23-DebtR,FY23,DebtR,Cash debt repaid,2046933840,2046.93384,CNY m,Reported actual,"Reported, unit conversion",00-FY23-DebtR,S337 pp92–101,00-CLM-002,Flows!B27
+00-FY23-Div,FY23,Div,Distributions and interest paid,206588378.41,206.58837841,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Div,S337 pp92–101,00-CLM-002,Flows!B28
+00-FY23-OtherF,FY23,OtherF,Other financing payments,14846969.44,14.84696944,CNY m,Reported actual,"Reported, unit conversion",00-FY23-OtherF,S337 pp92–101,00-CLM-002,Flows!B29
+00-FY23-CFF,FY23,CFF,Financing cash flow,-315890912.13,-315.89091213,CNY m,Reported actual,"Reported, unit conversion",00-FY23-CFF,S337 pp92–101,00-CLM-002,Flows!B30
+00-FY23-FX,FY23,FX,FX effect on cash,20301082.09,20.30108209,CNY m,Reported actual,"Reported, unit conversion",00-FY23-FX,S337 pp92–101,00-CLM-002,Flows!B31
+00-FY23-Open,FY23,Open,Opening CCE,2808534541.06,2808.53454106,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Open,S337 pp92–101,00-CLM-002,Flows!B32
+00-FY23-Close,FY23,Close,Closing cash and equivalents,3233900968.55,3233.90096855,CNY m,Reported actual,"Reported, unit conversion",00-FY23-Close,S337 pp92–101,00-CLM-002,Flows!B33
+00-FY23-GP,FY23,GP,Gross profit,n/a,3536.10711358,CNY m,Derived actual,Rev-Cost,"00-FY23-Rev, 00-FY23-Cost",S337 pp92–101,00-CLM-001,Flows!B34
+00-FY23-GM,FY23,GM,Gross margin,n/a,0.329922768887925,ratio,Derived actual,GP/Rev,"00-FY23-Rev, 00-FY23-Cost",S337 pp92–101,00-CLM-001,Flows!B35
+00-FY23-NM,FY23,NM,Attributable margin,n/a,0.202792582284934,ratio,Derived actual,PAT/Rev,"00-FY23-PAT, 00-FY23-Rev",S337 pp92–101,00-CLM-001,Flows!B36
+00-FY23-ETR,FY23,ETR,Reported tax rate,n/a,0.114269762659627,ratio,Derived actual,Tax/PBT,"00-FY23-Tax, 00-FY23-PBT",S337 pp92–101,00-CLM-001,Flows!B37
+00-FY23-RDI,FY23,RDI,R&D expense / sales,n/a,0.0689838266138994,ratio,Derived actual,RD/Rev,"00-FY23-RD, 00-FY23-Rev",S337 pp92–101,00-CLM-001,Flows!B38
+00-FY23-Proxy,FY23,Proxy,Operating cash less capex,n/a,192.67056389,CNY m,Derived actual,CFO-Cap,"00-FY23-CFO, 00-FY23-Cap",S337 pp92–101,00-CLM-002,Flows!B39
+00-FY23-Conv,FY23,Conv,OCF / consolidated profit,n/a,0.859342189345631,ratio,Derived actual,CFO/NI,"00-FY23-CFO, 00-FY23-NI",S337 pp92–101,00-CLM-002 | 00-CLM-001,Flows!B40
+00-FY23-Gap,FY23,Gap,Profit to cash difference,n/a,310.52323769,CNY m,Derived actual,NI-CFO,"00-FY23-NI, 00-FY23-CFO",S337 pp92–101,00-CLM-001 | 00-CLM-002,Flows!B41
+00-FY23-NRec,FY23,NRec,Net nonrecurring effect,n/a,49.85851318,CNY m,Derived actual,PAT-Core,"00-FY23-PAT, 00-FY23-Core",S337 pp92–101 | S155 §II metrics,00-CLM-001,Flows!B42
+00-FY24-Rev,FY24,Rev,Revenue,23862159738.37,23862.15973837,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Rev,S337 pp92–101,00-CLM-001,Flows!C5
+00-FY24-Cost,FY24,Cost,Cost of sales,15795566604.47,15795.56660447,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Cost,S337 pp92–101,00-CLM-001,Flows!C6
+00-FY24-Sell,FY24,Sell,Selling,199268120.22,199.26812022,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Sell,S337 pp92–101,00-CLM-001,Flows!C7
+00-FY24-Admin,FY24,Admin,Administrative,679536454.21,679.53645421,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Admin,S337 pp92–101,00-CLM-001,Flows!C8
+00-FY24-RD,FY24,RD,R&D expense,1244026850.29,1244.02685029,CNY m,Reported actual,"Reported, unit conversion",00-FY24-RD,S337 pp92–101,00-CLM-001,Flows!C9
+00-FY24-Fin,FY24,Fin,Finance expense,-144431151.9,-144.4311519,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Fin,S337 pp92–101,00-CLM-001,Flows!C10
+00-FY24-IG,FY24,IG,Investment income,-32610477.86,-32.61047786,CNY m,Reported actual,"Reported, unit conversion",00-FY24-IG,S337 pp92–101,00-CLM-001,Flows!C11
+00-FY24-FV,FY24,FV,Fair value change,66876082.42,66.87608242,CNY m,Reported actual,"Reported, unit conversion",00-FY24-FV,S337 pp92–101,00-CLM-001,Flows!C12
+00-FY24-OP,FY24,OP,PRC operating profit,6049943218.22,6049.94321822,CNY m,Reported actual,"Reported, unit conversion",00-FY24-OP,S337 pp92–101,00-CLM-001,Flows!C13
+00-FY24-PBT,FY24,PBT,Profit before tax,6052437364.28,6052.43736428,CNY m,Reported actual,"Reported, unit conversion",00-FY24-PBT,S337 pp92–101,00-CLM-001,Flows!C14
+00-FY24-Tax,FY24,Tax,Income tax expense,680662225.35,680.66222535,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Tax,S337 pp92–101,00-CLM-001,Flows!C15
+00-FY24-NI,FY24,NI,Consolidated net income,5371775138.93,5371.77513893,CNY m,Reported actual,"Reported, unit conversion",00-FY24-NI,S337 pp92–101,00-CLM-001,Flows!C16
+00-FY24-PAT,FY24,PAT,Attributable profit,5171485967.85,5171.48596785,CNY m,Reported actual,"Reported, unit conversion",00-FY24-PAT,S337 pp92–101,00-CLM-001,Flows!C17
+00-FY24-Core,FY24,Core,Parent profit ex nonrecurring items,5068356338.29,5068.35633829,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Core,S155 §II metrics,00-CLM-001,Flows!C18
+00-FY24-Ninc,FY24,Ninc,Profit to minority,200289171.08,200.28917108,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Ninc,S337 pp92–101,00-CLM-001,Flows!C19
+00-FY24-CFO,FY24,CFO,Operating cash flow,3164582957.85,3164.58295785,CNY m,Reported actual,"Reported, unit conversion",00-FY24-CFO,S337 pp92–101,00-CLM-002,Flows!C20
+00-FY24-Rec,FY24,Rec,Investment cash recovered,2618917680,2618.91768,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Rec,S337 pp92–101,00-CLM-002,Flows!C21
+00-FY24-Cap,FY24,Cap,Long-asset cash purchases,2866157321.96,2866.15732196,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Cap,S337 pp92–101,00-CLM-002,Flows!C22
+00-FY24-IP,FY24,IP,Cash paid for investments,2724518840,2724.51884,CNY m,Reported actual,"Reported, unit conversion",00-FY24-IP,S337 pp92–101,00-CLM-002,Flows!C23
+00-FY24-CFI,FY24,CFI,Investing cash flow,-2942003529.52,-2942.00352952,CNY m,Reported actual,"Reported, unit conversion",00-FY24-CFI,S337 pp92–101,00-CLM-002,Flows!C24
+00-FY24-Raise,FY24,Raise,Cash from equity contributions,245818044.47,245.81804447,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Raise,S337 pp92–101,00-CLM-002,Flows!C25
+00-FY24-Draw,FY24,Draw,Cash borrowed,2603856434.4,2603.8564344,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Draw,S337 pp92–101,00-CLM-002,Flows!C26
+00-FY24-DebtR,FY24,DebtR,Cash debt repaid,918691160,918.69116,CNY m,Reported actual,"Reported, unit conversion",00-FY24-DebtR,S337 pp92–101,00-CLM-002,Flows!C27
+00-FY24-Div,FY24,Div,Distributions and interest paid,398798831.25,398.79883125,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Div,S337 pp92–101,00-CLM-002,Flows!C28
+00-FY24-OtherF,FY24,OtherF,Other financing payments,39705207.47,39.70520747,CNY m,Reported actual,"Reported, unit conversion",00-FY24-OtherF,S337 pp92–101,00-CLM-002,Flows!C29
+00-FY24-CFF,FY24,CFF,Financing cash flow,1492479280.15,1492.47928015,CNY m,Reported actual,"Reported, unit conversion",00-FY24-CFF,S337 pp92–101,00-CLM-002,Flows!C30
+00-FY24-FX,FY24,FX,FX effect on cash,38830803.48,38.83080348,CNY m,Reported actual,"Reported, unit conversion",00-FY24-FX,S337 pp92–101,00-CLM-002,Flows!C31
+00-FY24-Open,FY24,Open,Opening CCE,3233900968.55,3233.90096855,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Open,S337 pp92–101,00-CLM-002,Flows!C32
+00-FY24-Close,FY24,Close,Closing cash and equivalents,4987790480.51,4987.79048051,CNY m,Reported actual,"Reported, unit conversion",00-FY24-Close,S337 pp92–101,00-CLM-002,Flows!C33
+00-FY24-GP,FY24,GP,Gross profit,n/a,8066.5931339,CNY m,Derived actual,Rev-Cost,"00-FY24-Rev, 00-FY24-Cost",S337 pp92–101,00-CLM-001,Flows!C34
+00-FY24-GM,FY24,GM,Gross margin,n/a,0.338049582365717,ratio,Derived actual,GP/Rev,"00-FY24-Rev, 00-FY24-Cost",S337 pp92–101,00-CLM-001,Flows!C35
+00-FY24-NM,FY24,NM,Attributable margin,n/a,0.216723298500694,ratio,Derived actual,PAT/Rev,"00-FY24-PAT, 00-FY24-Rev",S337 pp92–101,00-CLM-001,Flows!C36
+00-FY24-ETR,FY24,ETR,Reported tax rate,n/a,0.112460845834953,ratio,Derived actual,Tax/PBT,"00-FY24-Tax, 00-FY24-PBT",S337 pp92–101,00-CLM-001,Flows!C37
+00-FY24-RDI,FY24,RDI,R&D expense / sales,n/a,0.0521338748851649,ratio,Derived actual,RD/Rev,"00-FY24-RD, 00-FY24-Rev",S337 pp92–101,00-CLM-001,Flows!C38
+00-FY24-Proxy,FY24,Proxy,Operating cash less capex,n/a,298.42563589,CNY m,Derived actual,CFO-Cap,"00-FY24-CFO, 00-FY24-Cap",S337 pp92–101,00-CLM-002,Flows!C39
+00-FY24-Conv,FY24,Conv,OCF / consolidated profit,n/a,0.589113072681659,ratio,Derived actual,CFO/NI,"00-FY24-CFO, 00-FY24-NI",S337 pp92–101,00-CLM-002 | 00-CLM-001,Flows!C40
+00-FY24-Gap,FY24,Gap,Profit to cash difference,n/a,2207.19218108,CNY m,Derived actual,NI-CFO,"00-FY24-NI, 00-FY24-CFO",S337 pp92–101,00-CLM-001 | 00-CLM-002,Flows!C41
+00-FY24-NRec,FY24,NRec,Net nonrecurring effect,n/a,103.12962956,CNY m,Derived actual,PAT-Core,"00-FY24-PAT, 00-FY24-Core",S337 pp92–101 | S155 §II metrics,00-CLM-001,Flows!C42
+00-FY25-Rev,FY25,Rev,Revenue,38239935640.67,38239.93564067,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Rev,S167 pp89–99,00-CLM-001,Flows!D5
+00-FY25-Cost,FY25,Cost,Cost of sales,22165537126.77,22165.53712677,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Cost,S167 pp89–99,00-CLM-001,Flows!D6
+00-FY25-Sell,FY25,Sell,Selling,226175162.01,226.17516201,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Sell,S167 pp89–99,00-CLM-001,Flows!D7
+00-FY25-Admin,FY25,Admin,Administrative,760874544.39,760.87454439,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Admin,S167 pp89–99,00-CLM-001,Flows!D8
+00-FY25-RD,FY25,RD,R&D expense,1615281749.38,1615.28174938,CNY m,Reported actual,"Reported, unit conversion",00-FY25-RD,S167 pp89–99,00-CLM-001,Flows!D9
+00-FY25-Fin,FY25,Fin,Finance expense,182798156.36,182.79815636,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Fin,S167 pp89–99,00-CLM-001,Flows!D10
+00-FY25-IG,FY25,IG,Investment income,378885034.92,378.88503492,CNY m,Reported actual,"Reported, unit conversion",00-FY25-IG,S167 pp89–99,00-CLM-001,Flows!D11
+00-FY25-FV,FY25,FV,Fair value change,13626372.58,13.62637258,CNY m,Reported actual,"Reported, unit conversion",00-FY25-FV,S167 pp89–99,00-CLM-001,Flows!D12
+00-FY25-OP,FY25,OP,PRC operating profit,13596919899.8,13596.9198998,CNY m,Reported actual,"Reported, unit conversion",00-FY25-OP,S167 pp89–99,00-CLM-001,Flows!D13
+00-FY25-PBT,FY25,PBT,Profit before tax,13599623819.76,13599.62381976,CNY m,Reported actual,"Reported, unit conversion",00-FY25-PBT,S167 pp89–99,00-CLM-001,Flows!D14
+00-FY25-Tax,FY25,Tax,Income tax expense,2019869711.77,2019.86971177,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Tax,S167 pp89–99,00-CLM-001,Flows!D15
+00-FY25-NI,FY25,NI,Consolidated net income,11579754107.99,11579.75410799,CNY m,Reported actual,"Reported, unit conversion",00-FY25-NI,S167 pp89–99,00-CLM-001,Flows!D16
+00-FY25-PAT,FY25,PAT,Attributable profit,10797254300.45,10797.25430045,CNY m,Reported actual,"Reported, unit conversion",00-FY25-PAT,S167 pp89–99,00-CLM-001,Flows!D17
+00-FY25-Core,FY25,Core,Parent profit ex nonrecurring items,10710053246.51,10710.05324651,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Core,S167 §II metrics,00-CLM-001,Flows!D18
+00-FY25-Ninc,FY25,Ninc,Profit to minority,782499807.54,782.49980754,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Ninc,S167 pp89–99,00-CLM-001,Flows!D19
+00-FY25-CFO,FY25,CFO,Operating cash flow,10896126160.03,10896.12616003,CNY m,Reported actual,"Reported, unit conversion",00-FY25-CFO,S167 pp89–99,00-CLM-002,Flows!D20
+00-FY25-Rec,FY25,Rec,Investment cash recovered,1003310023.42,1003.31002342,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Rec,S167 pp89–99,00-CLM-002,Flows!D21
+00-FY25-Cap,FY25,Cap,Long-asset cash purchases,2759994695.91,2759.99469591,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Cap,S167 pp89–99,00-CLM-002,Flows!D22
+00-FY25-IP,FY25,IP,Cash paid for investments,982697890,982.69789,CNY m,Reported actual,"Reported, unit conversion",00-FY25-IP,S167 pp89–99,00-CLM-002,Flows!D23
+00-FY25-CFI,FY25,CFI,Investing cash flow,-2618623181.72,-2618.62318172,CNY m,Reported actual,"Reported, unit conversion",00-FY25-CFI,S167 pp89–99,00-CLM-002,Flows!D24
+00-FY25-Raise,FY25,Raise,Cash from equity contributions,205313866.7,205.3138667,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Raise,S167 pp89–99,00-CLM-002,Flows!D25
+00-FY25-Draw,FY25,Draw,Cash borrowed,941217788.63,941.21778863,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Draw,S167 pp89–99,00-CLM-002,Flows!D26
+00-FY25-DebtR,FY25,DebtR,Cash debt repaid,2054880534.37,2054.88053437,CNY m,Reported actual,"Reported, unit conversion",00-FY25-DebtR,S167 pp89–99,00-CLM-002,Flows!D27
+00-FY25-Div,FY25,Div,Distributions and interest paid,1082737373.75,1082.73737375,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Div,S167 pp89–99,00-CLM-002,Flows!D28
+00-FY25-OtherF,FY25,OtherF,Other financing payments,152473983.19,152.47398319,CNY m,Reported actual,"Reported, unit conversion",00-FY25-OtherF,S167 pp89–99,00-CLM-002,Flows!D29
+00-FY25-CFF,FY25,CFF,Financing cash flow,-2143560235.98,-2143.56023598,CNY m,Reported actual,"Reported, unit conversion",00-FY25-CFF,S167 pp89–99,00-CLM-002,Flows!D30
+00-FY25-FX,FY25,FX,FX effect on cash,-177925789.8,-177.9257898,CNY m,Reported actual,"Reported, unit conversion",00-FY25-FX,S167 pp89–99,00-CLM-002,Flows!D31
+00-FY25-Open,FY25,Open,Opening CCE,4987790480.51,4987.79048051,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Open,S167 pp89–99,00-CLM-002,Flows!D32
+00-FY25-Close,FY25,Close,Closing cash and equivalents,10943807433.04,10943.80743304,CNY m,Reported actual,"Reported, unit conversion",00-FY25-Close,S167 pp89–99,00-CLM-002,Flows!D33
+00-FY25-GP,FY25,GP,Gross profit,n/a,16074.3985139,CNY m,Derived actual,Rev-Cost,"00-FY25-Rev, 00-FY25-Cost",S167 pp89–99,00-CLM-001,Flows!D34
+00-FY25-GM,FY25,GM,Gross margin,n/a,0.420356317148298,ratio,Derived actual,GP/Rev,"00-FY25-Rev, 00-FY25-Cost",S167 pp89–99,00-CLM-001,Flows!D35
+00-FY25-NM,FY25,NM,Attributable margin,n/a,0.282355451690839,ratio,Derived actual,PAT/Rev,"00-FY25-PAT, 00-FY25-Rev",S167 pp89–99,00-CLM-001,Flows!D36
+00-FY25-ETR,FY25,ETR,Reported tax rate,n/a,0.148523939966278,ratio,Derived actual,Tax/PBT,"00-FY25-Tax, 00-FY25-PBT",S167 pp89–99,00-CLM-001,Flows!D37
+00-FY25-RDI,FY25,RDI,R&D expense / sales,n/a,0.0422407026141035,ratio,Derived actual,RD/Rev,"00-FY25-RD, 00-FY25-Rev",S167 pp89–99,00-CLM-001,Flows!D38
+00-FY25-Proxy,FY25,Proxy,Operating cash less capex,n/a,8136.13146412,CNY m,Derived actual,CFO-Cap,"00-FY25-CFO, 00-FY25-Cap",S167 pp89–99,00-CLM-002,Flows!D39
+00-FY25-Conv,FY25,Conv,OCF / consolidated profit,n/a,0.940963517740994,ratio,Derived actual,CFO/NI,"00-FY25-CFO, 00-FY25-NI",S167 pp89–99,00-CLM-002 | 00-CLM-001,Flows!D40
+00-FY25-Gap,FY25,Gap,Profit to cash difference,n/a,683.62794796,CNY m,Derived actual,NI-CFO,"00-FY25-NI, 00-FY25-CFO",S167 pp89–99,00-CLM-001 | 00-CLM-002,Flows!D41
+00-FY25-NRec,FY25,NRec,Net nonrecurring effect,n/a,87.2010539399998,CNY m,Derived actual,PAT-Core,"00-FY25-PAT, 00-FY25-Core",S167 pp89–99 | S167 §II metrics,00-CLM-001,Flows!D42
+00-H125-Rev,H1:25,Rev,Revenue,14789074837.8,14789.0748378,CNY m,Reported actual,"Reported, unit conversion",00-H125-Rev,S081 pp51–61,00-CLM-001,Flows!E5
+00-H125-Cost,H1:25,Cost,Cost of sales,8972966839.76,8972.96683976,CNY m,Reported actual,"Reported, unit conversion",00-H125-Cost,S081 pp51–61,00-CLM-001,Flows!E6
+00-H125-Sell,H1:25,Sell,Selling,101087782.94,101.08778294,CNY m,Reported actual,"Reported, unit conversion",00-H125-Sell,S081 pp51–61,00-CLM-001,Flows!E7
+00-H125-Admin,H1:25,Admin,Administrative,290629849.92,290.62984992,CNY m,Reported actual,"Reported, unit conversion",00-H125-Admin,S081 pp51–61,00-CLM-001,Flows!E8
+00-H125-RD,H1:25,RD,R&D expense,585616998.59,585.61699859,CNY m,Reported actual,"Reported, unit conversion",00-H125-RD,S081 pp51–61,00-CLM-001,Flows!E9
+00-H125-Fin,H1:25,Fin,Finance expense,-39353732.96,-39.35373296,CNY m,Reported actual,"Reported, unit conversion",00-H125-Fin,S081 pp51–61,00-CLM-001,Flows!E10
+00-H125-IG,H1:25,IG,Investment income,65854820.32,65.85482032,CNY m,Reported actual,"Reported, unit conversion",00-H125-IG,S081 pp51–61,00-CLM-001,Flows!E11
+00-H125-FV,H1:25,FV,Fair value change,-824406.22,-0.82440622,CNY m,Reported actual,"Reported, unit conversion",00-H125-FV,S081 pp51–61,00-CLM-001,Flows!E12
+00-H125-OP,H1:25,OP,PRC operating profit,4877224013.35,4877.22401335,CNY m,Reported actual,"Reported, unit conversion",00-H125-OP,S081 pp51–61,00-CLM-001,Flows!E13
+00-H125-PBT,H1:25,PBT,Profit before tax,4881138522.75,4881.13852275,CNY m,Reported actual,"Reported, unit conversion",00-H125-PBT,S081 pp51–61,00-CLM-001,Flows!E14
+00-H125-Tax,H1:25,Tax,Income tax expense,638681032.43,638.68103243,CNY m,Reported actual,"Reported, unit conversion",00-H125-Tax,S081 pp51–61,00-CLM-001,Flows!E15
+00-H125-NI,H1:25,NI,Consolidated net income,4242457490.32,4242.45749032,CNY m,Reported actual,"Reported, unit conversion",00-H125-NI,S081 pp51–61,00-CLM-001,Flows!E16
+00-H125-PAT,H1:25,PAT,Attributable profit,3995115384.7,3995.1153847,CNY m,Reported actual,"Reported, unit conversion",00-H125-PAT,S081 pp51–61,00-CLM-001,Flows!E17
+00-H125-Core,H1:25,Core,Parent profit ex nonrecurring items,3975381594.87,3975.38159487,CNY m,Reported actual,"Reported, unit conversion",00-H125-Core,S081 §II metrics,00-CLM-001,Flows!E18
+00-H125-Ninc,H1:25,Ninc,Profit to minority,247342105.62,247.34210562,CNY m,Reported actual,"Reported, unit conversion",00-H125-Ninc,S081 pp51–61,00-CLM-001,Flows!E19
+00-H125-CFO,H1:25,CFO,Operating cash flow,3218463287.3,3218.4632873,CNY m,Reported actual,"Reported, unit conversion",00-H125-CFO,S081 pp51–61,00-CLM-002,Flows!E20
+00-H125-Rec,H1:25,Rec,Investment cash recovered,962391744.52,962.39174452,CNY m,Reported actual,"Reported, unit conversion",00-H125-Rec,S081 pp51–61,00-CLM-002,Flows!E21
+00-H125-Cap,H1:25,Cap,Long-asset cash purchases,953722044.05,953.72204405,CNY m,Reported actual,"Reported, unit conversion",00-H125-Cap,S081 pp51–61,00-CLM-002,Flows!E22
+00-H125-IP,H1:25,IP,Cash paid for investments,714083536.17,714.08353617,CNY m,Reported actual,"Reported, unit conversion",00-H125-IP,S081 pp51–61,00-CLM-002,Flows!E23
+00-H125-CFI,H1:25,CFI,Investing cash flow,-695728486.38,-695.72848638,CNY m,Reported actual,"Reported, unit conversion",00-H125-CFI,S081 pp51–61,00-CLM-002,Flows!E24
+00-H125-Raise,H1:25,Raise,Cash from equity contributions,166446091.7,166.4460917,CNY m,Reported actual,"Reported, unit conversion",00-H125-Raise,S081 pp51–61,00-CLM-002,Flows!E25
+00-H125-Draw,H1:25,Draw,Cash borrowed,600554340,600.55434,CNY m,Reported actual,"Reported, unit conversion",00-H125-Draw,S081 pp51–61,00-CLM-002,Flows!E26
+00-H125-DebtR,H1:25,DebtR,Cash debt repaid,536179000,536.179,CNY m,Reported actual,"Reported, unit conversion",00-H125-DebtR,S081 pp51–61,00-CLM-002,Flows!E27
+00-H125-Div,H1:25,Div,Distributions and interest paid,591122432.89,591.12243289,CNY m,Reported actual,"Reported, unit conversion",00-H125-Div,S081 pp51–61,00-CLM-002,Flows!E28
+00-H125-OtherF,H1:25,OtherF,Other financing payments,6231670.42,6.23167042,CNY m,Reported actual,"Reported, unit conversion",00-H125-OtherF,S081 pp51–61,00-CLM-002,Flows!E29
+00-H125-CFF,H1:25,CFF,Financing cash flow,-366532671.61,-366.53267161,CNY m,Reported actual,"Reported, unit conversion",00-H125-CFF,S081 pp51–61,00-CLM-002,Flows!E30
+00-H125-FX,H1:25,FX,FX effect on cash,-16809195.81,-16.80919581,CNY m,Reported actual,"Reported, unit conversion",00-H125-FX,S081 pp51–61,00-CLM-002,Flows!E31
+00-H125-Open,H1:25,Open,Opening CCE,4987790480.51,4987.79048051,CNY m,Reported actual,"Reported, unit conversion",00-H125-Open,S081 pp51–61,00-CLM-002,Flows!E32
+00-H125-Close,H1:25,Close,Closing cash and equivalents,7127183414.01,7127.18341401,CNY m,Reported actual,"Reported, unit conversion",00-H125-Close,S081 pp51–61,00-CLM-002,Flows!E33
+00-H125-GP,H1:25,GP,Gross profit,n/a,5816.10799804,CNY m,Derived actual,Rev-Cost,"00-H125-Rev, 00-H125-Cost",S081 pp51–61,00-CLM-001,Flows!E34
+00-H125-GM,H1:25,GM,Gross margin,n/a,0.393270577221935,ratio,Derived actual,GP/Rev,"00-H125-Rev, 00-H125-Cost",S081 pp51–61,00-CLM-001,Flows!E35
+00-H125-NM,H1:25,NM,Attributable margin,n/a,0.270139642169416,ratio,Derived actual,PAT/Rev,"00-H125-PAT, 00-H125-Rev",S081 pp51–61,00-CLM-001,Flows!E36
+00-H125-ETR,H1:25,ETR,Reported tax rate,n/a,0.13084673369814,ratio,Derived actual,Tax/PBT,"00-H125-Tax, 00-H125-PBT",S081 pp51–61,00-CLM-001,Flows!E37
+00-H125-RDI,H1:25,RDI,R&D expense / sales,n/a,0.0395979467960496,ratio,Derived actual,RD/Rev,"00-H125-RD, 00-H125-Rev",S081 pp51–61,00-CLM-001,Flows!E38
+00-H125-Proxy,H1:25,Proxy,Operating cash less capex,n/a,2264.74124325,CNY m,Derived actual,CFO-Cap,"00-H125-CFO, 00-H125-Cap",S081 pp51–61,00-CLM-002,Flows!E39
+00-H125-Conv,H1:25,Conv,OCF / consolidated profit,n/a,0.758631829462889,ratio,Derived actual,CFO/NI,"00-H125-CFO, 00-H125-NI",S081 pp51–61,00-CLM-002 | 00-CLM-001,Flows!E40
+00-H125-Gap,H1:25,Gap,Profit to cash difference,n/a,1023.99420302,CNY m,Derived actual,NI-CFO,"00-H125-NI, 00-H125-CFO",S081 pp51–61,00-CLM-001 | 00-CLM-002,Flows!E41
+00-H125-NRec,H1:25,NRec,Net nonrecurring effect,n/a,19.7337898299998,CNY m,Derived actual,PAT-Core,"00-H125-PAT, 00-H125-Core",S081 pp51–61 | S081 §II metrics,00-CLM-001,Flows!E42
+00-H126-Rev,H1:26,Rev,Revenue,41777861795.03,41777.86179503,CNY m,Reported actual,"Reported, unit conversion",00-H126-Rev,S081 pp51–61,00-CLM-001,Flows!F5
+00-H126-Cost,H1:26,Cost,Cost of sales,22454688140.44,22454.68814044,CNY m,Reported actual,"Reported, unit conversion",00-H126-Cost,S081 pp51–61,00-CLM-001,Flows!F6
+00-H126-Sell,H1:26,Sell,Selling,157903349.39,157.90334939,CNY m,Reported actual,"Reported, unit conversion",00-H126-Sell,S081 pp51–61,00-CLM-001,Flows!F7
+00-H126-Admin,H1:26,Admin,Administrative,766600088.69,766.60008869,CNY m,Reported actual,"Reported, unit conversion",00-H126-Admin,S081 pp51–61,00-CLM-001,Flows!F8
+00-H126-RD,H1:26,RD,R&D expense,1153028870.98,1153.02887098,CNY m,Reported actual,"Reported, unit conversion",00-H126-RD,S081 pp51–61,00-CLM-001,Flows!F9
+00-H126-Fin,H1:26,Fin,Finance expense,562247445.89,562.24744589,CNY m,Reported actual,"Reported, unit conversion",00-H126-Fin,S081 pp51–61,00-CLM-001,Flows!F10
+00-H126-IG,H1:26,IG,Investment income,189517732.88,189.51773288,CNY m,Reported actual,"Reported, unit conversion",00-H126-IG,S081 pp51–61,00-CLM-001,Flows!F11
+00-H126-FV,H1:26,FV,Fair value change,537120000,537.12,CNY m,Reported actual,"Reported, unit conversion",00-H126-FV,S081 pp51–61,00-CLM-001,Flows!F12
+00-H126-OP,H1:26,OP,PRC operating profit,17231320005.52,17231.32000552,CNY m,Reported actual,"Reported, unit conversion",00-H126-OP,S081 pp51–61,00-CLM-001,Flows!F13
+00-H126-PBT,H1:26,PBT,Profit before tax,17230602545.84,17230.60254584,CNY m,Reported actual,"Reported, unit conversion",00-H126-PBT,S081 pp51–61,00-CLM-001,Flows!F14
+00-H126-Tax,H1:26,Tax,Income tax expense,2497175782.71,2497.17578271,CNY m,Reported actual,"Reported, unit conversion",00-H126-Tax,S081 pp51–61,00-CLM-001,Flows!F15
+00-H126-NI,H1:26,NI,Consolidated net income,14733426763.13,14733.42676313,CNY m,Reported actual,"Reported, unit conversion",00-H126-NI,S081 pp51–61,00-CLM-001,Flows!F16
+00-H126-PAT,H1:26,PAT,Attributable profit,13651149693.27,13651.14969327,CNY m,Reported actual,"Reported, unit conversion",00-H126-PAT,S081 pp51–61,00-CLM-001,Flows!F17
+00-H126-Core,H1:26,Core,Parent profit ex nonrecurring items,13091597476.79,13091.59747679,CNY m,Reported actual,"Reported, unit conversion",00-H126-Core,S081 §II metrics,00-CLM-001,Flows!F18
+00-H126-Ninc,H1:26,Ninc,Profit to minority,1082277069.86,1082.27706986,CNY m,Reported actual,"Reported, unit conversion",00-H126-Ninc,S081 pp51–61,00-CLM-001,Flows!F19
+00-H126-CFO,H1:26,CFO,Operating cash flow,1799674832.02,1799.67483202,CNY m,Reported actual,"Reported, unit conversion",00-H126-CFO,S081 pp51–61,00-CLM-002,Flows!F20
+00-H126-Rec,H1:26,Rec,Investment cash recovered,41132223.95,41.13222395,CNY m,Reported actual,"Reported, unit conversion",00-H126-Rec,S081 pp51–61,00-CLM-002,Flows!F21
+00-H126-Cap,H1:26,Cap,Long-asset cash purchases,4802161195.37,4802.16119537,CNY m,Reported actual,"Reported, unit conversion",00-H126-Cap,S081 pp51–61,00-CLM-002,Flows!F22
+00-H126-IP,H1:26,IP,Cash paid for investments,2174696000,2174.696,CNY m,Reported actual,"Reported, unit conversion",00-H126-IP,S081 pp51–61,00-CLM-002,Flows!F23
+00-H126-CFI,H1:26,CFI,Investing cash flow,-6816325924.25,-6816.32592425,CNY m,Reported actual,"Reported, unit conversion",00-H126-CFI,S081 pp51–61,00-CLM-002,Flows!F24
+00-H126-Raise,H1:26,Raise,Cash from equity contributions,1831916878.46,1831.91687846,CNY m,Reported actual,"Reported, unit conversion",00-H126-Raise,S081 pp51–61,00-CLM-002,Flows!F25
+00-H126-Draw,H1:26,Draw,Cash borrowed,366245944.18,366.24594418,CNY m,Reported actual,"Reported, unit conversion",00-H126-Draw,S081 pp51–61,00-CLM-002,Flows!F26
+00-H126-DebtR,H1:26,DebtR,Cash debt repaid,181690000,181.69,CNY m,Reported actual,"Reported, unit conversion",00-H126-DebtR,S081 pp51–61,00-CLM-002,Flows!F27
+00-H126-Div,H1:26,Div,Distributions and interest paid,1129848921.97,1129.84892197,CNY m,Reported actual,"Reported, unit conversion",00-H126-Div,S081 pp51–61,00-CLM-002,Flows!F28
+00-H126-OtherF,H1:26,OtherF,Other financing payments,47531782.97,47.53178297,CNY m,Reported actual,"Reported, unit conversion",00-H126-OtherF,S081 pp51–61,00-CLM-002,Flows!F29
+00-H126-CFF,H1:26,CFF,Financing cash flow,839092117.7,839.0921177,CNY m,Reported actual,"Reported, unit conversion",00-H126-CFF,S081 pp51–61,00-CLM-002,Flows!F30
+00-H126-FX,H1:26,FX,FX effect on cash,-402575377.72,-402.57537772,CNY m,Reported actual,"Reported, unit conversion",00-H126-FX,S081 pp51–61,00-CLM-002,Flows!F31
+00-H126-Open,H1:26,Open,Opening CCE,10943807433.04,10943.80743304,CNY m,Reported actual,"Reported, unit conversion",00-H126-Open,S081 pp51–61,00-CLM-002,Flows!F32
+00-H126-Close,H1:26,Close,Closing cash and equivalents,6363673080.79,6363.67308079,CNY m,Reported actual,"Reported, unit conversion",00-H126-Close,S081 pp51–61,00-CLM-002,Flows!F33
+00-H126-GP,H1:26,GP,Gross profit,n/a,19323.17365459,CNY m,Derived actual,Rev-Cost,"00-H126-Rev, 00-H126-Cost",S081 pp51–61,00-CLM-001,Flows!F34
+00-H126-GM,H1:26,GM,Gross margin,n/a,0.46252184349197,ratio,Derived actual,GP/Rev,"00-H126-Rev, 00-H126-Cost",S081 pp51–61,00-CLM-001,Flows!F35
+00-H126-NM,H1:26,NM,Attributable margin,n/a,0.32675558553583,ratio,Derived actual,PAT/Rev,"00-H126-PAT, 00-H126-Rev",S081 pp51–61,00-CLM-001,Flows!F36
+00-H126-ETR,H1:26,ETR,Reported tax rate,n/a,0.144926782221722,ratio,Derived actual,Tax/PBT,"00-H126-Tax, 00-H126-PBT",S081 pp51–61,00-CLM-001,Flows!F37
+00-H126-RDI,H1:26,RDI,R&D expense / sales,n/a,0.0275990398129271,ratio,Derived actual,RD/Rev,"00-H126-RD, 00-H126-Rev",S081 pp51–61,00-CLM-001,Flows!F38
+00-H126-Proxy,H1:26,Proxy,Operating cash less capex,n/a,-3002.48636335,CNY m,Derived actual,CFO-Cap,"00-H126-CFO, 00-H126-Cap",S081 pp51–61,00-CLM-002,Flows!F39
+00-H126-Conv,H1:26,Conv,OCF / consolidated profit,n/a,0.122149100881516,ratio,Derived actual,CFO/NI,"00-H126-CFO, 00-H126-NI",S081 pp51–61,00-CLM-002 | 00-CLM-001,Flows!F40
+00-H126-Gap,H1:26,Gap,Profit to cash difference,n/a,12933.75193111,CNY m,Derived actual,NI-CFO,"00-H126-NI, 00-H126-CFO",S081 pp51–61,00-CLM-001 | 00-CLM-002,Flows!F41
+00-H126-NRec,H1:26,NRec,Net nonrecurring effect,n/a,559.55221648,CNY m,Derived actual,PAT-Core,"00-H126-PAT, 00-H126-Core",S081 pp51–61 | S081 §II metrics,00-CLM-001,Flows!F42
+00-9M25-Rev,9M:25,Rev,Revenue,25004800851.32,25004.80085132,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Rev,S034 pp7–14,00-CLM-001,Flows!G5
+00-9M25-Cost,9M:25,Cost,Cost of sales,14817557730.96,14817.55773096,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Cost,S034 pp7–14,00-CLM-001,Flows!G6
+00-9M25-Sell,9M:25,Sell,Selling,160863076.07,160.86307607,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Sell,S034 pp7–14,00-CLM-001,Flows!G7
+00-9M25-Admin,9M:25,Admin,Administrative,506179450.72,506.17945072,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Admin,S034 pp7–14,00-CLM-001,Flows!G8
+00-9M25-RD,9M:25,RD,R&D expense,945331888.65,945.33188865,CNY m,Reported actual,"Reported, unit conversion",00-9M25-RD,S034 pp7–14,00-CLM-001,Flows!G9
+00-9M25-Fin,9M:25,Fin,Finance expense,43441326.62,43.44132662,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Fin,S034 pp7–14,00-CLM-001,Flows!G10
+00-9M25-IG,9M:25,IG,Investment income,328669395.44,328.66939544,CNY m,Reported actual,"Reported, unit conversion",00-9M25-IG,S034 pp7–14,00-CLM-001,Flows!G11
+00-9M25-FV,9M:25,FV,Fair value change,-3520597.44,-3.52059744,CNY m,Reported actual,"Reported, unit conversion",00-9M25-FV,S034 pp7–14,00-CLM-001,Flows!G12
+00-9M25-OP,9M:25,OP,PRC operating profit,8838676999.07,8838.67699907,CNY m,Reported actual,"Reported, unit conversion",00-9M25-OP,S034 pp7–14,00-CLM-001,Flows!G13
+00-9M25-PBT,9M:25,PBT,Profit before tax,8840494105.85,8840.49410585,CNY m,Reported actual,"Reported, unit conversion",00-9M25-PBT,S034 pp7–14,00-CLM-001,Flows!G14
+00-9M25-Tax,9M:25,Tax,Income tax expense,1270763014.33,1270.76301433,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Tax,S034 pp7–14,00-CLM-001,Flows!G15
+00-9M25-NI,9M:25,NI,Consolidated net income,7569731091.52,7569.73109152,CNY m,Reported actual,"Reported, unit conversion",00-9M25-NI,S034 pp7–14,00-CLM-001,Flows!G16
+00-9M25-PAT,9M:25,PAT,Attributable profit,7131932436.7,7131.9324367,CNY m,Reported actual,"Reported, unit conversion",00-9M25-PAT,S034 pp7–14,00-CLM-001,Flows!G17
+00-9M25-Core,9M:25,Core,Parent profit ex nonrecurring items,7083699712.66,7083.69971266,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Core,S259 §I metrics,00-CLM-001,Flows!G18
+00-9M25-Ninc,9M:25,Ninc,Profit to minority,437798654.82,437.79865482,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Ninc,S034 pp7–14,00-CLM-001,Flows!G19
+00-9M25-CFO,9M:25,CFO,Operating cash flow,5454821227.43,5454.82122743,CNY m,Reported actual,"Reported, unit conversion",00-9M25-CFO,S034 pp7–14,00-CLM-002,Flows!G20
+00-9M25-Rec,9M:25,Rec,Investment cash recovered,999498809.41,999.49880941,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Rec,S034 pp7–14,00-CLM-002,Flows!G21
+00-9M25-Cap,9M:25,Cap,Long-asset cash purchases,1614538256.06,1614.53825606,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Cap,S034 pp7–14,00-CLM-002,Flows!G22
+00-9M25-IP,9M:25,IP,Cash paid for investments,772264556.69,772.26455669,CNY m,Reported actual,"Reported, unit conversion",00-9M25-IP,S034 pp7–14,00-CLM-002,Flows!G23
+00-9M25-CFI,9M:25,CFI,Investing cash flow,-1304371835.37,-1304.37183537,CNY m,Reported actual,"Reported, unit conversion",00-9M25-CFI,S034 pp7–14,00-CLM-002,Flows!G24
+00-9M25-Raise,9M:25,Raise,Cash from equity contributions,208284948.09,208.28494809,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Raise,S034 pp7–14,00-CLM-002,Flows!G25
+00-9M25-Draw,9M:25,Draw,Cash borrowed,860573320,860.57332,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Draw,S034 pp7–14,00-CLM-002,Flows!G26
+00-9M25-DebtR,9M:25,DebtR,Cash debt repaid,1792980534.37,1792.98053437,CNY m,Reported actual,"Reported, unit conversion",00-9M25-DebtR,S034 pp7–14,00-CLM-002,Flows!G27
+00-9M25-Div,9M:25,Div,Distributions and interest paid,607470690.94,607.47069094,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Div,S034 pp7–14,00-CLM-002,Flows!G28
+00-9M25-OtherF,9M:25,OtherF,Other financing payments,11516867.52,11.51686752,CNY m,Reported actual,"Reported, unit conversion",00-9M25-OtherF,S034 pp7–14,00-CLM-002,Flows!G29
+00-9M25-CFF,9M:25,CFF,Financing cash flow,-1343109824.74,-1343.10982474,CNY m,Reported actual,"Reported, unit conversion",00-9M25-CFF,S034 pp7–14,00-CLM-002,Flows!G30
+00-9M25-FX,9M:25,FX,FX effect on cash,-52515487.27,-52.51548727,CNY m,Reported actual,"Reported, unit conversion",00-9M25-FX,S034 pp7–14,00-CLM-002,Flows!G31
+00-9M25-Open,9M:25,Open,Opening CCE,4987790480.51,4987.79048051,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Open,S034 pp7–14,00-CLM-002,Flows!G32
+00-9M25-Close,9M:25,Close,Closing cash and equivalents,7742614560.56,7742.61456056,CNY m,Reported actual,"Reported, unit conversion",00-9M25-Close,S034 pp7–14,00-CLM-002,Flows!G33
+00-9M25-GP,9M:25,GP,Gross profit,n/a,10187.24312036,CNY m,Derived actual,Rev-Cost,"00-9M25-Rev, 00-9M25-Cost",S034 pp7–14,00-CLM-001,Flows!G34
+00-9M25-GM,9M:25,GM,Gross margin,n/a,0.407411487935215,ratio,Derived actual,GP/Rev,"00-9M25-Rev, 00-9M25-Cost",S034 pp7–14,00-CLM-001,Flows!G35
+00-9M25-NM,9M:25,NM,Attributable margin,n/a,0.285222525030569,ratio,Derived actual,PAT/Rev,"00-9M25-PAT, 00-9M25-Rev",S034 pp7–14,00-CLM-001,Flows!G36
+00-9M25-ETR,9M:25,ETR,Reported tax rate,n/a,0.143743437766572,ratio,Derived actual,Tax/PBT,"00-9M25-Tax, 00-9M25-PBT",S034 pp7–14,00-CLM-001,Flows!G37
+00-9M25-RDI,9M:25,RDI,R&D expense / sales,n/a,0.0378060155036226,ratio,Derived actual,RD/Rev,"00-9M25-RD, 00-9M25-Rev",S034 pp7–14,00-CLM-001,Flows!G38
+00-9M25-Proxy,9M:25,Proxy,Operating cash less capex,n/a,3840.28297137,CNY m,Derived actual,CFO-Cap,"00-9M25-CFO, 00-9M25-Cap",S034 pp7–14,00-CLM-002,Flows!G39
+00-9M25-Conv,9M:25,Conv,OCF / consolidated profit,n/a,0.720609644052055,ratio,Derived actual,CFO/NI,"00-9M25-CFO, 00-9M25-NI",S034 pp7–14,00-CLM-002 | 00-CLM-001,Flows!G40
+00-9M25-Gap,9M:25,Gap,Profit to cash difference,n/a,2114.90986409,CNY m,Derived actual,NI-CFO,"00-9M25-NI, 00-9M25-CFO",S034 pp7–14,00-CLM-001 | 00-CLM-002,Flows!G41
+00-9M25-NRec,9M:25,NRec,Net nonrecurring effect,n/a,48.23272404,CNY m,Derived actual,PAT-Core,"00-9M25-PAT, 00-9M25-Core",S034 pp7–14 | S259 §I metrics,00-CLM-001,Flows!G42
+00-9M26-Rev,9M:26,Rev,Revenue,69547057722.09,69547.05772209,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Rev,S034 pp7–14,00-CLM-001,Flows!H5
+00-9M26-Cost,9M:26,Cost,Cost of sales,37280891704.47,37280.89170447,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Cost,S034 pp7–14,00-CLM-001,Flows!H6
+00-9M26-Sell,9M:26,Sell,Selling,231237921.56,231.23792156,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Sell,S034 pp7–14,00-CLM-001,Flows!H7
+00-9M26-Admin,9M:26,Admin,Administrative,1124947975.59,1124.94797559,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Admin,S034 pp7–14,00-CLM-001,Flows!H8
+00-9M26-RD,9M:26,RD,R&D expense,1862681590.25,1862.68159025,CNY m,Reported actual,"Reported, unit conversion",00-9M26-RD,S034 pp7–14,00-CLM-001,Flows!H9
+00-9M26-Fin,9M:26,Fin,Finance expense,1136463524.56,1136.46352456,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Fin,S034 pp7–14,00-CLM-001,Flows!H10
+00-9M26-IG,9M:26,IG,Investment income,227933772.98,227.93377298,CNY m,Reported actual,"Reported, unit conversion",00-9M26-IG,S034 pp7–14,00-CLM-001,Flows!H11
+00-9M26-FV,9M:26,FV,Fair value change,-48587964.09,-48.58796409,CNY m,Reported actual,"Reported, unit conversion",00-9M26-FV,S034 pp7–14,00-CLM-001,Flows!H12
+00-9M26-OP,9M:26,OP,PRC operating profit,27843457180.32,27843.45718032,CNY m,Reported actual,"Reported, unit conversion",00-9M26-OP,S034 pp7–14,00-CLM-001,Flows!H13
+00-9M26-PBT,9M:26,PBT,Profit before tax,27837815550.4,27837.8155504,CNY m,Reported actual,"Reported, unit conversion",00-9M26-PBT,S034 pp7–14,00-CLM-001,Flows!H14
+00-9M26-Tax,9M:26,Tax,Income tax expense,3742406411.82,3742.40641182,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Tax,S034 pp7–14,00-CLM-001,Flows!H15
+00-9M26-NI,9M:26,NI,Consolidated net income,24095409138.58,24095.40913858,CNY m,Reported actual,"Reported, unit conversion",00-9M26-NI,S034 pp7–14,00-CLM-001,Flows!H16
+00-9M26-PAT,9M:26,PAT,Attributable profit,22237939006.75,22237.93900675,CNY m,Reported actual,"Reported, unit conversion",00-9M26-PAT,S034 pp7–14,00-CLM-001,Flows!H17
+00-9M26-Core,9M:26,Core,Parent profit ex nonrecurring items,22109670247.43,22109.67024743,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Core,S034 §I metrics,00-CLM-001,Flows!H18
+00-9M26-Ninc,9M:26,Ninc,Profit to minority,1857470131.83,1857.47013183,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Ninc,S034 pp7–14,00-CLM-001,Flows!H19
+00-9M26-CFO,9M:26,CFO,Operating cash flow,8008444194.49,8008.44419449,CNY m,Reported actual,"Reported, unit conversion",00-9M26-CFO,S034 pp7–14,00-CLM-002,Flows!H20
+00-9M26-Rec,9M:26,Rec,Investment cash recovered,190309350.95,190.30935095,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Rec,S034 pp7–14,00-CLM-002,Flows!H21
+00-9M26-Cap,9M:26,Cap,Long-asset cash purchases,9160875564.49,9160.87556449,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Cap,S034 pp7–14,00-CLM-002,Flows!H22
+00-9M26-IP,9M:26,IP,Cash paid for investments,3566447508.64,3566.44750864,CNY m,Reported actual,"Reported, unit conversion",00-9M26-IP,S034 pp7–14,00-CLM-002,Flows!H23
+00-9M26-CFI,9M:26,CFI,Investing cash flow,-12417298134.89,-12417.29813489,CNY m,Reported actual,"Reported, unit conversion",00-9M26-CFI,S034 pp7–14,00-CLM-002,Flows!H24
+00-9M26-Raise,9M:26,Raise,Cash from equity contributions,54543878820.86,54543.87882086,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Raise,S034 pp7–14,00-CLM-002,Flows!H25
+00-9M26-Draw,9M:26,Draw,Cash borrowed,453969708.6,453.9697086,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Draw,S034 pp7–14,00-CLM-002,Flows!H26
+00-9M26-DebtR,9M:26,DebtR,Cash debt repaid,417966603.33,417.96660333,CNY m,Reported actual,"Reported, unit conversion",00-9M26-DebtR,S034 pp7–14,00-CLM-002,Flows!H27
+00-9M26-Div,9M:26,Div,Distributions and interest paid,1506156716.7,1506.1567167,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Div,S034 pp7–14,00-CLM-002,Flows!H28
+00-9M26-OtherF,9M:26,OtherF,Other financing payments,5127497446.2,5127.4974462,CNY m,Reported actual,"Reported, unit conversion",00-9M26-OtherF,S034 pp7–14,00-CLM-002,Flows!H29
+00-9M26-CFF,9M:26,CFF,Financing cash flow,47946227763.23,47946.22776323,CNY m,Reported actual,"Reported, unit conversion",00-9M26-CFF,S034 pp7–14,00-CLM-002,Flows!H30
+00-9M26-FX,9M:26,FX,FX effect on cash,-991714134.9,-991.7141349,CNY m,Reported actual,"Reported, unit conversion",00-9M26-FX,S034 pp7–14,00-CLM-002,Flows!H31
+00-9M26-Open,9M:26,Open,Opening CCE,10943807433.04,10943.80743304,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Open,S034 pp7–14,00-CLM-002,Flows!H32
+00-9M26-Close,9M:26,Close,Closing cash and equivalents,53489467120.97,53489.46712097,CNY m,Reported actual,"Reported, unit conversion",00-9M26-Close,S034 pp7–14,00-CLM-002,Flows!H33
+00-9M26-GP,9M:26,GP,Gross profit,n/a,32266.16601762,CNY m,Derived actual,Rev-Cost,"00-9M26-Rev, 00-9M26-Cost",S034 pp7–14,00-CLM-001,Flows!H34
+00-9M26-GM,9M:26,GM,Gross margin,n/a,0.463947247726217,ratio,Derived actual,GP/Rev,"00-9M26-Rev, 00-9M26-Cost",S034 pp7–14,00-CLM-001,Flows!H35
+00-9M26-NM,9M:26,NM,Attributable margin,n/a,0.319753843442418,ratio,Derived actual,PAT/Rev,"00-9M26-PAT, 00-9M26-Rev",S034 pp7–14,00-CLM-001,Flows!H36
+00-9M26-ETR,9M:26,ETR,Reported tax rate,n/a,0.134436066114614,ratio,Derived actual,Tax/PBT,"00-9M26-Tax, 00-9M26-PBT",S034 pp7–14,00-CLM-001,Flows!H37
+00-9M26-RDI,9M:26,RDI,R&D expense / sales,n/a,0.0267830394449363,ratio,Derived actual,RD/Rev,"00-9M26-RD, 00-9M26-Rev",S034 pp7–14,00-CLM-001,Flows!H38
+00-9M26-Proxy,9M:26,Proxy,Operating cash less capex,n/a,-1152.43137,CNY m,Derived actual,CFO-Cap,"00-9M26-CFO, 00-9M26-Cap",S034 pp7–14,00-CLM-002,Flows!H39
+00-9M26-Conv,9M:26,Conv,OCF / consolidated profit,n/a,0.332363901705549,ratio,Derived actual,CFO/NI,"00-9M26-CFO, 00-9M26-NI",S034 pp7–14,00-CLM-002 | 00-CLM-001,Flows!H40
+00-9M26-Gap,9M:26,Gap,Profit to cash difference,n/a,16086.96494409,CNY m,Derived actual,NI-CFO,"00-9M26-NI, 00-9M26-CFO",S034 pp7–14,00-CLM-001 | 00-CLM-002,Flows!H41
+00-9M26-NRec,9M:26,NRec,Net nonrecurring effect,n/a,128.268759319999,CNY m,Derived actual,PAT-Core,"00-9M26-PAT, 00-9M26-Core",S034 pp7–14 | S034 §I metrics,00-CLM-001,Flows!H42
+00-Q125-Rev,Q1:25,Rev,Revenue,6674176487.23,6674.17648723,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Rev,S140 pp7–13,00-CLM-001,Flows!I5
+00-Q125-Cost,Q1:25,Cost,Cost of sales,4224687051.6,4224.6870516,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Cost,S140 pp7–13,00-CLM-001,Flows!I6
+00-Q125-Sell,Q1:25,Sell,Selling,50101677.64,50.10167764,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Sell,S140 pp7–13,00-CLM-001,Flows!I7
+00-Q125-Admin,Q1:25,Admin,Administrative,148387848.99,148.38784899,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Admin,S140 pp7–13,00-CLM-001,Flows!I8
+00-Q125-RD,Q1:25,RD,R&D expense,290341050.19,290.34105019,CNY m,Reported actual,"Reported, unit conversion",00-Q125-RD,S140 pp7–13,00-CLM-001,Flows!I9
+00-Q125-Fin,Q1:25,Fin,Finance expense,-17293764.22,-17.29376422,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Fin,S140 pp7–13,00-CLM-001,Flows!I10
+00-Q125-IG,Q1:25,IG,Investment income,22372689.87,22.37268987,CNY m,Reported actual,"Reported, unit conversion",00-Q125-IG,S140 pp7–13,00-CLM-001,Flows!I11
+00-Q125-FV,Q1:25,FV,Fair value change,Unknown,Unknown,CNY m,Unknown,"Reported, unit conversion",00-Q125-FV,S140 pp7–13,00-CLM-001,Flows!I12
+00-Q125-OP,Q1:25,OP,PRC operating profit,1988732286.17,1988.73228617,CNY m,Reported actual,"Reported, unit conversion",00-Q125-OP,S140 pp7–13,00-CLM-001,Flows!I13
+00-Q125-PBT,Q1:25,PBT,Profit before tax,1989783028.92,1989.78302892,CNY m,Reported actual,"Reported, unit conversion",00-Q125-PBT,S140 pp7–13,00-CLM-001,Flows!I14
+00-Q125-Tax,Q1:25,Tax,Income tax expense,299267678.3,299.2676783,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Tax,S140 pp7–13,00-CLM-001,Flows!I15
+00-Q125-NI,Q1:25,NI,Consolidated net income,1690515350.62,1690.51535062,CNY m,Reported actual,"Reported, unit conversion",00-Q125-NI,S140 pp7–13,00-CLM-001,Flows!I16
+00-Q125-PAT,Q1:25,PAT,Attributable profit,1582876128.67,1582.87612867,CNY m,Reported actual,"Reported, unit conversion",00-Q125-PAT,S140 pp7–13,00-CLM-001,Flows!I17
+00-Q125-Core,Q1:25,Core,Parent profit ex nonrecurring items,1568385287.19,1568.38528719,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Core,S140 §I metrics,00-CLM-001,Flows!I18
+00-Q125-Ninc,Q1:25,Ninc,Profit to minority,107639221.95,107.63922195,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Ninc,S140 pp7–13,00-CLM-001,Flows!I19
+00-Q125-CFO,Q1:25,CFO,Operating cash flow,2164459570.16,2164.45957016,CNY m,Reported actual,"Reported, unit conversion",00-Q125-CFO,S140 pp7–13,00-CLM-002,Flows!I20
+00-Q125-Rec,Q1:25,Rec,Investment cash recovered,642517005.9,642.5170059,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Rec,S140 pp7–13,00-CLM-002,Flows!I21
+00-Q125-Cap,Q1:25,Cap,Long-asset cash purchases,401563087.29,401.56308729,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Cap,S140 pp7–13,00-CLM-002,Flows!I22
+00-Q125-IP,Q1:25,IP,Cash paid for investments,398278240,398.27824,CNY m,Reported actual,"Reported, unit conversion",00-Q125-IP,S140 pp7–13,00-CLM-002,Flows!I23
+00-Q125-CFI,Q1:25,CFI,Investing cash flow,-150887659.51,-150.88765951,CNY m,Reported actual,"Reported, unit conversion",00-Q125-CFI,S140 pp7–13,00-CLM-002,Flows!I24
+00-Q125-Raise,Q1:25,Raise,Cash from equity contributions,611745.51,0.61174551,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Raise,S140 pp7–13,00-CLM-002,Flows!I25
+00-Q125-Draw,Q1:25,Draw,Cash borrowed,156531000,156.531,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Draw,S140 pp7–13,00-CLM-002,Flows!I26
+00-Q125-DebtR,Q1:25,DebtR,Cash debt repaid,84174500,84.1745,CNY m,Reported actual,"Reported, unit conversion",00-Q125-DebtR,S140 pp7–13,00-CLM-002,Flows!I27
+00-Q125-Div,Q1:25,Div,Distributions and interest paid,13818590.58,13.81859058,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Div,S140 pp7–13,00-CLM-002,Flows!I28
+00-Q125-OtherF,Q1:25,OtherF,Other financing payments,4258420.15,4.25842015,CNY m,Reported actual,"Reported, unit conversion",00-Q125-OtherF,S140 pp7–13,00-CLM-002,Flows!I29
+00-Q125-CFF,Q1:25,CFF,Financing cash flow,54891234.78,54.89123478,CNY m,Reported actual,"Reported, unit conversion",00-Q125-CFF,S140 pp7–13,00-CLM-002,Flows!I30
+00-Q125-FX,Q1:25,FX,FX effect on cash,-6670120.36,-6.67012036,CNY m,Reported actual,"Reported, unit conversion",00-Q125-FX,S140 pp7–13,00-CLM-002,Flows!I31
+00-Q125-Open,Q1:25,Open,Opening CCE,4987790480.51,4987.79048051,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Open,S140 pp7–13,00-CLM-002,Flows!I32
+00-Q125-Close,Q1:25,Close,Closing cash and equivalents,7049583505.58,7049.58350558,CNY m,Reported actual,"Reported, unit conversion",00-Q125-Close,S140 pp7–13,00-CLM-002,Flows!I33
+00-Q125-GP,Q1:25,GP,Gross profit,n/a,2449.48943563,CNY m,Derived actual,Rev-Cost,"00-Q125-Rev, 00-Q125-Cost",S140 pp7–13,00-CLM-001,Flows!I34
+00-Q125-GM,Q1:25,GM,Gross margin,n/a,0.367009988470745,ratio,Derived actual,GP/Rev,"00-Q125-Rev, 00-Q125-Cost",S140 pp7–13,00-CLM-001,Flows!I35
+00-Q125-NM,Q1:25,NM,Attributable margin,n/a,0.237164260144842,ratio,Derived actual,PAT/Rev,"00-Q125-PAT, 00-Q125-Rev",S140 pp7–13,00-CLM-001,Flows!I36
+00-Q125-ETR,Q1:25,ETR,Reported tax rate,n/a,0.150402166442456,ratio,Derived actual,Tax/PBT,"00-Q125-Tax, 00-Q125-PBT",S140 pp7–13,00-CLM-001,Flows!I37
+00-Q125-RDI,Q1:25,RDI,R&D expense / sales,n/a,0.0435021535234381,ratio,Derived actual,RD/Rev,"00-Q125-RD, 00-Q125-Rev",S140 pp7–13,00-CLM-001,Flows!I38
+00-Q125-Proxy,Q1:25,Proxy,Operating cash less capex,n/a,1762.89648287,CNY m,Derived actual,CFO-Cap,"00-Q125-CFO, 00-Q125-Cap",S140 pp7–13,00-CLM-002,Flows!I39
+00-Q125-Conv,Q1:25,Conv,OCF / consolidated profit,n/a,1.28035487484108,ratio,Derived actual,CFO/NI,"00-Q125-CFO, 00-Q125-NI",S140 pp7–13,00-CLM-002 | 00-CLM-001,Flows!I40
+00-Q125-Gap,Q1:25,Gap,Profit to cash difference,n/a,-473.94421954,CNY m,Derived actual,NI-CFO,"00-Q125-NI, 00-Q125-CFO",S140 pp7–13,00-CLM-001 | 00-CLM-002,Flows!I41
+00-Q125-NRec,Q1:25,NRec,Net nonrecurring effect,n/a,14.49084148,CNY m,Derived actual,PAT-Core,"00-Q125-PAT, 00-Q125-Core",S140 pp7–13 | S140 §I metrics,00-CLM-001,Flows!I42
+00-Q225-Rev,Q2:25,Rev,Revenue,n/a,8114.89835057,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-Rev, 00-Q125-Rev",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J5
+00-Q225-Cost,Q2:25,Cost,Cost of sales,n/a,4748.27978816,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-Cost, 00-Q125-Cost",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J6
+00-Q225-Sell,Q2:25,Sell,Selling,n/a,50.9861053,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-Sell, 00-Q125-Sell",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J7
+00-Q225-Admin,Q2:25,Admin,Administrative,n/a,142.24200093,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-Admin, 00-Q125-Admin",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J8
+00-Q225-RD,Q2:25,RD,R&D expense,n/a,295.2759484,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-RD, 00-Q125-RD",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J9
+00-Q225-Fin,Q2:25,Fin,Finance expense,n/a,-22.05996874,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-Fin, 00-Q125-Fin",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J10
+00-Q225-IG,Q2:25,IG,Investment income,n/a,43.48213045,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-IG, 00-Q125-IG",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J11
+00-Q225-FV,Q2:25,FV,Fair value change,n/a,Unknown,CNY m,Unknown,Later cumulative less earlier cumulative,"00-H125-FV, 00-Q125-FV",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J12
+00-Q225-OP,Q2:25,OP,PRC operating profit,n/a,2888.49172718,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-OP, 00-Q125-OP",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J13
+00-Q225-PBT,Q2:25,PBT,Profit before tax,n/a,2891.35549383,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-PBT, 00-Q125-PBT",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J14
+00-Q225-Tax,Q2:25,Tax,Income tax expense,n/a,339.41335413,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-Tax, 00-Q125-Tax",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J15
+00-Q225-NI,Q2:25,NI,Consolidated net income,n/a,2551.9421397,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-NI, 00-Q125-NI",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J16
+00-Q225-PAT,Q2:25,PAT,Attributable profit,n/a,2412.23925603,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-PAT, 00-Q125-PAT",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J17
+00-Q225-Core,Q2:25,Core,Parent profit ex nonrecurring items,n/a,2406.99630768,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-Core, 00-Q125-Core",S081 §II metrics | S140 §I metrics,00-CLM-001,Flows!J18
+00-Q225-Ninc,Q2:25,Ninc,Profit to minority,n/a,139.70288367,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-Ninc, 00-Q125-Ninc",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J19
+00-Q225-CFO,Q2:25,CFO,Operating cash flow,n/a,1054.00371714,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-CFO, 00-Q125-CFO",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!J20
+00-Q225-Rec,Q2:25,Rec,Investment cash recovered,n/a,319.87473862,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-Rec, 00-Q125-Rec",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!J21
+00-Q225-Cap,Q2:25,Cap,Long-asset cash purchases,n/a,552.15895676,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-Cap, 00-Q125-Cap",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!J22
+00-Q225-IP,Q2:25,IP,Cash paid for investments,n/a,315.80529617,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-IP, 00-Q125-IP",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!J23
+00-Q225-CFI,Q2:25,CFI,Investing cash flow,n/a,-544.84082687,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-CFI, 00-Q125-CFI",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!J24
+00-Q225-Raise,Q2:25,Raise,Cash from equity contributions,n/a,165.83434619,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-Raise, 00-Q125-Raise",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!J25
+00-Q225-Draw,Q2:25,Draw,Cash borrowed,n/a,444.02334,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-Draw, 00-Q125-Draw",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!J26
+00-Q225-DebtR,Q2:25,DebtR,Cash debt repaid,n/a,452.0045,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-DebtR, 00-Q125-DebtR",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!J27
+00-Q225-Div,Q2:25,Div,Distributions and interest paid,n/a,577.30384231,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-Div, 00-Q125-Div",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!J28
+00-Q225-OtherF,Q2:25,OtherF,Other financing payments,n/a,1.97325027,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-OtherF, 00-Q125-OtherF",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!J29
+00-Q225-CFF,Q2:25,CFF,Financing cash flow,n/a,-421.42390639,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-CFF, 00-Q125-CFF",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!J30
+00-Q225-FX,Q2:25,FX,FX effect on cash,n/a,-10.13907545,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H125-FX, 00-Q125-FX",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!J31
+00-Q225-Open,Q2:25,Open,Opening CCE,n/a,7049.58350558,CNY m,Derived actual,Prior close,00-Q125-Close,S140 pp7–13,00-CLM-002,Flows!J32
+00-Q225-Close,Q2:25,Close,Closing cash and equivalents,n/a,7127.18341401,CNY m,Derived actual,Period close,00-H125-Close,S081 pp51–61,00-CLM-002,Flows!J33
+00-Q225-GP,Q2:25,GP,Gross profit,n/a,3366.61856241,CNY m,Derived actual,Rev-Cost,"00-H125-Rev, 00-Q125-Rev, 00-H125-Cost, 00-Q125-Cost",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J34
+00-Q225-GM,Q2:25,GM,Gross margin,n/a,0.414868851952227,ratio,Derived actual,GP/Rev,"00-H125-Rev, 00-Q125-Rev, 00-H125-Cost, 00-Q125-Cost",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J35
+00-Q225-NM,Q2:25,NM,Attributable margin,n/a,0.297260563450011,ratio,Derived actual,PAT/Rev,"00-H125-PAT, 00-Q125-PAT, 00-H125-Rev, 00-Q125-Rev",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J36
+00-Q225-ETR,Q2:25,ETR,Reported tax rate,n/a,0.117389008323013,ratio,Derived actual,Tax/PBT,"00-H125-Tax, 00-Q125-Tax, 00-H125-PBT, 00-Q125-PBT",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J37
+00-Q225-RDI,Q2:25,RDI,R&D expense / sales,n/a,0.0363868942830639,ratio,Derived actual,RD/Rev,"00-H125-RD, 00-Q125-RD, 00-H125-Rev, 00-Q125-Rev",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!J38
+00-Q225-Proxy,Q2:25,Proxy,Operating cash less capex,n/a,501.84476038,CNY m,Derived actual,CFO-Cap,"00-H125-CFO, 00-Q125-CFO, 00-H125-Cap, 00-Q125-Cap",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!J39
+00-Q225-Conv,Q2:25,Conv,OCF / consolidated profit,n/a,0.413020225162278,ratio,Derived actual,CFO/NI,"00-H125-CFO, 00-Q125-CFO, 00-H125-NI, 00-Q125-NI",S081 pp51–61 | S140 pp7–13,00-CLM-002 | 00-CLM-001,Flows!J40
+00-Q225-Gap,Q2:25,Gap,Profit to cash difference,n/a,1497.93842256,CNY m,Derived actual,NI-CFO,"00-H125-NI, 00-Q125-NI, 00-H125-CFO, 00-Q125-CFO",S081 pp51–61 | S140 pp7–13,00-CLM-001 | 00-CLM-002,Flows!J41
+00-Q225-NRec,Q2:25,NRec,Net nonrecurring effect,n/a,5.24294835000001,CNY m,Derived actual,PAT-Core,"00-H125-PAT, 00-Q125-PAT, 00-H125-Core, 00-Q125-Core",S081 pp51–61 | S140 pp7–13 | S081 §II metrics | S140 §I metrics,00-CLM-001,Flows!J42
+00-Q325-Rev,Q3:25,Rev,Revenue,n/a,10215.72601352,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-Rev, 00-H125-Rev",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K5
+00-Q325-Cost,Q3:25,Cost,Cost of sales,n/a,5844.5908912,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-Cost, 00-H125-Cost",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K6
+00-Q325-Sell,Q3:25,Sell,Selling,n/a,59.77529313,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-Sell, 00-H125-Sell",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K7
+00-Q325-Admin,Q3:25,Admin,Administrative,n/a,215.5496008,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-Admin, 00-H125-Admin",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K8
+00-Q325-RD,Q3:25,RD,R&D expense,n/a,359.71489006,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-RD, 00-H125-RD",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K9
+00-Q325-Fin,Q3:25,Fin,Finance expense,n/a,82.79505958,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-Fin, 00-H125-Fin",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K10
+00-Q325-IG,Q3:25,IG,Investment income,n/a,262.81457512,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-IG, 00-H125-IG",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K11
+00-Q325-FV,Q3:25,FV,Fair value change,n/a,-2.69619122,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-FV, 00-H125-FV",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K12
+00-Q325-OP,Q3:25,OP,PRC operating profit,n/a,3961.45298572,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-OP, 00-H125-OP",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K13
+00-Q325-PBT,Q3:25,PBT,Profit before tax,n/a,3959.3555831,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-PBT, 00-H125-PBT",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K14
+00-Q325-Tax,Q3:25,Tax,Income tax expense,n/a,632.0819819,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-Tax, 00-H125-Tax",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K15
+00-Q325-NI,Q3:25,NI,Consolidated net income,n/a,3327.2736012,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-NI, 00-H125-NI",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K16
+00-Q325-PAT,Q3:25,PAT,Attributable profit,n/a,3136.817052,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-PAT, 00-H125-PAT",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K17
+00-Q325-Core,Q3:25,Core,Parent profit ex nonrecurring items,n/a,3108.31811779,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-Core, 00-H125-Core",S259 §I metrics | S081 §II metrics,00-CLM-001,Flows!K18
+00-Q325-Ninc,Q3:25,Ninc,Profit to minority,n/a,190.4565492,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-Ninc, 00-H125-Ninc",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K19
+00-Q325-CFO,Q3:25,CFO,Operating cash flow,n/a,2236.35794013,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-CFO, 00-H125-CFO",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!K20
+00-Q325-Rec,Q3:25,Rec,Investment cash recovered,n/a,37.1070648899999,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-Rec, 00-H125-Rec",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!K21
+00-Q325-Cap,Q3:25,Cap,Long-asset cash purchases,n/a,660.81621201,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-Cap, 00-H125-Cap",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!K22
+00-Q325-IP,Q3:25,IP,Cash paid for investments,n/a,58.1810205200001,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-IP, 00-H125-IP",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!K23
+00-Q325-CFI,Q3:25,CFI,Investing cash flow,n/a,-608.64334899,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-CFI, 00-H125-CFI",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!K24
+00-Q325-Raise,Q3:25,Raise,Cash from equity contributions,n/a,41.83885639,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-Raise, 00-H125-Raise",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!K25
+00-Q325-Draw,Q3:25,Draw,Cash borrowed,n/a,260.01898,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-Draw, 00-H125-Draw",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!K26
+00-Q325-DebtR,Q3:25,DebtR,Cash debt repaid,n/a,1256.80153437,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-DebtR, 00-H125-DebtR",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!K27
+00-Q325-Div,Q3:25,Div,Distributions and interest paid,n/a,16.34825805,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-Div, 00-H125-Div",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!K28
+00-Q325-OtherF,Q3:25,OtherF,Other financing payments,n/a,5.2851971,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-OtherF, 00-H125-OtherF",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!K29
+00-Q325-CFF,Q3:25,CFF,Financing cash flow,n/a,-976.57715313,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-CFF, 00-H125-CFF",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!K30
+00-Q325-FX,Q3:25,FX,FX effect on cash,n/a,-35.70629146,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M25-FX, 00-H125-FX",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!K31
+00-Q325-Open,Q3:25,Open,Opening CCE,n/a,7127.18341401,CNY m,Derived actual,Prior close,00-H125-Close,S081 pp51–61,00-CLM-002,Flows!K32
+00-Q325-Close,Q3:25,Close,Closing cash and equivalents,n/a,7742.61456056,CNY m,Derived actual,Period close,00-9M25-Close,S034 pp7–14,00-CLM-002,Flows!K33
+00-Q325-GP,Q3:25,GP,Gross profit,n/a,4371.13512232,CNY m,Derived actual,Rev-Cost,"00-9M25-Rev, 00-H125-Rev, 00-9M25-Cost, 00-H125-Cost",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K34
+00-Q325-GM,Q3:25,GM,Gross margin,n/a,0.427882963632249,ratio,Derived actual,GP/Rev,"00-9M25-Rev, 00-H125-Rev, 00-9M25-Cost, 00-H125-Cost",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K35
+00-Q325-NM,Q3:25,NM,Attributable margin,n/a,0.307057672440371,ratio,Derived actual,PAT/Rev,"00-9M25-PAT, 00-H125-PAT, 00-9M25-Rev, 00-H125-Rev",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K36
+00-Q325-ETR,Q3:25,ETR,Reported tax rate,n/a,0.159642640988842,ratio,Derived actual,Tax/PBT,"00-9M25-Tax, 00-H125-Tax, 00-9M25-PBT, 00-H125-PBT",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K37
+00-Q325-RDI,Q3:25,RDI,R&D expense / sales,n/a,0.0352118772159644,ratio,Derived actual,RD/Rev,"00-9M25-RD, 00-H125-RD, 00-9M25-Rev, 00-H125-Rev",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!K38
+00-Q325-Proxy,Q3:25,Proxy,Operating cash less capex,n/a,1575.54172812,CNY m,Derived actual,CFO-Cap,"00-9M25-CFO, 00-H125-CFO, 00-9M25-Cap, 00-H125-Cap",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!K39
+00-Q325-Conv,Q3:25,Conv,OCF / consolidated profit,n/a,0.67212925901959,ratio,Derived actual,CFO/NI,"00-9M25-CFO, 00-H125-CFO, 00-9M25-NI, 00-H125-NI",S034 pp7–14 | S081 pp51–61,00-CLM-002 | 00-CLM-001,Flows!K40
+00-Q325-Gap,Q3:25,Gap,Profit to cash difference,n/a,1090.91566107,CNY m,Derived actual,NI-CFO,"00-9M25-NI, 00-H125-NI, 00-9M25-CFO, 00-H125-CFO",S034 pp7–14 | S081 pp51–61,00-CLM-001 | 00-CLM-002,Flows!K41
+00-Q325-NRec,Q3:25,NRec,Net nonrecurring effect,n/a,28.4989342100002,CNY m,Derived actual,PAT-Core,"00-9M25-PAT, 00-H125-PAT, 00-9M25-Core, 00-H125-Core",S034 pp7–14 | S081 pp51–61 | S259 §I metrics | S081 §II metrics,00-CLM-001,Flows!K42
+00-Q425-Rev,Q4:25,Rev,Revenue,n/a,13235.13478935,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-Rev, 00-9M25-Rev",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L5
+00-Q425-Cost,Q4:25,Cost,Cost of sales,n/a,7347.97939581,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-Cost, 00-9M25-Cost",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L6
+00-Q425-Sell,Q4:25,Sell,Selling,n/a,65.31208594,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-Sell, 00-9M25-Sell",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L7
+00-Q425-Admin,Q4:25,Admin,Administrative,n/a,254.69509367,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-Admin, 00-9M25-Admin",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L8
+00-Q425-RD,Q4:25,RD,R&D expense,n/a,669.94986073,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-RD, 00-9M25-RD",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L9
+00-Q425-Fin,Q4:25,Fin,Finance expense,n/a,139.35682974,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-Fin, 00-9M25-Fin",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L10
+00-Q425-IG,Q4:25,IG,Investment income,n/a,50.21563948,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-IG, 00-9M25-IG",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L11
+00-Q425-FV,Q4:25,FV,Fair value change,n/a,17.14697002,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-FV, 00-9M25-FV",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L12
+00-Q425-OP,Q4:25,OP,PRC operating profit,n/a,4758.24290073,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-OP, 00-9M25-OP",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L13
+00-Q425-PBT,Q4:25,PBT,Profit before tax,n/a,4759.12971391,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-PBT, 00-9M25-PBT",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L14
+00-Q425-Tax,Q4:25,Tax,Income tax expense,n/a,749.10669744,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-Tax, 00-9M25-Tax",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L15
+00-Q425-NI,Q4:25,NI,Consolidated net income,n/a,4010.02301647,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-NI, 00-9M25-NI",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L16
+00-Q425-PAT,Q4:25,PAT,Attributable profit,n/a,3665.32186375,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-PAT, 00-9M25-PAT",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L17
+00-Q425-Core,Q4:25,Core,Parent profit ex nonrecurring items,n/a,3626.35353385,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-Core, 00-9M25-Core",S167 §II metrics | S259 §I metrics,00-CLM-001,Flows!L18
+00-Q425-Ninc,Q4:25,Ninc,Profit to minority,n/a,344.70115272,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-Ninc, 00-9M25-Ninc",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L19
+00-Q425-CFO,Q4:25,CFO,Operating cash flow,n/a,5441.3049326,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-CFO, 00-9M25-CFO",S167 pp89–99 | S034 pp7–14,00-CLM-002,Flows!L20
+00-Q425-Rec,Q4:25,Rec,Investment cash recovered,n/a,3.81121401000007,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-Rec, 00-9M25-Rec",S167 pp89–99 | S034 pp7–14,00-CLM-002,Flows!L21
+00-Q425-Cap,Q4:25,Cap,Long-asset cash purchases,n/a,1145.45643985,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-Cap, 00-9M25-Cap",S167 pp89–99 | S034 pp7–14,00-CLM-002,Flows!L22
+00-Q425-IP,Q4:25,IP,Cash paid for investments,n/a,210.43333331,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-IP, 00-9M25-IP",S167 pp89–99 | S034 pp7–14,00-CLM-002,Flows!L23
+00-Q425-CFI,Q4:25,CFI,Investing cash flow,n/a,-1314.25134635,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-CFI, 00-9M25-CFI",S167 pp89–99 | S034 pp7–14,00-CLM-002,Flows!L24
+00-Q425-Raise,Q4:25,Raise,Cash from equity contributions,n/a,-2.97108139000002,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-Raise, 00-9M25-Raise",S167 pp89–99 | S034 pp7–14,00-CLM-002,Flows!L25
+00-Q425-Draw,Q4:25,Draw,Cash borrowed,n/a,80.64446863,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-Draw, 00-9M25-Draw",S167 pp89–99 | S034 pp7–14,00-CLM-002,Flows!L26
+00-Q425-DebtR,Q4:25,DebtR,Cash debt repaid,n/a,261.9,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-DebtR, 00-9M25-DebtR",S167 pp89–99 | S034 pp7–14,00-CLM-002,Flows!L27
+00-Q425-Div,Q4:25,Div,Distributions and interest paid,n/a,475.26668281,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-Div, 00-9M25-Div",S167 pp89–99 | S034 pp7–14,00-CLM-002,Flows!L28
+00-Q425-OtherF,Q4:25,OtherF,Other financing payments,n/a,140.95711567,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-OtherF, 00-9M25-OtherF",S167 pp89–99 | S034 pp7–14,00-CLM-002,Flows!L29
+00-Q425-CFF,Q4:25,CFF,Financing cash flow,n/a,-800.45041124,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-CFF, 00-9M25-CFF",S167 pp89–99 | S034 pp7–14,00-CLM-002,Flows!L30
+00-Q425-FX,Q4:25,FX,FX effect on cash,n/a,-125.41030253,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-FY25-FX, 00-9M25-FX",S167 pp89–99 | S034 pp7–14,00-CLM-002,Flows!L31
+00-Q425-Open,Q4:25,Open,Opening CCE,n/a,7742.61456056,CNY m,Derived actual,Prior close,00-9M25-Close,S034 pp7–14,00-CLM-002,Flows!L32
+00-Q425-Close,Q4:25,Close,Closing cash and equivalents,n/a,10943.80743304,CNY m,Derived actual,Period close,00-FY25-Close,S167 pp89–99,00-CLM-002,Flows!L33
+00-Q425-GP,Q4:25,GP,Gross profit,n/a,5887.15539354,CNY m,Derived actual,Rev-Cost,"00-FY25-Rev, 00-9M25-Rev, 00-FY25-Cost, 00-9M25-Cost",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L34
+00-Q425-GM,Q4:25,GM,Gross margin,n/a,0.444812651116878,ratio,Derived actual,GP/Rev,"00-FY25-Rev, 00-9M25-Rev, 00-FY25-Cost, 00-9M25-Cost",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L35
+00-Q425-NM,Q4:25,NM,Attributable margin,n/a,0.276938763532609,ratio,Derived actual,PAT/Rev,"00-FY25-PAT, 00-9M25-PAT, 00-FY25-Rev, 00-9M25-Rev",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L36
+00-Q425-ETR,Q4:25,ETR,Reported tax rate,n/a,0.157404135308712,ratio,Derived actual,Tax/PBT,"00-FY25-Tax, 00-9M25-Tax, 00-FY25-PBT, 00-9M25-PBT",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L37
+00-Q425-RDI,Q4:25,RDI,R&D expense / sales,n/a,0.0506190432808507,ratio,Derived actual,RD/Rev,"00-FY25-RD, 00-9M25-RD, 00-FY25-Rev, 00-9M25-Rev",S167 pp89–99 | S034 pp7–14,00-CLM-001,Flows!L38
+00-Q425-Proxy,Q4:25,Proxy,Operating cash less capex,n/a,4295.84849275,CNY m,Derived actual,CFO-Cap,"00-FY25-CFO, 00-9M25-CFO, 00-FY25-Cap, 00-9M25-Cap",S167 pp89–99 | S034 pp7–14,00-CLM-002,Flows!L39
+00-Q425-Conv,Q4:25,Conv,OCF / consolidated profit,n/a,1.35692610996282,ratio,Derived actual,CFO/NI,"00-FY25-CFO, 00-9M25-CFO, 00-FY25-NI, 00-9M25-NI",S167 pp89–99 | S034 pp7–14,00-CLM-002 | 00-CLM-001,Flows!L40
+00-Q425-Gap,Q4:25,Gap,Profit to cash difference,n/a,-1431.28191613,CNY m,Derived actual,NI-CFO,"00-FY25-NI, 00-9M25-NI, 00-FY25-CFO, 00-9M25-CFO",S167 pp89–99 | S034 pp7–14,00-CLM-001 | 00-CLM-002,Flows!L41
+00-Q425-NRec,Q4:25,NRec,Net nonrecurring effect,n/a,38.9683298999998,CNY m,Derived actual,PAT-Core,"00-FY25-PAT, 00-9M25-PAT, 00-FY25-Core, 00-9M25-Core",S167 pp89–99 | S034 pp7–14 | S167 §II metrics | S259 §I metrics,00-CLM-001,Flows!L42
+00-Q126-Rev,Q1:26,Rev,Revenue,19496398083.95,19496.39808395,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Rev,S140 pp7–13,00-CLM-001,Flows!M5
+00-Q126-Cost,Q1:26,Cost,Cost of sales,10516721119.21,10516.72111921,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Cost,S140 pp7–13,00-CLM-001,Flows!M6
+00-Q126-Sell,Q1:26,Sell,Selling,78739453.71,78.73945371,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Sell,S140 pp7–13,00-CLM-001,Flows!M7
+00-Q126-Admin,Q1:26,Admin,Administrative,409240845.18,409.24084518,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Admin,S140 pp7–13,00-CLM-001,Flows!M8
+00-Q126-RD,Q1:26,RD,R&D expense,644688508.14,644.68850814,CNY m,Reported actual,"Reported, unit conversion",00-Q126-RD,S140 pp7–13,00-CLM-001,Flows!M9
+00-Q126-Fin,Q1:26,Fin,Finance expense,250760939.73,250.76093973,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Fin,S140 pp7–13,00-CLM-001,Flows!M10
+00-Q126-IG,Q1:26,IG,Investment income,29466555.2,29.4665552,CNY m,Reported actual,"Reported, unit conversion",00-Q126-IG,S140 pp7–13,00-CLM-001,Flows!M11
+00-Q126-FV,Q1:26,FV,Fair value change,23438.35,0.02343835,CNY m,Reported actual,"Reported, unit conversion",00-Q126-FV,S140 pp7–13,00-CLM-001,Flows!M12
+00-Q126-OP,Q1:26,OP,PRC operating profit,7535021033.7,7535.0210337,CNY m,Reported actual,"Reported, unit conversion",00-Q126-OP,S140 pp7–13,00-CLM-001,Flows!M13
+00-Q126-PBT,Q1:26,PBT,Profit before tax,7535801610.11,7535.80161011,CNY m,Reported actual,"Reported, unit conversion",00-Q126-PBT,S140 pp7–13,00-CLM-001,Flows!M14
+00-Q126-Tax,Q1:26,Tax,Income tax expense,1219009583.09,1219.00958309,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Tax,S140 pp7–13,00-CLM-001,Flows!M15
+00-Q126-NI,Q1:26,NI,Consolidated net income,6316792027.02,6316.79202702,CNY m,Reported actual,"Reported, unit conversion",00-Q126-NI,S140 pp7–13,00-CLM-001,Flows!M16
+00-Q126-PAT,Q1:26,PAT,Attributable profit,5734501526.83,5734.50152683,CNY m,Reported actual,"Reported, unit conversion",00-Q126-PAT,S140 pp7–13,00-CLM-001,Flows!M17
+00-Q126-Core,Q1:26,Core,Parent profit ex nonrecurring items,5717748340.78,5717.74834078,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Core,S140 §I metrics,00-CLM-001,Flows!M18
+00-Q126-Ninc,Q1:26,Ninc,Profit to minority,582290500.19,582.29050019,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Ninc,S140 pp7–13,00-CLM-001,Flows!M19
+00-Q126-CFO,Q1:26,CFO,Operating cash flow,3367573676.62,3367.57367662,CNY m,Reported actual,"Reported, unit conversion",00-Q126-CFO,S140 pp7–13,00-CLM-002,Flows!M20
+00-Q126-Rec,Q1:26,Rec,Investment cash recovered,22491800,22.4918,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Rec,S140 pp7–13,00-CLM-002,Flows!M21
+00-Q126-Cap,Q1:26,Cap,Long-asset cash purchases,1929199282.88,1929.19928288,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Cap,S140 pp7–13,00-CLM-002,Flows!M22
+00-Q126-IP,Q1:26,IP,Cash paid for investments,65798255.5,65.7982555,CNY m,Reported actual,"Reported, unit conversion",00-Q126-IP,S140 pp7–13,00-CLM-002,Flows!M23
+00-Q126-CFI,Q1:26,CFI,Investing cash flow,-1947791652.29,-1947.79165229,CNY m,Reported actual,"Reported, unit conversion",00-Q126-CFI,S140 pp7–13,00-CLM-002,Flows!M24
+00-Q126-Raise,Q1:26,Raise,Cash from equity contributions,34300000,34.3,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Raise,S140 pp7–13,00-CLM-002,Flows!M25
+00-Q126-Draw,Q1:26,Draw,Cash borrowed,167766877.66,167.76687766,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Draw,S140 pp7–13,00-CLM-002,Flows!M26
+00-Q126-DebtR,Q1:26,DebtR,Cash debt repaid,137890000,137.89,CNY m,Reported actual,"Reported, unit conversion",00-Q126-DebtR,S140 pp7–13,00-CLM-002,Flows!M27
+00-Q126-Div,Q1:26,Div,Distributions and interest paid,9612508.3,9.6125083,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Div,S140 pp7–13,00-CLM-002,Flows!M28
+00-Q126-OtherF,Q1:26,OtherF,Other financing payments,72755510.27,72.75551027,CNY m,Reported actual,"Reported, unit conversion",00-Q126-OtherF,S140 pp7–13,00-CLM-002,Flows!M29
+00-Q126-CFF,Q1:26,CFF,Financing cash flow,7587642.85,7.58764285,CNY m,Reported actual,"Reported, unit conversion",00-Q126-CFF,S140 pp7–13,00-CLM-002,Flows!M30
+00-Q126-FX,Q1:26,FX,FX effect on cash,-194923064.64,-194.92306464,CNY m,Reported actual,"Reported, unit conversion",00-Q126-FX,S140 pp7–13,00-CLM-002,Flows!M31
+00-Q126-Open,Q1:26,Open,Opening CCE,10943807433.04,10943.80743304,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Open,S140 pp7–13,00-CLM-002,Flows!M32
+00-Q126-Close,Q1:26,Close,Closing cash and equivalents,12176254035.58,12176.25403558,CNY m,Reported actual,"Reported, unit conversion",00-Q126-Close,S140 pp7–13,00-CLM-002,Flows!M33
+00-Q126-GP,Q1:26,GP,Gross profit,n/a,8979.67696474,CNY m,Derived actual,Rev-Cost,"00-Q126-Rev, 00-Q126-Cost",S140 pp7–13,00-CLM-001,Flows!M34
+00-Q126-GM,Q1:26,GM,Gross margin,n/a,0.460581330257733,ratio,Derived actual,GP/Rev,"00-Q126-Rev, 00-Q126-Cost",S140 pp7–13,00-CLM-001,Flows!M35
+00-Q126-NM,Q1:26,NM,Attributable margin,n/a,0.294131331445823,ratio,Derived actual,PAT/Rev,"00-Q126-PAT, 00-Q126-Rev",S140 pp7–13,00-CLM-001,Flows!M36
+00-Q126-ETR,Q1:26,ETR,Reported tax rate,n/a,0.16176243035042,ratio,Derived actual,Tax/PBT,"00-Q126-Tax, 00-Q126-PBT",S140 pp7–13,00-CLM-001,Flows!M37
+00-Q126-RDI,Q1:26,RDI,R&D expense / sales,n/a,0.0330670570719792,ratio,Derived actual,RD/Rev,"00-Q126-RD, 00-Q126-Rev",S140 pp7–13,00-CLM-001,Flows!M38
+00-Q126-Proxy,Q1:26,Proxy,Operating cash less capex,n/a,1438.37439374,CNY m,Derived actual,CFO-Cap,"00-Q126-CFO, 00-Q126-Cap",S140 pp7–13,00-CLM-002,Flows!M39
+00-Q126-Conv,Q1:26,Conv,OCF / consolidated profit,n/a,0.533114540136076,ratio,Derived actual,CFO/NI,"00-Q126-CFO, 00-Q126-NI",S140 pp7–13,00-CLM-002 | 00-CLM-001,Flows!M40
+00-Q126-Gap,Q1:26,Gap,Profit to cash difference,n/a,2949.2183504,CNY m,Derived actual,NI-CFO,"00-Q126-NI, 00-Q126-CFO",S140 pp7–13,00-CLM-001 | 00-CLM-002,Flows!M41
+00-Q126-NRec,Q1:26,NRec,Net nonrecurring effect,n/a,16.7531860500003,CNY m,Derived actual,PAT-Core,"00-Q126-PAT, 00-Q126-Core",S140 pp7–13 | S140 §I metrics,00-CLM-001,Flows!M42
+00-Q226-Rev,Q2:26,Rev,Revenue,n/a,22281.46371108,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-Rev, 00-Q126-Rev",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N5
+00-Q226-Cost,Q2:26,Cost,Cost of sales,n/a,11937.96702123,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-Cost, 00-Q126-Cost",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N6
+00-Q226-Sell,Q2:26,Sell,Selling,n/a,79.16389568,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-Sell, 00-Q126-Sell",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N7
+00-Q226-Admin,Q2:26,Admin,Administrative,n/a,357.35924351,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-Admin, 00-Q126-Admin",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N8
+00-Q226-RD,Q2:26,RD,R&D expense,n/a,508.34036284,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-RD, 00-Q126-RD",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N9
+00-Q226-Fin,Q2:26,Fin,Finance expense,n/a,311.48650616,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-Fin, 00-Q126-Fin",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N10
+00-Q226-IG,Q2:26,IG,Investment income,n/a,160.05117768,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-IG, 00-Q126-IG",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N11
+00-Q226-FV,Q2:26,FV,Fair value change,n/a,537.09656165,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-FV, 00-Q126-FV",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N12
+00-Q226-OP,Q2:26,OP,PRC operating profit,n/a,9696.29897182,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-OP, 00-Q126-OP",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N13
+00-Q226-PBT,Q2:26,PBT,Profit before tax,n/a,9694.80093573,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-PBT, 00-Q126-PBT",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N14
+00-Q226-Tax,Q2:26,Tax,Income tax expense,n/a,1278.16619962,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-Tax, 00-Q126-Tax",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N15
+00-Q226-NI,Q2:26,NI,Consolidated net income,n/a,8416.63473611,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-NI, 00-Q126-NI",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N16
+00-Q226-PAT,Q2:26,PAT,Attributable profit,n/a,7916.64816644,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-PAT, 00-Q126-PAT",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N17
+00-Q226-Core,Q2:26,Core,Parent profit ex nonrecurring items,n/a,7373.84913601,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-Core, 00-Q126-Core",S081 §II metrics | S140 §I metrics,00-CLM-001,Flows!N18
+00-Q226-Ninc,Q2:26,Ninc,Profit to minority,n/a,499.98656967,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-Ninc, 00-Q126-Ninc",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N19
+00-Q226-CFO,Q2:26,CFO,Operating cash flow,n/a,-1567.8988446,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-CFO, 00-Q126-CFO",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!N20
+00-Q226-Rec,Q2:26,Rec,Investment cash recovered,n/a,18.64042395,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-Rec, 00-Q126-Rec",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!N21
+00-Q226-Cap,Q2:26,Cap,Long-asset cash purchases,n/a,2872.96191249,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-Cap, 00-Q126-Cap",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!N22
+00-Q226-IP,Q2:26,IP,Cash paid for investments,n/a,2108.8977445,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-IP, 00-Q126-IP",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!N23
+00-Q226-CFI,Q2:26,CFI,Investing cash flow,n/a,-4868.53427196,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-CFI, 00-Q126-CFI",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!N24
+00-Q226-Raise,Q2:26,Raise,Cash from equity contributions,n/a,1797.61687846,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-Raise, 00-Q126-Raise",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!N25
+00-Q226-Draw,Q2:26,Draw,Cash borrowed,n/a,198.47906652,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-Draw, 00-Q126-Draw",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!N26
+00-Q226-DebtR,Q2:26,DebtR,Cash debt repaid,n/a,43.8,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-DebtR, 00-Q126-DebtR",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!N27
+00-Q226-Div,Q2:26,Div,Distributions and interest paid,n/a,1120.23641367,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-Div, 00-Q126-Div",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!N28
+00-Q226-OtherF,Q2:26,OtherF,Other financing payments,n/a,Unknown,CNY m,Unknown,Later cumulative less earlier cumulative,"00-H126-OtherF, 00-Q126-OtherF",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!N29
+00-Q226-CFF,Q2:26,CFF,Financing cash flow,n/a,831.50447485,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-CFF, 00-Q126-CFF",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!N30
+00-Q226-FX,Q2:26,FX,FX effect on cash,n/a,-207.65231308,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-H126-FX, 00-Q126-FX",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!N31
+00-Q226-Open,Q2:26,Open,Opening CCE,n/a,12176.25403558,CNY m,Derived actual,Prior close,00-Q126-Close,S140 pp7–13,00-CLM-002,Flows!N32
+00-Q226-Close,Q2:26,Close,Closing cash and equivalents,n/a,6363.67308079,CNY m,Derived actual,Period close,00-H126-Close,S081 pp51–61,00-CLM-002,Flows!N33
+00-Q226-GP,Q2:26,GP,Gross profit,n/a,10343.49668985,CNY m,Derived actual,Rev-Cost,"00-H126-Rev, 00-Q126-Rev, 00-H126-Cost, 00-Q126-Cost",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N34
+00-Q226-GM,Q2:26,GM,Gross margin,n/a,0.464219802790893,ratio,Derived actual,GP/Rev,"00-H126-Rev, 00-Q126-Rev, 00-H126-Cost, 00-Q126-Cost",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N35
+00-Q226-NM,Q2:26,NM,Attributable margin,n/a,0.355301979667667,ratio,Derived actual,PAT/Rev,"00-H126-PAT, 00-Q126-PAT, 00-H126-Rev, 00-Q126-Rev",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N36
+00-Q226-ETR,Q2:26,ETR,Reported tax rate,n/a,0.131840375897698,ratio,Derived actual,Tax/PBT,"00-H126-Tax, 00-Q126-Tax, 00-H126-PBT, 00-Q126-PBT",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N37
+00-Q226-RDI,Q2:26,RDI,R&D expense / sales,n/a,0.0228144959160477,ratio,Derived actual,RD/Rev,"00-H126-RD, 00-Q126-RD, 00-H126-Rev, 00-Q126-Rev",S081 pp51–61 | S140 pp7–13,00-CLM-001,Flows!N38
+00-Q226-Proxy,Q2:26,Proxy,Operating cash less capex,n/a,-4440.86075709,CNY m,Derived actual,CFO-Cap,"00-H126-CFO, 00-Q126-CFO, 00-H126-Cap, 00-Q126-Cap",S081 pp51–61 | S140 pp7–13,00-CLM-002,Flows!N39
+00-Q226-Conv,Q2:26,Conv,OCF / consolidated profit,n/a,-0.186285717957229,ratio,Derived actual,CFO/NI,"00-H126-CFO, 00-Q126-CFO, 00-H126-NI, 00-Q126-NI",S081 pp51–61 | S140 pp7–13,00-CLM-002 | 00-CLM-001,Flows!N40
+00-Q226-Gap,Q2:26,Gap,Profit to cash difference,n/a,9984.53358071,CNY m,Derived actual,NI-CFO,"00-H126-NI, 00-Q126-NI, 00-H126-CFO, 00-Q126-CFO",S081 pp51–61 | S140 pp7–13,00-CLM-001 | 00-CLM-002,Flows!N41
+00-Q226-NRec,Q2:26,NRec,Net nonrecurring effect,n/a,542.79903043,CNY m,Derived actual,PAT-Core,"00-H126-PAT, 00-Q126-PAT, 00-H126-Core, 00-Q126-Core",S081 pp51–61 | S140 pp7–13 | S081 §II metrics | S140 §I metrics,00-CLM-001,Flows!N42
+00-Q326-Rev,Q3:26,Rev,Revenue,n/a,27769.19592706,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-Rev, 00-H126-Rev",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O5
+00-Q326-Cost,Q3:26,Cost,Cost of sales,n/a,14826.20356403,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-Cost, 00-H126-Cost",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O6
+00-Q326-Sell,Q3:26,Sell,Selling,n/a,73.33457217,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-Sell, 00-H126-Sell",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O7
+00-Q326-Admin,Q3:26,Admin,Administrative,n/a,358.3478869,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-Admin, 00-H126-Admin",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O8
+00-Q326-RD,Q3:26,RD,R&D expense,n/a,709.65271927,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-RD, 00-H126-RD",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O9
+00-Q326-Fin,Q3:26,Fin,Finance expense,n/a,574.21607867,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-Fin, 00-H126-Fin",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O10
+00-Q326-IG,Q3:26,IG,Investment income,n/a,38.4160401,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-IG, 00-H126-IG",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O11
+00-Q326-FV,Q3:26,FV,Fair value change,n/a,-585.70796409,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-FV, 00-H126-FV",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O12
+00-Q326-OP,Q3:26,OP,PRC operating profit,n/a,10612.1371748,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-OP, 00-H126-OP",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O13
+00-Q326-PBT,Q3:26,PBT,Profit before tax,n/a,10607.21300456,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-PBT, 00-H126-PBT",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O14
+00-Q326-Tax,Q3:26,Tax,Income tax expense,n/a,1245.23062911,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-Tax, 00-H126-Tax",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O15
+00-Q326-NI,Q3:26,NI,Consolidated net income,n/a,9361.98237545,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-NI, 00-H126-NI",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O16
+00-Q326-PAT,Q3:26,PAT,Attributable profit,n/a,8586.78931348,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-PAT, 00-H126-PAT",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O17
+00-Q326-Core,Q3:26,Core,Parent profit ex nonrecurring items,n/a,9018.07277064,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-Core, 00-H126-Core",S034 §I metrics | S081 §II metrics,00-CLM-001,Flows!O18
+00-Q326-Ninc,Q3:26,Ninc,Profit to minority,n/a,775.19306197,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-Ninc, 00-H126-Ninc",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O19
+00-Q326-CFO,Q3:26,CFO,Operating cash flow,n/a,6208.76936247,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-CFO, 00-H126-CFO",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!O20
+00-Q326-Rec,Q3:26,Rec,Investment cash recovered,n/a,149.177127,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-Rec, 00-H126-Rec",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!O21
+00-Q326-Cap,Q3:26,Cap,Long-asset cash purchases,n/a,4358.71436912,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-Cap, 00-H126-Cap",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!O22
+00-Q326-IP,Q3:26,IP,Cash paid for investments,n/a,1391.75150864,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-IP, 00-H126-IP",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!O23
+00-Q326-CFI,Q3:26,CFI,Investing cash flow,n/a,-5600.97221064,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-CFI, 00-H126-CFI",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!O24
+00-Q326-Raise,Q3:26,Raise,Cash from equity contributions,n/a,52711.9619424,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-Raise, 00-H126-Raise",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!O25
+00-Q326-Draw,Q3:26,Draw,Cash borrowed,n/a,87.7237644200001,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-Draw, 00-H126-Draw",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!O26
+00-Q326-DebtR,Q3:26,DebtR,Cash debt repaid,n/a,236.27660333,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-DebtR, 00-H126-DebtR",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!O27
+00-Q326-Div,Q3:26,Div,Distributions and interest paid,n/a,376.30779473,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-Div, 00-H126-Div",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!O28
+00-Q326-OtherF,Q3:26,OtherF,Other financing payments,n/a,5079.96566323,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-OtherF, 00-H126-OtherF",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!O29
+00-Q326-CFF,Q3:26,CFF,Financing cash flow,n/a,47107.13564553,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-CFF, 00-H126-CFF",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!O30
+00-Q326-FX,Q3:26,FX,FX effect on cash,n/a,-589.13875718,CNY m,Derived actual,Later cumulative less earlier cumulative,"00-9M26-FX, 00-H126-FX",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!O31
+00-Q326-Open,Q3:26,Open,Opening CCE,n/a,6363.67308079,CNY m,Derived actual,Prior close,00-H126-Close,S081 pp51–61,00-CLM-002,Flows!O32
+00-Q326-Close,Q3:26,Close,Closing cash and equivalents,n/a,53489.46712097,CNY m,Derived actual,Period close,00-9M26-Close,S034 pp7–14,00-CLM-002,Flows!O33
+00-Q326-GP,Q3:26,GP,Gross profit,n/a,12942.99236303,CNY m,Derived actual,Rev-Cost,"00-9M26-Rev, 00-H126-Rev, 00-9M26-Cost, 00-H126-Cost",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O34
+00-Q326-GM,Q3:26,GM,Gross margin,n/a,0.466091722534089,ratio,Derived actual,GP/Rev,"00-9M26-Rev, 00-H126-Rev, 00-9M26-Cost, 00-H126-Cost",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O35
+00-Q326-NM,Q3:26,NM,Attributable margin,n/a,0.309219947744778,ratio,Derived actual,PAT/Rev,"00-9M26-PAT, 00-H126-PAT, 00-9M26-Rev, 00-H126-Rev",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O36
+00-Q326-ETR,Q3:26,ETR,Reported tax rate,n/a,0.117394703827922,ratio,Derived actual,Tax/PBT,"00-9M26-Tax, 00-H126-Tax, 00-9M26-PBT, 00-H126-PBT",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O37
+00-Q326-RDI,Q3:26,RDI,R&D expense / sales,n/a,0.0255553931462045,ratio,Derived actual,RD/Rev,"00-9M26-RD, 00-H126-RD, 00-9M26-Rev, 00-H126-Rev",S034 pp7–14 | S081 pp51–61,00-CLM-001,Flows!O38
+00-Q326-Proxy,Q3:26,Proxy,Operating cash less capex,n/a,1850.05499335,CNY m,Derived actual,CFO-Cap,"00-9M26-CFO, 00-H126-CFO, 00-9M26-Cap, 00-H126-Cap",S034 pp7–14 | S081 pp51–61,00-CLM-002,Flows!O39
+00-Q326-Conv,Q3:26,Conv,OCF / consolidated profit,n/a,0.663189601675742,ratio,Derived actual,CFO/NI,"00-9M26-CFO, 00-H126-CFO, 00-9M26-NI, 00-H126-NI",S034 pp7–14 | S081 pp51–61,00-CLM-002 | 00-CLM-001,Flows!O40
+00-Q326-Gap,Q3:26,Gap,Profit to cash difference,n/a,3153.21301298,CNY m,Derived actual,NI-CFO,"00-9M26-NI, 00-H126-NI, 00-9M26-CFO, 00-H126-CFO",S034 pp7–14 | S081 pp51–61,00-CLM-001 | 00-CLM-002,Flows!O41
+00-Q326-NRec,Q3:26,NRec,Net nonrecurring effect,n/a,-431.283457160001,CNY m,Derived actual,PAT-Core,"00-9M26-PAT, 00-H126-PAT, 00-9M26-Core, 00-H126-Core",S034 pp7–14 | S081 pp51–61 | S034 §I metrics | S081 §II metrics,00-CLM-001,Flows!O42
+00-FY23-Cash,FY23,Cash,Monetary funds,3317278482.26,3317.27848226,CNY m,Reported actual,Closing balance,00-FY23-Cash,S337 pp92–101,00-CLM-003,Balances!B5
+00-FY23-Trade,FY23,Trade,Trading assets,416038794.52,416.03879452,CNY m,Reported actual,Closing balance,00-FY23-Trade,S337 pp92–101,00-CLM-003,Balances!B6
+00-FY23-AR,FY23,AR,Accounts receivable,2581372127.23,2581.37212723,CNY m,Reported actual,Closing balance,00-FY23-AR,S337 pp92–101,00-CLM-003,Balances!B7
+00-FY23-Inv,FY23,Inv,Inventory,4294660216,4294.660216,CNY m,Reported actual,Closing balance,00-FY23-Inv,S337 pp92–101,00-CLM-003,Balances!B8
+00-FY23-Pre,FY23,Pre,Current prepayments,59306793.6,59.3067936,CNY m,Reported actual,Closing balance,00-FY23-Pre,S337 pp92–101,00-CLM-003,Balances!B9
+00-FY23-CA,FY23,CA,Current assets,11319394869.69,11319.39486969,CNY m,Reported actual,Closing balance,00-FY23-CA,S337 pp92–101,00-CLM-003,Balances!B10
+00-FY23-LTI,FY23,LTI,Long-term equity investments,930332604.14,930.33260414,CNY m,Reported actual,Closing balance,00-FY23-LTI,S337 pp92–101,00-CLM-003,Balances!B11
+00-FY23-NFA,FY23,NFA,Other noncurrent financial assets,368240901.77,368.24090177,CNY m,Reported actual,Closing balance,00-FY23-NFA,S337 pp92–101,00-CLM-003,Balances!B12
+00-FY23-PPE,FY23,PPE,Fixed assets,3947627024.73,3947.62702473,CNY m,Reported actual,Closing balance,00-FY23-PPE,S337 pp92–101,00-CLM-003,Balances!B13
+00-FY23-CIP,FY23,CIP,Construction in progress,328570630.18,328.57063018,CNY m,Reported actual,Closing balance,00-FY23-CIP,S337 pp92–101,00-CLM-003,Balances!B14
+00-FY23-ONA,FY23,ONA,Other noncurrent assets,368568258.66,368.56825866,CNY m,Reported actual,Closing balance,00-FY23-ONA,S337 pp92–101,00-CLM-003,Balances!B15
+00-FY23-Assets,FY23,Assets,Total assets,20006747461.32,20006.74746132,CNY m,Reported actual,Closing balance,00-FY23-Assets,S337 pp92–101,00-CLM-003,Balances!B16
+00-FY23-ST,FY23,ST,Short-term borrowings,62195000,62.195,CNY m,Reported actual,Closing balance,00-FY23-ST,S337 pp92–101,00-CLM-003,Balances!B17
+00-FY23-AP,FY23,AP,Accounts payable,1856961520.09,1856.96152009,CNY m,Reported actual,Closing balance,00-FY23-AP,S337 pp92–101,00-CLM-003,Balances!B18
+00-FY23-Notes,FY23,Notes,Notes payable,306521364.71,306.52136471,CNY m,Reported actual,Closing balance,00-FY23-Notes,S337 pp92–101,00-CLM-003,Balances!B19
+00-FY23-OtherP,FY23,OtherP,Other payables,1164731627.66,1164.73162766,CNY m,Reported actual,Closing balance,00-FY23-OtherP,S337 pp92–101,00-CLM-003,Balances!B20
+00-FY23-Due,FY23,Due,Current portion of noncurrent liabilities,558964976.87,558.96497687,CNY m,Reported actual,Closing balance,00-FY23-Due,S337 pp92–101,00-CLM-003,Balances!B21
+00-FY23-CL,FY23,CL,Current liabilities,4360482355.93,4360.48235593,CNY m,Reported actual,Closing balance,00-FY23-CL,S337 pp92–101,00-CLM-003,Balances!B22
+00-FY23-LT,FY23,LT,Long-term borrowings,318721500,318.7215,CNY m,Reported actual,Closing balance,00-FY23-LT,S337 pp92–101,00-CLM-003,Balances!B23
+00-FY23-Lease,FY23,Lease,Noncurrent lease liability,17040189.24,17.04018924,CNY m,Reported actual,Closing balance,00-FY23-Lease,S337 pp92–101,00-CLM-003,Balances!B24
+00-FY23-LP,FY23,LP,Long-term payables,21266314.16,21.26631416,CNY m,Reported actual,Closing balance,00-FY23-LP,S337 pp92–101,00-CLM-003,Balances!B25
+00-FY23-Liab,FY23,Liab,Total liabilities,5232248377.49,5232.24837749,CNY m,Reported actual,Closing balance,00-FY23-Liab,S337 pp92–101,00-CLM-003,Balances!B26
+00-FY23-Equity,FY23,Equity,Parent equity,14261022312.4,14261.0223124,CNY m,Reported actual,Closing balance,00-FY23-Equity,S337 pp92–101,00-CLM-003,Balances!B27
+00-FY23-NCI,FY23,NCI,Minority interests,513476771.43,513.47677143,CNY m,Reported actual,Closing balance,00-FY23-NCI,S337 pp92–101,00-CLM-003,Balances!B28
+00-FY23-WC,FY23,WC,Trade working capital,n/a,5019.07082314,CNY m,Derived actual,AR+Inv-AP,"00-FY23-AR, 00-FY23-Inv, 00-FY23-AP",S337 pp92–101,00-CLM-003,Balances!B30
+00-FY23-WB,FY23,WB,Trade WC incl. current advances,n/a,5078.37761674,CNY m,Derived actual,WC+Pre,"00-FY23-AR, 00-FY23-Inv, 00-FY23-AP, 00-FY23-Pre",S337 pp92–101,00-CLM-003,Balances!B31
+00-FY23-NWC,FY23,NWC,Net current assets,n/a,6958.91251376,CNY m,Derived actual,CA-CL,"00-FY23-CA, 00-FY23-CL",S337 pp92–101,00-CLM-003,Balances!B32
+00-FY23-Bound,FY23,Bound,"Borrowings, lower bound",n/a,380.9165,CNY m,Derived actual,ST+LT,"00-FY23-ST, 00-FY23-LT",S337 pp92–101,00-CLM-003,Balances!B33
+00-FY23-Upper,FY23,Upper,"Borrowings, upper bound",n/a,939.88147687,CNY m,Derived actual,Bound+Due,"00-FY23-ST, 00-FY23-LT, 00-FY23-Due",S337 pp92–101,00-CLM-003,Balances!B34
+00-FY23-CashDiff,FY23,CashDiff,Funds less CCE,n/a,83.3775137100001,CNY m,Derived actual,Cash-Close,"00-FY23-Cash, 00-FY23-Close",S337 pp92–101,00-CLM-003,Balances!B35
+00-FY24-Cash,FY24,Cash,Monetary funds,5053805073.94,5053.80507394,CNY m,Reported actual,Closing balance,00-FY24-Cash,S337 pp92–101,00-CLM-003,Balances!C5
+00-FY24-Trade,FY24,Trade,Trading assets,522545840.41,522.54584041,CNY m,Reported actual,Closing balance,00-FY24-Trade,S337 pp92–101,00-CLM-003,Balances!C6
+00-FY24-AR,FY24,AR,Accounts receivable,4603556643.17,4603.55664317,CNY m,Reported actual,Closing balance,00-FY24-AR,S337 pp92–101,00-CLM-003,Balances!C7
+00-FY24-Inv,FY24,Inv,Inventory,7051320216.04,7051.32021604,CNY m,Reported actual,Closing balance,00-FY24-Inv,S337 pp92–101,00-CLM-003,Balances!C8
+00-FY24-Pre,FY24,Pre,Current prepayments,80335759.03,80.33575903,CNY m,Reported actual,Closing balance,00-FY24-Pre,S337 pp92–101,00-CLM-003,Balances!C9
+00-FY24-CA,FY24,CA,Current assets,18195744299.84,18195.74429984,CNY m,Reported actual,Closing balance,00-FY24-CA,S337 pp92–101,00-CLM-003,Balances!C10
+00-FY24-LTI,FY24,LTI,Long-term equity investments,811798204.99,811.79820499,CNY m,Reported actual,Closing balance,00-FY24-LTI,S337 pp92–101,00-CLM-003,Balances!C11
+00-FY24-NFA,FY24,NFA,Other noncurrent financial assets,510406274.91,510.40627491,CNY m,Reported actual,Closing balance,00-FY24-NFA,S337 pp92–101,00-CLM-003,Balances!C12
+00-FY24-PPE,FY24,PPE,Fixed assets,5819881791.9,5819.8817919,CNY m,Reported actual,Closing balance,00-FY24-PPE,S337 pp92–101,00-CLM-003,Balances!C13
+00-FY24-CIP,FY24,CIP,Construction in progress,52537004,52.537004,CNY m,Reported actual,Closing balance,00-FY24-CIP,S337 pp92–101,00-CLM-003,Balances!C14
+00-FY24-ONA,FY24,ONA,Other noncurrent assets,423367469.66,423.36746966,CNY m,Reported actual,Closing balance,00-FY24-ONA,S337 pp92–101,00-CLM-003,Balances!C15
+00-FY24-Assets,FY24,Assets,Total assets,28866276555.26,28866.27655526,CNY m,Reported actual,Closing balance,00-FY24-Assets,S337 pp92–101,00-CLM-003,Balances!C16
+00-FY24-ST,FY24,ST,Short-term borrowings,1425680649.39,1425.68064939,CNY m,Reported actual,Closing balance,00-FY24-ST,S337 pp92–101,00-CLM-003,Balances!C17
+00-FY24-AP,FY24,AP,Accounts payable,2990890388.14,2990.89038814,CNY m,Reported actual,Closing balance,00-FY24-AP,S337 pp92–101,00-CLM-003,Balances!C18
+00-FY24-Notes,FY24,Notes,Notes payable,516932183.09,516.93218309,CNY m,Reported actual,Closing balance,00-FY24-Notes,S337 pp92–101,00-CLM-003,Balances!C19
+00-FY24-OtherP,FY24,OtherP,Other payables,383188661.09,383.18866109,CNY m,Reported actual,Closing balance,00-FY24-OtherP,S337 pp92–101,00-CLM-003,Balances!C20
+00-FY24-Due,FY24,Due,Current portion of noncurrent liabilities,644417035.66,644.41703566,CNY m,Reported actual,Closing balance,00-FY24-Due,S337 pp92–101,00-CLM-003,Balances!C21
+00-FY24-CL,FY24,CL,Current liabilities,6497384821.08,6497.38482108,CNY m,Reported actual,Closing balance,00-FY24-CL,S337 pp92–101,00-CLM-003,Balances!C22
+00-FY24-LT,FY24,LT,Long-term borrowings,606280785.01,606.28078501,CNY m,Reported actual,Closing balance,00-FY24-LT,S337 pp92–101,00-CLM-003,Balances!C23
+00-FY24-Lease,FY24,Lease,Noncurrent lease liability,23175094.35,23.17509435,CNY m,Reported actual,Closing balance,00-FY24-Lease,S337 pp92–101,00-CLM-003,Balances!C24
+00-FY24-LP,FY24,LP,Long-term payables,879748581.66,879.74858166,CNY m,Reported actual,Closing balance,00-FY24-LP,S337 pp92–101,00-CLM-003,Balances!C25
+00-FY24-Liab,FY24,Liab,Total liabilities,8573435376.03,8573.43537603,CNY m,Reported actual,Closing balance,00-FY24-Liab,S337 pp92–101,00-CLM-003,Balances!C26
+00-FY24-Equity,FY24,Equity,Parent equity,19133887012.66,19133.88701266,CNY m,Reported actual,Closing balance,00-FY24-Equity,S337 pp92–101,00-CLM-003,Balances!C27
+00-FY24-NCI,FY24,NCI,Minority interests,1158954166.57,1158.95416657,CNY m,Reported actual,Closing balance,00-FY24-NCI,S337 pp92–101,00-CLM-003,Balances!C28
+00-FY24-WC,FY24,WC,Trade working capital,n/a,8663.98647107,CNY m,Derived actual,AR+Inv-AP,"00-FY24-AR, 00-FY24-Inv, 00-FY24-AP",S337 pp92–101,00-CLM-003,Balances!C30
+00-FY24-WB,FY24,WB,Trade WC incl. current advances,n/a,8744.3222301,CNY m,Derived actual,WC+Pre,"00-FY24-AR, 00-FY24-Inv, 00-FY24-AP, 00-FY24-Pre",S337 pp92–101,00-CLM-003,Balances!C31
+00-FY24-NWC,FY24,NWC,Net current assets,n/a,11698.35947876,CNY m,Derived actual,CA-CL,"00-FY24-CA, 00-FY24-CL",S337 pp92–101,00-CLM-003,Balances!C32
+00-FY24-Bound,FY24,Bound,"Borrowings, lower bound",n/a,2031.9614344,CNY m,Derived actual,ST+LT,"00-FY24-ST, 00-FY24-LT",S337 pp92–101,00-CLM-003,Balances!C33
+00-FY24-Upper,FY24,Upper,"Borrowings, upper bound",n/a,2676.37847006,CNY m,Derived actual,Bound+Due,"00-FY24-ST, 00-FY24-LT, 00-FY24-Due",S337 pp92–101,00-CLM-003,Balances!C34
+00-FY24-CashDiff,FY24,CashDiff,Funds less CCE,n/a,66.014593429999,CNY m,Derived actual,Cash-Close,"00-FY24-Cash, 00-FY24-Close",S337 pp92–101,00-CLM-003,Balances!C35
+00-FY25-Cash,FY25,Cash,Monetary funds,10986893131.96,10986.89313196,CNY m,Reported actual,Closing balance,00-FY25-Cash,S167 pp89–99,00-CLM-003,Balances!D5
+00-FY25-Trade,FY25,Trade,Trading assets,10016136.99,10.01613699,CNY m,Reported actual,Closing balance,00-FY25-Trade,S167 pp89–99,00-CLM-003,Balances!D6
+00-FY25-AR,FY25,AR,Accounts receivable,6276876022.07,6276.87602207,CNY m,Reported actual,Closing balance,00-FY25-AR,S167 pp89–99,00-CLM-003,Balances!D7
+00-FY25-Inv,FY25,Inv,Inventory,12680707624.68,12680.70762468,CNY m,Reported actual,Closing balance,00-FY25-Inv,S167 pp89–99,00-CLM-003,Balances!D8
+00-FY25-Pre,FY25,Pre,Current prepayments,134110191.04,134.11019104,CNY m,Reported actual,Closing balance,00-FY25-Pre,S167 pp89–99,00-CLM-003,Balances!D9
+00-FY25-CA,FY25,CA,Current assets,31084025523.8,31084.0255238,CNY m,Reported actual,Closing balance,00-FY25-CA,S167 pp89–99,00-CLM-003,Balances!D10
+00-FY25-LTI,FY25,LTI,Long-term equity investments,1262964881.17,1262.96488117,CNY m,Reported actual,Closing balance,00-FY25-LTI,S167 pp89–99,00-CLM-003,Balances!D11
+00-FY25-NFA,FY25,NFA,Other noncurrent financial assets,795339205.36,795.33920536,CNY m,Reported actual,Closing balance,00-FY25-NFA,S167 pp89–99,00-CLM-003,Balances!D12
+00-FY25-PPE,FY25,PPE,Fixed assets,7080613124.29,7080.61312429,CNY m,Reported actual,Closing balance,00-FY25-PPE,S167 pp89–99,00-CLM-003,Balances!D13
+00-FY25-CIP,FY25,CIP,Construction in progress,1421937387.37,1421.93738737,CNY m,Reported actual,Closing balance,00-FY25-CIP,S167 pp89–99,00-CLM-003,Balances!D14
+00-FY25-ONA,FY25,ONA,Other noncurrent assets,73981559.25,73.98155925,CNY m,Reported actual,Closing balance,00-FY25-ONA,S167 pp89–99,00-CLM-003,Balances!D15
+00-FY25-Assets,FY25,Assets,Total assets,45288970887.78,45288.97088778,CNY m,Reported actual,Closing balance,00-FY25-Assets,S167 pp89–99,00-CLM-003,Balances!D16
+00-FY25-ST,FY25,ST,Short-term borrowings,301353448.63,301.35344863,CNY m,Reported actual,Closing balance,00-FY25-ST,S167 pp89–99,00-CLM-003,Balances!D17
+00-FY25-AP,FY25,AP,Accounts payable,7329829283.58,7329.82928358,CNY m,Reported actual,Closing balance,00-FY25-AP,S167 pp89–99,00-CLM-003,Balances!D18
+00-FY25-Notes,FY25,Notes,Notes payable,470580646.91,470.58064691,CNY m,Reported actual,Closing balance,00-FY25-Notes,S167 pp89–99,00-CLM-003,Balances!D19
+00-FY25-OtherP,FY25,OtherP,Other payables,1031917429.45,1031.91742945,CNY m,Reported actual,Closing balance,00-FY25-OtherP,S167 pp89–99,00-CLM-003,Balances!D20
+00-FY25-Due,FY25,Due,Current portion of noncurrent liabilities,784239370.54,784.23937054,CNY m,Reported actual,Closing balance,00-FY25-Due,S167 pp89–99,00-CLM-003,Balances!D21
+00-FY25-CL,FY25,CL,Current liabilities,11558473234.21,11558.47323421,CNY m,Reported actual,Closing balance,00-FY25-CL,S167 pp89–99,00-CLM-003,Balances!D22
+00-FY25-LT,FY25,LT,Long-term borrowings,510000000,510,CNY m,Reported actual,Closing balance,00-FY25-LT,S167 pp89–99,00-CLM-003,Balances!D23
+00-FY25-Lease,FY25,Lease,Noncurrent lease liability,74731131.51,74.73113151,CNY m,Reported actual,Closing balance,00-FY25-Lease,S167 pp89–99,00-CLM-003,Balances!D24
+00-FY25-LP,FY25,LP,Long-term payables,900192424.4,900.1924244,CNY m,Reported actual,Closing balance,00-FY25-LP,S167 pp89–99,00-CLM-003,Balances!D25
+00-FY25-Liab,FY25,Liab,Total liabilities,13667772290.16,13667.77229016,CNY m,Reported actual,Closing balance,00-FY25-Liab,S167 pp89–99,00-CLM-003,Balances!D26
+00-FY25-Equity,FY25,Equity,Parent equity,29765156275.68,29765.15627568,CNY m,Reported actual,Closing balance,00-FY25-Equity,S167 pp89–99,00-CLM-003,Balances!D27
+00-FY25-NCI,FY25,NCI,Minority interests,1856042321.94,1856.04232194,CNY m,Reported actual,Closing balance,00-FY25-NCI,S167 pp89–99,00-CLM-003,Balances!D28
+00-FY25-WC,FY25,WC,Trade working capital,n/a,11627.75436317,CNY m,Derived actual,AR+Inv-AP,"00-FY25-AR, 00-FY25-Inv, 00-FY25-AP",S167 pp89–99,00-CLM-003,Balances!D30
+00-FY25-WB,FY25,WB,Trade WC incl. current advances,n/a,11761.86455421,CNY m,Derived actual,WC+Pre,"00-FY25-AR, 00-FY25-Inv, 00-FY25-AP, 00-FY25-Pre",S167 pp89–99,00-CLM-003,Balances!D31
+00-FY25-NWC,FY25,NWC,Net current assets,n/a,19525.55228959,CNY m,Derived actual,CA-CL,"00-FY25-CA, 00-FY25-CL",S167 pp89–99,00-CLM-003,Balances!D32
+00-FY25-Bound,FY25,Bound,"Borrowings, lower bound",n/a,811.35344863,CNY m,Derived actual,ST+LT,"00-FY25-ST, 00-FY25-LT",S167 pp89–99,00-CLM-003,Balances!D33
+00-FY25-Upper,FY25,Upper,"Borrowings, upper bound",n/a,1595.59281917,CNY m,Derived actual,Bound+Due,"00-FY25-ST, 00-FY25-LT, 00-FY25-Due",S167 pp89–99,00-CLM-003,Balances!D34
+00-FY25-CashDiff,FY25,CashDiff,Funds less CCE,n/a,43.0856989199983,CNY m,Derived actual,Cash-Close,"00-FY25-Cash, 00-FY25-Close",S167 pp89–99,00-CLM-003,Balances!D35
+00-9M25-Cash,9M:25,Cash,Monetary funds,7792436280.82,7792.43628082,CNY m,Reported actual,Closing balance,00-9M25-Cash,S259 pp6–12,00-CLM-003,Balances!E5
+00-9M25-Trade,9M:25,Trade,Trading assets,10011041.1,10.0110411,CNY m,Reported actual,Closing balance,00-9M25-Trade,S259 pp6–12,00-CLM-003,Balances!E6
+00-9M25-AR,9M:25,AR,Accounts receivable,6694526710.09,6694.52671009,CNY m,Reported actual,Closing balance,00-9M25-AR,S259 pp6–12,00-CLM-003,Balances!E7
+00-9M25-Inv,9M:25,Inv,Inventory,10902024234.63,10902.02423463,CNY m,Reported actual,Closing balance,00-9M25-Inv,S259 pp6–12,00-CLM-003,Balances!E8
+00-9M25-Pre,9M:25,Pre,Current prepayments,80064914.6,80.0649146,CNY m,Reported actual,Closing balance,00-9M25-Pre,S259 pp6–12,00-CLM-003,Balances!E9
+00-9M25-CA,9M:25,CA,Current assets,26493776514.08,26493.77651408,CNY m,Reported actual,Closing balance,00-9M25-CA,S259 pp6–12,00-CLM-003,Balances!E10
+00-9M25-LTI,9M:25,LTI,Long-term equity investments,1218401476.74,1218.40147674,CNY m,Reported actual,Closing balance,00-9M25-LTI,S259 pp6–12,00-CLM-003,Balances!E11
+00-9M25-NFA,9M:25,NFA,Other noncurrent financial assets,595165112.74,595.16511274,CNY m,Reported actual,Closing balance,00-9M25-NFA,S259 pp6–12,00-CLM-003,Balances!E12
+00-9M25-PPE,9M:25,PPE,Fixed assets,6509770828.98,6509.77082898,CNY m,Reported actual,Closing balance,00-9M25-PPE,S259 pp6–12,00-CLM-003,Balances!E13
+00-9M25-CIP,9M:25,CIP,Construction in progress,980154336.42,980.15433642,CNY m,Reported actual,Closing balance,00-9M25-CIP,S259 pp6–12,00-CLM-003,Balances!E14
+00-9M25-ONA,9M:25,ONA,Other noncurrent assets,322429530.63,322.42953063,CNY m,Reported actual,Closing balance,00-9M25-ONA,S259 pp6–12,00-CLM-003,Balances!E15
+00-9M25-Assets,9M:25,Assets,Total assets,39726194819.53,39726.19481953,CNY m,Reported actual,Closing balance,00-9M25-Assets,S259 pp6–12,00-CLM-003,Balances!E16
+00-9M25-ST,9M:25,ST,Short-term borrowings,560608980,560.60898,CNY m,Reported actual,Closing balance,00-9M25-ST,S259 pp6–12,00-CLM-003,Balances!E17
+00-9M25-AP,9M:25,AP,Accounts payable,5633341235.62,5633.34123562,CNY m,Reported actual,Closing balance,00-9M25-AP,S259 pp6–12,00-CLM-003,Balances!E18
+00-9M25-Notes,9M:25,Notes,Notes payable,451661497.27,451.66149727,CNY m,Reported actual,Closing balance,00-9M25-Notes,S259 pp6–12,00-CLM-003,Balances!E19
+00-9M25-OtherP,9M:25,OtherP,Other payables,1133929147.61,1133.92914761,CNY m,Reported actual,Closing balance,00-9M25-OtherP,S259 pp6–12,00-CLM-003,Balances!E20
+00-9M25-Due,9M:25,Due,Current portion of noncurrent liabilities,133585961,133.585961,CNY m,Reported actual,Closing balance,00-9M25-Due,S259 pp6–12,00-CLM-003,Balances!E21
+00-9M25-CL,9M:25,CL,Current liabilities,9106344961.14,9106.34496114,CNY m,Reported actual,Closing balance,00-9M25-CL,S259 pp6–12,00-CLM-003,Balances!E22
+00-9M25-LT,9M:25,LT,Long-term borrowings,1074000000,1074,CNY m,Reported actual,Closing balance,00-9M25-LT,S259 pp6–12,00-CLM-003,Balances!E23
+00-9M25-Lease,9M:25,Lease,Noncurrent lease liability,76992687.65,76.99268765,CNY m,Reported actual,Closing balance,00-9M25-Lease,S259 pp6–12,00-CLM-003,Balances!E24
+00-9M25-LP,9M:25,LP,Long-term payables,899738783.45,899.73878345,CNY m,Reported actual,Closing balance,00-9M25-LP,S259 pp6–12,00-CLM-003,Balances!E25
+00-9M25-Liab,9M:25,Liab,Total liabilities,11708670128.61,11708.67012861,CNY m,Reported actual,Closing balance,00-9M25-Liab,S259 pp6–12,00-CLM-003,Balances!E26
+00-9M25-Equity,9M:25,Equity,Parent equity,26389380978.26,26389.38097826,CNY m,Reported actual,Closing balance,00-9M25-Equity,S259 pp6–12,00-CLM-003,Balances!E27
+00-9M25-NCI,9M:25,NCI,Minority interests,1628143712.66,1628.14371266,CNY m,Reported actual,Closing balance,00-9M25-NCI,S259 pp6–12,00-CLM-003,Balances!E28
+00-9M25-WC,9M:25,WC,Trade working capital,n/a,11963.2097091,CNY m,Derived actual,AR+Inv-AP,"00-9M25-AR, 00-9M25-Inv, 00-9M25-AP",S259 pp6–12,00-CLM-003,Balances!E30
+00-9M25-WB,9M:25,WB,Trade WC incl. current advances,n/a,12043.2746237,CNY m,Derived actual,WC+Pre,"00-9M25-AR, 00-9M25-Inv, 00-9M25-AP, 00-9M25-Pre",S259 pp6–12,00-CLM-003,Balances!E31
+00-9M25-NWC,9M:25,NWC,Net current assets,n/a,17387.43155294,CNY m,Derived actual,CA-CL,"00-9M25-CA, 00-9M25-CL",S259 pp6–12,00-CLM-003,Balances!E32
+00-9M25-Bound,9M:25,Bound,"Borrowings, lower bound",n/a,1634.60898,CNY m,Derived actual,ST+LT,"00-9M25-ST, 00-9M25-LT",S259 pp6–12,00-CLM-003,Balances!E33
+00-9M25-Upper,9M:25,Upper,"Borrowings, upper bound",n/a,1768.194941,CNY m,Derived actual,Bound+Due,"00-9M25-ST, 00-9M25-LT, 00-9M25-Due",S259 pp6–12,00-CLM-003,Balances!E34
+00-9M25-CashDiff,9M:25,CashDiff,Funds less CCE,n/a,49.821720259999,CNY m,Derived actual,Cash-Close,"00-9M25-Cash, 00-9M25-Close",S259 pp6–12 | S034 pp7–14,00-CLM-003,Balances!E35
+00-Q126-Cash,Q1:26,Cash,Monetary funds,12207695044.07,12207.69504407,CNY m,Reported actual,Closing balance,00-Q126-Cash,S140 pp7–13,00-CLM-003,Balances!F5
+00-Q126-Trade,Q1:26,Trade,Trading assets,10026328.77,10.02632877,CNY m,Reported actual,Closing balance,00-Q126-Trade,S140 pp7–13,00-CLM-003,Balances!F6
+00-Q126-AR,Q1:26,AR,Accounts receivable,9535572287.39,9535.57228739,CNY m,Reported actual,Closing balance,00-Q126-AR,S140 pp7–13,00-CLM-003,Balances!F7
+00-Q126-Inv,Q1:26,Inv,Inventory,15672078021.87,15672.07802187,CNY m,Reported actual,Closing balance,00-Q126-Inv,S140 pp7–13,00-CLM-003,Balances!F8
+00-Q126-Pre,Q1:26,Pre,Current prepayments,1487924558.55,1487.92455855,CNY m,Reported actual,Closing balance,00-Q126-Pre,S140 pp7–13,00-CLM-003,Balances!F9
+00-Q126-CA,Q1:26,CA,Current assets,40125459627.71,40125.45962771,CNY m,Reported actual,Closing balance,00-Q126-CA,S140 pp7–13,00-CLM-003,Balances!F10
+00-Q126-LTI,Q1:26,LTI,Long-term equity investments,1276920026.95,1276.92002695,CNY m,Reported actual,Closing balance,00-Q126-LTI,S140 pp7–13,00-CLM-003,Balances!F11
+00-Q126-NFA,Q1:26,NFA,Other noncurrent financial assets,833402471.13,833.40247113,CNY m,Reported actual,Closing balance,00-Q126-NFA,S140 pp7–13,00-CLM-003,Balances!F12
+00-Q126-PPE,Q1:26,PPE,Fixed assets,7907322983.19,7907.32298319,CNY m,Reported actual,Closing balance,00-Q126-PPE,S140 pp7–13,00-CLM-003,Balances!F13
+00-Q126-CIP,Q1:26,CIP,Construction in progress,2359775498.68,2359.77549868,CNY m,Reported actual,Closing balance,00-Q126-CIP,S140 pp7–13,00-CLM-003,Balances!F14
+00-Q126-ONA,Q1:26,ONA,Other noncurrent assets,143821536.67,143.82153667,CNY m,Reported actual,Closing balance,00-Q126-ONA,S140 pp7–13,00-CLM-003,Balances!F15
+00-Q126-Assets,Q1:26,Assets,Total assets,56580677310.74,56580.67731074,CNY m,Reported actual,Closing balance,00-Q126-Assets,S140 pp7–13,00-CLM-003,Balances!F16
+00-Q126-ST,Q1:26,ST,Short-term borrowings,318215722.37,318.21572237,CNY m,Reported actual,Closing balance,00-Q126-ST,S140 pp7–13,00-CLM-003,Balances!F17
+00-Q126-AP,Q1:26,AP,Accounts payable,10354026149.19,10354.02614919,CNY m,Reported actual,Closing balance,00-Q126-AP,S140 pp7–13,00-CLM-003,Balances!F18
+00-Q126-Notes,Q1:26,Notes,Notes payable,498442024.79,498.44202479,CNY m,Reported actual,Closing balance,00-Q126-Notes,S140 pp7–13,00-CLM-003,Balances!F19
+00-Q126-OtherP,Q1:26,OtherP,Other payables,1448949799.64,1448.94979964,CNY m,Reported actual,Closing balance,00-Q126-OtherP,S140 pp7–13,00-CLM-003,Balances!F20
+00-Q126-Due,Q1:26,Due,Current portion of noncurrent liabilities,809810860.13,809.81086013,CNY m,Reported actual,Closing balance,00-Q126-Due,S140 pp7–13,00-CLM-003,Balances!F21
+00-Q126-CL,Q1:26,CL,Current liabilities,16302769791.49,16302.76979149,CNY m,Reported actual,Closing balance,00-Q126-CL,S140 pp7–13,00-CLM-003,Balances!F22
+00-Q126-LT,Q1:26,LT,Long-term borrowings,530899159.34,530.89915934,CNY m,Reported actual,Closing balance,00-Q126-LT,S140 pp7–13,00-CLM-003,Balances!F23
+00-Q126-Lease,Q1:26,Lease,Noncurrent lease liability,58364368.69,58.36436869,CNY m,Reported actual,Closing balance,00-Q126-Lease,S140 pp7–13,00-CLM-003,Balances!F24
+00-Q126-LP,Q1:26,LP,Long-term payables,896303821.66,896.30382166,CNY m,Reported actual,Closing balance,00-Q126-LP,S140 pp7–13,00-CLM-003,Balances!F25
+00-Q126-Liab,Q1:26,Liab,Total liabilities,18465774898.96,18465.77489896,CNY m,Reported actual,Closing balance,00-Q126-Liab,S140 pp7–13,00-CLM-003,Balances!F26
+00-Q126-Equity,Q1:26,Equity,Parent equity,35587093635.48,35587.09363548,CNY m,Reported actual,Closing balance,00-Q126-Equity,S140 pp7–13,00-CLM-003,Balances!F27
+00-Q126-NCI,Q1:26,NCI,Minority interests,2527808776.3,2527.8087763,CNY m,Reported actual,Closing balance,00-Q126-NCI,S140 pp7–13,00-CLM-003,Balances!F28
+00-Q126-WC,Q1:26,WC,Trade working capital,n/a,14853.62416007,CNY m,Derived actual,AR+Inv-AP,"00-Q126-AR, 00-Q126-Inv, 00-Q126-AP",S140 pp7–13,00-CLM-003,Balances!F30
+00-Q126-WB,Q1:26,WB,Trade WC incl. current advances,n/a,16341.54871862,CNY m,Derived actual,WC+Pre,"00-Q126-AR, 00-Q126-Inv, 00-Q126-AP, 00-Q126-Pre",S140 pp7–13,00-CLM-003,Balances!F31
+00-Q126-NWC,Q1:26,NWC,Net current assets,n/a,23822.68983622,CNY m,Derived actual,CA-CL,"00-Q126-CA, 00-Q126-CL",S140 pp7–13,00-CLM-003,Balances!F32
+00-Q126-Bound,Q1:26,Bound,"Borrowings, lower bound",n/a,849.11488171,CNY m,Derived actual,ST+LT,"00-Q126-ST, 00-Q126-LT",S140 pp7–13,00-CLM-003,Balances!F33
+00-Q126-Upper,Q1:26,Upper,"Borrowings, upper bound",n/a,1658.92574184,CNY m,Derived actual,Bound+Due,"00-Q126-ST, 00-Q126-LT, 00-Q126-Due",S140 pp7–13,00-CLM-003,Balances!F34
+00-Q126-CashDiff,Q1:26,CashDiff,Funds less CCE,n/a,31.441008490001,CNY m,Derived actual,Cash-Close,"00-Q126-Cash, 00-Q126-Close",S140 pp7–13,00-CLM-003,Balances!F35
+00-H126-Cash,H1:26,Cash,Monetary funds,6397133233.34,6397.13323334,CNY m,Reported actual,Closing balance,00-H126-Cash,S081 pp51–61,00-CLM-003,Balances!G5
+00-H126-Trade,H1:26,Trade,Trading assets,2529120000,2529.12,CNY m,Reported actual,Closing balance,00-H126-Trade,S081 pp51–61,00-CLM-003,Balances!G6
+00-H126-AR,H1:26,AR,Accounts receivable,15000893993.58,15000.89399358,CNY m,Reported actual,Closing balance,00-H126-AR,S081 pp51–61,00-CLM-003,Balances!G7
+00-H126-Inv,H1:26,Inv,Inventory,19825909263.51,19825.90926351,CNY m,Reported actual,Closing balance,00-H126-Inv,S081 pp51–61,00-CLM-003,Balances!G8
+00-H126-Pre,H1:26,Pre,Current prepayments,953622834.48,953.62283448,CNY m,Reported actual,Closing balance,00-H126-Pre,S081 pp51–61,00-CLM-003,Balances!G9
+00-H126-CA,H1:26,CA,Current assets,46707667607.8,46707.6676078,CNY m,Reported actual,Closing balance,00-H126-CA,S081 pp51–61,00-CLM-003,Balances!G10
+00-H126-LTI,H1:26,LTI,Long-term equity investments,1187601272.76,1187.60127276,CNY m,Reported actual,Closing balance,00-H126-LTI,S081 pp51–61,00-CLM-003,Balances!G11
+00-H126-NFA,H1:26,NFA,Other noncurrent financial assets,937889634.17,937.88963417,CNY m,Reported actual,Closing balance,00-H126-NFA,S081 pp51–61,00-CLM-003,Balances!G12
+00-H126-PPE,H1:26,PPE,Fixed assets,9822940499.34,9822.94049934,CNY m,Reported actual,Closing balance,00-H126-PPE,S081 pp51–61,00-CLM-003,Balances!G13
+00-H126-CIP,H1:26,CIP,Construction in progress,3707416577.7,3707.4165777,CNY m,Reported actual,Closing balance,00-H126-CIP,S081 pp51–61,00-CLM-003,Balances!G14
+00-H126-ONA,H1:26,ONA,Other noncurrent assets,1784109721.21,1784.10972121,CNY m,Reported actual,Closing balance,00-H126-ONA,S081 pp51–61,00-CLM-003,Balances!G15
+00-H126-Assets,H1:26,Assets,Total assets,68942203736.77,68942.20373677,CNY m,Reported actual,Closing balance,00-H126-Assets,S081 pp51–61,00-CLM-003,Balances!G16
+00-H126-ST,H1:26,ST,Short-term borrowings,399307920.07,399.30792007,CNY m,Reported actual,Closing balance,00-H126-ST,S081 pp51–61,00-CLM-003,Balances!G17
+00-H126-AP,H1:26,AP,Accounts payable,12032721726.12,12032.72172612,CNY m,Reported actual,Closing balance,00-H126-AP,S081 pp51–61,00-CLM-003,Balances!G18
+00-H126-Notes,H1:26,Notes,Notes payable,534156395.88,534.15639588,CNY m,Reported actual,Closing balance,00-H126-Notes,S081 pp51–61,00-CLM-003,Balances!G19
+00-H126-OtherP,H1:26,OtherP,Other payables,2564393529.92,2564.39352992,CNY m,Reported actual,Closing balance,00-H126-OtherP,S081 pp51–61,00-CLM-003,Balances!G20
+00-H126-Due,H1:26,Due,Current portion of noncurrent liabilities,851735370.11,851.73537011,CNY m,Reported actual,Closing balance,00-H126-Due,S081 pp51–61,00-CLM-003,Balances!G21
+00-H126-CL,H1:26,CL,Current liabilities,18258943118.63,18258.94311863,CNY m,Reported actual,Closing balance,00-H126-CL,S081 pp51–61,00-CLM-003,Balances!G22
+00-H126-LT,H1:26,LT,Long-term borrowings,486933689.97,486.93368997,CNY m,Reported actual,Closing balance,00-H126-LT,S081 pp51–61,00-CLM-003,Balances!G23
+00-H126-Lease,H1:26,Lease,Noncurrent lease liability,139789525.25,139.78952525,CNY m,Reported actual,Closing balance,00-H126-Lease,S081 pp51–61,00-CLM-003,Balances!G24
+00-H126-LP,H1:26,LP,Long-term payables,5057109442.3,5057.1094423,CNY m,Reported actual,Closing balance,00-H126-LP,S081 pp51–61,00-CLM-003,Balances!G25
+00-H126-Liab,H1:26,Liab,Total liabilities,24875450361.61,24875.45036161,CNY m,Reported actual,Closing balance,00-H126-Liab,S081 pp51–61,00-CLM-003,Balances!G26
+00-H126-Equity,H1:26,Equity,Parent equity,39859161655.18,39859.16165518,CNY m,Reported actual,Closing balance,00-H126-Equity,S081 pp51–61,00-CLM-003,Balances!G27
+00-H126-NCI,H1:26,NCI,Minority interests,4207591719.98,4207.59171998,CNY m,Reported actual,Closing balance,00-H126-NCI,S081 pp51–61,00-CLM-003,Balances!G28
+00-H126-WC,H1:26,WC,Trade working capital,n/a,22794.08153097,CNY m,Derived actual,AR+Inv-AP,"00-H126-AR, 00-H126-Inv, 00-H126-AP",S081 pp51–61,00-CLM-003,Balances!G30
+00-H126-WB,H1:26,WB,Trade WC incl. current advances,n/a,23747.70436545,CNY m,Derived actual,WC+Pre,"00-H126-AR, 00-H126-Inv, 00-H126-AP, 00-H126-Pre",S081 pp51–61,00-CLM-003,Balances!G31
+00-H126-NWC,H1:26,NWC,Net current assets,n/a,28448.72448917,CNY m,Derived actual,CA-CL,"00-H126-CA, 00-H126-CL",S081 pp51–61,00-CLM-003,Balances!G32
+00-H126-Bound,H1:26,Bound,"Borrowings, lower bound",n/a,886.24161004,CNY m,Derived actual,ST+LT,"00-H126-ST, 00-H126-LT",S081 pp51–61,00-CLM-003,Balances!G33
+00-H126-Upper,H1:26,Upper,"Borrowings, upper bound",n/a,1737.97698015,CNY m,Derived actual,Bound+Due,"00-H126-ST, 00-H126-LT, 00-H126-Due",S081 pp51–61,00-CLM-003,Balances!G34
+00-H126-CashDiff,H1:26,CashDiff,Funds less CCE,n/a,33.4601525500002,CNY m,Derived actual,Cash-Close,"00-H126-Cash, 00-H126-Close",S081 pp51–61,00-CLM-003,Balances!G35
+00-9M26-Cash,9M:26,Cash,Monetary funds,53532493243.56,53532.49324356,CNY m,Reported actual,Closing balance,00-9M26-Cash,S034 pp7–14,00-CLM-003,Balances!H5
+00-9M26-Trade,9M:26,Trade,Trading assets,2279642302.79,2279.64230279,CNY m,Reported actual,Closing balance,00-9M26-Trade,S034 pp7–14,00-CLM-003,Balances!H6
+00-9M26-AR,9M:26,AR,Accounts receivable,17308992235,17308.992235,CNY m,Reported actual,Closing balance,00-9M26-AR,S034 pp7–14,00-CLM-003,Balances!H7
+00-9M26-Inv,9M:26,Inv,Inventory,23877702028.48,23877.70202848,CNY m,Reported actual,Closing balance,00-9M26-Inv,S034 pp7–14,00-CLM-003,Balances!H8
+00-9M26-Pre,9M:26,Pre,Current prepayments,1566985499.08,1566.98549908,CNY m,Reported actual,Closing balance,00-9M26-Pre,S034 pp7–14,00-CLM-003,Balances!H9
+00-9M26-CA,9M:26,CA,Current assets,100495768649.68,100495.76864968,CNY m,Reported actual,Closing balance,00-9M26-CA,S034 pp7–14,00-CLM-003,Balances!H10
+00-9M26-LTI,9M:26,LTI,Long-term equity investments,3004265101.1,3004.2651011,CNY m,Reported actual,Closing balance,00-9M26-LTI,S034 pp7–14,00-CLM-003,Balances!H11
+00-9M26-NFA,9M:26,NFA,Other noncurrent financial assets,1083882436.62,1083.88243662,CNY m,Reported actual,Closing balance,00-9M26-NFA,S034 pp7–14,00-CLM-003,Balances!H12
+00-9M26-PPE,9M:26,PPE,Fixed assets,12455418241.18,12455.41824118,CNY m,Reported actual,Closing balance,00-9M26-PPE,S034 pp7–14,00-CLM-003,Balances!H13
+00-9M26-CIP,9M:26,CIP,Construction in progress,5495242187.2,5495.2421872,CNY m,Reported actual,Closing balance,00-9M26-CIP,S034 pp7–14,00-CLM-003,Balances!H14
+00-9M26-ONA,9M:26,ONA,Other noncurrent assets,1954026171.49,1954.02617149,CNY m,Reported actual,Closing balance,00-9M26-ONA,S034 pp7–14,00-CLM-003,Balances!H15
+00-9M26-Assets,9M:26,Assets,Total assets,129754534622.27,129754.53462227,CNY m,Reported actual,Closing balance,00-9M26-Assets,S034 pp7–14,00-CLM-003,Balances!H16
+00-9M26-ST,9M:26,ST,Short-term borrowings,336178555.21,336.17855521,CNY m,Reported actual,Closing balance,00-9M26-ST,S034 pp7–14,00-CLM-003,Balances!H17
+00-9M26-AP,9M:26,AP,Accounts payable,13977853547.28,13977.85354728,CNY m,Reported actual,Closing balance,00-9M26-AP,S034 pp7–14,00-CLM-003,Balances!H18
+00-9M26-Notes,9M:26,Notes,Notes payable,685202789.9,685.2027899,CNY m,Reported actual,Closing balance,00-9M26-Notes,S034 pp7–14,00-CLM-003,Balances!H19
+00-9M26-OtherP,9M:26,OtherP,Other payables,5651263189.27,5651.26318927,CNY m,Reported actual,Closing balance,00-9M26-OtherP,S034 pp7–14,00-CLM-003,Balances!H20
+00-9M26-Due,9M:26,Due,Current portion of noncurrent liabilities,870492558.75,870.49255875,CNY m,Reported actual,Closing balance,00-9M26-Due,S034 pp7–14,00-CLM-003,Balances!H21
+00-9M26-CL,9M:26,CL,Current liabilities,23751287411.6,23751.2874116,CNY m,Reported actual,Closing balance,00-9M26-CL,S034 pp7–14,00-CLM-003,Balances!H22
+00-9M26-LT,9M:26,LT,Long-term borrowings,485933690.04,485.93369004,CNY m,Reported actual,Closing balance,00-9M26-LT,S034 pp7–14,00-CLM-003,Balances!H23
+00-9M26-Lease,9M:26,Lease,Noncurrent lease liability,163561268.35,163.56126835,CNY m,Reported actual,Closing balance,00-9M26-Lease,S034 pp7–14,00-CLM-003,Balances!H24
+00-9M26-LP,9M:26,LP,Long-term payables,5063000635.38,5063.00063538,CNY m,Reported actual,Closing balance,00-9M26-LP,S034 pp7–14,00-CLM-003,Balances!H25
+00-9M26-Liab,9M:26,Liab,Total liabilities,30440432049.9,30440.4320499,CNY m,Reported actual,Closing balance,00-9M26-Liab,S034 pp7–14,00-CLM-003,Balances!H26
+00-9M26-Equity,9M:26,Equity,Parent equity,94363023856.52,94363.02385652,CNY m,Reported actual,Closing balance,00-9M26-Equity,S034 pp7–14,00-CLM-003,Balances!H27
+00-9M26-NCI,9M:26,NCI,Minority interests,4951078715.85,4951.07871585,CNY m,Reported actual,Closing balance,00-9M26-NCI,S034 pp7–14,00-CLM-003,Balances!H28
+00-9M26-WC,9M:26,WC,Trade working capital,n/a,27208.8407162,CNY m,Derived actual,AR+Inv-AP,"00-9M26-AR, 00-9M26-Inv, 00-9M26-AP",S034 pp7–14,00-CLM-003,Balances!H30
+00-9M26-WB,9M:26,WB,Trade WC incl. current advances,n/a,28775.82621528,CNY m,Derived actual,WC+Pre,"00-9M26-AR, 00-9M26-Inv, 00-9M26-AP, 00-9M26-Pre",S034 pp7–14,00-CLM-003,Balances!H31
+00-9M26-NWC,9M:26,NWC,Net current assets,n/a,76744.48123808,CNY m,Derived actual,CA-CL,"00-9M26-CA, 00-9M26-CL",S034 pp7–14,00-CLM-003,Balances!H32
+00-9M26-Bound,9M:26,Bound,"Borrowings, lower bound",n/a,822.11224525,CNY m,Derived actual,ST+LT,"00-9M26-ST, 00-9M26-LT",S034 pp7–14,00-CLM-003,Balances!H33
+00-9M26-Upper,9M:26,Upper,"Borrowings, upper bound",n/a,1692.604804,CNY m,Derived actual,Bound+Due,"00-9M26-ST, 00-9M26-LT, 00-9M26-Due",S034 pp7–14,00-CLM-003,Balances!H34
+00-9M26-CashDiff,9M:26,CashDiff,Funds less CCE,n/a,43.0261225899958,CNY m,Derived actual,Cash-Close,"00-9M26-Cash, 00-9M26-Close",S034 pp7–14,00-CLM-003,Balances!H35
+00-CL26-Rev,2026E,Rev,Revenue,n/a,106869,CNY m,Forecast,House line in CNY m,00-CL26,P01 pp1–4,00-CLM-009,Forecasts!D5
+00-CL26-PAT,2026E,PAT,House net profit,n/a,33374,CNY m,Forecast,House line in CNY m,00-CL26,P01 pp1–4,00-CLM-009,Forecasts!E5
+00-CL26-CFO,2026E,CFO,Operating cash,n/a,13499,CNY m,Forecast,House line in CNY m,00-CL26,P01 pp1–4,00-CLM-009,Forecasts!F5
+00-CL26-Cap,2026E,Cap,Cash capex estimate,n/a,2960,CNY m,Forecast,Spend = minus signed capex of -2960 CNY m,00-CL26,P01 pp1–4,00-CLM-009,Forecasts!G5
+00-CL27-Rev,2027E,Rev,Revenue,n/a,213354,CNY m,Forecast,House line in CNY m,00-CL27,P01 pp1–4,00-CLM-009,Forecasts!D6
+00-CL27-PAT,2027E,PAT,House net profit,n/a,73714,CNY m,Forecast,House line in CNY m,00-CL27,P01 pp1–4,00-CLM-009,Forecasts!E6
+00-CL27-CFO,2027E,CFO,Operating cash,n/a,40089,CNY m,Forecast,House line in CNY m,00-CL27,P01 pp1–4,00-CLM-009,Forecasts!F6
+00-CL27-Cap,2027E,Cap,Cash capex estimate,n/a,3060,CNY m,Forecast,Spend = minus signed capex of -3060 CNY m,00-CL27,P01 pp1–4,00-CLM-009,Forecasts!G6
+00-CL28-Rev,2028E,Rev,Revenue,n/a,253159,CNY m,Forecast,House line in CNY m,00-CL28,P01 pp1–4,00-CLM-009,Forecasts!D7
+00-CL28-PAT,2028E,PAT,House net profit,n/a,87210,CNY m,Forecast,House line in CNY m,00-CL28,P01 pp1–4,00-CLM-009,Forecasts!E7
+00-CL28-CFO,2028E,CFO,Operating cash,n/a,71237,CNY m,Forecast,House line in CNY m,00-CL28,P01 pp1–4,00-CLM-009,Forecasts!F7
+00-CL28-Cap,2028E,Cap,Cash capex estimate,n/a,3160,CNY m,Forecast,Spend = minus signed capex of -3160 CNY m,00-CL28,P01 pp1–4,00-CLM-009,Forecasts!G7
+00-SO26-Rev,2026E,Rev,Revenue,n/a,98249,CNY m,Forecast,House line in CNY m,00-SO26,"P02 pp1,25,32,35",00-CLM-009,Forecasts!D8
+00-SO26-PAT,2026E,PAT,House net profit,n/a,31222,CNY m,Forecast,House line in CNY m,00-SO26,"P02 pp1,25,32,35",00-CLM-009,Forecasts!E8
+00-SO26-CFO,2026E,CFO,Operating cash,n/a,25414,CNY m,Forecast,House line in CNY m,00-SO26,"P02 pp1,25,32,35",00-CLM-009,Forecasts!F8
+00-SO26-Cap,2026E,Cap,Cash capex estimate,n/a,5100,CNY m,Forecast,Spend = minus signed capex of -5100 CNY m,00-SO26,"P02 pp1,25,32,35",00-CLM-009,Forecasts!G8
+00-SO27-Rev,2027E,Rev,Revenue,n/a,195722,CNY m,Forecast,House line in CNY m,00-SO27,"P02 pp1,25,32,35",00-CLM-009,Forecasts!D9
+00-SO27-PAT,2027E,PAT,House net profit,n/a,63438,CNY m,Forecast,House line in CNY m,00-SO27,"P02 pp1,25,32,35",00-CLM-009,Forecasts!E9
+00-SO27-CFO,2027E,CFO,Operating cash,n/a,54944,CNY m,Forecast,House line in CNY m,00-SO27,"P02 pp1,25,32,35",00-CLM-009,Forecasts!F9
+00-SO27-Cap,2027E,Cap,Cash capex estimate,n/a,4217,CNY m,Forecast,Spend = minus signed capex of -4217 CNY m,00-SO27,"P02 pp1,25,32,35",00-CLM-009,Forecasts!G9
+00-SO28-Rev,2028E,Rev,Revenue,n/a,254249,CNY m,Forecast,House line in CNY m,00-SO28,"P02 pp1,25,32,35",00-CLM-009,Forecasts!D10
+00-SO28-PAT,2028E,PAT,House net profit,n/a,82993,CNY m,Forecast,House line in CNY m,00-SO28,"P02 pp1,25,32,35",00-CLM-009,Forecasts!E10
+00-SO28-CFO,2028E,CFO,Operating cash,n/a,86072,CNY m,Forecast,House line in CNY m,00-SO28,"P02 pp1,25,32,35",00-CLM-009,Forecasts!F10
+00-SO28-Cap,2028E,Cap,Cash capex estimate,n/a,4020,CNY m,Forecast,Spend = minus signed capex of -4020 CNY m,00-SO28,"P02 pp1,25,32,35",00-CLM-009,Forecasts!G10
+00-HS26-Rev,2026E,Rev,Revenue,n/a,99306,CNY m,Forecast,House line in CNY m,00-HS26,P03 pp1–6,00-CLM-009,Forecasts!D11
+00-HS26-PAT,2026E,PAT,House net profit,n/a,31272,CNY m,Forecast,House line in CNY m,00-HS26,P03 pp1–6,00-CLM-009,Forecasts!E11
+00-HS26-CFO,2026E,CFO,Operating cash,n/a,19110,CNY m,Forecast,House line in CNY m,00-HS26,P03 pp1–6,00-CLM-009,Forecasts!F11
+00-HS26-Cap,2026E,Cap,Cash capex estimate,n/a,5000,CNY m,Forecast,Spend = minus signed capex of -5000 CNY m,00-HS26,P03 pp1–6,00-CLM-009,Forecasts!G11
+00-HS27-Rev,2027E,Rev,Revenue,n/a,227856,CNY m,Forecast,House line in CNY m,00-HS27,P03 pp1–6,00-CLM-009,Forecasts!D12
+00-HS27-PAT,2027E,PAT,House net profit,n/a,71342,CNY m,Forecast,House line in CNY m,00-HS27,P03 pp1–6,00-CLM-009,Forecasts!E12
+00-HS27-CFO,2027E,CFO,Operating cash,n/a,39495,CNY m,Forecast,House line in CNY m,00-HS27,P03 pp1–6,00-CLM-009,Forecasts!F12
+00-HS27-Cap,2027E,Cap,Cash capex estimate,n/a,7500,CNY m,Forecast,Spend = minus signed capex of -7500 CNY m,00-HS27,P03 pp1–6,00-CLM-009,Forecasts!G12
+00-HS28-Rev,2028E,Rev,Revenue,n/a,336084,CNY m,Forecast,House line in CNY m,00-HS28,P03 pp1–6,00-CLM-009,Forecasts!D13
+00-HS28-PAT,2028E,PAT,House net profit,n/a,105840,CNY m,Forecast,House line in CNY m,00-HS28,P03 pp1–6,00-CLM-009,Forecasts!E13
+00-HS28-CFO,2028E,CFO,Operating cash,n/a,85673,CNY m,Forecast,House line in CNY m,00-HS28,P03 pp1–6,00-CLM-009,Forecasts!F13
+00-HS28-Cap,2028E,Cap,Cash capex estimate,n/a,11250,CNY m,Forecast,Spend = minus signed capex of -11250 CNY m,00-HS28,P03 pp1–6,00-CLM-009,Forecasts!G13
+00-MS26-Rev,2026E,Rev,Revenue,n/a,105689,CNY m,Forecast,House line in CNY m,00-MS26,"P04 pp8,10",00-CLM-009,Forecasts!D14
+00-MS26-PAT,2026E,PAT,House net profit,n/a,35322,CNY m,Forecast,House line in CNY m,00-MS26,"P04 pp8,10",00-CLM-009,Forecasts!E14
+00-MS26-CFO,2026E,CFO,Operating cash,Unknown,Unknown,CNY m,Unknown,House line in CNY m,00-MS26,"P04 pp8,10",00-CLM-009,Forecasts!F14
+00-MS26-Cap,2026E,Cap,Cash capex estimate,n/a,4228,CNY m,Forecast,Spend = minus signed capex of -4228 CNY m,00-MS26,"P04 pp8,10",00-CLM-009,Forecasts!G14
+00-MS27-Rev,2027E,Rev,Revenue,n/a,166075,CNY m,Forecast,House line in CNY m,00-MS27,"P04 pp8,10",00-CLM-009,Forecasts!D15
+00-MS27-PAT,2027E,PAT,House net profit,n/a,53662,CNY m,Forecast,House line in CNY m,00-MS27,"P04 pp8,10",00-CLM-009,Forecasts!E15
+00-MS27-CFO,2027E,CFO,Operating cash,Unknown,Unknown,CNY m,Unknown,House line in CNY m,00-MS27,"P04 pp8,10",00-CLM-009,Forecasts!F15
+00-MS27-Cap,2027E,Cap,Cash capex estimate,n/a,4982,CNY m,Forecast,Spend = minus signed capex of -4982 CNY m,00-MS27,"P04 pp8,10",00-CLM-009,Forecasts!G15
+00-MS28-Rev,2028E,Rev,Revenue,n/a,196973,CNY m,Forecast,House line in CNY m,00-MS28,"P04 pp8,10",00-CLM-009,Forecasts!D16
+00-MS28-PAT,2028E,PAT,House net profit,n/a,54408,CNY m,Forecast,House line in CNY m,00-MS28,"P04 pp8,10",00-CLM-009,Forecasts!E16
+00-MS28-CFO,2028E,CFO,Operating cash,Unknown,Unknown,CNY m,Unknown,House line in CNY m,00-MS28,"P04 pp8,10",00-CLM-009,Forecasts!F16
+00-MS28-Cap,2028E,Cap,Cash capex estimate,n/a,3939,CNY m,Forecast,Spend = minus signed capex of -3939 CNY m,00-MS28,"P04 pp8,10",00-CLM-009,Forecasts!G16
+00-MS29-Rev,2029E,Rev,Revenue,n/a,221424,CNY m,Forecast,House line in CNY m,00-MS29,"P04 pp8,10",00-CLM-009,Forecasts!D17
+00-MS29-PAT,2029E,PAT,House net profit,n/a,52511,CNY m,Forecast,House line in CNY m,00-MS29,"P04 pp8,10",00-CLM-009,Forecasts!E17
+00-MS29-CFO,2029E,CFO,Operating cash,Unknown,Unknown,CNY m,Unknown,House line in CNY m,00-MS29,"P04 pp8,10",00-CLM-009,Forecasts!F17
+00-MS29-Cap,2029E,Cap,Cash capex estimate,n/a,3321,CNY m,Forecast,Spend = minus signed capex of -3321 CNY m,00-MS29,"P04 pp8,10",00-CLM-009,Forecasts!G17
+00-MS30-Rev,2030E,Rev,Revenue,n/a,267069,CNY m,Forecast,House line in CNY m,00-MS30,"P04 pp8,10",00-CLM-009,Forecasts!D18
+00-MS30-PAT,2030E,PAT,House net profit,n/a,58955,CNY m,Forecast,House line in CNY m,00-MS30,"P04 pp8,10",00-CLM-009,Forecasts!E18
+00-MS30-CFO,2030E,CFO,Operating cash,Unknown,Unknown,CNY m,Unknown,House line in CNY m,00-MS30,"P04 pp8,10",00-CLM-009,Forecasts!F18
+00-MS30-Cap,2030E,Cap,Cash capex estimate,n/a,4006,CNY m,Forecast,Spend = minus signed capex of -4006 CNY m,00-MS30,"P04 pp8,10",00-CLM-009,Forecasts!G18

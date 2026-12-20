@@ -1,0 +1,22 @@
+﻿Test,Period,Line,Primary,Comparison,Delta,Primary basis,Comparison basis,Treatment
+BA01,FY25,Cost,22165.53712677,22364.054,-198.516873230001,PRC consolidated,IFRS • H82 App I IS & I-13/14,Classification bridge unavailable. Use one basis throughout.
+BA02,FY25,CFO,10896.12616003,10875.145,20.98116003,PRC consolidated,IFRS • H82 App I IS & I-13/14,Opposite cash differences fit asset grants. Check net in Checks.
+BA03,FY25,CFI,-2618.62318172,-2597.642,-20.9811817199998,PRC consolidated,IFRS • H82 App I IS & I-13/14,Opposite cash differences fit asset grants. Check net in Checks.
+BA04,Q1:26,Cost,10516.72111921,10616.404,-99.6828807900019,PRC consolidated,IFRS • H82 App I IS & I-13/14,Classification bridge unavailable. Use one basis throughout.
+BA05,Q1:26,CFO,3367.57367662,3354.934,12.6396766199996,PRC consolidated,IFRS • H82 App I IS & I-13/14,Opposite cash differences fit asset grants. Check net in Checks.
+BA06,Q1:26,CFI,-1947.79165229,-1935.151,-12.6406522899999,PRC consolidated,IFRS • H82 App I IS & I-13/14,Opposite cash differences fit asset grants. Check net in Checks.
+BA07,H1:26,Cost,22454.68814044,22639.614,-184.925859560004,PRC consolidated,IAS 34 • H45 IS & CF,Classification bridge unavailable. Use one basis throughout.
+BA08,H1:26,CFO,1799.67483202,1787.024,12.6508320200001,PRC consolidated,IAS 34 • H45 IS & CF,Opposite cash differences fit asset grants. Check net in Checks.
+BA09,H1:26,CFI,-6816.32592425,-6803.676,-12.6499242499995,PRC consolidated,IAS 34 • H45 IS & CF,Opposite cash differences fit asset grants. Check net in Checks.
+BA10,FY25,Rev,38239.93564067,38239.9821,-0.0464593300057459,S167 audited,S197 §I • preliminary,Use audited column. Preliminary announcement in CNY 10k converted ×0.01.
+BA11,FY25,PAT,10797.25430045,10798.6345,-1.38019954999982,S167 audited,S197 §I • preliminary,Use audited column. Preliminary announcement in CNY 10k converted ×0.01.
+BA12,FY25,Core,10710.05324651,10710.3006,-0.247353490000023,S167 audited,S197 §I • preliminary,Use audited column. Preliminary announcement in CNY 10k converted ×0.01.
+BA13,FY25,Assets,45288.97088778,45528.5418,-239.570912219999,S167 audited,S197 §I • preliminary,Use audited column. Preliminary announcement in CNY 10k converted ×0.01.
+BA14,FY25,Equity,29765.15627568,30003.9871,-238.830824319997,S167 audited,S197 §I • preliminary,Use audited column. Preliminary announcement in CNY 10k converted ×0.01.
+BA15,FY25,Loans incl current,1491.92618866,1491.926,0.000188660000048912,S081 • loans & maturities,H45 • borrowings,PRC includes current long loans only in addition to ST + LT. Residual consistent with rounding. Excludes redemption.
+BA16,FY25,Leases,74.73113151,109.636,-34.90486849,PRC noncurrent,H45 • total leases,Negative difference estimates current portion.
+BA17,FY25,Cash & equivalents,10943.80743304,63.96,10879.84743304,Group,S081 / S167 parent CF,Parent-only CCE is much smaller. Neither series establishes free cash.
+BA18,H1:26,Loans incl current,1596.81435008,1596.815,-0.000649919999887061,S081 • loans & maturities,H45 • borrowings,PRC includes current long loans only in addition to ST + LT. Residual consistent with rounding. Excludes redemption.
+BA19,H1:26,Leases,139.78952525,198.296,-58.50647475,PRC noncurrent,H45 • total leases,Negative difference estimates current portion.
+BA20,H1:26,Cash & equivalents,6363.67308079,170.325,6193.34808079,Group,S081 / S167 parent CF,Parent-only CCE is much smaller. Neither series establishes free cash.
+BA21,FY25,Top five purchases,12796.85869041,12796.80064887,0.0580415399999765,S167 p26 table,Same page • prose,Small discrepancy remains. Do not infer more precision from rounded concentration.

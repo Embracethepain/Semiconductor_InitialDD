@@ -1,0 +1,69 @@
+# PMO — InnoLight Research Manager
+
+**20 December 2026 · Confidential · Assignment 00 submitted · G0 awaiting Franz’s decision**
+
+PMO recommends conditional acceptance of the corporate baseline for A1 and B1 only. The [repository copies](../02_Research/00/v001/repository/) omit private links. PMO retains the originals offline. No downstream task, model or shared evidence has been released.
+
+[G0 recommendation](G0_REVIEW.md) · [Thread workflow](THREAD_WORKFLOW.md) · [Tracker](TASK_TRACKER.csv) · [Gate log](GATE_LOG.csv) · [Open issues](../03_Registers/ISSUE_REGISTER.csv) · [Change log](CHANGE_LOG.csv)
+
+## Readiness at a glance
+
+| Control | Result | Implication |
+| --- | --- | --- |
+| Assignment queue | 00 submitted, 24 downstream tasks blocked | No accepted submission or gate release. |
+| Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline | All 14 passed file access checks. Verify evidence and availability dates during authorized work. |
+| Scope and ownership | 25 v2.0 prompts, 14 slide leads, 79 unique exhibit requirements | All IDs map to the plan. No material conflict requiring a change to 00. |
+| Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. A1 and B1 first become eligible after G0. |
+| Publication | 8 register schemas, 8 open issues, 2 closed, 0 substantive entries | The shared model dictionary follows accepted 00. No shared evidence or model has been approved. |
+
+**Next decision** — Franz decides whether to approve the limited G0 handover subject to the review conditions. A1 and B1 remain on hold.
+
+## What was checked
+
+The four v1.0 root documents, README and 25 complete prompts agree on the 19 December 2026 inclusive research cutoff. PMO verified 44 originals at intake. The [repository manifest](INPUT_MANIFEST.csv) identifies 36 shared files, including the brief with the restricted path removed, and 8 offline sources. The [source inventory](SOURCE_INVENTORY.csv) separates file access from evidentiary review. The first 13 PDFs opened, cover images rendered, and first and last pages yielded text. The proposal passed a structural check of all 17 pages. Its contents have not been reviewed.
+
+The [assignment cross-check](ASSIGNMENT_CHECKS.csv) pairs each prompt question, slide role and prerequisite wording with the plan, expanded hard dependencies, gate triggers, exceptions and completion test. The [exhibit index](EXHIBIT_INDEX.csv) gives each owner, source prompt, line and full dataset requirement. The [slide map](SLIDE_MAP.csv) separates substantive ownership, D2 audit and D3 integration. The three D prompt matrices agree with the reconstructed blueprint on the decision questions and owners.
+
+## Qualifications and resolution
+
+| Record | Finding | Action and timing |
+| --- | --- | --- |
+| PMO-001 | Closed on 20 December 2026. INV-014 was received and verified. The project brief cites pp. 1–6 of 17. | Use the proposal only within express authorization. Before candidate-specific work, obtain authorized documentation or leave fit explicitly conditional. Never infer appointment or internal need. |
+| PMO-002 | The six company reports have document dates. Official publication dates still need verification. GlobalData states December only. CLSA’s report date is 30 October and its pricing date is 29 October. | Check public dates before reliance and exclude P07 pending proof. Exclude unresolved cutoff items. Two accompanying reports are summaries of the full reports. Avoid counting them twice. |
+| PMO-003 | 00 provides historical series and links to the prospectus and subsequent disclosures. | Verify material original pages and gaps before relying on them. |
+| PMO-004 | The root blueprint is a reconstruction. No separate original was supplied. | Use the v2 matrices and root blueprint. Reconcile a separate original if supplied before relying on changes. |
+| PMO-005 | Slide 2 uses A3 and B6 evidence indirectly. Slide 4, 8 and 10 rankings require later review. The slide headers omit eight cross-slide D deliverables. | D1 integrates accepted evidence without assigning new slide leads. Retain E-D1.2, E-D2.1–3 and E-D3.1–4 in addition to the 71 explicitly referenced exhibits. |
+| PMO-006 | Public portal access was partial. | Use original filings or document gaps. Check source-specific access only on authorized work. |
+| PMO-007 | Closed. PMO received all three files. | See [review](G0_REVIEW.md). |
+| PMO-008–010 | Private proposal scope, handover format and MD09 wording. | Follow the limits and corrective actions in the G0 review. |
+
+Additional reconciliations preserve the prompts. The README’s abbreviated C sequence cannot be used to start C4 before C3. C5 needs A7 even if A4 is complete. A5 and B4 denote families, each split into a and b. E4.3 and E8.8 still require the specified method and data even where unsupported plotted coordinates must be omitted. D1 owns Slide 1 and integrates C5 on Slide 13. D2 challenges every slide independently. D3 produces specifications and datasets only. Any material change in scope, owners, cutoff or gates requires Franz’s approval before propagation.
+
+## Operating sequence
+
+| Stage | Hard order | Review without a backward launch dependency |
+| --- | --- | --- |
+| Baseline | 00 → G0 | Approve the fact book, forward baseline, competing commitments, 2027–2031 planning window, scenario and financial dictionary, and unknowns. |
+| Laser control | A1 → A2 → A3 → GA1 → A4 → A5a → A5b → GA2 → A6 → GA3 → A7 | Revisit A4 at GA2 and A4/A5b at GA3. Stop or narrow where exposure, rights or economics fail. |
+| Commercial | B1 → B2 → B3 → GB1 → B4a → B4b → GB2 → B5 → B6 → GB3 → B7 | B3 informs B2 later. Revisit B2/B3 at GB2 and B2/B3/B4b/B5 at GB3. GB2 alone cannot release B6 without B5. |
+| Ownership | A7 and B7 → C1 → GC1 → C2 → C3 → C4 → GC2 | C3 uses A6/B6, C4 needs C3 and released registers. C2 remains provisional through GC2 and D1. |
+| Optionality | 00, A1–A4 and A7 → C5 | Add B1/B2 only for demonstrated overlap. C5 can run alongside the ownership work. |
+| Integration | All 22 substantive dispositions → D1 → GD1 → fresh D2 → GD2 → D3 | Owners and D1 repair material findings before GD2 release. D3 cannot resolve disputes. Franz separately approves final publication. |
+
+The tracker lists direct handovers and entry gates. All tasks inherit released 00 conventions. Named gates and prerequisites are cumulative. A conditional, stopped or deferred upstream case requires a documented, explicitly released disposition for the proposed use. PMO reviews every submission even without a named gate. Keep at most two to three primary assignments active initially, with separate specialist threads. Revisions stay with the owner in a new version folder. Suspend stale dependent inputs and record affected IDs when evidence changes.
+
+## Workspace and tools
+
+- The authoritative shared revision is `Embracethepain/InnoLight_InitialDD` on `main`. See the [GitHub workflow](THREAD_WORKFLOW.md). The empty `05_Quality Control` folder was renamed to `05_Quality_Control`. All 25 exact ID directories and both source subfolders exist. Version folders start with v001 on launch. Legacy `research/` and existing backups were left untouched.
+- Each cloud task has its own files. The PMO name identifies this management thread and this durable record. The interface did not expose a thread rename control. Specialist thread names in the tracker are planned names. Separate thread files may require explicit transfer. Verify file visibility when opening each fresh thread.
+- Workspace-write permissions, temporary CSV round-trips and deterministic decimal checks passed in all 25 assignment directories. Codex CLI exposes model selection and optional search. Active reasoning effort and native live search could not be verified here. Use high effort where offered. Do not assume separate sessions share tools or files.
+- Public access tests used only generic pages. English [HKEX title search](https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=en) and Chinese [CNINFO](https://www.cninfo.com.cn/new/index) returned HTTP 200. The [SZSE notices index](https://www.szse.cn/disclosure/listed/notice/index.html) returned HTTP 503. These tests establish portal access only. No issuer query or external document research was performed.
+- Treat third-party research as licensed for internal use only, subject to its terms. No redistribution rights were verified. Restricted storage is a convention, not a technical permission boundary. Authorization covers the reviewed private GitHub repository only. No other external distribution or engagement is authorized.
+
+## Maintaining the control files
+
+Use UTF-8 CSV and import ID columns as text to preserve `00`. Multiple IDs use a vertical bar. Blank version and approval fields mean no release. Gate conditions and potential recipients are planned requirements. A release must have a recorded decision, approver, date, exact versions and conditions. Inventory IDs identify files only. Specialist and consolidated records must retain their own source locators, relationships, version history and review status.
+
+[Pre-launch validation snapshot](VALIDATION.txt) · [Read-only validator](validate_setup.py) · [Register guide](../03_Registers/README.md)
+
+From the project root run `python3 05_Quality_Control/validate_setup.py` to verify the shared input hashes, schemas, mapped IDs, exhibit locators, slide matrices and graph. The check cannot grant approval.

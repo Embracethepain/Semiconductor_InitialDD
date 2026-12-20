@@ -1,0 +1,41 @@
+# Task-local configuration, intake archives, backups and secrets
+/.agents/
+/.codex/
+/.hyperresearch/
+/.backups/
+/research/
+/attachments/
+/scratch/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*.log
+.DS_Store
+Thumbs.db
+~$*
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.private/
+Restricted/
+!/00_Sources/Restricted/
+# Only six public issuer disclosures and directory markers are in the initial source set.
+/00_Sources/**
+!/00_Sources/Restricted/
+!/00_Sources/Restricted/.gitkeep
+!/00_Sources/Public_Research/
+!/00_Sources/Public_Research/.gitkeep
+!/00_Sources/2025_FY_Report.pdf
+!/00_Sources/2025_FY_Accompanying report.pdf
+!/00_Sources/2026_Q1_Report.pdf
+!/00_Sources/2026_HY1_Report.pdf
+!/00_Sources/2026_H1_Accompanying report.pdf
+!/00_Sources/2026_Q3_Report.pdf
+# Keep the original receipt offline. Track only the reviewed distribution copies.
+/02_Research/00/v001/*
+!/02_Research/00/v001/repository/

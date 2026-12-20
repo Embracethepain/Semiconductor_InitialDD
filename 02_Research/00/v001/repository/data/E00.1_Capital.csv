@@ -1,0 +1,24 @@
+﻿ID,Event / as of,Use,Stage,Plan / upper,"Actual, stock or lower",Boundary and overlap,Evidence
+K01,2021 issue to Nov 2025,A proceeds,Closed,2665.118,2788.725,296.697 used FY25. Cumulative includes interest and related flows. Verify closing transfer. No unused pool assumed.,S167 p72
+K02,20 Apr 2026 AGM,Bank lines,Application cap,7000,Unknown,"Across group and instruments, subject to contracts and availability.","S152 §§I–II, S135 resolutions"
+K03,20 Apr 2026 AGM,Guarantees,Authorization cap,5000,Unknown,Guarantee authority may support same facilities. Do not count as debt issued.,"S152, S135"
+K04,30 Apr 2026,FY25 dividend,Implementation,1111.118334,1113.600534,CNY1 per eligible share. Change reflects option exercise. Already in H1 financing flows.,"S133 §§I–III, H82 App I n43"
+K05,30 Jun 2026,Asset contracts,Off balance sheet,8804.103,Unknown,"Tie equipment deposits, deliveries, open invoices, capitalization and payments by vendor.",H45 p81
+K06,30 Jun 2026,Materials,Long-term advance,Unknown,1605.456504,Carrying amount. Check recoverability and title. Do not add to open contracts mechanically.,S081 p128
+K07,14 Aug–14 Sep 2026,Treasury,Ceiling / placement,3000,10,"Galaxy instrument, 1.46% quoted. Placement is inside cash management authority. Check maturity settlement.",S083 §§I–III
+K08,13 Aug–30 Sep 2026,Jones Tech,Shares transferred,1747.448473,Unknown,"Two payments of 873.724236 and 873.724237 tied to disclosure and confirmation, each within ten working days. Check bank dates.","S082 §III, S040"
+K09,4 Sep 2026 filing,Deep cooling,Assistance cap,51,Unknown,12 months at 2.7%. Separate from equity. Test consolidation and utilization.,S058 §§I–III
+K10,1–23 Sep 2026,Buyback 1,Completed,8000,4997.2468,"4,000 minimum. 5,653,063 A shares. Changed purpose. Cancellation effective 4 Dec, shares then 1,172,256,578. No second cash use.","S043 pp1–2, S007 pp1–2"
+K11,30 Sep 2026,Other payables,Balance,Unknown,5651.26318927,"Includes dividends payable 1,033.049. Increase linked to equipment and engineering. Neither amount measures outstanding capex alone.","S034 §§I, IV"
+K12,21 Aug 2026,Interim dividend,Original all shares,1403.6815692,Unknown,Replaced by eligible share base. Do not add to K13 and K14.,"S079 §I, S042"
+K13,12 Oct 2026,Interim A shares,Implementation,1331.4978936,Unknown,"1,109,581,578 eligible × CNY1.20 before tax. Reconcile payment, partially accrued at Sep.",S042 §§I–V
+K14,9 Oct 2026,Interim H shares,Scheduled,75.21,Unknown,"62.675m × CNY1.20 gross. Verify settlement FX, tax and eligibility.","H65 p1, S042 §I"
+K15,23 Nov 2026,Buyback 2,3 month plan,4000,401.94471894,"Minimum 2,000. CNY600 ceiling per share. Amount at 18 December excludes fees. Subject to plan conditions.","S020 pp1–4, S013, H00–H15 selected"
+K16,19 Dec 2026,Buyback 2,Remaining range,3598.05528106,1598.05528106,"E shows maximum remaining, F minimum if completed under current terms. Both are sensitivities.",K15
+K17,30 Sep 2026,TeraHop exposure,Long-term payables,Unknown,5063.00063538,Balance grew chiefly from investor obligations. Reconcile redemption classes before modeling settlements.,"S034 §I, S144 §7"
+K18,9M 2026,Operating expansion,Cash purchases,Unknown,9160.87556449,Long assets incl. intangibles. Excludes investment purchases. Includes amounts paid against earlier contracts.,S034 CF
+K19,9M 2026,Investments,Gross cash paid,Unknown,3566.44750864,"Cash recovered separately. Obtain full attribution to listed holdings, LPs, acquisitions and treasury.",S034 CF
+K20,2027–29,Factory expansion,Intention,Unknown,Unknown,Management expects continued high spending. Validate timing beyond proceeds and load by speed and plant.,"H82 pp272–273, S036 Q9"
+K21,2027–31,R&D and support,Intention,Unknown,Unknown,"Reconcile existing payroll, capitalized development, pilot lines and technical support before treating hires or equipment as new.",H82 pp271–275
+K22,30 Jun 2026,Guarantees,Reported balance,5000,1174,"Prior notice recorded 1,176. H1 balance equals 2.95% of parent equity and overlaps guaranteed loans.","S081 p41 guarantees, S152 §V"
+K23,30 Jun 2026,Restricted funds,Guarantee deposits,Unknown,33.46015255,Explains H1 monetary funds less CCE. Do not assign September difference without a current note.,S081 p28

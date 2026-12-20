@@ -1,0 +1,16 @@
+﻿Nine months to September 2026,CNY m,Locator,Reading
+Cash at 1 Jan,10943.80743304,S034 CF,Opening CCE.
+Operating,8008.44419449,S034 CF,Group.
+Investing,-12417.29813489,S034 CF,Includes long assets and investments.
+Financing,47946.22776323,S034 CF,"Includes equity financing, borrowing and distributions."
+FX on cash,-991.7141349,S034 CF,Translation effect differs from reported FX expense.
+Cash at 30 Sep,53489.46712097,S034 CF,Not a spending limit.
+Change before financing,-5400.5680753,Derived,Holding booked FX fixed. This is a decomposition only.
+Gross cash from equity,54543.87882086,S034 CF,"PRC cash contributions, all sources."
+Minority receipts YTD,1647.71527449,S034 p14,Subset of preceding line.
+Other equity receipts,52896.16354637,Derived,Residual includes parent transactions. Do not equate directly to H offer.
+H1 minority receipts,1662.51973476,S081 p60–61,Earlier cumulative amount exceeds nine months.
+Cumulative change,-14.8044602699999,Derived,"Unresolved, including possible reclassification. No negative Q3 subscription inferred."
+Q3 total equity receipts,52711.9619424,S034 less S081,"Gross group number. Reconcile translated receipts, employee options and fees."
+Trade WC increase Dec–Sep,15581.08635303,Balances,"Trade stock change. Excludes advances, notes and nontrade balances."
+Group cash less open claims,Unknown,R01–04,"Need December date, currencies, matched obligations, floors and remittance permissions."

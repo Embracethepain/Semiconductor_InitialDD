@@ -1,0 +1,36 @@
+﻿Path,Operating model,t0,2027,2028,2029,2030,2031,Input boundary
+MD01,Cash date,2026-12-19,2027-12-31,2028-12-31,2029-12-31,2030-12-31,2031-12-31,t0 assumes payment at valuation date. Redate stub flows if necessary.
+MD01,Years from t0,0,1.03287671232877,2.03561643835616,3.03561643835616,4.03561643835616,5.03561643835616,ACT/365 fixed.
+SQ,Contribution,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Net accrual contribution including validated savings. Exclude financing.
+SQ,Operating / launch costs,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Incremental cash-type costs on accrual basis. Include R&D and support once.
+SQ,Depreciation and amortization,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Positive noncash charge included in tax build.
+SQ,Operating profit,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Contribution less operating costs and D&A.
+SQ,Cash tax,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unlevered cash taxes from jurisdictional schedules.
+SQ,Cash capex,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,"Installed and maintenance spending, including capitalized development."
+SQ,Increase in operating WC,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Positive absorbs cash. Include supplier deposits once.
+SQ,Other project investment,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,"Rights fees, integration or other uses outside operating profit."
+SQ,Net recoveries,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,After-tax salvage or verified recoveries net of exit costs.
+SQ,Unlevered FCFF,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,No terminal multiple. Missing input blocks calculation.
+ALT,Contribution,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Net accrual contribution including validated savings. Exclude financing.
+ALT,Operating / launch costs,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Incremental cash-type costs on accrual basis. Include R&D and support once.
+ALT,Depreciation and amortization,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Positive noncash charge included in tax build.
+ALT,Operating profit,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Contribution less operating costs and D&A.
+ALT,Cash tax,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unlevered cash taxes from jurisdictional schedules.
+ALT,Cash capex,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,"Installed and maintenance spending, including capitalized development."
+ALT,Increase in operating WC,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Positive absorbs cash. Include supplier deposits once.
+ALT,Other project investment,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,"Rights fees, integration or other uses outside operating profit."
+ALT,Net recoveries,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,After-tax salvage or verified recoveries net of exit costs.
+ALT,Unlevered FCFF,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,No terminal multiple. Missing input blocks calculation.
+INIT,Contribution,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Net accrual contribution including validated savings. Exclude financing.
+INIT,Operating / launch costs,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Incremental cash-type costs on accrual basis. Include R&D and support once.
+INIT,Depreciation and amortization,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Positive noncash charge included in tax build.
+INIT,Operating profit,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Contribution less operating costs and D&A.
+INIT,Cash tax,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unlevered cash taxes from jurisdictional schedules.
+INIT,Cash capex,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,"Installed and maintenance spending, including capitalized development."
+INIT,Increase in operating WC,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Positive absorbs cash. Include supplier deposits once.
+INIT,Other project investment,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,"Rights fees, integration or other uses outside operating profit."
+INIT,Net recoveries,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,After-tax salvage or verified recoveries net of exit costs.
+INIT,Unlevered FCFF,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,No terminal multiple. Missing input blocks calculation.
+Δ,INIT less SQ,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Incremental unlevered cash. Compare the same asset perimeter.
+Δ,INIT less ALT,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Incremental unlevered cash. Compare the same asset perimeter.
+Δ,ALT less SQ,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Incremental unlevered cash. Compare the same asset perimeter.

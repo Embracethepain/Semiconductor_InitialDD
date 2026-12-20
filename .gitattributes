@@ -1,0 +1,9 @@
+# Preserve source bytes, including CSV line endings and UTF-8 BOMs, across checkouts.
+* -text
+*.pdf binary
+*.zip binary
+*.xlsx binary
+*.png binary
+*.csv -whitespace
+*.md -whitespace
+*.txt -whitespace

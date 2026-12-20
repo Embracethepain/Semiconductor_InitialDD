@@ -1,0 +1,13 @@
+change_id,date,owner,record_type,record_id,old_version,old_value_or_status,new_version,new_value_or_status,reason,source_ids,affected_assignments,affected_slides,remediation_status,approval
+CHG-001,2026-12-20,PMO,Directory,QC,,05_Quality Control/,,05_Quality_Control/,Empty folder renamed to the exact plan path.,,,,COMPLETE,
+CHG-002,2026-12-20,PMO,Setup,PMO,,Uninitialized,,"25 workspaces, tracker, inventory, gates and registers",Section 2 initialization only. No research or release.,,00|A1|A2|A3|A4|A5a|A5b|A6|A7|B1|B2|B3|B4a|B4b|B5|B6|B7|C1|C2|C3|C4|C5|D1|D2|D3,,COMPLETE,
+CHG-003,2026-12-20,PMO,Source metadata,INV-007,,Filename 2026-10-29,,Report 2026-10-30. Pricing 2026-10-29.,Dates distinguished on cover. No change to source.,INV-007,00,,RECORDED,
+CHG-004,2026-12-20,PMO,Dependency,B2,,B3 input referenced,,B3 feedback only,B2 precedes B3. Reconcile at GB2 and GB3.,,B2|B3,8,RECORDED,
+CHG-005,2026-12-20,PMO,Dependency,C4,,README sequence abbreviated,,C3 required before C4,Explicit v2 prerequisite takes precedence over abbreviated sequence.,,C3|C4,14,RECORDED,
+CHG-006,2026-12-20,PMO,Dependency,C5,,README refers to relevant A inputs,,A7 mandatory. B1/B2 conditional on overlap.,C5 prompt and plan agree.,,C5,13,RECORDED,
+CHG-007,2026-12-20,PMO,Reconciliation,Blueprint,,Slide headers only,,Include cross-slide D exhibits and indirect inputs,Preserve prompt ownership and all exhibit IDs. See PMO-005.,,D1|D2|D3,,OPEN,
+CHG-008,2026-12-20,PMO,Restricted intake,PMO-001,,MISSING,,READABLE / intake closed,"17-page PDF matches the upload. Brief cites pp. 1–6. Updated inventory, manifest, tracker, gate references and launch sheet. Research and use remain pending.",INV-014,00|C1|C2,14,COMPLETE,
+CHG-009,2026-12-20,PMO,G0 intake,00|G0,,READY / NOT_STARTED,,BLOCKED pending handover,Franz reported completion. PMO checked the preliminary deck. Versioned package unavailable in this workspace. See G0_INTAKE.md.,INV-003|INV-004|INV-006,00|A1|B1,1|2|14,OPEN,
+CHG-010,2026-12-20,PMO,Intake,00,,BLOCKED,v001,SUBMITTED,Received three originals labeled DD 00 v2.0 as local receipt v001. Closed PMO-007.,,00|A1|B1,1|2|14,COMPLETE,
+CHG-011,2026-12-20,PMO,Review,G0,,BLOCKED,v001,SUBMITTED,PMO proposes conditional acceptance for A1/B1 only. G0_REVIEW.md records conditions. No approval or release.,,00|A1|B1,1|2|14,PENDING,
+CHG-012,2026-12-20,PMO,Repository setup,GitHub,,Cloud task files,,Private main branch,"Shared controls, prompts, issuer filings, PMO records and sanitized 00 copies. Restricted path and private links removed. Licensed PDFs and proposal kept offline. No G0 decision.",,,,RECORDED,Franz authorized repository setup only

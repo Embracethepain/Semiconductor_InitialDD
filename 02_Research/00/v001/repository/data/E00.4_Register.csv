@@ -1,0 +1,35 @@
+﻿ID,Event / reference,Entity or partner,Instrument,CCY,Amount m,Stake,"Status, terms and unresolved rights",Source
+INV01,2016-09-09 / Jul 2017,ENT01 Suzhou InnoLight,Acquisition,CNY,2800,1,"Agreement then completion. Paid with 206,794,668 A shares at CNY13.54. Optical platform remains wholly owned.","H82 pp147–149, S081"
+INV02,2020-04-17 / May–Jun,ENT05 Chengdu Tsuhan,Acquisition,CNY,384.0045,0.6719,"HK acquisition date 19 May. By 19 Jun 43.77% transferred, CNY250.143442m paid, remainder voting proxy and pledge. June 2026 99.84%. Reconcile later purchases. 2023 impairment CNY48.114m on pricing pressure.","C02 §I, C22 pp1–2, H82 p253, S081"
+INV03,Jun–Jul 2023,ENT22 Jingle electronics,Control,CNY,300,0.6245,39.6 transfer and 260.4 injection. Consolidated in July. Automotive exposure.,"S688 §I, S290 p1"
+INV04,Jun 2024,ENT22 Jingle,Follow-on,CNY,45.666667,0.6816,20 injection plus 25.666667 purchase under put mechanism. Completion confirmed.,"S476 §§I–II, S290, H82 I-59"
+INV05,Jul–Sep 2025,ENT22 Jingle,Follow-on,CNY,25.666667,0.7259,"July notice, September put settlement confirmed. Check performance-based obligations through 2027.","S290 §§I–II, H82 I-59, S081"
+INV06,Feb–Mar 2025,ENT06 深度智冷,Related JV,CNY,51,0.51,Formed 3 Mar. Guangdong Dongyangguang Liquid Cooling 49%. Consolidated. Assistance cap K09 separate.,"S388 §I, S058 §§I–III"
+INV07,FY25,ENT33 创泽云投资,Consolidation,CNY,Unknown,0.9985,CNY37.540m net inflow on consolidation. Purchase consideration unresolved.,"S167 p189, S081 p158"
+INV08,13 Aug–29 Sep 2026,Beijing Jones Tech 中石科技,Listed stake,CNY,1747.448473,0.1047,"31,372,504 shares × CNY55.70, contractual total rounded to yuan. Transfer confirmed 30 Sep. Thermal adjacency. Payment split K08. Do not equate to supplier control or the Q2 holding.","S082 §§I–III, S040 §II"
+INV09,Jan 2024 approval,ENT08 TeraHop,Capital received,USD,118,0.6771,Cash and debt. Dilution from 80%. Initial redemption liability CNY838.225m.,H82 I-59
+INV10,21 Nov 2025 / 30 Mar 26,ENT08 TeraHop,Revised round,USD,517,Unknown,"Original related round incl Vincrest, INFIEVO, Platinum Orchid, Daxue and True Light. Revised two tranches about 372 and 146. Rounded estimates do not sum exactly.","S249 §I, S166 §I"
+INV11,30 Mar 2026,ENT08 TeraHop,Additional round,USD,106,Unknown,"Platte, BC Lumina and Aldis in this round. Two rounds USD623m for 18,817,176 shares including intragroup investment. H82 describes USD234m preference exposure for third-party contributions. Check scope against June liability.","S144 §I, H82 App I n41(b)"
+INV12,21 Apr–30 Jun 26,ENT08 TeraHop,Reported receipts,USD,478,0.6631,"April partial 91.893. First tranche and 2026 round closed by June, shareholders agreement 24 Jun. INFIEVO 15.77%, outside investors 17.92%. ODI pending tranche two at 14 Jul, pro forma group 66.35%. Later status unknown.","H82 pp153–154, I n41, H45 n19"
+INV13,Jan 2026,INFIEVO,Warrant,USD,Unknown,Unknown,"6,712,155 shares subject to terms. QIPO pursuit resolution starts five-year window in filed form. Reconcile strike. Related-party governance.","S224 §I & instrument §1, H82 I-67"
+INV14,30 Jun 2026,TeraHop / investors,Redemption carrying value,CNY,5057.109,Unknown,FY25 900.192. Present value booked even though exercise contingent. Exit mechanics separate. Do not infer settlement cash.,"H45 n19, S144 §7"
+INV15,30 Jun 2026,Listed shares,Fair value,CNY,2529.12,Unknown,Management describes upstream exposure. No mapping to specific enforceable rights or Jones. September trading assets 2279.64 aggregate.,"H45 n14, S081 pp28,99, S073 intro, S036 intro, S034"
+INV16,30 Jun 2026,Private funds,Fair value,CNY,719.789039,Unknown,FY25 559.205126. Carrying value may include LPs below. No addition.,S081 p118
+INV17,30 Jun 2026,Unlisted equity,Fair value,CNY,218.100596,Unknown,FY25 236.134080. Combined noncurrent FV holdings rise to 1083.88 in September. Mix then unknown.,"S081 p118, S034"
+INV18,30 Jun 2026,Associates,Equity accounted,CNY,1187.601273,Unknown,Opening 1262.964881 + additions 147.330395 − reductions 246.871420 + profit 34.174637 − distributions 3.408134 − translation 6.589086. September long equity 3004.265. Confirm composition.,"S081 p117, H45 n7, S034"
+INV19,30 Jun 2026,苏州长瑞光电科技,Associate,CNY,Unknown,Unknown,"Related-party table, equipment transactions. No capacity entitlement established.","S081 pp166–168, H45 n28"
+INV20,30 Jun 2026,Company A,Associate,CNY,Unknown,Unknown,Below 20% with significant influence. Identity withheld.,H45 n28
+INV21,30 Jun 2026,Companies B and C,Disposal,CNY,Unknown,Unknown,Loss of significant influence on 30 June. C was B subsidiary. Twelve-month related-party tail. Do not assign all H1 disposal income to these without ledger.,"S081 pp166–167, H45 n28"
+INV22,30 Jun 2026,Hechuang Zhiyuan Digital LP,Associate,CNY,Unknown,Unknown,Suzhou Industrial Park limited partnership. Request voting and call schedule.,"S081 related parties, H45 n28"
+INV23,30 Jun 2026,Suzhou Ruichuang Connection,Associate,CNY,Unknown,Unknown,Connection technology. Look through governance and intercompany terms.,"S081 related parties, H45 n28"
+INV24,2026-03-13 release,XPO MSA,Standards,n/a,Unknown,Unknown,"Founding participant. Interoperability and demonstrations, no commercial commitments established.","T146, S081 p22"
+INV25,2026-09-17,Open CPX MSA,Standards,n/a,Unknown,Unknown,"Specification release with participants including Ciena, Coherent, Marvell, Molex, Samtec and TeraHop. No supply agreement implied.","T151, S081 p22"
+INV26,2023-09-29 filing,光合贰期 / Guanghe II,LP subscription,CNY,20,0.029802,"Subsidiary LP. Actual calls, distributions and latest interest unknown.",S635 §§I–IV
+INV27,2023-12-18 filing,致道数字经济 / Zhidao Digital,LP subscription,CNY,30,0.070588,"Subsidiary LP. Actual calls, distributions and latest interest unknown.",S575 §§I–IV
+INV28,2023-12-18 filing,清源华擎二号 / Qingyuan Huaqing II,LP subscription,CNY,15,0.127551,"Fund interest. Actual calls, distributions and latest interest unknown.",S574 §§I–IV
+INV29,2024-04-30 filing,凯风创芯 / Kaifeng Chuangxin,LP subscription,CNY,19,0.076,"Related transaction. Actual calls, distributions and latest interest unknown.",S486 §§I–IV
+INV30,2024-10-29 filing,乾融旭润 / Qianrong Xurun,LP subscription,CNY,59,0.8429,"Large LP share. Confirm governance. Actual calls, distributions and latest interest unknown.",S432 §§I–IV
+INV31,2025-09-10 filing,乾融园丰 / Qianrong Yuanfeng,LP subscription,CNY,20,0.04,"Subsidiary LP. Actual calls, distributions and latest interest unknown.",S273 §§I–IV
+INV32,2025-09-26 filing,国泰海通中际旭创 / Guotai Haitong,LP subscription,CNY,354,0.236,"40/30/30 call plan. Registered SBKE21 per S246. Optical, data center, auto and robot focus. Actual calls, distributions and latest interest unknown.","S263 §§I–IV, S246"
+INV33,2026-08-12 filing,乾融晟润 / Qianrong Shengrun,LP subscription,CNY,27.45,0.9,"One call contemplated. Manager appoints five committee members. Actual calls, distributions and latest interest unknown.",S085 §§I–IV
+INV34,2026-11-13 filing,光合叁期 / Guanghe III,LP subscription,CNY,50,0.0328,"50/30/20 call plan subject to GP notice. Actual calls, distributions and latest interest unknown.",S024 §§I–IV

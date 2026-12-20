@@ -1,0 +1,7 @@
+PASS   44 original files unchanged, 12 plan schemas, 25 assignment IDs, 11 gate IDs
+PASS   14 slide leads, 3 integration maps, 79 unique prompt exhibits with exact line references
+PASS   Assignment and gate graph acyclic with or without C5 overlap. Sole starting ID = 00
+       One feasible order (does not grant releases)
+       00 G0 A1 B1 A2 B2 A3 B3 GA1 GB1 A4 B4a A5a B4b A5b GB2 GA2 B5 A6 B6 GA3 GB3 A7 B7 C5 C1 GC1 C2 C3 C4 GC2 D1 GD1 D2 GD2 D3
+PASS   14 readable PDFs including restricted proposal, 7 empty evidence/decision tables, 5 open setup issues
+PASS   00 awaiting authorization, 24 blocked, 0 research outputs, 0 approvals

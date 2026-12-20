@@ -1,0 +1,430 @@
+﻿Data ID,Period,Metric,Reported CNY,CNY m,Table,Original line or key,Source,Column,Claim,Status
+00-FY23-Rev,FY23,Revenue,10717984471.03,10717.98447103,IS,营业总收入,S337 pp92–101,prior,00-CLM-001,Actual
+00-FY23-Cost,FY23,Cost of sales,7181877357.45,7181.87735745,IS,营业成本,S337 pp92–101,prior,00-CLM-001,Actual
+00-FY23-Sell,FY23,Selling,124839872.23,124.83987223,IS,销售费用,S337 pp92–101,prior,00-CLM-001,Actual
+00-FY23-Admin,FY23,Administrative,433592451.52,433.59245152,IS,管理费用,S337 pp92–101,prior,00-CLM-001,Actual
+00-FY23-RD,FY23,R&D expense,739367582.4,739.3675824,IS,研发费用,S337 pp92–101,prior,00-CLM-001,Actual
+00-FY23-Fin,FY23,Finance expense,-83570188.6,-83.5701886,IS,财务费用,S337 pp92–101,prior,00-CLM-001,Actual
+00-FY23-IG,FY23,Investment income,323167090.79,323.16709079,IS,投资收益（,S337 pp92–101,prior,00-CLM-001,Actual
+00-FY23-FV,FY23,Fair value change,-3482729.14,-3.48272914,IS,公允价值变动收益,S337 pp92–101,prior,00-CLM-001,Actual
+00-FY23-OP,FY23,PRC operating profit,2494096234.44,2494.09623444,IS,三、营业利润,S337 pp92–101,prior,00-CLM-001,Actual
+00-FY23-PBT,FY23,Profit before tax,2492463352.08,2492.46335208,IS,四、利润总额,S337 pp92–101,prior,00-CLM-001,Actual
+00-FY23-Tax,FY23,Income tax expense,284813195.68,284.81319568,IS,所得税费用,S337 pp92–101,prior,00-CLM-001,Actual
+00-FY23-NI,FY23,Consolidated net income,2207650156.4,2207.6501564,IS,五、净利润,S337 pp92–101,prior,00-CLM-001,Actual
+00-FY23-PAT,FY23,Attributable profit,2173527747.77,2173.52774777,IS,1.归属于母公司,S337 pp92–101,prior,00-CLM-001,Actual
+00-FY23-Core,FY23,Parent profit ex nonrecurring items,2123669234.59,2123.66923459,IS,扣除非经常性损益后归母净利润,S155 §II metrics,key metrics,00-CLM-001,Actual
+00-FY23-Ninc,FY23,Profit to minority,34122408.63,34.12240863,IS,2.少数股东损益,S337 pp92–101,prior,00-CLM-001,Actual
+00-FY23-CFO,FY23,Operating cash flow,1897126918.71,1897.12691871,CF,经营活动产生的现金流量净额,S337 pp92–101,prior,00-CLM-002,Actual
+00-FY23-Rec,FY23,Investment cash recovered,4434500000,4434.5,CF,收回投资收到的现金,S337 pp92–101,prior,00-CLM-002,Actual
+00-FY23-Cap,FY23,Long-asset cash purchases,1704456354.82,1704.45635482,CF,购建固定资产,S337 pp92–101,prior,00-CLM-002,Actual
+00-FY23-IP,FY23,Cash paid for investments,3933245023,3933.245023,CF,投资支付的现金,S337 pp92–101,prior,00-CLM-002,Actual
+00-FY23-CFI,FY23,Investing cash flow,-1176170661.18,-1176.17066118,CF,投资活动产生的现金流量净额,S337 pp92–101,prior,00-CLM-002,Actual
+00-FY23-Raise,FY23,Cash from equity contributions,260051713.87,260.05171387,CF,吸收投资收到的现金,S337 pp92–101,prior,00-CLM-002,Actual
+00-FY23-Draw,FY23,Cash borrowed,1522929800,1522.9298,CF,取得借款收到的现金,S337 pp92–101,prior,00-CLM-002,Actual
+00-FY23-DebtR,FY23,Cash debt repaid,2046933840,2046.93384,CF,偿还债务支付的现金,S337 pp92–101,prior,00-CLM-002,Actual
+00-FY23-Div,FY23,Distributions and interest paid,206588378.41,206.58837841,CF,分配股利,S337 pp92–101,prior,00-CLM-002,Actual
+00-FY23-OtherF,FY23,Other financing payments,14846969.44,14.84696944,CF,支付其他与筹资活动有关的现金,S337 pp92–101,prior,00-CLM-002,Actual
+00-FY23-CFF,FY23,Financing cash flow,-315890912.13,-315.89091213,CF,筹资活动产生的现金流量净额,S337 pp92–101,prior,00-CLM-002,Actual
+00-FY23-FX,FY23,FX effect on cash,20301082.09,20.30108209,CF,四、汇率变动对现金,S337 pp92–101,prior,00-CLM-002,Actual
+00-FY23-Open,FY23,Opening CCE,2808534541.06,2808.53454106,CF,期初现金及现金等价物余额,S337 pp92–101,prior,00-CLM-002,Actual
+00-FY23-Close,FY23,Closing cash and equivalents,3233900968.55,3233.90096855,CF,期末现金及现金等价物余额,S337 pp92–101,prior,00-CLM-002,Actual
+00-FY23-Cash,FY23,Monetary funds,3317278482.26,3317.27848226,BS,货币资金,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-Trade,FY23,Trading assets,416038794.52,416.03879452,BS,交易性金融资产,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-AR,FY23,Accounts receivable,2581372127.23,2581.37212723,BS,应收账款,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-Inv,FY23,Inventory,4294660216,4294.660216,BS,存货,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-Pre,FY23,Current prepayments,59306793.6,59.3067936,BS,预付款项,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-CA,FY23,Current assets,11319394869.69,11319.39486969,BS,流动资产合计,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-LTI,FY23,Long-term equity investments,930332604.14,930.33260414,BS,长期股权投资,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-NFA,FY23,Other noncurrent financial assets,368240901.77,368.24090177,BS,其他非流动金融资产,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-PPE,FY23,Fixed assets,3947627024.73,3947.62702473,BS,固定资产,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-CIP,FY23,Construction in progress,328570630.18,328.57063018,BS,在建工程,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-ONA,FY23,Other noncurrent assets,368568258.66,368.56825866,BS,其他非流动资产,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-Assets,FY23,Total assets,20006747461.32,20006.74746132,BS,资产总计,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-ST,FY23,Short-term borrowings,62195000,62.195,BS,短期借款,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-AP,FY23,Accounts payable,1856961520.09,1856.96152009,BS,应付账款,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-Notes,FY23,Notes payable,306521364.71,306.52136471,BS,应付票据,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-OtherP,FY23,Other payables,1164731627.66,1164.73162766,BS,其他应付款,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-Due,FY23,Current portion of noncurrent liabilities,558964976.87,558.96497687,BS,一年内到期的非流动负债,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-CL,FY23,Current liabilities,4360482355.93,4360.48235593,BS,流动负债合计,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-LT,FY23,Long-term borrowings,318721500,318.7215,BS,长期借款,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-Lease,FY23,Noncurrent lease liability,17040189.24,17.04018924,BS,租赁负债,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-LP,FY23,Long-term payables,21266314.16,21.26631416,BS,长期应付款,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-Liab,FY23,Total liabilities,5232248377.49,5232.24837749,BS,负债合计,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-Equity,FY23,Parent equity,14261022312.4,14261.0223124,BS,归属于母公司所有者权益合计,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY23-NCI,FY23,Minority interests,513476771.43,513.47677143,BS,少数股东权益,S337 pp92–101,prior,00-CLM-003,Actual
+00-FY24-Rev,FY24,Revenue,23862159738.37,23862.15973837,IS,营业总收入,S337 pp92–101,current,00-CLM-001,Actual
+00-FY24-Cost,FY24,Cost of sales,15795566604.47,15795.56660447,IS,营业成本,S337 pp92–101,current,00-CLM-001,Actual
+00-FY24-Sell,FY24,Selling,199268120.22,199.26812022,IS,销售费用,S337 pp92–101,current,00-CLM-001,Actual
+00-FY24-Admin,FY24,Administrative,679536454.21,679.53645421,IS,管理费用,S337 pp92–101,current,00-CLM-001,Actual
+00-FY24-RD,FY24,R&D expense,1244026850.29,1244.02685029,IS,研发费用,S337 pp92–101,current,00-CLM-001,Actual
+00-FY24-Fin,FY24,Finance expense,-144431151.9,-144.4311519,IS,财务费用,S337 pp92–101,current,00-CLM-001,Actual
+00-FY24-IG,FY24,Investment income,-32610477.86,-32.61047786,IS,投资收益（,S337 pp92–101,current,00-CLM-001,Actual
+00-FY24-FV,FY24,Fair value change,66876082.42,66.87608242,IS,公允价值变动收益,S337 pp92–101,current,00-CLM-001,Actual
+00-FY24-OP,FY24,PRC operating profit,6049943218.22,6049.94321822,IS,三、营业利润,S337 pp92–101,current,00-CLM-001,Actual
+00-FY24-PBT,FY24,Profit before tax,6052437364.28,6052.43736428,IS,四、利润总额,S337 pp92–101,current,00-CLM-001,Actual
+00-FY24-Tax,FY24,Income tax expense,680662225.35,680.66222535,IS,所得税费用,S337 pp92–101,current,00-CLM-001,Actual
+00-FY24-NI,FY24,Consolidated net income,5371775138.93,5371.77513893,IS,五、净利润,S337 pp92–101,current,00-CLM-001,Actual
+00-FY24-PAT,FY24,Attributable profit,5171485967.85,5171.48596785,IS,1.归属于母公司,S337 pp92–101,current,00-CLM-001,Actual
+00-FY24-Core,FY24,Parent profit ex nonrecurring items,5068356338.29,5068.35633829,IS,扣除非经常性损益后归母净利润,S155 §II metrics,key metrics,00-CLM-001,Actual
+00-FY24-Ninc,FY24,Profit to minority,200289171.08,200.28917108,IS,2.少数股东损益,S337 pp92–101,current,00-CLM-001,Actual
+00-FY24-CFO,FY24,Operating cash flow,3164582957.85,3164.58295785,CF,经营活动产生的现金流量净额,S337 pp92–101,current,00-CLM-002,Actual
+00-FY24-Rec,FY24,Investment cash recovered,2618917680,2618.91768,CF,收回投资收到的现金,S337 pp92–101,current,00-CLM-002,Actual
+00-FY24-Cap,FY24,Long-asset cash purchases,2866157321.96,2866.15732196,CF,购建固定资产,S337 pp92–101,current,00-CLM-002,Actual
+00-FY24-IP,FY24,Cash paid for investments,2724518840,2724.51884,CF,投资支付的现金,S337 pp92–101,current,00-CLM-002,Actual
+00-FY24-CFI,FY24,Investing cash flow,-2942003529.52,-2942.00352952,CF,投资活动产生的现金流量净额,S337 pp92–101,current,00-CLM-002,Actual
+00-FY24-Raise,FY24,Cash from equity contributions,245818044.47,245.81804447,CF,吸收投资收到的现金,S337 pp92–101,current,00-CLM-002,Actual
+00-FY24-Draw,FY24,Cash borrowed,2603856434.4,2603.8564344,CF,取得借款收到的现金,S337 pp92–101,current,00-CLM-002,Actual
+00-FY24-DebtR,FY24,Cash debt repaid,918691160,918.69116,CF,偿还债务支付的现金,S337 pp92–101,current,00-CLM-002,Actual
+00-FY24-Div,FY24,Distributions and interest paid,398798831.25,398.79883125,CF,分配股利,S337 pp92–101,current,00-CLM-002,Actual
+00-FY24-OtherF,FY24,Other financing payments,39705207.47,39.70520747,CF,支付其他与筹资活动有关的现金,S337 pp92–101,current,00-CLM-002,Actual
+00-FY24-CFF,FY24,Financing cash flow,1492479280.15,1492.47928015,CF,筹资活动产生的现金流量净额,S337 pp92–101,current,00-CLM-002,Actual
+00-FY24-FX,FY24,FX effect on cash,38830803.48,38.83080348,CF,四、汇率变动对现金,S337 pp92–101,current,00-CLM-002,Actual
+00-FY24-Open,FY24,Opening CCE,3233900968.55,3233.90096855,CF,期初现金及现金等价物余额,S337 pp92–101,current,00-CLM-002,Actual
+00-FY24-Close,FY24,Closing cash and equivalents,4987790480.51,4987.79048051,CF,期末现金及现金等价物余额,S337 pp92–101,current,00-CLM-002,Actual
+00-FY24-Cash,FY24,Monetary funds,5053805073.94,5053.80507394,BS,货币资金,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-Trade,FY24,Trading assets,522545840.41,522.54584041,BS,交易性金融资产,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-AR,FY24,Accounts receivable,4603556643.17,4603.55664317,BS,应收账款,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-Inv,FY24,Inventory,7051320216.04,7051.32021604,BS,存货,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-Pre,FY24,Current prepayments,80335759.03,80.33575903,BS,预付款项,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-CA,FY24,Current assets,18195744299.84,18195.74429984,BS,流动资产合计,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-LTI,FY24,Long-term equity investments,811798204.99,811.79820499,BS,长期股权投资,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-NFA,FY24,Other noncurrent financial assets,510406274.91,510.40627491,BS,其他非流动金融资产,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-PPE,FY24,Fixed assets,5819881791.9,5819.8817919,BS,固定资产,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-CIP,FY24,Construction in progress,52537004,52.537004,BS,在建工程,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-ONA,FY24,Other noncurrent assets,423367469.66,423.36746966,BS,其他非流动资产,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-Assets,FY24,Total assets,28866276555.26,28866.27655526,BS,资产总计,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-ST,FY24,Short-term borrowings,1425680649.39,1425.68064939,BS,短期借款,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-AP,FY24,Accounts payable,2990890388.14,2990.89038814,BS,应付账款,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-Notes,FY24,Notes payable,516932183.09,516.93218309,BS,应付票据,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-OtherP,FY24,Other payables,383188661.09,383.18866109,BS,其他应付款,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-Due,FY24,Current portion of noncurrent liabilities,644417035.66,644.41703566,BS,一年内到期的非流动负债,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-CL,FY24,Current liabilities,6497384821.08,6497.38482108,BS,流动负债合计,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-LT,FY24,Long-term borrowings,606280785.01,606.28078501,BS,长期借款,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-Lease,FY24,Noncurrent lease liability,23175094.35,23.17509435,BS,租赁负债,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-LP,FY24,Long-term payables,879748581.66,879.74858166,BS,长期应付款,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-Liab,FY24,Total liabilities,8573435376.03,8573.43537603,BS,负债合计,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-Equity,FY24,Parent equity,19133887012.66,19133.88701266,BS,归属于母公司所有者权益合计,S337 pp92–101,current,00-CLM-003,Actual
+00-FY24-NCI,FY24,Minority interests,1158954166.57,1158.95416657,BS,少数股东权益,S337 pp92–101,current,00-CLM-003,Actual
+00-FY25-Rev,FY25,Revenue,38239935640.67,38239.93564067,IS,营业总收入,S167 pp89–99,current,00-CLM-001,Actual
+00-FY25-Cost,FY25,Cost of sales,22165537126.77,22165.53712677,IS,营业成本,S167 pp89–99,current,00-CLM-001,Actual
+00-FY25-Sell,FY25,Selling,226175162.01,226.17516201,IS,销售费用,S167 pp89–99,current,00-CLM-001,Actual
+00-FY25-Admin,FY25,Administrative,760874544.39,760.87454439,IS,管理费用,S167 pp89–99,current,00-CLM-001,Actual
+00-FY25-RD,FY25,R&D expense,1615281749.38,1615.28174938,IS,研发费用,S167 pp89–99,current,00-CLM-001,Actual
+00-FY25-Fin,FY25,Finance expense,182798156.36,182.79815636,IS,财务费用,S167 pp89–99,current,00-CLM-001,Actual
+00-FY25-IG,FY25,Investment income,378885034.92,378.88503492,IS,投资收益（,S167 pp89–99,current,00-CLM-001,Actual
+00-FY25-FV,FY25,Fair value change,13626372.58,13.62637258,IS,公允价值变动收益,S167 pp89–99,current,00-CLM-001,Actual
+00-FY25-OP,FY25,PRC operating profit,13596919899.8,13596.9198998,IS,三、营业利润,S167 pp89–99,current,00-CLM-001,Actual
+00-FY25-PBT,FY25,Profit before tax,13599623819.76,13599.62381976,IS,四、利润总额,S167 pp89–99,current,00-CLM-001,Actual
+00-FY25-Tax,FY25,Income tax expense,2019869711.77,2019.86971177,IS,所得税费用,S167 pp89–99,current,00-CLM-001,Actual
+00-FY25-NI,FY25,Consolidated net income,11579754107.99,11579.75410799,IS,五、净利润,S167 pp89–99,current,00-CLM-001,Actual
+00-FY25-PAT,FY25,Attributable profit,10797254300.45,10797.25430045,IS,1.归属于母公司,S167 pp89–99,current,00-CLM-001,Actual
+00-FY25-Core,FY25,Parent profit ex nonrecurring items,10710053246.51,10710.05324651,IS,扣除非经常性损益后归母净利润,S167 §II metrics,key metrics,00-CLM-001,Actual
+00-FY25-Ninc,FY25,Profit to minority,782499807.54,782.49980754,IS,2.少数股东损益,S167 pp89–99,current,00-CLM-001,Actual
+00-FY25-CFO,FY25,Operating cash flow,10896126160.03,10896.12616003,CF,经营活动产生的现金流量净额,S167 pp89–99,current,00-CLM-002,Actual
+00-FY25-Rec,FY25,Investment cash recovered,1003310023.42,1003.31002342,CF,收回投资收到的现金,S167 pp89–99,current,00-CLM-002,Actual
+00-FY25-Cap,FY25,Long-asset cash purchases,2759994695.91,2759.99469591,CF,购建固定资产,S167 pp89–99,current,00-CLM-002,Actual
+00-FY25-IP,FY25,Cash paid for investments,982697890,982.69789,CF,投资支付的现金,S167 pp89–99,current,00-CLM-002,Actual
+00-FY25-CFI,FY25,Investing cash flow,-2618623181.72,-2618.62318172,CF,投资活动产生的现金流量净额,S167 pp89–99,current,00-CLM-002,Actual
+00-FY25-Raise,FY25,Cash from equity contributions,205313866.7,205.3138667,CF,吸收投资收到的现金,S167 pp89–99,current,00-CLM-002,Actual
+00-FY25-Draw,FY25,Cash borrowed,941217788.63,941.21778863,CF,取得借款收到的现金,S167 pp89–99,current,00-CLM-002,Actual
+00-FY25-DebtR,FY25,Cash debt repaid,2054880534.37,2054.88053437,CF,偿还债务支付的现金,S167 pp89–99,current,00-CLM-002,Actual
+00-FY25-Div,FY25,Distributions and interest paid,1082737373.75,1082.73737375,CF,分配股利,S167 pp89–99,current,00-CLM-002,Actual
+00-FY25-OtherF,FY25,Other financing payments,152473983.19,152.47398319,CF,支付其他与筹资活动有关的现金,S167 pp89–99,current,00-CLM-002,Actual
+00-FY25-CFF,FY25,Financing cash flow,-2143560235.98,-2143.56023598,CF,筹资活动产生的现金流量净额,S167 pp89–99,current,00-CLM-002,Actual
+00-FY25-FX,FY25,FX effect on cash,-177925789.8,-177.9257898,CF,四、汇率变动对现金,S167 pp89–99,current,00-CLM-002,Actual
+00-FY25-Open,FY25,Opening CCE,4987790480.51,4987.79048051,CF,期初现金及现金等价物余额,S167 pp89–99,current,00-CLM-002,Actual
+00-FY25-Close,FY25,Closing cash and equivalents,10943807433.04,10943.80743304,CF,期末现金及现金等价物余额,S167 pp89–99,current,00-CLM-002,Actual
+00-FY25-Cash,FY25,Monetary funds,10986893131.96,10986.89313196,BS,货币资金,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-Trade,FY25,Trading assets,10016136.99,10.01613699,BS,交易性金融资产,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-AR,FY25,Accounts receivable,6276876022.07,6276.87602207,BS,应收账款,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-Inv,FY25,Inventory,12680707624.68,12680.70762468,BS,存货,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-Pre,FY25,Current prepayments,134110191.04,134.11019104,BS,预付款项,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-CA,FY25,Current assets,31084025523.8,31084.0255238,BS,流动资产合计,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-LTI,FY25,Long-term equity investments,1262964881.17,1262.96488117,BS,长期股权投资,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-NFA,FY25,Other noncurrent financial assets,795339205.36,795.33920536,BS,其他非流动金融资产,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-PPE,FY25,Fixed assets,7080613124.29,7080.61312429,BS,固定资产,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-CIP,FY25,Construction in progress,1421937387.37,1421.93738737,BS,在建工程,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-ONA,FY25,Other noncurrent assets,73981559.25,73.98155925,BS,其他非流动资产,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-Assets,FY25,Total assets,45288970887.78,45288.97088778,BS,资产总计,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-ST,FY25,Short-term borrowings,301353448.63,301.35344863,BS,短期借款,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-AP,FY25,Accounts payable,7329829283.58,7329.82928358,BS,应付账款,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-Notes,FY25,Notes payable,470580646.91,470.58064691,BS,应付票据,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-OtherP,FY25,Other payables,1031917429.45,1031.91742945,BS,其他应付款,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-Due,FY25,Current portion of noncurrent liabilities,784239370.54,784.23937054,BS,一年内到期的非流动负债,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-CL,FY25,Current liabilities,11558473234.21,11558.47323421,BS,流动负债合计,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-LT,FY25,Long-term borrowings,510000000,510,BS,长期借款,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-Lease,FY25,Noncurrent lease liability,74731131.51,74.73113151,BS,租赁负债,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-LP,FY25,Long-term payables,900192424.4,900.1924244,BS,长期应付款,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-Liab,FY25,Total liabilities,13667772290.16,13667.77229016,BS,负债合计,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-Equity,FY25,Parent equity,29765156275.68,29765.15627568,BS,归属于母公司所有者权益合计,S167 pp89–99,current,00-CLM-003,Actual
+00-FY25-NCI,FY25,Minority interests,1856042321.94,1856.04232194,BS,少数股东权益,S167 pp89–99,current,00-CLM-003,Actual
+00-Q125-Rev,Q1:25,Revenue,6674176487.23,6674.17648723,IS,营业总收入,S140 pp7–13,prior,00-CLM-001,Actual
+00-Q125-Cost,Q1:25,Cost of sales,4224687051.6,4224.6870516,IS,营业成本,S140 pp7–13,prior,00-CLM-001,Actual
+00-Q125-Sell,Q1:25,Selling,50101677.64,50.10167764,IS,销售费用,S140 pp7–13,prior,00-CLM-001,Actual
+00-Q125-Admin,Q1:25,Administrative,148387848.99,148.38784899,IS,管理费用,S140 pp7–13,prior,00-CLM-001,Actual
+00-Q125-RD,Q1:25,R&D expense,290341050.19,290.34105019,IS,研发费用,S140 pp7–13,prior,00-CLM-001,Actual
+00-Q125-Fin,Q1:25,Finance expense,-17293764.22,-17.29376422,IS,财务费用,S140 pp7–13,prior,00-CLM-001,Actual
+00-Q125-IG,Q1:25,Investment income,22372689.87,22.37268987,IS,投资收益（,S140 pp7–13,prior,00-CLM-001,Actual
+00-Q125-FV,Q1:25,Fair value change,Unknown,Unknown,IS,公允价值变动收益,S140 pp7–13,prior,00-CLM-001,Blank in source
+00-Q125-OP,Q1:25,PRC operating profit,1988732286.17,1988.73228617,IS,三、营业利润,S140 pp7–13,prior,00-CLM-001,Actual
+00-Q125-PBT,Q1:25,Profit before tax,1989783028.92,1989.78302892,IS,四、利润总额,S140 pp7–13,prior,00-CLM-001,Actual
+00-Q125-Tax,Q1:25,Income tax expense,299267678.3,299.2676783,IS,所得税费用,S140 pp7–13,prior,00-CLM-001,Actual
+00-Q125-NI,Q1:25,Consolidated net income,1690515350.62,1690.51535062,IS,五、净利润,S140 pp7–13,prior,00-CLM-001,Actual
+00-Q125-PAT,Q1:25,Attributable profit,1582876128.67,1582.87612867,IS,1.归属于母公司,S140 pp7–13,prior,00-CLM-001,Actual
+00-Q125-Core,Q1:25,Parent profit ex nonrecurring items,1568385287.19,1568.38528719,IS,扣除非经常性损益后归母净利润,S140 §I metrics,key metrics,00-CLM-001,Actual
+00-Q125-Ninc,Q1:25,Profit to minority,107639221.95,107.63922195,IS,2.少数股东损益,S140 pp7–13,prior,00-CLM-001,Actual
+00-Q125-CFO,Q1:25,Operating cash flow,2164459570.16,2164.45957016,CF,经营活动产生的现金流量净额,S140 pp7–13,prior,00-CLM-002,Actual
+00-Q125-Rec,Q1:25,Investment cash recovered,642517005.9,642.5170059,CF,收回投资收到的现金,S140 pp7–13,prior,00-CLM-002,Actual
+00-Q125-Cap,Q1:25,Long-asset cash purchases,401563087.29,401.56308729,CF,购建固定资产,S140 pp7–13,prior,00-CLM-002,Actual
+00-Q125-IP,Q1:25,Cash paid for investments,398278240,398.27824,CF,投资支付的现金,S140 pp7–13,prior,00-CLM-002,Actual
+00-Q125-CFI,Q1:25,Investing cash flow,-150887659.51,-150.88765951,CF,投资活动产生的现金流量净额,S140 pp7–13,prior,00-CLM-002,Actual
+00-Q125-Raise,Q1:25,Cash from equity contributions,611745.51,0.61174551,CF,吸收投资收到的现金,S140 pp7–13,prior,00-CLM-002,Actual
+00-Q125-Draw,Q1:25,Cash borrowed,156531000,156.531,CF,取得借款收到的现金,S140 pp7–13,prior,00-CLM-002,Actual
+00-Q125-DebtR,Q1:25,Cash debt repaid,84174500,84.1745,CF,偿还债务支付的现金,S140 pp7–13,prior,00-CLM-002,Actual
+00-Q125-Div,Q1:25,Distributions and interest paid,13818590.58,13.81859058,CF,分配股利,S140 pp7–13,prior,00-CLM-002,Actual
+00-Q125-OtherF,Q1:25,Other financing payments,4258420.15,4.25842015,CF,支付其他与筹资活动有关的现金,S140 pp7–13,prior,00-CLM-002,Actual
+00-Q125-CFF,Q1:25,Financing cash flow,54891234.78,54.89123478,CF,筹资活动产生的现金流量净额,S140 pp7–13,prior,00-CLM-002,Actual
+00-Q125-FX,Q1:25,FX effect on cash,-6670120.36,-6.67012036,CF,四、汇率变动对现金,S140 pp7–13,prior,00-CLM-002,Actual
+00-Q125-Open,Q1:25,Opening CCE,4987790480.51,4987.79048051,CF,期初现金及现金等价物余额,S140 pp7–13,prior,00-CLM-002,Actual
+00-Q125-Close,Q1:25,Closing cash and equivalents,7049583505.58,7049.58350558,CF,期末现金及现金等价物余额,S140 pp7–13,prior,00-CLM-002,Actual
+00-H125-Rev,H1:25,Revenue,14789074837.8,14789.0748378,IS,营业总收入,S081 pp51–61,prior,00-CLM-001,Actual
+00-H125-Cost,H1:25,Cost of sales,8972966839.76,8972.96683976,IS,营业成本,S081 pp51–61,prior,00-CLM-001,Actual
+00-H125-Sell,H1:25,Selling,101087782.94,101.08778294,IS,销售费用,S081 pp51–61,prior,00-CLM-001,Actual
+00-H125-Admin,H1:25,Administrative,290629849.92,290.62984992,IS,管理费用,S081 pp51–61,prior,00-CLM-001,Actual
+00-H125-RD,H1:25,R&D expense,585616998.59,585.61699859,IS,研发费用,S081 pp51–61,prior,00-CLM-001,Actual
+00-H125-Fin,H1:25,Finance expense,-39353732.96,-39.35373296,IS,财务费用,S081 pp51–61,prior,00-CLM-001,Actual
+00-H125-IG,H1:25,Investment income,65854820.32,65.85482032,IS,投资收益（,S081 pp51–61,prior,00-CLM-001,Actual
+00-H125-FV,H1:25,Fair value change,-824406.22,-0.82440622,IS,公允价值变动收益,S081 pp51–61,prior,00-CLM-001,Actual
+00-H125-OP,H1:25,PRC operating profit,4877224013.35,4877.22401335,IS,三、营业利润,S081 pp51–61,prior,00-CLM-001,Actual
+00-H125-PBT,H1:25,Profit before tax,4881138522.75,4881.13852275,IS,四、利润总额,S081 pp51–61,prior,00-CLM-001,Actual
+00-H125-Tax,H1:25,Income tax expense,638681032.43,638.68103243,IS,所得税费用,S081 pp51–61,prior,00-CLM-001,Actual
+00-H125-NI,H1:25,Consolidated net income,4242457490.32,4242.45749032,IS,五、净利润,S081 pp51–61,prior,00-CLM-001,Actual
+00-H125-PAT,H1:25,Attributable profit,3995115384.7,3995.1153847,IS,1.归属于母公司,S081 pp51–61,prior,00-CLM-001,Actual
+00-H125-Core,H1:25,Parent profit ex nonrecurring items,3975381594.87,3975.38159487,IS,扣除非经常性损益后归母净利润,S081 §II metrics,key metrics,00-CLM-001,Actual
+00-H125-Ninc,H1:25,Profit to minority,247342105.62,247.34210562,IS,2.少数股东损益,S081 pp51–61,prior,00-CLM-001,Actual
+00-H125-CFO,H1:25,Operating cash flow,3218463287.3,3218.4632873,CF,经营活动产生的现金流量净额,S081 pp51–61,prior,00-CLM-002,Actual
+00-H125-Rec,H1:25,Investment cash recovered,962391744.52,962.39174452,CF,收回投资收到的现金,S081 pp51–61,prior,00-CLM-002,Actual
+00-H125-Cap,H1:25,Long-asset cash purchases,953722044.05,953.72204405,CF,购建固定资产,S081 pp51–61,prior,00-CLM-002,Actual
+00-H125-IP,H1:25,Cash paid for investments,714083536.17,714.08353617,CF,投资支付的现金,S081 pp51–61,prior,00-CLM-002,Actual
+00-H125-CFI,H1:25,Investing cash flow,-695728486.38,-695.72848638,CF,投资活动产生的现金流量净额,S081 pp51–61,prior,00-CLM-002,Actual
+00-H125-Raise,H1:25,Cash from equity contributions,166446091.7,166.4460917,CF,吸收投资收到的现金,S081 pp51–61,prior,00-CLM-002,Actual
+00-H125-Draw,H1:25,Cash borrowed,600554340,600.55434,CF,取得借款收到的现金,S081 pp51–61,prior,00-CLM-002,Actual
+00-H125-DebtR,H1:25,Cash debt repaid,536179000,536.179,CF,偿还债务支付的现金,S081 pp51–61,prior,00-CLM-002,Actual
+00-H125-Div,H1:25,Distributions and interest paid,591122432.89,591.12243289,CF,分配股利,S081 pp51–61,prior,00-CLM-002,Actual
+00-H125-OtherF,H1:25,Other financing payments,6231670.42,6.23167042,CF,支付其他与筹资活动有关的现金,S081 pp51–61,prior,00-CLM-002,Actual
+00-H125-CFF,H1:25,Financing cash flow,-366532671.61,-366.53267161,CF,筹资活动产生的现金流量净额,S081 pp51–61,prior,00-CLM-002,Actual
+00-H125-FX,H1:25,FX effect on cash,-16809195.81,-16.80919581,CF,四、汇率变动对现金,S081 pp51–61,prior,00-CLM-002,Actual
+00-H125-Open,H1:25,Opening CCE,4987790480.51,4987.79048051,CF,期初现金及现金等价物余额,S081 pp51–61,prior,00-CLM-002,Actual
+00-H125-Close,H1:25,Closing cash and equivalents,7127183414.01,7127.18341401,CF,期末现金及现金等价物余额,S081 pp51–61,prior,00-CLM-002,Actual
+00-9M25-Rev,9M:25,Revenue,25004800851.32,25004.80085132,IS,营业总收入,S034 pp7–14,prior,00-CLM-001,Actual
+00-9M25-Cost,9M:25,Cost of sales,14817557730.96,14817.55773096,IS,营业成本,S034 pp7–14,prior,00-CLM-001,Actual
+00-9M25-Sell,9M:25,Selling,160863076.07,160.86307607,IS,销售费用,S034 pp7–14,prior,00-CLM-001,Actual
+00-9M25-Admin,9M:25,Administrative,506179450.72,506.17945072,IS,管理费用,S034 pp7–14,prior,00-CLM-001,Actual
+00-9M25-RD,9M:25,R&D expense,945331888.65,945.33188865,IS,研发费用,S034 pp7–14,prior,00-CLM-001,Actual
+00-9M25-Fin,9M:25,Finance expense,43441326.62,43.44132662,IS,财务费用,S034 pp7–14,prior,00-CLM-001,Actual
+00-9M25-IG,9M:25,Investment income,328669395.44,328.66939544,IS,投资收益（,S034 pp7–14,prior,00-CLM-001,Actual
+00-9M25-FV,9M:25,Fair value change,-3520597.44,-3.52059744,IS,公允价值变动收益,S034 pp7–14,prior,00-CLM-001,Actual
+00-9M25-OP,9M:25,PRC operating profit,8838676999.07,8838.67699907,IS,三、营业利润,S034 pp7–14,prior,00-CLM-001,Actual
+00-9M25-PBT,9M:25,Profit before tax,8840494105.85,8840.49410585,IS,四、利润总额,S034 pp7–14,prior,00-CLM-001,Actual
+00-9M25-Tax,9M:25,Income tax expense,1270763014.33,1270.76301433,IS,所得税费用,S034 pp7–14,prior,00-CLM-001,Actual
+00-9M25-NI,9M:25,Consolidated net income,7569731091.52,7569.73109152,IS,五、净利润,S034 pp7–14,prior,00-CLM-001,Actual
+00-9M25-PAT,9M:25,Attributable profit,7131932436.7,7131.9324367,IS,1.归属于母公司,S034 pp7–14,prior,00-CLM-001,Actual
+00-9M25-Core,9M:25,Parent profit ex nonrecurring items,7083699712.66,7083.69971266,IS,扣除非经常性损益后归母净利润,S259 §I metrics,key metrics,00-CLM-001,Actual
+00-9M25-Ninc,9M:25,Profit to minority,437798654.82,437.79865482,IS,2.少数股东损益,S034 pp7–14,prior,00-CLM-001,Actual
+00-9M25-CFO,9M:25,Operating cash flow,5454821227.43,5454.82122743,CF,经营活动产生的现金流量净额,S034 pp7–14,prior,00-CLM-002,Actual
+00-9M25-Rec,9M:25,Investment cash recovered,999498809.41,999.49880941,CF,收回投资收到的现金,S034 pp7–14,prior,00-CLM-002,Actual
+00-9M25-Cap,9M:25,Long-asset cash purchases,1614538256.06,1614.53825606,CF,购建固定资产,S034 pp7–14,prior,00-CLM-002,Actual
+00-9M25-IP,9M:25,Cash paid for investments,772264556.69,772.26455669,CF,投资支付的现金,S034 pp7–14,prior,00-CLM-002,Actual
+00-9M25-CFI,9M:25,Investing cash flow,-1304371835.37,-1304.37183537,CF,投资活动产生的现金流量净额,S034 pp7–14,prior,00-CLM-002,Actual
+00-9M25-Raise,9M:25,Cash from equity contributions,208284948.09,208.28494809,CF,吸收投资收到的现金,S034 pp7–14,prior,00-CLM-002,Actual
+00-9M25-Draw,9M:25,Cash borrowed,860573320,860.57332,CF,取得借款收到的现金,S034 pp7–14,prior,00-CLM-002,Actual
+00-9M25-DebtR,9M:25,Cash debt repaid,1792980534.37,1792.98053437,CF,偿还债务支付的现金,S034 pp7–14,prior,00-CLM-002,Actual
+00-9M25-Div,9M:25,Distributions and interest paid,607470690.94,607.47069094,CF,分配股利,S034 pp7–14,prior,00-CLM-002,Actual
+00-9M25-OtherF,9M:25,Other financing payments,11516867.52,11.51686752,CF,支付其他与筹资活动有关的现金,S034 pp7–14,prior,00-CLM-002,Actual
+00-9M25-CFF,9M:25,Financing cash flow,-1343109824.74,-1343.10982474,CF,筹资活动产生的现金流量净额,S034 pp7–14,prior,00-CLM-002,Actual
+00-9M25-FX,9M:25,FX effect on cash,-52515487.27,-52.51548727,CF,四、汇率变动对现金,S034 pp7–14,prior,00-CLM-002,Actual
+00-9M25-Open,9M:25,Opening CCE,4987790480.51,4987.79048051,CF,期初现金及现金等价物余额,S034 pp7–14,prior,00-CLM-002,Actual
+00-9M25-Close,9M:25,Closing cash and equivalents,7742614560.56,7742.61456056,CF,期末现金及现金等价物余额,S034 pp7–14,prior,00-CLM-002,Actual
+00-9M25-Cash,9M:25,Monetary funds,7792436280.82,7792.43628082,BS,货币资金,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-Trade,9M:25,Trading assets,10011041.1,10.0110411,BS,交易性金融资产,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-AR,9M:25,Accounts receivable,6694526710.09,6694.52671009,BS,应收账款,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-Inv,9M:25,Inventory,10902024234.63,10902.02423463,BS,存货,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-Pre,9M:25,Current prepayments,80064914.6,80.0649146,BS,预付款项,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-CA,9M:25,Current assets,26493776514.08,26493.77651408,BS,流动资产合计,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-LTI,9M:25,Long-term equity investments,1218401476.74,1218.40147674,BS,长期股权投资,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-NFA,9M:25,Other noncurrent financial assets,595165112.74,595.16511274,BS,其他非流动金融资产,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-PPE,9M:25,Fixed assets,6509770828.98,6509.77082898,BS,固定资产,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-CIP,9M:25,Construction in progress,980154336.42,980.15433642,BS,在建工程,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-ONA,9M:25,Other noncurrent assets,322429530.63,322.42953063,BS,其他非流动资产,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-Assets,9M:25,Total assets,39726194819.53,39726.19481953,BS,资产总计,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-ST,9M:25,Short-term borrowings,560608980,560.60898,BS,短期借款,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-AP,9M:25,Accounts payable,5633341235.62,5633.34123562,BS,应付账款,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-Notes,9M:25,Notes payable,451661497.27,451.66149727,BS,应付票据,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-OtherP,9M:25,Other payables,1133929147.61,1133.92914761,BS,其他应付款,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-Due,9M:25,Current portion of noncurrent liabilities,133585961,133.585961,BS,一年内到期的非流动负债,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-CL,9M:25,Current liabilities,9106344961.14,9106.34496114,BS,流动负债合计,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-LT,9M:25,Long-term borrowings,1074000000,1074,BS,长期借款,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-Lease,9M:25,Noncurrent lease liability,76992687.65,76.99268765,BS,租赁负债,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-LP,9M:25,Long-term payables,899738783.45,899.73878345,BS,长期应付款,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-Liab,9M:25,Total liabilities,11708670128.61,11708.67012861,BS,负债合计,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-Equity,9M:25,Parent equity,26389380978.26,26389.38097826,BS,归属于母公司所有者权益合计,S259 pp6–12,current,00-CLM-003,Actual
+00-9M25-NCI,9M:25,Minority interests,1628143712.66,1628.14371266,BS,少数股东权益,S259 pp6–12,current,00-CLM-003,Actual
+00-Q126-Rev,Q1:26,Revenue,19496398083.95,19496.39808395,IS,营业总收入,S140 pp7–13,current,00-CLM-001,Actual
+00-Q126-Cost,Q1:26,Cost of sales,10516721119.21,10516.72111921,IS,营业成本,S140 pp7–13,current,00-CLM-001,Actual
+00-Q126-Sell,Q1:26,Selling,78739453.71,78.73945371,IS,销售费用,S140 pp7–13,current,00-CLM-001,Actual
+00-Q126-Admin,Q1:26,Administrative,409240845.18,409.24084518,IS,管理费用,S140 pp7–13,current,00-CLM-001,Actual
+00-Q126-RD,Q1:26,R&D expense,644688508.14,644.68850814,IS,研发费用,S140 pp7–13,current,00-CLM-001,Actual
+00-Q126-Fin,Q1:26,Finance expense,250760939.73,250.76093973,IS,财务费用,S140 pp7–13,current,00-CLM-001,Actual
+00-Q126-IG,Q1:26,Investment income,29466555.2,29.4665552,IS,投资收益（,S140 pp7–13,current,00-CLM-001,Actual
+00-Q126-FV,Q1:26,Fair value change,23438.35,0.02343835,IS,公允价值变动收益,S140 pp7–13,current,00-CLM-001,Actual
+00-Q126-OP,Q1:26,PRC operating profit,7535021033.7,7535.0210337,IS,三、营业利润,S140 pp7–13,current,00-CLM-001,Actual
+00-Q126-PBT,Q1:26,Profit before tax,7535801610.11,7535.80161011,IS,四、利润总额,S140 pp7–13,current,00-CLM-001,Actual
+00-Q126-Tax,Q1:26,Income tax expense,1219009583.09,1219.00958309,IS,所得税费用,S140 pp7–13,current,00-CLM-001,Actual
+00-Q126-NI,Q1:26,Consolidated net income,6316792027.02,6316.79202702,IS,五、净利润,S140 pp7–13,current,00-CLM-001,Actual
+00-Q126-PAT,Q1:26,Attributable profit,5734501526.83,5734.50152683,IS,1.归属于母公司,S140 pp7–13,current,00-CLM-001,Actual
+00-Q126-Core,Q1:26,Parent profit ex nonrecurring items,5717748340.78,5717.74834078,IS,扣除非经常性损益后归母净利润,S140 §I metrics,key metrics,00-CLM-001,Actual
+00-Q126-Ninc,Q1:26,Profit to minority,582290500.19,582.29050019,IS,2.少数股东损益,S140 pp7–13,current,00-CLM-001,Actual
+00-Q126-CFO,Q1:26,Operating cash flow,3367573676.62,3367.57367662,CF,经营活动产生的现金流量净额,S140 pp7–13,current,00-CLM-002,Actual
+00-Q126-Rec,Q1:26,Investment cash recovered,22491800,22.4918,CF,收回投资收到的现金,S140 pp7–13,current,00-CLM-002,Actual
+00-Q126-Cap,Q1:26,Long-asset cash purchases,1929199282.88,1929.19928288,CF,购建固定资产,S140 pp7–13,current,00-CLM-002,Actual
+00-Q126-IP,Q1:26,Cash paid for investments,65798255.5,65.7982555,CF,投资支付的现金,S140 pp7–13,current,00-CLM-002,Actual
+00-Q126-CFI,Q1:26,Investing cash flow,-1947791652.29,-1947.79165229,CF,投资活动产生的现金流量净额,S140 pp7–13,current,00-CLM-002,Actual
+00-Q126-Raise,Q1:26,Cash from equity contributions,34300000,34.3,CF,吸收投资收到的现金,S140 pp7–13,current,00-CLM-002,Actual
+00-Q126-Draw,Q1:26,Cash borrowed,167766877.66,167.76687766,CF,取得借款收到的现金,S140 pp7–13,current,00-CLM-002,Actual
+00-Q126-DebtR,Q1:26,Cash debt repaid,137890000,137.89,CF,偿还债务支付的现金,S140 pp7–13,current,00-CLM-002,Actual
+00-Q126-Div,Q1:26,Distributions and interest paid,9612508.3,9.6125083,CF,分配股利,S140 pp7–13,current,00-CLM-002,Actual
+00-Q126-OtherF,Q1:26,Other financing payments,72755510.27,72.75551027,CF,支付其他与筹资活动有关的现金,S140 pp7–13,current,00-CLM-002,Actual
+00-Q126-CFF,Q1:26,Financing cash flow,7587642.85,7.58764285,CF,筹资活动产生的现金流量净额,S140 pp7–13,current,00-CLM-002,Actual
+00-Q126-FX,Q1:26,FX effect on cash,-194923064.64,-194.92306464,CF,四、汇率变动对现金,S140 pp7–13,current,00-CLM-002,Actual
+00-Q126-Open,Q1:26,Opening CCE,10943807433.04,10943.80743304,CF,期初现金及现金等价物余额,S140 pp7–13,current,00-CLM-002,Actual
+00-Q126-Close,Q1:26,Closing cash and equivalents,12176254035.58,12176.25403558,CF,期末现金及现金等价物余额,S140 pp7–13,current,00-CLM-002,Actual
+00-Q126-Cash,Q1:26,Monetary funds,12207695044.07,12207.69504407,BS,货币资金,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-Trade,Q1:26,Trading assets,10026328.77,10.02632877,BS,交易性金融资产,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-AR,Q1:26,Accounts receivable,9535572287.39,9535.57228739,BS,应收账款,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-Inv,Q1:26,Inventory,15672078021.87,15672.07802187,BS,存货,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-Pre,Q1:26,Current prepayments,1487924558.55,1487.92455855,BS,预付款项,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-CA,Q1:26,Current assets,40125459627.71,40125.45962771,BS,流动资产合计,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-LTI,Q1:26,Long-term equity investments,1276920026.95,1276.92002695,BS,长期股权投资,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-NFA,Q1:26,Other noncurrent financial assets,833402471.13,833.40247113,BS,其他非流动金融资产,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-PPE,Q1:26,Fixed assets,7907322983.19,7907.32298319,BS,固定资产,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-CIP,Q1:26,Construction in progress,2359775498.68,2359.77549868,BS,在建工程,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-ONA,Q1:26,Other noncurrent assets,143821536.67,143.82153667,BS,其他非流动资产,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-Assets,Q1:26,Total assets,56580677310.74,56580.67731074,BS,资产总计,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-ST,Q1:26,Short-term borrowings,318215722.37,318.21572237,BS,短期借款,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-AP,Q1:26,Accounts payable,10354026149.19,10354.02614919,BS,应付账款,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-Notes,Q1:26,Notes payable,498442024.79,498.44202479,BS,应付票据,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-OtherP,Q1:26,Other payables,1448949799.64,1448.94979964,BS,其他应付款,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-Due,Q1:26,Current portion of noncurrent liabilities,809810860.13,809.81086013,BS,一年内到期的非流动负债,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-CL,Q1:26,Current liabilities,16302769791.49,16302.76979149,BS,流动负债合计,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-LT,Q1:26,Long-term borrowings,530899159.34,530.89915934,BS,长期借款,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-Lease,Q1:26,Noncurrent lease liability,58364368.69,58.36436869,BS,租赁负债,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-LP,Q1:26,Long-term payables,896303821.66,896.30382166,BS,长期应付款,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-Liab,Q1:26,Total liabilities,18465774898.96,18465.77489896,BS,负债合计,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-Equity,Q1:26,Parent equity,35587093635.48,35587.09363548,BS,归属于母公司所有者权益合计,S140 pp7–13,current,00-CLM-003,Actual
+00-Q126-NCI,Q1:26,Minority interests,2527808776.3,2527.8087763,BS,少数股东权益,S140 pp7–13,current,00-CLM-003,Actual
+00-H126-Rev,H1:26,Revenue,41777861795.03,41777.86179503,IS,营业总收入,S081 pp51–61,current,00-CLM-001,Actual
+00-H126-Cost,H1:26,Cost of sales,22454688140.44,22454.68814044,IS,营业成本,S081 pp51–61,current,00-CLM-001,Actual
+00-H126-Sell,H1:26,Selling,157903349.39,157.90334939,IS,销售费用,S081 pp51–61,current,00-CLM-001,Actual
+00-H126-Admin,H1:26,Administrative,766600088.69,766.60008869,IS,管理费用,S081 pp51–61,current,00-CLM-001,Actual
+00-H126-RD,H1:26,R&D expense,1153028870.98,1153.02887098,IS,研发费用,S081 pp51–61,current,00-CLM-001,Actual
+00-H126-Fin,H1:26,Finance expense,562247445.89,562.24744589,IS,财务费用,S081 pp51–61,current,00-CLM-001,Actual
+00-H126-IG,H1:26,Investment income,189517732.88,189.51773288,IS,投资收益（,S081 pp51–61,current,00-CLM-001,Actual
+00-H126-FV,H1:26,Fair value change,537120000,537.12,IS,公允价值变动收益,S081 pp51–61,current,00-CLM-001,Actual
+00-H126-OP,H1:26,PRC operating profit,17231320005.52,17231.32000552,IS,三、营业利润,S081 pp51–61,current,00-CLM-001,Actual
+00-H126-PBT,H1:26,Profit before tax,17230602545.84,17230.60254584,IS,四、利润总额,S081 pp51–61,current,00-CLM-001,Actual
+00-H126-Tax,H1:26,Income tax expense,2497175782.71,2497.17578271,IS,所得税费用,S081 pp51–61,current,00-CLM-001,Actual
+00-H126-NI,H1:26,Consolidated net income,14733426763.13,14733.42676313,IS,五、净利润,S081 pp51–61,current,00-CLM-001,Actual
+00-H126-PAT,H1:26,Attributable profit,13651149693.27,13651.14969327,IS,1.归属于母公司,S081 pp51–61,current,00-CLM-001,Actual
+00-H126-Core,H1:26,Parent profit ex nonrecurring items,13091597476.79,13091.59747679,IS,扣除非经常性损益后归母净利润,S081 §II metrics,key metrics,00-CLM-001,Actual
+00-H126-Ninc,H1:26,Profit to minority,1082277069.86,1082.27706986,IS,2.少数股东损益,S081 pp51–61,current,00-CLM-001,Actual
+00-H126-CFO,H1:26,Operating cash flow,1799674832.02,1799.67483202,CF,经营活动产生的现金流量净额,S081 pp51–61,current,00-CLM-002,Actual
+00-H126-Rec,H1:26,Investment cash recovered,41132223.95,41.13222395,CF,收回投资收到的现金,S081 pp51–61,current,00-CLM-002,Actual
+00-H126-Cap,H1:26,Long-asset cash purchases,4802161195.37,4802.16119537,CF,购建固定资产,S081 pp51–61,current,00-CLM-002,Actual
+00-H126-IP,H1:26,Cash paid for investments,2174696000,2174.696,CF,投资支付的现金,S081 pp51–61,current,00-CLM-002,Actual
+00-H126-CFI,H1:26,Investing cash flow,-6816325924.25,-6816.32592425,CF,投资活动产生的现金流量净额,S081 pp51–61,current,00-CLM-002,Actual
+00-H126-Raise,H1:26,Cash from equity contributions,1831916878.46,1831.91687846,CF,吸收投资收到的现金,S081 pp51–61,current,00-CLM-002,Actual
+00-H126-Draw,H1:26,Cash borrowed,366245944.18,366.24594418,CF,取得借款收到的现金,S081 pp51–61,current,00-CLM-002,Actual
+00-H126-DebtR,H1:26,Cash debt repaid,181690000,181.69,CF,偿还债务支付的现金,S081 pp51–61,current,00-CLM-002,Actual
+00-H126-Div,H1:26,Distributions and interest paid,1129848921.97,1129.84892197,CF,分配股利,S081 pp51–61,current,00-CLM-002,Actual
+00-H126-OtherF,H1:26,Other financing payments,47531782.97,47.53178297,CF,支付其他与筹资活动有关的现金,S081 pp51–61,current,00-CLM-002,Actual
+00-H126-CFF,H1:26,Financing cash flow,839092117.7,839.0921177,CF,筹资活动产生的现金流量净额,S081 pp51–61,current,00-CLM-002,Actual
+00-H126-FX,H1:26,FX effect on cash,-402575377.72,-402.57537772,CF,四、汇率变动对现金,S081 pp51–61,current,00-CLM-002,Actual
+00-H126-Open,H1:26,Opening CCE,10943807433.04,10943.80743304,CF,期初现金及现金等价物余额,S081 pp51–61,current,00-CLM-002,Actual
+00-H126-Close,H1:26,Closing cash and equivalents,6363673080.79,6363.67308079,CF,期末现金及现金等价物余额,S081 pp51–61,current,00-CLM-002,Actual
+00-H126-Cash,H1:26,Monetary funds,6397133233.34,6397.13323334,BS,货币资金,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-Trade,H1:26,Trading assets,2529120000,2529.12,BS,交易性金融资产,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-AR,H1:26,Accounts receivable,15000893993.58,15000.89399358,BS,应收账款,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-Inv,H1:26,Inventory,19825909263.51,19825.90926351,BS,存货,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-Pre,H1:26,Current prepayments,953622834.48,953.62283448,BS,预付款项,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-CA,H1:26,Current assets,46707667607.8,46707.6676078,BS,流动资产合计,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-LTI,H1:26,Long-term equity investments,1187601272.76,1187.60127276,BS,长期股权投资,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-NFA,H1:26,Other noncurrent financial assets,937889634.17,937.88963417,BS,其他非流动金融资产,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-PPE,H1:26,Fixed assets,9822940499.34,9822.94049934,BS,固定资产,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-CIP,H1:26,Construction in progress,3707416577.7,3707.4165777,BS,在建工程,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-ONA,H1:26,Other noncurrent assets,1784109721.21,1784.10972121,BS,其他非流动资产,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-Assets,H1:26,Total assets,68942203736.77,68942.20373677,BS,资产总计,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-ST,H1:26,Short-term borrowings,399307920.07,399.30792007,BS,短期借款,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-AP,H1:26,Accounts payable,12032721726.12,12032.72172612,BS,应付账款,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-Notes,H1:26,Notes payable,534156395.88,534.15639588,BS,应付票据,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-OtherP,H1:26,Other payables,2564393529.92,2564.39352992,BS,其他应付款,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-Due,H1:26,Current portion of noncurrent liabilities,851735370.11,851.73537011,BS,一年内到期的非流动负债,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-CL,H1:26,Current liabilities,18258943118.63,18258.94311863,BS,流动负债合计,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-LT,H1:26,Long-term borrowings,486933689.97,486.93368997,BS,长期借款,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-Lease,H1:26,Noncurrent lease liability,139789525.25,139.78952525,BS,租赁负债,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-LP,H1:26,Long-term payables,5057109442.3,5057.1094423,BS,长期应付款,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-Liab,H1:26,Total liabilities,24875450361.61,24875.45036161,BS,负债合计,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-Equity,H1:26,Parent equity,39859161655.18,39859.16165518,BS,归属于母公司所有者权益合计,S081 pp51–61,current,00-CLM-003,Actual
+00-H126-NCI,H1:26,Minority interests,4207591719.98,4207.59171998,BS,少数股东权益,S081 pp51–61,current,00-CLM-003,Actual
+00-9M26-Rev,9M:26,Revenue,69547057722.09,69547.05772209,IS,营业总收入,S034 pp7–14,current,00-CLM-001,Actual
+00-9M26-Cost,9M:26,Cost of sales,37280891704.47,37280.89170447,IS,营业成本,S034 pp7–14,current,00-CLM-001,Actual
+00-9M26-Sell,9M:26,Selling,231237921.56,231.23792156,IS,销售费用,S034 pp7–14,current,00-CLM-001,Actual
+00-9M26-Admin,9M:26,Administrative,1124947975.59,1124.94797559,IS,管理费用,S034 pp7–14,current,00-CLM-001,Actual
+00-9M26-RD,9M:26,R&D expense,1862681590.25,1862.68159025,IS,研发费用,S034 pp7–14,current,00-CLM-001,Actual
+00-9M26-Fin,9M:26,Finance expense,1136463524.56,1136.46352456,IS,财务费用,S034 pp7–14,current,00-CLM-001,Actual
+00-9M26-IG,9M:26,Investment income,227933772.98,227.93377298,IS,投资收益（,S034 pp7–14,current,00-CLM-001,Actual
+00-9M26-FV,9M:26,Fair value change,-48587964.09,-48.58796409,IS,公允价值变动收益,S034 pp7–14,current,00-CLM-001,Actual
+00-9M26-OP,9M:26,PRC operating profit,27843457180.32,27843.45718032,IS,三、营业利润,S034 pp7–14,current,00-CLM-001,Actual
+00-9M26-PBT,9M:26,Profit before tax,27837815550.4,27837.8155504,IS,四、利润总额,S034 pp7–14,current,00-CLM-001,Actual
+00-9M26-Tax,9M:26,Income tax expense,3742406411.82,3742.40641182,IS,所得税费用,S034 pp7–14,current,00-CLM-001,Actual
+00-9M26-NI,9M:26,Consolidated net income,24095409138.58,24095.40913858,IS,五、净利润,S034 pp7–14,current,00-CLM-001,Actual
+00-9M26-PAT,9M:26,Attributable profit,22237939006.75,22237.93900675,IS,1.归属于母公司,S034 pp7–14,current,00-CLM-001,Actual
+00-9M26-Core,9M:26,Parent profit ex nonrecurring items,22109670247.43,22109.67024743,IS,扣除非经常性损益后归母净利润,S034 §I metrics,key metrics,00-CLM-001,Actual
+00-9M26-Ninc,9M:26,Profit to minority,1857470131.83,1857.47013183,IS,2.少数股东损益,S034 pp7–14,current,00-CLM-001,Actual
+00-9M26-CFO,9M:26,Operating cash flow,8008444194.49,8008.44419449,CF,经营活动产生的现金流量净额,S034 pp7–14,current,00-CLM-002,Actual
+00-9M26-Rec,9M:26,Investment cash recovered,190309350.95,190.30935095,CF,收回投资收到的现金,S034 pp7–14,current,00-CLM-002,Actual
+00-9M26-Cap,9M:26,Long-asset cash purchases,9160875564.49,9160.87556449,CF,购建固定资产,S034 pp7–14,current,00-CLM-002,Actual
+00-9M26-IP,9M:26,Cash paid for investments,3566447508.64,3566.44750864,CF,投资支付的现金,S034 pp7–14,current,00-CLM-002,Actual
+00-9M26-CFI,9M:26,Investing cash flow,-12417298134.89,-12417.29813489,CF,投资活动产生的现金流量净额,S034 pp7–14,current,00-CLM-002,Actual
+00-9M26-Raise,9M:26,Cash from equity contributions,54543878820.86,54543.87882086,CF,吸收投资收到的现金,S034 pp7–14,current,00-CLM-002,Actual
+00-9M26-Draw,9M:26,Cash borrowed,453969708.6,453.9697086,CF,取得借款收到的现金,S034 pp7–14,current,00-CLM-002,Actual
+00-9M26-DebtR,9M:26,Cash debt repaid,417966603.33,417.96660333,CF,偿还债务支付的现金,S034 pp7–14,current,00-CLM-002,Actual
+00-9M26-Div,9M:26,Distributions and interest paid,1506156716.7,1506.1567167,CF,分配股利,S034 pp7–14,current,00-CLM-002,Actual
+00-9M26-OtherF,9M:26,Other financing payments,5127497446.2,5127.4974462,CF,支付其他与筹资活动有关的现金,S034 pp7–14,current,00-CLM-002,Actual
+00-9M26-CFF,9M:26,Financing cash flow,47946227763.23,47946.22776323,CF,筹资活动产生的现金流量净额,S034 pp7–14,current,00-CLM-002,Actual
+00-9M26-FX,9M:26,FX effect on cash,-991714134.9,-991.7141349,CF,四、汇率变动对现金,S034 pp7–14,current,00-CLM-002,Actual
+00-9M26-Open,9M:26,Opening CCE,10943807433.04,10943.80743304,CF,期初现金及现金等价物余额,S034 pp7–14,current,00-CLM-002,Actual
+00-9M26-Close,9M:26,Closing cash and equivalents,53489467120.97,53489.46712097,CF,期末现金及现金等价物余额,S034 pp7–14,current,00-CLM-002,Actual
+00-9M26-Cash,9M:26,Monetary funds,53532493243.56,53532.49324356,BS,货币资金,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-Trade,9M:26,Trading assets,2279642302.79,2279.64230279,BS,交易性金融资产,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-AR,9M:26,Accounts receivable,17308992235,17308.992235,BS,应收账款,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-Inv,9M:26,Inventory,23877702028.48,23877.70202848,BS,存货,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-Pre,9M:26,Current prepayments,1566985499.08,1566.98549908,BS,预付款项,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-CA,9M:26,Current assets,100495768649.68,100495.76864968,BS,流动资产合计,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-LTI,9M:26,Long-term equity investments,3004265101.1,3004.2651011,BS,长期股权投资,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-NFA,9M:26,Other noncurrent financial assets,1083882436.62,1083.88243662,BS,其他非流动金融资产,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-PPE,9M:26,Fixed assets,12455418241.18,12455.41824118,BS,固定资产,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-CIP,9M:26,Construction in progress,5495242187.2,5495.2421872,BS,在建工程,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-ONA,9M:26,Other noncurrent assets,1954026171.49,1954.02617149,BS,其他非流动资产,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-Assets,9M:26,Total assets,129754534622.27,129754.53462227,BS,资产总计,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-ST,9M:26,Short-term borrowings,336178555.21,336.17855521,BS,短期借款,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-AP,9M:26,Accounts payable,13977853547.28,13977.85354728,BS,应付账款,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-Notes,9M:26,Notes payable,685202789.9,685.2027899,BS,应付票据,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-OtherP,9M:26,Other payables,5651263189.27,5651.26318927,BS,其他应付款,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-Due,9M:26,Current portion of noncurrent liabilities,870492558.75,870.49255875,BS,一年内到期的非流动负债,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-CL,9M:26,Current liabilities,23751287411.6,23751.2874116,BS,流动负债合计,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-LT,9M:26,Long-term borrowings,485933690.04,485.93369004,BS,长期借款,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-Lease,9M:26,Noncurrent lease liability,163561268.35,163.56126835,BS,租赁负债,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-LP,9M:26,Long-term payables,5063000635.38,5063.00063538,BS,长期应付款,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-Liab,9M:26,Total liabilities,30440432049.9,30440.4320499,BS,负债合计,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-Equity,9M:26,Parent equity,94363023856.52,94363.02385652,BS,归属于母公司所有者权益合计,S034 pp7–14,current,00-CLM-003,Actual
+00-9M26-NCI,9M:26,Minority interests,4951078715.85,4951.07871585,BS,少数股东权益,S034 pp7–14,current,00-CLM-003,Actual

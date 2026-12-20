@@ -1,0 +1,26 @@
+DD 00 v2.0 / PMO receipt v001
+ZJI_DD00.xlsx 99d970fffe91fea9049cc41029ffaadcb9dca6bf42c5f8e699118f13bea34902
+ZJI_DD00_brief.pdf 06cc653d3a7fd59192854495d9f4cb104efee71f795ce1a53db2844d618eb3f9
+ZJI_DD00_data.zip 5b4b5ccbc98e4db711b4dc6e68c5f748c88b6f714f756556017d19d07c9d1082
+Archive members 43 manifest tables with matching row counts 41
+PDF pages opened and rendered 7
+Worksheets 36 Excel errors 0 formula cells 1979
+Formula-index differences 0 []
+Long series 798 raw locator differences 14 ['Forecasts!G5', 'Forecasts!G6', 'Forecasts!G7', 'Forecasts!G8', 'Forecasts!G9', 'Forecasts!G10', 'Forecasts!G11', 'Forecasts!G12', 'Forecasts!G13', 'Forecasts!G14', 'Forecasts!G15', 'Forecasts!G16', 'Forecasts!G17', 'Forecasts!G18']
+All 14 are disclosed sign changes from signed G to positive spend H. No unexplained differences.
+Reported controls Counter({'OK': 79})
+Claims 16 distinct IDs 16
+Sources 98 distinct IDs 98
+Dictionary 18 distinct IDs 18
+Requests 11 distinct IDs 11
+Register 34 distinct IDs 34
+Reported 429 distinct IDs 429
+Matches to prior filing checks 19
+Quarter differences tested 133
+All four ACT/365 sensitivities and 20 discount factors agree
+Proceeds allocation and repurchase totals reconcile within submission
+S140 amount occurrence only (not line/column verification) 81 of 81 exceptions []
+S081 amount occurrence only (not line/column verification) 82 of 82 exceptions []
+S034 amount occurrence only (not line/column verification) 81 of 81 exceptions []
+S167 amount occurrence only (not line/column verification) 53 of 53 exceptions []
+S155 amount occurrence only (not line/column verification) 2 of 2 exceptions []
