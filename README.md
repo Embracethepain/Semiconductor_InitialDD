@@ -8,9 +8,9 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## Current decision
 
-**[Start A4 and B4a in separate threads](05_Quality_Control/START_A4_B4a_v001.md).** Franz accepted A3 and B3 v001 within the reviewed limits. He skipped GA1 for conditional A4 research and approved GB1 for the B4a global screen. The underlying laser exposure and incremental purchases remain unproven.
+**[Start A5a and B4b in separate threads](05_Quality_Control/START_A5a_B4b_v001.md).** Franz conditionally accepted A4 and B4a v001. A5a may screen potential suppliers against eight unproven requirements. B4b may investigate held cases using public evidence. No incremental supply shortfall or qualified purchase has been established.
 
-[A4 launch](05_Quality_Control/LAUNCH_A4_v001.md) · [B4a launch](05_Quality_Control/LAUNCH_B4a_v001.md) · [Release decisions](05_Quality_Control/Release_A4_B4a_v001/README.md) · [Prior PMO review](05_Quality_Control/WAVE3_REVIEW/REVIEW.md) · [Common definitions](04_Financial_Models/MODEL_DICTIONARY.md)
+[A5a launch](05_Quality_Control/LAUNCH_A5a_v001.md) · [B4b launch](05_Quality_Control/LAUNCH_B4b_v001.md) · [Release decisions](05_Quality_Control/Release_A5a_B4b_v001/README.md) · [Integrated review](05_Quality_Control/WAVE4_REVIEW/REVIEW.md) · [Common definitions](04_Financial_Models/MODEL_DICTIONARY.md)
 
 ## Start here
 
@@ -22,6 +22,7 @@ This private repository is the shared record for the 25 assignments. Use the lat
 | What did A1 and B1 submit? | [A1 laser baseline](02_Research/A1/v001/repository/), [B1 coherent baseline](02_Research/B1/v001/repository/) and [PMO intake](05_Quality_Control/A1_B1_INTAKE.md) |
 | What did A2 and B2 submit? | [A2 v001](02_Research/A2/v001/) and [B2 v001](02_Research/B2/v001/). Use the scoped manifests above for inherited evidence. |
 | What did A3 and B3 submit? | [A3 v001](02_Research/A3/v001/) and [B3 v001](02_Research/B3/v001/) · [Independent checks](05_Quality_Control/WAVE3_REVIEW/CHECKS.txt) |
+| What did A4 and B4a submit? | [A4 v001](02_Research/A4/v001/) and [B4a v001](02_Research/B4a/v001/) · [Independent checks](05_Quality_Control/WAVE4_REVIEW/CHECKS.txt) · [B4a upload receipts](02_Research/B4a/v001/repository/RECEIPTS.csv) |
 | What did PMO check? | [G0 review](05_Quality_Control/G0_REVIEW.md), [numerical checks](05_Quality_Control/G0_CHECKS.txt) and [open issues](03_Registers/ISSUE_REGISTER.csv) |
 | Which files can the next assignment use? | [Gate log](05_Quality_Control/GATE_LOG.csv), [register guide](03_Registers/README.md) and the assignment-specific PMO release |
 
@@ -45,9 +46,10 @@ python3 05_Quality_Control/review_index.py
 python3 05_Quality_Control/check_integration.py
 python3 05_Quality_Control/WAVE2_REVIEW/check_review.py
 python3 05_Quality_Control/WAVE3_REVIEW/check_review.py
-python3 05_Quality_Control/check_release_a4_b4a.py
+python3 05_Quality_Control/WAVE4_REVIEW/check_review.py
+python3 05_Quality_Control/check_release_a5a_b4b.py
 ```
 
-Run the release check on the clean launch commit before creating output folders. For historical verification on a clean copy of A3/B3 release `97f45ff`, run `python3 05_Quality_Control/check_release_a3_b3.py` before creating either output folder. It checks both fingerprints, the separate handovers and their decision records.
+Run the release check on its clean launch commit before creating output folders. For a historical release, use its own script and checkout. Run `check_release_a4_b4a.py` at `4519023` or `check_release_a3_b3.py` at `97f45ff` from the quality control folder.
 
 The optional `python3 05_Quality_Control/check_00.py` reproduces the initial numerical comparisons with PyMuPDF installed. The [change log](05_Quality_Control/CHANGE_LOG.csv) records version and publication changes.

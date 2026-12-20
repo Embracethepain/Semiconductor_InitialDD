@@ -88,7 +88,10 @@ for task in ('A2','B2'):
 assert len(submitted)==393
 for task in ('A3','B3'):
     submitted.update(by(root/'02_Research'/task/'v001/CLAIMS.csv','claim_id'))
-assert len(submitted)==549 and set(disposition)==submitted
+assert len(submitted)==549
+for task in ('A4','B4a'):
+    submitted.update(by(root/'02_Research'/task/'v001/CLAIMS.csv','claim_id'))
+assert len(submitted)==792 and set(disposition)==submitted
 assert set(ledger) == {k for k, r in disposition.items() if r['disposition'] not in ('REFERENCE_ONLY', 'EXCLUDED')}
 assert not {'00-CLM-012','A1-CLM-099'} & set(ledger)
 assert set(by(q / 'ORIGINAL_CHECKS.csv','source_id')) == set(by(prior / 'SOURCE_REGISTER.csv','source_id')) <= set(src)
@@ -106,7 +109,7 @@ cross = by(q / 'RECONCILIATION.csv','row_id')
 assert set(cross) == {f'A1-B0{i}' for i in range(1,9)} | {'COR1','COR2','COR3'}
 for r in cross.values():
     assert ids(r['baseline_claims']) | ids(r['additional_claims']) <= submitted
-print('PASS   549 claim dispositions, 11 baseline handover rows, current evidence and source links')
+print('PASS   792 claim dispositions, 11 baseline handover rows, current evidence and source links')
 
 flows = {r['metric']: D(r['recalculated_CNY']) for r in read(q / 'G0_SPOT_CHECK.csv') if r['2026_period']=='9M'}
 assert flows['Operating cash flow'] - flows['Cash purchases of long-term assets'] == D('-1152431370')

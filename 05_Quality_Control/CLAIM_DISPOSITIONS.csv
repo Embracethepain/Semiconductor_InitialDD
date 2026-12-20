@@ -548,3 +548,246 @@ B3,v001,B3-CLM-418,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No 
 B3,v001,B3-CLM-419,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
 B3,v001,B3-CLM-420,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
 B3,v001,B3-CLM-421,ACCEPTED_CONDITIONAL,"B4a only. HOLD — Keep unresolved. No clearance, budget, volume or forecast.",02_Research/B3/v001/CLAIMS.csv
+A4,v001,A4-CLM-001,ACCEPTED_CONDITIONAL,"A5a only. Scoped record — Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-002,ACCEPTED_CONDITIONAL,"A5a only. Scoped record — Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-003,ACCEPTED_CONDITIONAL,"A5a only. Unresolved only — Do not assert the proposition. Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-004,ACCEPTED_CONDITIONAL,"A5a only. Scoped record — Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-005,ACCEPTED_CONDITIONAL,"A5a only. Scoped record — Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-006,ACCEPTED_CONDITIONAL,"A5a only. Scoped record — Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-007,ACCEPTED_CONDITIONAL,"A5a only. Scoped record — Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-008,ACCEPTED_CONDITIONAL,"A5a only. Rejected proposition — Do not assert the proposition. Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-009,ACCEPTED_CONDITIONAL,"A5a only. Hypothesis only — Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-010,ACCEPTED_CONDITIONAL,"A5a only. Scoped record — Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-011,ACCEPTED_CONDITIONAL,"A5a only. Scoped record — Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-012,ACCEPTED_CONDITIONAL,"A5a only. Scoped record — Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-013,ACCEPTED_CONDITIONAL,"A5a only. Scoped record — Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-014,ACCEPTED_CONDITIONAL,"A5a only. Scoped record — Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-015,ACCEPTED_CONDITIONAL,"A5a only. Scoped record — Keep disclosed arrangements in SQ. No named allocation, measured exposure or return.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-016,ACCEPTED_CONDITIONAL,"A5a only. Hypothesis only — Static comparison only. Reprove timely complete sets, rights, cash and best feasible ALT.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-017,ACCEPTED_CONDITIONAL,"A5a only. Hypothesis only — Static comparison only. Reprove timely complete sets, rights, cash and best feasible ALT.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-018,ACCEPTED_CONDITIONAL,"A5a only. Hypothesis only — Static comparison only. Reprove timely complete sets, rights, cash and best feasible ALT.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-019,ACCEPTED_CONDITIONAL,"A5a only. Hypothesis only — Static comparison only. Reprove timely complete sets, rights, cash and best feasible ALT.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-020,ACCEPTED_CONDITIONAL,"A5a only. Hypothesis only — Static comparison only. Reprove timely complete sets, rights, cash and best feasible ALT.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-021,ACCEPTED_CONDITIONAL,"A5a only. Unresolved only — Do not assert the proposition. Static comparison only. Reprove timely complete sets, rights, cash and best feasible ALT.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-022,ACCEPTED_CONDITIONAL,"A5a only. Hypothesis only — Static comparison only. Reprove timely complete sets, rights, cash and best feasible ALT.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-023,ACCEPTED_CONDITIONAL,"A5a only. Scoped record — Static comparison only. Reprove timely complete sets, rights, cash and best feasible ALT.",02_Research/A4/v001/CLAIMS.csv
+A4,v001,A4-CLM-024,ACCEPTED_CONDITIONAL,"A5a only. Hypothesis only — Static comparison only. Reprove timely complete sets, rights, cash and best feasible ALT.",02_Research/A4/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-101,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access. HTTP 403 on one or more sources. Recheck before reliance.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-102,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access. HTTP 403 on one or more sources. Recheck before reliance.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-103,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-104,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-105,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-106,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-107,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-108,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-109,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-110,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-111,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-112,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-113,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-114,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-115,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-116,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-117,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-118,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-119,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-120,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-121,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-122,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-123,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-124,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-125,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-126,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-127,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-128,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-129,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-130,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-131,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-132,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-133,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-134,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-135,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-136,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-137,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-138,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-139,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-140,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-141,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-142,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-143,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-144,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-145,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-146,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-147,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-148,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-149,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-150,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-151,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-152,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-153,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-154,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-155,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-156,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-157,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-158,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-159,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-160,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-161,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-162,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-163,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-164,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-165,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access. HTTP 403 on one or more sources. Recheck before reliance.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-166,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-167,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-168,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-169,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-170,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access. HTTP 403 on one or more sources. Recheck before reliance.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-171,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-172,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-173,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-174,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-175,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-176,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-177,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-178,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-179,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-180,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-181,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-182,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-183,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-184,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-185,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-186,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-187,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-188,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-189,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-190,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-191,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-192,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-193,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-194,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-195,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-196,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-197,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-198,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-199,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-200,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-201,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-202,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-203,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-204,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-205,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-206,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-207,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-208,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-209,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-210,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-211,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-212,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-213,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-214,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-215,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-216,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-217,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-218,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-219,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-220,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-221,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-222,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-223,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-224,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-225,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-226,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-227,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-228,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-229,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-230,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-231,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-232,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-233,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-234,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-235,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-236,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-237,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-238,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-239,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-240,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-241,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-242,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-243,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-244,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-245,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-246,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-247,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-248,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-249,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-250,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-251,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-252,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-253,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-001,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-002,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-003,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-004,ACCEPTED_CONDITIONAL,"B4b only. Hypothesis only — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-005,ACCEPTED_CONDITIONAL,"B4b only. Unresolved only — Do not assert the proposition. Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-301,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage. HTTP 403 on one or more sources. Recheck before reliance.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-302,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-303,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-304,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-305,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-306,ACCEPTED_CONDITIONAL,B4b only. Scoped record — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-307,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-308,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-309,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-310,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-311,ACCEPTED_CONDITIONAL,B4b only. Scoped record — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-312,ACCEPTED_CONDITIONAL,B4b only. Scoped record — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-313,ACCEPTED_CONDITIONAL,B4b only. Scoped record — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-314,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-315,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-316,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-317,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-318,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-319,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage. HTTP 403 on one or more sources. Recheck before reliance.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-320,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-321,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-322,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-323,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-324,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-325,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-326,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-327,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-328,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-329,ACCEPTED_CONDITIONAL,B4b only. Scoped record — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-330,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-331,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-332,ACCEPTED_CONDITIONAL,B4b only. Scoped record — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-333,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-334,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-335,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-336,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-337,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-338,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-339,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-340,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-341,ACCEPTED_CONDITIONAL,B4b only. Scoped record — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-342,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-343,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-344,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-345,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-346,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-006,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-007,ACCEPTED_CONDITIONAL,"B4b only. Hypothesis only — Use only to locate evidence. No proven incremental optical order, buyer or access. HTTP 403 on one or more sources. Recheck before reliance.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-008,ACCEPTED_CONDITIONAL,"B4b only. Rejected proposition — Do not assert the proposition. Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-009,ACCEPTED_CONDITIONAL,"B4b only. Scoped record — Use only to locate evidence. No proven incremental optical order, buyer or access. HTTP 403 on one or more sources. Recheck before reliance.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-010,ACCEPTED_CONDITIONAL,"B4b only. Hypothesis only — Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-011,ACCEPTED_CONDITIONAL,"B4b only. Unresolved only — Do not assert the proposition. Use only to locate evidence. No proven incremental optical order, buyer or access.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-012,ACCEPTED_CONDITIONAL,"B4b only. Rejected proposition — Do not assert the proposition. Use only to locate evidence. No proven incremental optical order, buyer or access. HTTP 403 on one or more sources. Recheck before reliance.",02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-401,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage. HTTP 403 on one or more sources. Recheck before reliance.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-402,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage. HTTP 403 on one or more sources. Recheck before reliance.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-403,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-404,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-405,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-406,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-407,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+B4a,v001,B4a-CLM-408,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv

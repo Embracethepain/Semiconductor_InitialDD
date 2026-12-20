@@ -1,10 +1,10 @@
 # PMO — InnoLight Research Manager
 
-**20 December 2026 · Confidential · A3 and B3 accepted conditionally · A4 and B4a ready**
+**20 December 2026 · Confidential · A4 and B4a accepted conditionally · A5a and B4b ready**
 
-[Start A4 and B4a](START_A4_B4a_v001.md) · [Partner decisions](Release_A4_B4a_v001/README.md) · [Release controls](Release_A4_B4a_v001/CONTROLS.csv) · [Prior review](WAVE3_REVIEW/REVIEW.md)
+[Start A5a and B4b](START_A5a_B4b_v001.md) · [Partner decisions](Release_A5a_B4b_v001/README.md) · [Release controls](Release_A5a_B4b_v001/CONTROLS.csv) · [Integrated review](WAVE4_REVIEW/REVIEW.md)
 
-Franz chose to skip GA1. GA1-W01 permits the narrow A4 comparison while the requirement remains unproven. GB1-D01 approves only the B4a global screening exercise. Neither decision launches the next stage or authorizes external contact, investment, appointments or a regional pilot.
+Franz approved conditional acceptance of both v001 submissions and two scoped research releases. A4-D02 permits supplier screening. B4a-D02 permits public evidence checks. GA1-W01 was specific to A4 and GB1-D01 to B4a. No qualified opportunity, model, investment, external contact, staffing or pilot is approved.
 
 [G0 recommendation](G0_REVIEW.md) · [Thread workflow](THREAD_WORKFLOW.md) · [Tracker](TASK_TRACKER.csv) · [Gate log](GATE_LOG.csv) · [Open issues](../03_Registers/ISSUE_REGISTER.csv) · [Change log](CHANGE_LOG.csv)
 
@@ -12,13 +12,13 @@ Franz chose to skip GA1. GA1-W01 permits the narrow A4 comparison while the requ
 
 | Control | Result | Implication |
 | --- | --- | --- |
-| Assignment queue | 7 conditionally accepted, 2 ready, 16 blocked | A4 and B4a may start independently. A5a and B4b remain blocked. |
+| Assignment queue | 9 conditionally accepted, 2 ready, 14 blocked | A5a and B4b may start independently. A5b and B5 remain blocked. |
 | Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline, 4 public notices local | Original 14 inventory entries plus [four checked B2 notices](WAVE2_REVIEW/FEDERAL_REGISTER.csv). |
 | Scope and ownership | 25 v2.0 prompts, 14 slide leads, 79 unique exhibit requirements | All IDs map to the plan. No material conflict requiring a change to 00. |
 | Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. All 11 preliminary handover rows reconciled by PMO. |
-| Publication | 8 registers, 17 open issues, 7 closed | 549 claim dispositions, 353 conditional ledger entries. No qualified opportunity. |
+| Publication | 8 registers, 22 open issues, 7 closed | 792 claim dispositions, 596 bounded claims. All three opportunity records remain held. |
 
-**Next review.** Reassess the conditional rights comparison after A4 and the deduplicated project denominator after B4a. Preserve the [five restrictions](Release_A4_B4a_v001/CONTROLS.csv). The [claim dispositions](CLAIM_DISPOSITIONS.csv) supersede earlier pending labels.
+**Next review.** Reassess the exact requirement, missing right and best feasible sourcing alternative after A5a. Before GB2, recheck every asserted buyer, release date, product match, existing coverage and unique purchase in B4b. The [claim dispositions](CLAIM_DISPOSITIONS.csv) and [25 treatments](WAVE4_REVIEW/RECONCILIATION.csv) govern inherited use.
 
 ## What was checked
 
@@ -42,7 +42,7 @@ The [assignment cross-check](ASSIGNMENT_CHECKS.csv) pairs each prompt question, 
 | PMO-012–014 | Advances, product margins, cash-flow conventions and channel overlap. | See [material findings and owners](INTEGRATED_REVIEW.md). |
 | PMO-015–019 | Scenario separation, source mapping, diagram correction, regulatory applicability and buyer model. | PMO-016 and PMO-017 closed for scoped use. A3 scenario grid passed. PMO-015 closed for that grid. PMO-018 and PMO-019 stay open. Hold live use of both buyer and A3 coverage models. |
 
-PMO-020–024 remain open for recovered sets, transfer lineage, evidence of net need, purchasing access and legal scope.
+PMO-020–024 remain open for recovered sets, transfer lineage, evidence of net need, purchasing access and legal scope. [PMO-025–029](WAVE4_REVIEW/FINDINGS.csv) add matched rights, fee eligibility, procurement evidence, overlap and technical scope. GA2 and GB2 carry these checks forward.
 
 Additional reconciliations preserve the prompts. The README’s abbreviated C sequence cannot be used to start C4 before C3. C5 needs A7 even if A4 is complete. A5 and B4 denote families, each split into a and b. E4.3 and E8.8 still require the specified method and data even where unsupported plotted coordinates must be omitted. D1 owns Slide 1 and integrates C5 on Slide 13. D2 challenges every slide independently. D3 produces specifications and datasets only. Any material change in scope, owners, cutoff or gates requires Franz’s approval before propagation.
 

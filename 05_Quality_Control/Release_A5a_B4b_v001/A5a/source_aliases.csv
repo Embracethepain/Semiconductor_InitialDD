@@ -1,0 +1,252 @@
+assignment_id,specialist_id,source_id,basis,count_once
+00,S034,S034,Original URL,YES
+00,P14,S034,"Same issuer, document and period. Alternate copy.",YES
+A1,A1-SRC-X3,S034,Original URL,YES
+00,S081,S081,Original URL,YES
+00,P12,S081,"Same issuer, document and period. Alternate copy.",YES
+A1,A1-SRC-3181,S081,"Same issuer, document and period. Alternate copy.",YES
+00,H82,H82,Original URL,YES
+A1,A1-SRC-X4,H82,Original URL,YES
+00,H45,H45,Original URL,YES
+A1,A1-SRC-X10,H45,Original URL,YES
+00,H73,H73,Original URL,YES
+00,H63,H63,Original URL,YES
+00,S036,S036,Original URL,YES
+A1,A1-SRC-3136,S036,Original URL,YES
+00,S090,S090,Original URL,YES
+A1,A1-SRC-3190,S090,Original URL,YES
+00,H23,H23,Original URL,YES
+A1,A1-SRC-X7,H23,Original URL,YES
+A1,A1-SRC-3298,A1-SRC-3298,Original URL,YES
+A1,A1-SRC-3263,A1-SRC-3263,Original URL,YES
+A1,A1-SRC-6120,A1-SRC-6120,Original URL,YES
+A1,A1-SRC-6721,A1-SRC-6721,Original URL,YES
+A1,A1-SRC-3842,B1-S64,Original URL,YES
+A2,A2-SRC-001,A2-SRC-001,Submitted ID,YES
+A2,A2-SRC-002,S081,Same publication or issuer copy,YES
+A2,A2-SRC-003,H82,Same publication or issuer copy,YES
+A2,A2-SRC-004,S036,Same publication or issuer copy,YES
+A2,A2-SRC-005,A2-SRC-005,Submitted ID,YES
+A2,A2-SRC-006,A2-SRC-006,Submitted ID,YES
+A2,A2-SRC-007,A2-SRC-007,Submitted ID,YES
+A2,A2-SRC-008,A2-SRC-008,Submitted ID,YES
+A2,A2-SRC-009,A2-SRC-009,Submitted ID,YES
+A2,A2-SRC-010,A2-SRC-010,Submitted ID,YES
+A2,A2-SRC-011,A2-SRC-011,Submitted ID,YES
+A2,A2-SRC-012,A2-SRC-012,Submitted ID,YES
+A2,A2-SRC-013,A2-SRC-013,Submitted ID,YES
+A2,A2-SRC-014,A2-SRC-014,Submitted ID,YES
+A2,A2-SRC-015,A2-SRC-015,Submitted ID,YES
+A2,A2-SRC-016,H45,Same publication or issuer copy,YES
+A2,A2-SRC-017,A2-SRC-017,Submitted ID,YES
+A2,A2-SRC-018,A2-SRC-018,Submitted ID,YES
+A2,A2-SRC-019,A2-SRC-019,Submitted ID,YES
+A2,A2-SRC-020,A2-SRC-020,Submitted ID,YES
+A2,A2-SRC-021,A2-SRC-021,Submitted ID,YES
+A2,A2-SRC-022,A2-SRC-022,Submitted ID,YES
+A2,A2-SRC-023,A2-SRC-023,Submitted ID,YES
+A2,A2-SRC-024,A2-SRC-024,Submitted ID,YES
+A2,A2-SRC-025,S090,Same publication or issuer copy,YES
+A2,A2-SRC-026,A2-SRC-026,Submitted ID,YES
+A2,A2-SRC-027,A2-SRC-027,Submitted ID,YES
+A2,A2-SRC-028,A2-SRC-028,Submitted ID,YES
+A2,A2-SRC-029,A2-SRC-029,Submitted ID,YES
+A2,A2-SRC-030,A2-SRC-030,Submitted ID,YES
+A2,A2-SRC-031,A2-SRC-031,Submitted ID,YES
+A2,A2-SRC-032,A2-SRC-032,Submitted ID,YES
+A2,A2-SRC-033,A2-SRC-033,Submitted ID,YES
+A2,A2-SRC-034,A2-SRC-034,Submitted ID,YES
+A2,A2-SRC-035,A2-SRC-035,Submitted ID,YES
+A2,A2-SRC-036,A2-SRC-036,Submitted ID,YES
+A2,A2-SRC-037,A2-SRC-037,Submitted ID,YES
+A2,A2-SRC-038,A2-SRC-038,Submitted ID,YES
+A2,A2-SRC-039,A2-SRC-039,Submitted ID,YES
+A2,A2-SRC-040,H23,Same publication or issuer copy,YES
+A2,A2-SRC-041,A2-SRC-041,Submitted ID,YES
+A2,A2-SRC-042,A2-SRC-042,Submitted ID,YES
+A2,A2-SRC-043,A2-SRC-043,Submitted ID,YES
+A2,A2-SRC-044,A2-SRC-044,Submitted ID,YES
+A2,A2-SRC-045,A2-SRC-045,Submitted ID,YES
+A2,A2-SRC-046,A2-SRC-046,Submitted ID,YES
+A2,A2-SRC-047,A2-SRC-047,Submitted ID,YES
+A2,A2-SRC-048,A2-SRC-048,Submitted ID,YES
+A2,A2-SRC-049,A2-SRC-049,Submitted ID,YES
+A2,A2-SRC-050,A2-SRC-050,Submitted ID,YES
+A2,A2-SRC-051,A2-SRC-051,Submitted ID,YES
+A2,A2-SRC-052,A2-SRC-052,Submitted ID,YES
+A2,A2-SRC-053,A2-SRC-053,Submitted ID,YES
+A2,A2-SRC-054,A2-SRC-054,Submitted ID,YES
+A2,A2-SRC-055,A2-SRC-055,Submitted ID,YES
+A2,A2-SRC-056,A2-SRC-056,Submitted ID,YES
+A2,A2-SRC-057,A2-SRC-057,Submitted ID,YES
+A2,A2-SRC-058,A2-SRC-058,Submitted ID,YES
+A2,A2-SRC-059,A2-SRC-059,Submitted ID,YES
+A2,A2-SRC-060,A2-SRC-060,Submitted ID,YES
+A2,A2-SRC-061,A2-SRC-061,Submitted ID,YES
+A2,A2-SRC-062,A2-SRC-062,Submitted ID,YES
+A2,A2-SRC-063,A2-SRC-063,Submitted ID,YES
+A2,A2-SRC-064,A2-SRC-064,Submitted ID,YES
+A2,A2-SRC-065,A2-SRC-065,Submitted ID,YES
+A2,A2-SRC-066,A2-SRC-066,Submitted ID,YES
+A2,A2-SRC-067,A2-SRC-067,Submitted ID,YES
+A3,S034,S034,Same original under retained ID,YES
+A3,S081,S081,Same original under retained ID,YES
+A3,H82,H82,Same original under retained ID,YES
+A3,H45,H45,Same original under retained ID,YES
+A3,H73,H73,Same original under retained ID,YES
+A3,H63,H63,Same original under retained ID,YES
+A3,S036,S036,Same original under retained ID,YES
+A3,S090,S090,Same original under retained ID,YES
+A3,H23,H23,Same original under retained ID,YES
+A3,A1-SRC-3298,A1-SRC-3298,Same original under retained ID,YES
+A3,A1-SRC-3263,A1-SRC-3263,Same original under retained ID,YES
+A3,A1-SRC-6120,A1-SRC-6120,Same original under retained ID,YES
+A3,A1-SRC-6721,A1-SRC-6721,Same original under retained ID,YES
+A3,B1-S64,B1-S64,Same original under retained ID,YES
+A3,A2-SRC-001,A2-SRC-001,Same original under retained ID,YES
+A3,A2-SRC-005,A2-SRC-005,Same original under retained ID,YES
+A3,A2-SRC-006,A2-SRC-006,Same original under retained ID,YES
+A3,A2-SRC-007,A2-SRC-007,Same original under retained ID,YES
+A3,A2-SRC-008,A2-SRC-008,Same original under retained ID,YES
+A3,A2-SRC-009,A2-SRC-009,Same original under retained ID,YES
+A3,A2-SRC-010,A2-SRC-010,Same original under retained ID,YES
+A3,A2-SRC-011,A2-SRC-011,Same original under retained ID,YES
+A3,A2-SRC-012,A2-SRC-012,Same original under retained ID,YES
+A3,A2-SRC-013,A2-SRC-013,Same original under retained ID,YES
+A3,A2-SRC-014,A2-SRC-014,Same original under retained ID,YES
+A3,A2-SRC-015,A2-SRC-015,Same original under retained ID,YES
+A3,A2-SRC-017,A2-SRC-017,Same original under retained ID,YES
+A3,A2-SRC-018,A2-SRC-018,Same original under retained ID,YES
+A3,A2-SRC-019,A2-SRC-019,Same original under retained ID,YES
+A3,A2-SRC-020,A2-SRC-020,Same original under retained ID,YES
+A3,A2-SRC-021,A2-SRC-021,Same original under retained ID,YES
+A3,A2-SRC-022,A2-SRC-022,Same original under retained ID,YES
+A3,A2-SRC-023,A2-SRC-023,Same original under retained ID,YES
+A3,A2-SRC-024,A2-SRC-024,Same original under retained ID,YES
+A3,A2-SRC-026,A2-SRC-026,Same original under retained ID,YES
+A3,A2-SRC-027,A2-SRC-027,Same original under retained ID,YES
+A3,A2-SRC-028,A2-SRC-028,Same original under retained ID,YES
+A3,A2-SRC-029,A2-SRC-029,Same original under retained ID,YES
+A3,A2-SRC-030,A2-SRC-030,Same original under retained ID,YES
+A3,A2-SRC-031,A2-SRC-031,Same original under retained ID,YES
+A3,A2-SRC-032,A2-SRC-032,Same original under retained ID,YES
+A3,A2-SRC-033,A2-SRC-033,Same original under retained ID,YES
+A3,A2-SRC-034,A2-SRC-034,Same original under retained ID,YES
+A3,A2-SRC-035,A2-SRC-035,Same original under retained ID,YES
+A3,A2-SRC-036,A2-SRC-036,Same original under retained ID,YES
+A3,A2-SRC-037,A2-SRC-037,Same original under retained ID,YES
+A3,A2-SRC-038,A2-SRC-038,Same original under retained ID,YES
+A3,A2-SRC-039,A2-SRC-039,Same original under retained ID,YES
+A3,A2-SRC-041,A2-SRC-041,Same original under retained ID,YES
+A3,A2-SRC-042,A2-SRC-042,Same original under retained ID,YES
+A3,A2-SRC-043,A2-SRC-043,Same original under retained ID,YES
+A3,A2-SRC-044,A2-SRC-044,Same original under retained ID,YES
+A3,A2-SRC-045,A2-SRC-045,Same original under retained ID,YES
+A3,A2-SRC-046,A2-SRC-046,Same original under retained ID,YES
+A3,A2-SRC-047,A2-SRC-047,Same original under retained ID,YES
+A3,A2-SRC-048,A2-SRC-048,Same original under retained ID,YES
+A3,A2-SRC-049,A2-SRC-049,Same original under retained ID,YES
+A3,A2-SRC-050,A2-SRC-050,Same original under retained ID,YES
+A3,A2-SRC-051,A2-SRC-051,Same original under retained ID,YES
+A3,A2-SRC-052,A2-SRC-052,Same original under retained ID,YES
+A3,A2-SRC-053,A2-SRC-053,Same original under retained ID,YES
+A3,A2-SRC-054,A2-SRC-054,Same original under retained ID,YES
+A3,A2-SRC-055,A2-SRC-055,Same original under retained ID,YES
+A3,A2-SRC-056,A2-SRC-056,Same original under retained ID,YES
+A3,A2-SRC-057,A2-SRC-057,Same original under retained ID,YES
+A3,A2-SRC-058,A2-SRC-058,Same original under retained ID,YES
+A3,A2-SRC-059,A2-SRC-059,Same original under retained ID,YES
+A3,A2-SRC-060,A2-SRC-060,Same original under retained ID,YES
+A3,A2-SRC-061,A2-SRC-061,Same original under retained ID,YES
+A3,A2-SRC-062,A2-SRC-062,Same original under retained ID,YES
+A3,A2-SRC-063,A2-SRC-063,Same original under retained ID,YES
+A3,A2-SRC-064,A2-SRC-064,Same original under retained ID,YES
+A3,A2-SRC-065,A2-SRC-065,Same original under retained ID,YES
+A3,A2-SRC-066,A2-SRC-066,Same original under retained ID,YES
+A3,A2-SRC-067,A2-SRC-067,Same original under retained ID,YES
+A3,A3-SRC-101,A3-SRC-101,Same original under retained ID,YES
+A3,A3-SRC-105,A3-SRC-105,Same original under retained ID,YES
+A3,A3-SRC-107,A3-SRC-107,Same original under retained ID,YES
+A3,A3-SRC-108,A3-SRC-108,Same original under retained ID,YES
+A3,A3-SRC-109,A3-SRC-109,Same original under retained ID,YES
+A1,A1-SRC-6114,A3-SRC-114,Same issuer record and URL. Prior locator only.,YES
+A3,A3-SRC-114,A3-SRC-114,Same original under retained ID,YES
+A3,A3-SRC-115,A3-SRC-115,Same original under retained ID,YES
+A3,A3-SRC-116,A3-SRC-116,Same original under retained ID,YES
+A3,A3-SRC-117,A3-SRC-117,Same original under retained ID,YES
+A3,A3-SRC-118,A3-SRC-118,Same original under retained ID,YES
+A3,A3-SRC-119,A3-SRC-119,Same original under retained ID,YES
+A3,A3-SRC-120,A3-SRC-120,Same original under retained ID,YES
+A3,A3-SRC-121,A3-SRC-121,Same original under retained ID,YES
+A3,A3-SRC-122,A3-SRC-122,Same original under retained ID,YES
+A3,A3-SRC-123,A3-SRC-123,Same original under retained ID,YES
+A3,A3-SRC-124,A3-SRC-124,Same original under retained ID,YES
+A3,A3-SRC-125,A3-SRC-125,Same original under retained ID,YES
+A3,A3-SRC-126,A3-SRC-126,Same original under retained ID,YES
+A3,A3-SRC-127,A3-SRC-127,Same original under retained ID,YES
+A3,A3-SRC-128,A3-SRC-128,Same original under retained ID,YES
+A3,A3-SRC-129,A3-SRC-129,Same original under retained ID,YES
+A3,A3-SRC-130,A3-SRC-130,Same original under retained ID,YES
+A3,A3-SRC-131,A3-SRC-131,Same original under retained ID,YES
+A3,A3-SRC-136,A3-SRC-136,Same original under retained ID,YES
+A3,A3-SRC-137,A3-SRC-137,Same original under retained ID,YES
+A3,A3-SRC-138,A3-SRC-138,Same original under retained ID,YES
+A3,A3-SRC-139,A3-SRC-139,Same original under retained ID,YES
+A3,A3-SRC-140,A3-SRC-140,Same original under retained ID,YES
+A3,A3-SRC-141,A3-SRC-141,Same original under retained ID,YES
+A3,A3-SRC-142,A3-SRC-142,Same original under retained ID,YES
+A3,A3-SRC-143,A3-SRC-143,Same original under retained ID,YES
+A3,A3-SRC-144,A3-SRC-144,Same original under retained ID,YES
+A3,A3-SRC-145,A3-SRC-145,Same original under retained ID,YES
+A3,A3-SRC-146,A3-SRC-146,Same original under retained ID,YES
+A3,A3-SRC-147,A3-SRC-147,Same original under retained ID,YES
+A3,A3-SRC-001,A3-SRC-001,Same original under retained ID,YES
+A3,A3-SRC-002,A3-SRC-002,Same original under retained ID,YES
+A3,A3-SRC-003,A3-SRC-003,Same original under retained ID,YES
+A3,A3-SRC-004,A3-SRC-004,Same original under retained ID,YES
+A3,A3-SRC-005,A3-SRC-005,Same original under retained ID,YES
+A3,A3-SRC-006,A3-SRC-006,Same original under retained ID,YES
+A3,A3-SRC-007,A3-SRC-007,Same original under retained ID,YES
+A3,A3-SRC-008,A3-SRC-008,Same original under retained ID,YES
+A3,A3-SRC-009,A3-SRC-009,Same original under retained ID,YES
+A3,A3-SRC-010,A3-SRC-010,Same original under retained ID,YES
+A3,A3-INT-01,A3-INT-01,Same original under retained ID,YES
+A3,A3-INT-02,A3-INT-02,Same original under retained ID,YES
+A3,A3-INT-03,A3-INT-03,Same original under retained ID,YES
+A3,A3-INT-04,A3-INT-04,Same original under retained ID,YES
+A3,A3-INT-05,A3-INT-05,Same original under retained ID,YES
+A3,A3-INT-06,A3-INT-06,Same original under retained ID,YES
+A3,A3-SRC-011,A3-SRC-011,Same original under retained ID,YES
+A4,A2-SRC-001,A2-SRC-001,Same original under retained ID,YES
+A4,S081,S081,Same original under retained ID,YES
+A4,S034,S034,Same original under retained ID,YES
+A4,H82,H82,Same original under retained ID,YES
+A4,H23,H23,Same original under retained ID,YES
+A4,A1-SRC-3298,A1-SRC-3298,Same original under retained ID,YES
+A4,A2-SRC-019,A2-SRC-019,Same original under retained ID,YES
+A4,A2-SRC-024,A2-SRC-024,Same original under retained ID,YES
+A4,S036,S036,Same original under retained ID,YES
+A4,A2-SRC-005,A2-SRC-005,Same original under retained ID,YES
+A4,A2-SRC-018,A2-SRC-018,Same original under retained ID,YES
+A4,A1-SRC-6721,A1-SRC-6721,Same original under retained ID,YES
+A4,A1-SRC-6120,A1-SRC-6120,Same original under retained ID,YES
+A4,A3-SRC-101,A3-SRC-101,Same original under retained ID,YES
+A4,A3-SRC-105,A3-SRC-105,Same original under retained ID,YES
+A4,A3-SRC-120,A3-SRC-120,Same original under retained ID,YES
+A4,A3-SRC-121,A3-SRC-121,Same original under retained ID,YES
+A4,A3-SRC-127,A3-SRC-127,Same original under retained ID,YES
+A4,A3-SRC-128,A3-SRC-128,Same original under retained ID,YES
+A4,A3-SRC-005,A3-SRC-005,Same original under retained ID,YES
+A4,A3-SRC-007,A3-SRC-007,Same original under retained ID,YES
+A4,A4-SRC-001,A4-SRC-001,Same original under retained ID,YES
+A4,A4-SRC-002,B3-SRC-LR10,Same Order 792 and URL. Retain Art. 14 locator.,YES
+A4,A4-SRC-003,A4-SRC-003,Same original under retained ID,YES
+A4,A4-INT-01,A4-INT-01,Same original under retained ID,YES
+A4,A4-INT-02,A4-INT-02,Same original under retained ID,YES
+A4,A4-INT-03,A4-INT-03,Same original under retained ID,YES
+A4,A4-INT-04,A4-INT-04,Same original under retained ID,YES
+A4,A4-INT-05,A4-INT-05,Same original under retained ID,YES
+A4,A4-INT-06,A4-INT-06,Same original under retained ID,YES
+A4,A4-INT-07,A4-INT-07,Same original under retained ID,YES
+A4,A4-INT-08,A4-INT-08,Same original under retained ID,YES
+A4,A4-INT-09,A4-INT-09,Same original under retained ID,YES

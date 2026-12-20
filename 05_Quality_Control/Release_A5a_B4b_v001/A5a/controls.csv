@@ -1,0 +1,3 @@
+review_id,issue_id,recipient,restriction,closure_test,owner,status
+W4-01,PMO-025,A5a,Screen conditional fit only. Keep A-REQ-001 on HOLD. No target availability or entitlement.,Show a positive lower residual after feasible SQ mitigation or close that requirement with sufficient cover. Identify the missing enforceable right.,A5a lead and PMO with authorized procurement records,OPEN
+W4-02,PMO-026,A5a,"Static examples only. No live model, valuation, hurdle or investment ranking. PMO-020–022 remain open.","Independently reproduce dated receipts net of cost and tail effects. Reject missing proof, ties, binding process caps and downside cash breaches.",A4 model owner and A6 reviewer before use,OPEN
