@@ -1,0 +1,20 @@
+source_id,access_date,public_copy_sha256,matching_project_or_PMO_hash,access_note
+A2-SRC-001,2026-12-20,0290f380253dde79613d43a1c6203674ae36cb89f849f063668ccde9a8789b5e,Match,https://pdf.dfcfw.com/pdf/H2_AN202603301820868469_1.pdf
+S081,2026-12-20,e0ecd7c365c65e90b1fa4b4616ba3f4649449d64451e0ba0b1b78ba9ce3170bf,Match,https://static.cninfo.com.cn/finalpage/2026-08-22/1225491753.PDF
+S034,2026-12-20,7a133d74da02f470eea4bd237b1f9285b3656368fee247dc3bdfacf55ee495c8,Match,https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF
+H82,2026-12-20,ae233a173d2cf06a949013589191dabe5028036b9e793e0da061ddfaf670437e,Match,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0722/2026072200013.pdf
+H23,2026-12-20,1ad78a1acf20af5414410a2816aa74379a0682c5f4aa9d4c9328d0c90f8864a7,No comparison claimed,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1106/2026110600267.pdf
+A1-SRC-3298,2026-12-20,68766b240d7154e79231eee1bf35304e2eb476323675356d05545e2e38a7be95,No comparison claimed,https://pdf.dfcfw.com/pdf/H2_AN202602011818906615_1.pdf
+A2-SRC-019,2026-12-20,2918621c8df8e2f691a76b61cee1a7be8850b188d6be0b2d6cf1cb572307eba9,No comparison claimed,https://pdf.dfcfw.com/pdf/H2_AN202604241821557866_1.pdf
+A2-SRC-024,2026-12-20,99c78e4a9c856c5d8f6c9dd9ef37f6eb8d6cc5486e92161c8d230c9b2313508a,No comparison claimed,https://pdf.dfcfw.com/pdf/H2_AN202607121826913971_1.pdf
+S036,2026-12-20,89228f0ae38eeea04ae8a41d0f9f3ac80a88a55dc38eb4d1ac92359f315c1bab,Match,https://pdf.dfcfw.com/pdf/H2_AN202610291831188830_1.pdf
+A2-SRC-005,2026-12-20,6dedeaa3e47f434cd1d0fb01e0fd794802f757122e8e4bec63b3888468b37088,Match,https://pdf.dfcfw.com/pdf/H2_AN202611031831382786_1.pdf
+A2-SRC-018,2026-12-20,428f364d6bcc26a3224794e2fa1fe7abdad2285a9b7740e226e2cfe987779df1,No comparison claimed,https://pdf.dfcfw.com/pdf/H2_AN202507161709775275_1.pdf
+A1-SRC-6721,2026-12-20,3687dee252f464ba3881fd0363dc650b125cfc25da55b6d907082fa23a71113c,Match,https://pdf.dfcfw.com/pdf/H2_AN202209211578567434_1.pdf
+A1-SRC-6120,2026-12-20,692dbf0690a1601654da0a40b166bbc8e4d2759c7591c82fb4584b1ebb2282c5,Match,https://pdf.dfcfw.com/pdf/H2_AN202610301831234626_1.pdf
+A3-SRC-101,2026-12-20,1ee9368cf3a6b757ec3b7e9226c0a601e1782cfd34d1d5765851b8dc6ec6f062,Match,https://pdf.dfcfw.com/pdf/H2_AN202611201831902065_1.pdf
+A3-SRC-105,2026-12-20,e82eb26843c7821069856119543001a2827fdef6bedddefc56aa121f3f5ff6e6,Match,https://pdf.dfcfw.com/pdf/H2_AN202612161832793597_1.pdf
+A3-SRC-120,2026-12-20,10f0ca41bbc7873aa0c2da843aaac1d999a384193bbfac55e7319ffabb71066e,No comparison claimed,https://pdf.dfcfw.com/pdf/H2_AN202611301832216384_1.pdf
+A3-SRC-121,2026-12-20,8ba6328aa4f07b52ef34df6e458327fc06dba04f61494be3cd03c4b5fcf8f831,No comparison claimed,https://pdf.dfcfw.com/pdf/H2_AN202612151832740251_1.pdf
+A3-SRC-127,2026-12-20,5eab9876cc8763cd52435901b2b42bc7e765ee380c39a870a7bc51ac1e5ca142,No comparison claimed,https://pdf.dfcfw.com/pdf/H2_AN202611271832115720_1.pdf
+A3-SRC-128,2026-12-20,91d6327651b6e6190a499c1886e9814b1662d149c60958b8ce563b47ac148a66,No comparison claimed,https://pdf.dfcfw.com/pdf/H2_AN202612141832700642_1.pdf
