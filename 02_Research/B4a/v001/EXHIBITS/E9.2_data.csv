@@ -1,0 +1,11 @@
+population,test,criterion,denominator,passed,conditional_hold,fail,unknown_hold,check,claim_ids,source_ids,assumption_ids,trace
+Project / programme,G01,Milestone and purchase window,46,0,33,3,10,0,B4a-CLM-006,B3-CTL-3,B4a-ASM-001|B4a-ASM-002|B4a-ASM-003|B4a-ASM-004|B4a-ASM-005|B4a-ASM-006|B4a-ASM-007|B4a-ASM-008,E9.2_ratings.csv
+Project / programme,G02,"Residual, dated replacement or required alternate",46,0,37,2,7,0,B4a-CLM-006,B3-CTL-3,B4a-ASM-001|B4a-ASM-002|B4a-ASM-003|B4a-ASM-004|B4a-ASM-005|B4a-ASM-006|B4a-ASM-007|B4a-ASM-008,E9.2_ratings.csv
+Project / programme,G03,Exact architecture and release path,46,0,18,4,24,0,B4a-CLM-006,B3-CTL-3,B4a-ASM-001|B4a-ASM-002|B4a-ASM-003|B4a-ASM-004|B4a-ASM-005|B4a-ASM-006|B4a-ASM-007|B4a-ASM-008,E9.2_ratings.csv
+Project / programme,G04,Plausible purchase discretion,46,3,33,2,8,0,B4a-CLM-006,B3-CTL-3,B4a-ASM-001|B4a-ASM-002|B4a-ASM-003|B4a-ASM-004|B4a-ASM-005|B4a-ASM-006|B4a-ASM-007|B4a-ASM-008,E9.2_ratings.csv
+Project / programme,decision,All gates together,46,0,39,7,0,0,B4a-CLM-006,B3-CTL-3,B4a-ASM-001|B4a-ASM-002|B4a-ASM-003|B4a-ASM-004|B4a-ASM-005|B4a-ASM-006|B4a-ASM-007|B4a-ASM-008,E9.2_ratings.csv
+Provisional purchase key,G01,Milestone and purchase window,45,0,32,3,10,0,B4a-CLM-006,B3-CTL-3,B4a-ASM-001|B4a-ASM-002|B4a-ASM-003|B4a-ASM-004|B4a-ASM-005|B4a-ASM-006|B4a-ASM-007|B4a-ASM-008,E9.2_keys.csv
+Provisional purchase key,G02,"Residual, dated replacement or required alternate",45,0,37,2,6,0,B4a-CLM-006,B3-CTL-3,B4a-ASM-001|B4a-ASM-002|B4a-ASM-003|B4a-ASM-004|B4a-ASM-005|B4a-ASM-006|B4a-ASM-007|B4a-ASM-008,E9.2_keys.csv
+Provisional purchase key,G03,Exact architecture and release path,45,0,18,4,23,0,B4a-CLM-006,B3-CTL-3,B4a-ASM-001|B4a-ASM-002|B4a-ASM-003|B4a-ASM-004|B4a-ASM-005|B4a-ASM-006|B4a-ASM-007|B4a-ASM-008,E9.2_keys.csv
+Provisional purchase key,G04,Plausible purchase discretion,45,3,33,2,7,0,B4a-CLM-006,B3-CTL-3,B4a-ASM-001|B4a-ASM-002|B4a-ASM-003|B4a-ASM-004|B4a-ASM-005|B4a-ASM-006|B4a-ASM-007|B4a-ASM-008,E9.2_keys.csv
+Provisional purchase key,decision,All gates together,45,0,38,7,0,0,B4a-CLM-006,B3-CTL-3,B4a-ASM-001|B4a-ASM-002|B4a-ASM-003|B4a-ASM-004|B4a-ASM-005|B4a-ASM-006|B4a-ASM-007|B4a-ASM-008,E9.2_keys.csv

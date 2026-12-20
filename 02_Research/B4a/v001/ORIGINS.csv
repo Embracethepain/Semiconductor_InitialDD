@@ -1,0 +1,154 @@
+local_key,source_id,claim_id,reuse,origin_check
+L01,B4a-SRC-L01,B4a-CLM-101,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L02,B4a-SRC-L02,B4a-CLM-102,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L03,B4a-SRC-L03,B4a-CLM-103,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L04,B4a-SRC-L04,B4a-CLM-104,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L05,B4a-SRC-L05,B4a-CLM-105,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L06,B4a-SRC-L06,B4a-CLM-106,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L07,B4a-SRC-L07,B4a-CLM-107,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L08,B4a-SRC-L08,B4a-CLM-108,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L09,B4a-SRC-L09,B4a-CLM-109,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L10,B4a-SRC-L10,B4a-CLM-110,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L11,B4a-SRC-L11,B4a-CLM-111,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L12,B4a-SRC-L12,B4a-CLM-112,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L13,B4a-SRC-L13,B4a-CLM-113,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L14,B4a-SRC-L14,B4a-CLM-114,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L15,B4a-SRC-L15,B4a-CLM-115,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L16,B4a-SRC-L16,B4a-CLM-116,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L17,B4a-SRC-L17,B4a-CLM-117,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L18,B4a-SRC-L18,B4a-CLM-118,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L19,B4a-SRC-L19,B4a-CLM-119,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L20,B4a-SRC-L20,B4a-CLM-120,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+L21,B4a-SRC-L21,B4a-CLM-121,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E01,B3-SRC-EN09,B4a-CLM-122,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+E02,B4a-SRC-E02,B4a-CLM-123,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E03,B3-SRC-EN11,B4a-CLM-124,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+E04,B3-SRC-EN10,B4a-CLM-125,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+E05,B2-SRC-023,B4a-CLM-126,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+E06,B4a-SRC-E06,B4a-CLM-127,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E07,B4a-SRC-E07,B4a-CLM-128,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E08,B4a-SRC-E08,B4a-CLM-129,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E09,B4a-SRC-E09,B4a-CLM-130,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E10,B4a-SRC-E10,B4a-CLM-131,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E11,B4a-SRC-E11,B4a-CLM-132,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E12,B4a-SRC-E12,B4a-CLM-133,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E13,B4a-SRC-E13,B4a-CLM-134,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E14,B4a-SRC-E14,B4a-CLM-135,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E15,B4a-SRC-E15,B4a-CLM-136,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E16,B4a-SRC-E16,B4a-CLM-137,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E17,B4a-SRC-E17,B4a-CLM-138,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E18,B4a-SRC-E18,B4a-CLM-139,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E19,B4a-SRC-E19,B4a-CLM-140,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E20,B4a-SRC-E20,B4a-CLM-141,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+E21,B4a-SRC-E21,B4a-CLM-142,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C01,B3-SRC-EN03,B4a-CLM-143,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+C02,B3-SRC-EN04,B4a-CLM-144,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+C03,B3-SRC-EN05,B4a-CLM-145,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+C04,B3-SRC-EN16,B4a-CLM-146,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+C05,B2-SRC-007,B4a-CLM-147,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+C06,B2-SRC-028,B4a-CLM-148,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+C07,B2-SRC-029,B4a-CLM-149,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+C08,B4a-SRC-C08,B4a-CLM-150,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C09,B4a-SRC-C09,B4a-CLM-151,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C10,B4a-SRC-C10,B4a-CLM-152,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C11,B2-SRC-027,B4a-CLM-153,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+C12,B4a-SRC-C12,B4a-CLM-154,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C13,B4a-SRC-C13,B4a-CLM-155,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C14,B4a-SRC-C14,B4a-CLM-156,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C15,B4a-SRC-C15,B4a-CLM-157,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C16,B4a-SRC-C16,B4a-CLM-158,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C17,B4a-SRC-C17,B4a-CLM-159,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C18,B3-SRC-EN08,B4a-CLM-160,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+C19,B4a-SRC-C19,B4a-CLM-161,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C20,B4a-SRC-C20,B4a-CLM-162,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C21,B4a-SRC-C21,B4a-CLM-163,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C22,B4a-SRC-C22,B4a-CLM-164,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C23,B4a-SRC-C23,B4a-CLM-165,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C24,B4a-SRC-C24,B4a-CLM-166,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C25,B4a-SRC-C25,B4a-CLM-167,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C26,B4a-SRC-C26,B4a-CLM-168,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C27,B4a-SRC-C27,B4a-CLM-169,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C28,B4a-SRC-C28,B4a-CLM-170,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C29,B4a-SRC-C29,B4a-CLM-171,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C30,B4a-SRC-C30,B4a-CLM-172,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C31,B4a-SRC-C31,B4a-CLM-173,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C32,B4a-SRC-C32,B4a-CLM-174,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+C33,B4a-SRC-C33,B4a-CLM-175,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S01,B3-SRC-AM01,B4a-CLM-176,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+S02,B3-SRC-AM02,B4a-CLM-177,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+S03,B3-SRC-AM13,B4a-CLM-178,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+S04,B3-SRC-AM14,B4a-CLM-179,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+S05,B3-SRC-AM15,B4a-CLM-180,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+S06,B3-SRC-AM03,B4a-CLM-181,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+S07,B4a-SRC-S07,B4a-CLM-182,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S08,B3-SRC-AM04,B4a-CLM-183,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+S09,B3-SRC-AM05,B4a-CLM-184,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+S10,B3-SRC-AM09,B4a-CLM-185,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+S11,B4a-SRC-S11,B4a-CLM-186,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S12,B4a-SRC-S12,B4a-CLM-187,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S13,B3-SRC-AM10,B4a-CLM-188,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+S14,B4a-SRC-S14,B4a-CLM-189,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S15,B4a-SRC-S15,B4a-CLM-190,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S16,B4a-SRC-S16,B4a-CLM-191,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S17,B4a-SRC-S17,B4a-CLM-192,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S18,B4a-SRC-S18,B4a-CLM-193,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S19,B4a-SRC-S19,B4a-CLM-194,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S20,B4a-SRC-S20,B4a-CLM-195,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S21,B4a-SRC-S21,B4a-CLM-196,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S22,B4a-SRC-S22,B4a-CLM-197,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S23,B4a-SRC-S23,B4a-CLM-198,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S24,B4a-SRC-S24,B4a-CLM-199,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S25,B4a-SRC-S25,B4a-CLM-200,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+S26,B4a-SRC-S26,B4a-CLM-201,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N01,B3-SRC-EN12,B4a-CLM-202,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+N02,B3-SRC-EN13,B4a-CLM-203,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+N03,B3-SRC-EN07,B4a-CLM-204,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+N04,B4a-SRC-N04,B4a-CLM-205,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N05,B3-SRC-EN02,B4a-CLM-206,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+N06,B3-SRC-EN20,B4a-CLM-207,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+N07,B3-SRC-EN14,B4a-CLM-208,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+N08,B2-SRC-024,B4a-CLM-209,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+N09,B4a-SRC-N09,B4a-CLM-210,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N10,B4a-SRC-N10,B4a-CLM-211,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N11,B4a-SRC-N11,B4a-CLM-212,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N12,B4a-SRC-N12,B4a-CLM-213,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N13,B4a-SRC-N13,B4a-CLM-214,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N14,B4a-SRC-N14,B4a-CLM-215,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N15,B4a-SRC-N15,B4a-CLM-216,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N16,B4a-SRC-N16,B4a-CLM-217,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N17,B4a-SRC-N17,B4a-CLM-218,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N18,B4a-SRC-N18,B4a-CLM-219,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N19,B4a-SRC-N19,B4a-CLM-220,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N20,B4a-SRC-N20,B4a-CLM-221,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N21,B4a-SRC-N21,B4a-CLM-222,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N22,B4a-SRC-N22,B4a-CLM-223,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N23,B4a-SRC-N23,B4a-CLM-224,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N24,B4a-SRC-N24,B4a-CLM-225,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+N25,B4a-SRC-N25,B4a-CLM-226,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M01,B3-SRC-AM08,B4a-CLM-227,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+M02,B4a-SRC-M02,B4a-CLM-228,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M03,B3-SRC-AM07,B4a-CLM-229,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+M04,B4a-SRC-M04,B4a-CLM-230,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M05,B4a-SRC-M05,B4a-CLM-231,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M06,B3-SRC-AM06,B4a-CLM-232,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+M07,B3-SRC-AM11,B4a-CLM-233,Same URL as prior release,See origin_source_ids. Group common milestones and releases once per scope.
+M08,B4a-SRC-M08,B4a-CLM-234,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M09,B4a-SRC-M09,B4a-CLM-235,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M10,B4a-SRC-M10,B4a-CLM-236,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M11,B4a-SRC-M11,B4a-CLM-237,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M12,B4a-SRC-M12,B4a-CLM-238,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M13,B4a-SRC-M13,B4a-CLM-239,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M14,B4a-SRC-M14,B4a-CLM-240,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M15,B4a-SRC-M15,B4a-CLM-241,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M16,B4a-SRC-M16,B4a-CLM-242,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M17,B4a-SRC-M17,B4a-CLM-243,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M18,B4a-SRC-M18,B4a-CLM-244,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M19,B4a-SRC-M19,B4a-CLM-245,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M20,B4a-SRC-M20,B4a-CLM-246,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M21,B4a-SRC-M21,B4a-CLM-247,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M22,B4a-SRC-M22,B4a-CLM-248,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M23,B4a-SRC-M23,B4a-CLM-249,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M24,B4a-SRC-M24,B4a-CLM-250,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M25,B4a-SRC-M25,B4a-CLM-251,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M26,B4a-SRC-M26,B4a-CLM-252,B4a record,See origin_source_ids. Group common milestones and releases once per scope.
+M27,B4a-SRC-M27,B4a-CLM-253,B4a record,See origin_source_ids. Group common milestones and releases once per scope.

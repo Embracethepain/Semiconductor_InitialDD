@@ -1,0 +1,61 @@
+path,sha256,review_scope
+01_Prompts/ZJI_DD_B4a_global_ai_infrastructure_project_and_purchasing_opportunity_screening.txt,ab7070c9ddda657577e275fa75a62ca7bf9804b3ae1e37cff79b179cc62cab4a,Control or method
+05_Quality_Control/LAUNCH_B4a_v001.md,ccd160a0e68ffba4c4bff56eaf1d8fe9abad225f3399dd72cf8c8be1218e040c,Control or method
+AGENTS.md,5862b657bc6dbb1dbf081f52301e28340b7cddef1b7699feb5110d15034f6b8b,Control or method
+PROJECT_BRIEF.md,583a2c8861ddf0d6ed0bffad3973a8a3324497a4f1abf21f227cfe2b942239fc,Control or method
+RESEARCH_PLAN.md,96b94190e81d192a5cbbda5cad00b65c50131f1b03f26e6f97c23e9f3d4fb81e,"B4a, adjacent gates, deliverables and slide requirements"
+SLIDE_BLUEPRINT.md,ea9ee6c4c5e5bcbfafaf296432049596e27703c4a0c9dcc23492f0c2e49c2bd9,"B4a, adjacent gates, deliverables and slide requirements"
+04_Financial_Models/MODEL_DICTIONARY.md,5fe33b390b74db80338a551e3a163a32fa8480ba22fd9bd20e2609655b5d728a,Control or method
+00_Sources/2025_FY_Report.pdf,0290f380253dde79613d43a1c6203674ae36cb89f849f063668ccde9a8789b5e,"Selected pages and text search only. pp18,22,32"
+00_Sources/2026_HY1_Report.pdf,e0ecd7c365c65e90b1fa4b4616ba3f4649449d64451e0ba0b1b78ba9ce3170bf,"Selected pages and text search only. pp11,24–25"
+00_Sources/2026_Q3_Report.pdf,7a133d74da02f470eea4bd237b1f9285b3656368fee247dc3bdfacf55ee495c8,Selected pages and text search only. Account-name and product keyword scan
+05_Quality_Control/thread_check.py,9d72e53a5294c3d6c130dccba461796cd19f6db1321175fa6588084dd1992fcb,Executed for preflight
+05_Quality_Control/validate_setup.py,20ec0565abed57289858379856673e793bd50ecc765a1deb90db3369ba20d110,Executed for preflight
+05_Quality_Control/THREAD_WORKFLOW.md,2ef2816f019abd7d8cbda5a2998c683126539a4171a135072229ab6306d298dd,Control or method
+05_Quality_Control/Inputs_v001/B2_requests.csv,414a3bcb49b5c3f6109dc0b767a99391c0bbbfc32d47dd8a37b80a622b35a36b,Hash and scope inventory only. No underlying parameter imported.
+05_Quality_Control/Inputs_v001/B2_reconciliation.csv,1d3d7e88c9b10e9a7b0ff06de27b5ac54aefbf1a1e04bc4fedeeb3b23499e516,Hash and scope inventory only. No underlying parameter imported.
+05_Quality_Control/Inputs_v001/B2_E8.1.csv,a1643eacd3c20a33b9a328cfa36868260b0f694a85225c6a90ef94ebfa64aadb,"Matched snapshot, consulted relevant rows or fields"
+02_Research/B1/v001/repository/data/E8.1 Tests.csv,6f18d21de75e533d9c7ef3e2ee012ca942e1679a3fc1b32bc22c3dac9cc1f329,Hash and scope inventory only. No underlying parameter imported.
+02_Research/B1/v001/repository/data/E8.1 Stages.csv,626742bf389a482c464b5286d25bf793e497308abe5aeb496bd5fdc2c921a636,Hash and scope inventory only. No underlying parameter imported.
+02_Research/B1/v001/repository/data/E8.2 Relationships.csv,e3e549ff945546d991806c3e74375c49916d1c4432cfc341d800bf493245c6f3,"Matched snapshot, consulted relevant rows or fields"
+02_Research/B1/v001/repository/data/E8.2 Timeline.csv,8ba1344e4864cfd18245e742f2ea4734886026152d21f8817d186c4aa42f5a7b,Hash and scope inventory only. No underlying parameter imported.
+02_Research/B1/v001/repository/data/E8.2 Coverage.csv,49c003c14ee0d1b1f0efaa7f033e9a318a9102cdc59f873be8746d49fb4d197c,"Matched snapshot, consulted relevant rows or fields"
+02_Research/B1/v001/repository/data/E8.3 Fit.csv,371e6c2b7fa6702fe5a4935405bf502d56e8e36891a2d78866f71d11c9ac0ee3,Hash and scope inventory only. No underlying parameter imported.
+02_Research/B1/v001/repository/data/Handover.csv,c110efdd83c74a05c01631402367d52ed6dcc25e2fd13f5d103622ab76a86747,"Matched snapshot, consulted relevant rows or fields"
+05_Quality_Control/Release_A3_B3_v001/B3/BUYER_SCREEN.md,4f612deeb5386bc1d6df4652667aa274e3b1bd2fcee4600d7e84fec98a5fcdfb,Control or method
+05_Quality_Control/Release_A3_B3_v001/B3/E8.5_segments.csv,b55768b8ba009fcf06b05f95d1a7c04480665d5379a43c6052324c9b991c0cb8,"Matched snapshot, consulted relevant rows or fields"
+05_Quality_Control/Release_A3_B3_v001/B3/E8.6_gates.csv,82ef1bfbe9a4aa030df6c05af7f39873909040ffb5d94ab7781f7b75a800214a,"Matched snapshot, consulted relevant rows or fields"
+05_Quality_Control/Release_A3_B3_v001/B3/E8.6_record_requirements.csv,002f4c435b306df25e381a3f88d5c2262d58580fee1cb12a128bc294cee526ab,"Matched snapshot, consulted relevant rows or fields"
+05_Quality_Control/Release_A3_B3_v001/B3/eligibility.csv,843054eb0b6fbf25c8a5c9d9cef366147429167f2c793b2fe1832a93f2e0e41d,"Matched snapshot, consulted relevant rows or fields"
+05_Quality_Control/Release_A3_B3_v001/B3/prior_source_lookup.csv,d904509890d3641e7a47cf847bab204e5959d375507afb90aff19bf1ddf5784f,Hash and scope inventory only. No underlying parameter imported.
+05_Quality_Control/Release_A3_B3_v001/B3/treatments.csv,e9dfdb28bc1f52c74bfbed83da36eef1f4c126837b332ef69dcdd0595f14a72a,"Matched snapshot, consulted relevant rows or fields"
+02_Research/B2/v001/OPEN_QUESTIONS.md,82abbe51f489f0720e85f093059e89422e251020c3b69c8f93f3c32fe799718b,Hash and scope inventory only. No underlying parameter imported.
+02_Research/B2/v001/EXHIBITS/E8.4_applications.csv,013894858d9dc48ca4fc241fc19cf8b71f2fbdf729f7af4bce918a816790fd10,Application and purchase-chain definitions only
+02_Research/B2/v001/EXHIBITS/E8.4_modes.csv,d441f62d16bb38f792d2fb57f5882984312d5722b2b6b0a244915b544113157c,"Matched snapshot, consulted relevant rows or fields"
+02_Research/B2/v001/EXHIBITS/E8.6_benchmarks.csv,59db68b3e81a0a767333bcb8a548f9ceaa433f68a578764410e66753b34a4bb9,Hash and scope inventory only. No underlying parameter imported.
+02_Research/B2/v001/EXHIBITS/E8.6_edges.csv,f5d9591cc3f12301b26ed2d3a940861db52973180564813a8eae1169c3eb60ea,Application and purchase-chain definitions only
+05_Quality_Control/WAVE2_REVIEW/FEDERAL_REGISTER.csv,33d20482c013bde33ef69f471e4ec5374c2373f7889fd67ad7f9ace800a3387d,"Matched snapshot, consulted relevant rows or fields"
+02_Research/B2/v001/EXHIBITS/E8.4_spec.md,ea46cff46bd1f3d29f8b5467f911f3bb93339bef7d1fc43763b6ff06eaaa6459,Hash and scope inventory only. No underlying parameter imported.
+05_Quality_Control/Release_A4_B4a_v001/B4a/assumptions.csv,cdc92f6df132b35283176b640f9c7cb3d0089bae7b44b828c0e3c73990342372,Hash and scope inventory only. No underlying parameter imported.
+05_Quality_Control/Release_A4_B4a_v001/B4a/claims.csv,f7f58bfcbf5f156ee54537083e8ece2c3b135a3884703afaea7b3e222fe33921,"Matched snapshot, consulted relevant rows or fields"
+05_Quality_Control/Release_A4_B4a_v001/B4a/controls.csv,66bf43cdddb96da0dda1d4cc9e33226b3265b61e4d1db1dbd627c032ba628ddc,"Matched snapshot, consulted relevant rows or fields"
+05_Quality_Control/Release_A4_B4a_v001/B4a/decisions.csv,c66b74518bc16f124470a4c6e9b019bcef45c6f12c7d1c7eac419660de8bce01,"Matched snapshot, consulted relevant rows or fields"
+05_Quality_Control/Release_A4_B4a_v001/B4a/facts.csv,95daa640503ad4df479c5f2e9afdfbd722a5f63f0308d2439c40d015dc22d2c2,"Matched snapshot, consulted relevant rows or fields"
+05_Quality_Control/Release_A4_B4a_v001/B4a/opportunity_holds.csv,3584bd54f52cbe0dc9ae4e372389c49b925b27d74cd843880e8b55f944faf886,"Matched snapshot, consulted relevant rows or fields"
+05_Quality_Control/Release_A4_B4a_v001/B4a/source_aliases.csv,a41de6adafd2da1137eff878b31a68db3a73d1c9d72054a1e529efc3ae8fedf4,"Matched snapshot, consulted relevant rows or fields"
+05_Quality_Control/Release_A4_B4a_v001/B4a/sources.csv,8a888c8e1bb2e7331686eda5c73f664c42c936b346090f7489fd4f685b69a323,"Matched snapshot, consulted relevant rows or fields"
+05_Quality_Control/Release_A4_B4a_v001/B4a/treatments.csv,7da2d6cbfe97ad080002b9b59aed33ea63f90b64cadd1efd8a69dcb467cfd5a0,"Matched snapshot, consulted relevant rows or fields"
+05_Quality_Control/Release_A4_B4a_v001/B4a/verification.csv,9e404d5df073d896c0c34db534e014159b3e86daff3155fc478304078ec10b02,"Matched snapshot, consulted relevant rows or fields"
+02_Research/B3/v001/OPEN_QUESTIONS.md,b8c839c362d770d821115dd52f05735aaab71db3951640d773145af905dab33c,Control or method
+02_Research/B3/v001/CORRECTIONS.csv,8f618bb2fde3ba3d81036d80e88babe2d0b272b5f79f9803a1461d588bc997f2,Hash and scope inventory only. No underlying parameter imported.
+02_Research/B3/v001/EXHIBITS/E8.7_chains.csv,78428a26c08860820683db2b3bcdd600f7560bf4bfb60709a44b522bc367a830,Hash and scope inventory only. No underlying parameter imported.
+02_Research/B3/v001/EXHIBITS/E8.7_data.csv,1810d4516ef5c04fe659fee27c4516b44f4eed3e8f009f435a27da79bbebfeaf,"Matched snapshot, consulted relevant rows or fields"
+02_Research/B3/v001/EXHIBITS/E8.7_economics.csv,a111c96faf1be2dd1b1f7ed381e440e0db8e90bc3ecb17aad18764d38a98cf3f,Hash and scope inventory only. No underlying parameter imported.
+02_Research/B3/v001/EXHIBITS/E8.7_rules.csv,f2a6b010c93235eccfbc60592da6baf78d9f60c97c126dd0f41184252af300f3,Hash and scope inventory only. No underlying parameter imported.
+02_Research/B3/v001/EXHIBITS/E8.7_segments.csv,272879af779caa2546423edadfed95285cc86485166e96a12ddb82de2292aab7,Hash and scope inventory only. No underlying parameter imported.
+02_Research/B3/v001/EXHIBITS/E8.8_data.csv,b780c0981fc58796cf1d4096a93c5a9e8d87dd9694b42091462ce60d230bd36c,"Matched snapshot, consulted relevant rows or fields"
+02_Research/B3/v001/EXHIBITS/E8.8_sensitivity.csv,621d30a4145953e587e0573a4f9aea657bd8b32c3f91d9b2139043677bd38031,Hash and scope inventory only. No underlying parameter imported.
+02_Research/B3/v001/EXHIBITS/E8.7_spec.md,d1c0874e41902be861b4d5c49aedb827c374fb6445c91f9eeae77dc5556aa7de,Control or method
+02_Research/B3/v001/EXHIBITS/E8.8_spec.md,cd1a3c91e9706517f9e50c498c473f9fd907eb1f2b2a4199808928f38054017e,Hash and scope inventory only. No underlying parameter imported.
+02_Research/B3/v001/MODELS/static_cases.csv,e259ec8d5696cc11d3e9c437aafafbe7a5be658abd6875df54a349c67f85bf4e,Hash and scope inventory only. No underlying parameter imported.
+02_Research/B3/v001/MODELS/timing.csv,9cc59ec6dc7f133141cbabc6f53fd01fa43d25458c90f309005fbe8aaeb1f35a,Hash and scope inventory only. No underlying parameter imported.

@@ -1,0 +1,35 @@
+# B4a v001 | Global AI infrastructure and optical purchasing screen
+
+**Retain current coverage. Check SURF’s framework and the Neos Newport service first.** Both have incumbent suppliers. The crucial questions are whether any remaining work permits a different 400G part and whether it sits outside existing InnoLight accounts and commitments. EXATEL and RETN follow. No record qualifies for a commercial case on present evidence. No incremental volume, revenue, cash flow, investment or staffing recommendation follows.
+
+**SUBMITTED for PMO review • provisional • Slide 9 input only.** Prompt 2.0. Public evidence through 19 December 2026 inclusive. Compiled 20 December 2026. Branch `assignment/B4a-v001`, base `4519023b5533176ade1f7ae7a8633c2f18dd8132`. Approved input fingerprint `e17fbd274c6a36d9c74370797488297eb2a33fcd5d2c5262b6c2b02e09edef8b`. No shared records changed.
+
+## Decision and evidence
+
+[Four-page brief](B4a_Committee_Brief.pdf) · [Dossiers and alternatives](REPORT.md) · [Calculation workbook](B4a_Screen.xlsx) · [Decisions and reversal rules](DECISIONS.csv) · [Validation](QA_REPORT.md)
+
+| Three proposed slide observations | Evidence and limits |
+|---|---|
+| 46 dated project or network records yield 45 provisional purchase tests. Seven fail on the defined scope and 38 remain unresolved. The number of real, distinct future orders is unknown. | B4a-CLM-006, 008, 301–346. Substantiated within the sample. Two Mäntsälä sites share a hypothetical egress test, no common circuit established. Separating them would add one hold. |
+| SURF and EXATEL show how individual optics can be selected. Newport has the most specific named AI service among the initial leads. A further purchase remains unverified in each case. | B4a-CLM-007, 009, 101, 126, 164–166, 174–175. TenderNed network award 347957, SURF and Nomios disclosures, Ciena’s EXATEL selection and Neos via TelecomTV. Priority is conditional. The Sines lease and Finnish buildings establish no optical duty. |
+| A credible opportunity must survive the existing account plan, supported supplier alternatives and a real delivery deadline. | B4a-CLM-001–005, 010–012, 401–408. Existing overseas sales are issuer-reported. Net new coverage is insufficiently evidenced. Booked capacity, current suppliers or an authorized OEM may fully meet the need. |
+
+**B4a-DEC-001–003.** A dated, supported alternate-source requirement anywhere would outrank this file order. Reopen only the affected scope when new evidence appears. First retrieve the contract or change request and reconcile baseline shipments. Then obtain protected loads, supported configurations, lawful supply route and the incumbent comparison. Stop if already covered, closed, technically unsuitable, prohibited or late. [B4a-Q01–07](OPEN_QUESTIONS.md) specifies proposed owners and records. There has been no outreach.
+
+## Inputs and inheritance
+
+- [INPUTS.csv](INPUTS.csv) identifies the 60 release files by SHA-256 and actual depth of use. All matched. The brief, blueprint, plan, prompt and launch controls govern scope. The approved B1 v001 material under B1-D03 includes the handover, relationship and coverage extracts and E8.1 controls. The 2025 FY and 2026 H1/Q3 issuer reports, HKEX prospectus in both languages and the investor response inform the baseline. B2 v001 under B2-D02 supplies the corrected static buyer test, service definitions, commercial chains, gates and F01–05. B3 v001 under B3-D01 and GB1-D01 supplies the released evidence, limitations and E8.7–8 search context. Inherited examples carry zero passes. No live B2 workbook or regional return estimates were used.
+- [Claims](CLAIMS.csv) link to [original titles, publishers, dates, locators, scope and URLs](SOURCES.csv). [ORIGINS.csv](ORIGINS.csv) maps the 153 local keys to statement claims 101–253 and preserves 34 prior IDs by URL. Parallel releases count once. All claim numbers here have the B4a-CLM prefix. The 20 December method records have no market-evidence weight. Direct CNINFO and Neos site access failed. The supplied Chinese issuer reports and a credited reproduction of the Neos release were available. See the [access log and limits](QA_REPORT.md).
+- [Crosswalk](B3_CROSSWALK.csv) covers all 21 prior screens across 22 rows, including a separate Batam test. B4a added another 24 records. [Revisions](CORRECTIONS.csv) log 13 proposed clarifications and scope checks without rewriting prior findings. Examples include B3-CLM-404, an awarded GÉANT service at the research-network layer, B3-CLM-409, the Telin facility split, and B3-CLM-414, separate optical evidence at e&. Keep B3-CLM-407 and 415 scoped to the unchanged carrier. W3-R07–13 and PMO-013/014, 018/019, 023/024 remain in force. No US or EU clearance is inferred.
+
+## Reusable data and release boundary
+
+| Exhibit | Primary data, definitions and joins |
+|---|---|
+| E9.1 | [Register](EXHIBITS/E9.1_data.csv) · [Data dictionary and links](EXHIBITS/E9.1_spec.md) · [Party IDs](ENTITIES.csv) · [Purchase proposals](OPPORTUNITY_PROPOSALS.csv). Join via PROJ, ENT, NET and OPP. Resolve operator, unordered endpoints, contractual duty and overlapping time before counting once. S01/S02, tenant, intermediary and OEM can share one duty. |
+| E9.2 | [Gate counts](EXHIBITS/E9.2_data.csv) · [Definitions and row files](EXHIBITS/E9.2_spec.md). Four independent P results are necessary. Any F excludes only the specified route. C and U hold. G04 precedents at SURF, EXATEL and CoreWeave leave the current module order issuer unknown. |
+| E9.3 | [Eight evidence checks](EXHIBITS/E9.3_watch.csv) · [Formal shortlist, empty](EXHIBITS/E9.3_shortlist.csv) · [Role diagrams as edge data](EXHIBITS/E9.3_roles.csv) · [Slide conditions](EXHIBITS/E9.3_spec.md). Do not assign selection probabilities or plot a sales pipeline. |
+
+[Assumptions](ASSUMPTIONS.csv) B4a-ASM-001–010 define scope, gates, load, identity, modes, incrementality, calendar, legal review, file order and the Finnish sensitivity. For each direction and failure state use max(0, required simultaneous throughput less usable throughput) in Gbit/s. Missing inputs leave the result unknown. Test B1-P02/M02 for a supported 400G span. Preserve P03/M03 for two shared-path 400GE clients with equal protection. Separate native M04 and campus M05/M06. B-COH-001 and B-LIT-001 remain on hold. The provisional IDs establish no new requirement.
+
+**Downstream instructions.** PMO reviews this submission and decides whether to seek a separate release. B3 revalidates geography, control and rule application. B4b owns detailed commercial cases and the final Slide 9, including B2-F06–10 and G05–08 if authorized. GB2 must independently reconcile service IDs, rerank and record F11/G09. B5 and B6 may consume only explicitly released distinct IDs after those checks. B6 would use F12 and a common 2027–31 service schedule for existing plans, the best supported alternative and the incremental proposal. Accepted units, price, costs, displaced contribution, tax, investment and cash recovery are unknown. An annual financial model is inapplicable at this gate. No later assignment has been started.
