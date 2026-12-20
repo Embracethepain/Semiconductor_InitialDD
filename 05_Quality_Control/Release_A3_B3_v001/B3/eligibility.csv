@@ -1,0 +1,7 @@
+check_id,dimension,record_required,status,decision_rule,source_ids
+B3-EL-01,Location and authority,"Service endpoints, specification, qualification, support, payer, seller, buyer, manufacturing and contracting jurisdictions",UNKNOWN,Site alone cannot establish procurement access.,B2-SRC-007|B2-SRC-028
+B3-EL-02,Entities and control,"Contracting entities, ultimate control and applicable list history at the relevant date",UNKNOWN,Do not clear or exclude a group or market from a single notice.,FR-2026-11571|FR-2026-22840|FR-2026-25537|H82
+B3-EL-03,Scope and timing,"Covered DoD procurement, included goods or services, financing, award, extension, renewal, applicable dates and clauses",UNKNOWN,Check direct rules from 30 June 2026 and relevant content or financing rules from 30 June 2027.,B1-S83|B2-SRC-031
+B3-EL-04,Exceptions and implementation,"Review prior contract, component definition, third-party links, applicable flow-downs, waiver, amendments and counsel view",UNKNOWN,Keep unresolved applicability on hold. Require controlling authority before clearance.,B1-S83|B2-SRC-031
+B3-EL-05,Equipment authorization,"Check category, testing laboratory, certification and accreditation bodies, final rule and effective date",UNKNOWN,A proposed rule alone supplies no exclusion.,FR-2026-09821
+B3-EL-06,Other controls,"Jurisdiction-specific procurement, sanctions, export, localization and security rules, tender restrictions and customer policy",UNKNOWN,Separate legal prohibition from contractual preference. Cite controlling evidence or leave unresolved.,

@@ -67,6 +67,19 @@ def main():
     for dep in needs:
         prefix='02_Research/'+dep+'/'+tracker[dep]['accepted_version']+'/'
         require(any(x.startswith(prefix) for x in content),'Missing released handover for '+dep)
+    if task in ('A3','B3') and args.version=='v001':
+        # These tasks have no direct entry gate. Check the three actual release decisions.
+        path=qc/'Release_A3_B3_v001'/task/'decisions.csv'
+        require(path.relative_to(root).as_posix() in content,'Missing scoped decisions.')
+        decisions=rows(path)
+        keys={'G0-D03':'00',task[0]+'1-D02':task[0]+'1',task[0]+'2-D01':task[0]+'2'}
+        require(len(decisions)==3 and {r['decision_id'] for r in decisions}==set(keys),'Incomplete release decisions.')
+        require(t['input_versions']=='|'.join(d+' v001' for d in needs),'Different tracker inputs.')
+        for r in decisions:
+            dep=keys[r['decision_id']]
+            require(r['assignment_id']==dep and r['approved_by']=='Franz' and r['approval_date']
+                    and r['decision_status']=='ACCEPTED_CONDITIONAL' and r['version']==tracker[dep]['accepted_version']=='v001'
+                    and task in r['preferred_or_conditional_action'],'Approval or version mismatch for '+dep)
     token=hashlib.sha256(('\n'.join([task,args.version]+[p+' '+v for p,v in sorted(content.items())])).encode()).hexdigest()
     print('Snapshot',token)
     if not args.expect:raise ValueError('PMO preview only. Compare against the launch fingerprint.')

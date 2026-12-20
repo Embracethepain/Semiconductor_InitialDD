@@ -68,15 +68,28 @@ for a in ('00', 'A1', 'B1'):
     for p in (folder(a) / 'data').glob('*.csv'):
         assert set(re.findall(a + r'-CLM-\d+', p.read_text())) <= submitted, p
 
+# Verify the baseline at its original publication, separately from current register links.
+archive = q / 'History/bad4f34'
+prior = archive / '03_Registers'
+assert sha(prior / 'CLAIM_REGISTER.csv') == 'fa4aeb3fa5c8c48971e4e35d8bf96f42307e490402acb5457ddd56c2b3feff1d'
+historical = by(prior / 'CLAIM_REGISTER.csv','claim_id')
 ledger = by(reg / 'CLAIM_REGISTER.csv', 'claim_id')
 src = by(reg / 'SOURCE_REGISTER.csv', 'source_id')
 asm = by(reg / 'ASSUMPTION_REGISTER.csv', 'assumption_id')
 disposition = by(q / 'CLAIM_DISPOSITIONS.csv', 'claim_id')
-assert len(submitted) == 225 and set(disposition) == submitted
+assert len(submitted) == 225 and submitted == {k for k,r in disposition.items() if r['assignment_id'] in ('00','A1','B1')}
+assert set(historical)=={k for k in submitted if disposition[k]['disposition'] not in ('REFERENCE_ONLY','EXCLUDED')}
+for k,old in historical.items():
+    for field,v in old.items():
+        if (k,field) != ('B1-CLM-008','supporting_evidence'):
+            assert ledger[k][field]==v,(k,field)
+for task in ('A2','B2'):
+    submitted.update(by(root/'02_Research'/task/'v001/CLAIMS.csv','claim_id'))
+assert len(submitted)==393 and set(disposition)==submitted
 assert set(ledger) == {k for k, r in disposition.items() if r['disposition'] not in ('REFERENCE_ONLY', 'EXCLUDED')}
 assert not {'00-CLM-012','A1-CLM-099'} & set(ledger)
-assert set(by(q / 'ORIGINAL_CHECKS.csv','source_id')) == set(src)
-for r in src.values():
+assert set(by(q / 'ORIGINAL_CHECKS.csv','source_id')) == set(by(prior / 'SOURCE_REGISTER.csv','source_id')) <= set(src)
+for r in by(prior / 'SOURCE_REGISTER.csv','source_id').values():
     if r['local_path']:
         assert sha(root / r['local_path']) == by(q / 'ORIGINAL_CHECKS.csv','source_id')[r['source_id']]['sha256']
 for p in reg.glob('*.csv'):
@@ -90,7 +103,7 @@ cross = by(q / 'RECONCILIATION.csv','row_id')
 assert set(cross) == {f'A1-B0{i}' for i in range(1,9)} | {'COR1','COR2','COR3'}
 for r in cross.values():
     assert ids(r['baseline_claims']) | ids(r['additional_claims']) <= submitted
-print('PASS   225 claim dispositions, 11 handover rows, evidence and source links')
+print('PASS   393 claim dispositions, 11 baseline handover rows, current evidence and source links')
 
 flows = {r['metric']: D(r['recalculated_CNY']) for r in read(q / 'G0_SPOT_CHECK.csv') if r['2026_period']=='9M'}
 assert flows['Operating cash flow'] - flows['Cash purchases of long-term assets'] == D('-1152431370')
@@ -135,7 +148,7 @@ print('PASS   B1 modes, seven anonymous spreads, two channel floors, both gross 
 for task, prior in [('A2','A1'),('B2','B1')]:
     entries = by(q / f'INPUTS_{task}_v001.csv','path')
     for rel, r in entries.items():
-        p = (root / rel).resolve()
+        p = ((archive if rel.startswith('03_Registers/') else root) / rel).resolve()
         assert p.is_relative_to(root) and sha(p)==r['sha256'], rel
         if p.suffix == '.csv':
             assert not re.search(r'\b(00-CLM-012|A1-CLM-099|A1-SRC-R6|B1-S58|A1-SRC-00|G-ORG-001)\b',p.read_text()),rel
@@ -143,5 +156,5 @@ for task, prior in [('A2','A1'),('B2','B1')]:
         assert any(p.startswith('02_Research/'+a+'/v001/') for p in entries)
     assert any(p.startswith('01_Prompts/ZJI_DD_'+task+'_') for p in entries)
     included = by(q/'Inputs_v001'/(task+'_claims.csv'),'claim_id')
-    assert included == {k:r for k,r in ledger.items() if r['assignment_id'] in ('00',prior)}
-    print('PASS  ',task,len(entries),'input hashes. Integrity only. Check releases separately.')
+    assert included == {k:r for k,r in historical.items() if r['assignment_id'] in ('00',prior)}
+    print('PASS  ',task,len(entries),'historical launch hashes. Integrity only. Check releases separately.')

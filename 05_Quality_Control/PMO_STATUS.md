@@ -1,10 +1,10 @@
 # PMO — InnoLight Research Manager
 
-**20 December 2026 · Confidential · A2 and B2 reviewed, awaiting Franz’s decision**
+**20 December 2026 · Confidential · A2 and B2 accepted conditionally · A3 and B3 ready**
 
-[A2 and B2 review](WAVE2_REVIEW/REVIEW.md) · [Prior baseline review](INTEGRATED_REVIEW.md) · [A2 release](LAUNCH_A2_v001.md) · [B2 release](LAUNCH_B2_v001.md) · [Registers](../03_Registers/README.md)
+[Start A3 and B3](START_A3_B3_v001.md) · [A3 launch](LAUNCH_A3_v001.md) · [B3 launch](LAUNCH_B3_v001.md) · [Approval and corrections](Release_A3_B3_v001/README.md) · [Integrated review](WAVE2_REVIEW/REVIEW.md)
 
-Franz conditionally accepted A1 and B1. G0-D02 releases 00 v001 with A1 v001 to A2 and with B1 v001 to B2. No financial model, spending or external engagement is approved.
+Franz conditionally accepted A2 and B2 v001. G0-D03, A1-D02 and A2-D01 permit scoped 00, A1 and A2 inputs for A3. G0-D03, B1-D02 and B2-D01 permit scoped 00, B1 and B2 inputs for B3. No live model, spending, outreach or later gate is approved.
 
 [G0 recommendation](G0_REVIEW.md) · [Thread workflow](THREAD_WORKFLOW.md) · [Tracker](TASK_TRACKER.csv) · [Gate log](GATE_LOG.csv) · [Open issues](../03_Registers/ISSUE_REGISTER.csv) · [Change log](CHANGE_LOG.csv)
 
@@ -12,13 +12,13 @@ Franz conditionally accepted A1 and B1. G0-D02 releases 00 v001 with A1 v001 to 
 
 | Control | Result | Implication |
 | --- | --- | --- |
-| Assignment queue | 3 conditionally accepted, 2 submitted, 20 blocked | A2 and B2 v001 reviewed. A3 and B3 await scoped releases. |
+| Assignment queue | 5 conditionally accepted, 2 ready, 18 blocked | Start A3 and B3 independently. Neither has commenced. |
 | Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline, 4 public notices local | Original 14 inventory entries plus [four checked B2 notices](WAVE2_REVIEW/FEDERAL_REGISTER.csv). |
 | Scope and ownership | 25 v2.0 prompts, 14 slide leads, 79 unique exhibit requirements | All IDs map to the plan. No material conflict requiring a change to 00. |
 | Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. All 11 preliminary handover rows reconciled by PMO. |
-| Publication | 8 populated registers, 10 open issues, 4 closed | Releases cover the scoped extracts only. PMO-012 through PMO-014 remain open. |
+| Publication | 8 registers, 13 open issues, 6 closed | 393 claim dispositions, 197 conditional ledger entries. No qualified opportunity. |
 
-**Decision requested** — Conditional acceptance for each v001 submission and authority for separate A3 and B3 releases subject to [five conditions](WAVE2_REVIEW/FINDINGS.csv). The [proposed reconciliations](WAVE2_REVIEW/RECONCILIATION.csv) have no effect on existing approvals until confirmed.
+**Next decisions** — Bring A3 to GA1 for residual exposure and B3 to GB1 for preliminary geographic access. [Five controls](Release_A3_B3_v001/CONTROLS.csv) apply. The prerelease review and original receipts remain historical.
 
 ## What was checked
 
@@ -40,6 +40,7 @@ The [assignment cross-check](ASSIGNMENT_CHECKS.csv) pairs each prompt question, 
 | PMO-008–009 | Private proposal scope and handover format. | Follow the limits and corrective actions in the G0 review. |
 | PMO-010–011 | Closed for scoped use. PMO corrected the savings sign and mapped all eleven inherited rows. | Apply the shared dictionary and reconciliation table. |
 | PMO-012–014 | Advances, product margins, cash-flow conventions and channel overlap. | See [material findings and owners](INTEGRATED_REVIEW.md). |
+| PMO-015–019 | Scenario separation, source mapping, diagram correction, regulatory applicability and buyer model. | PMO-016 and PMO-017 closed for scoped use. Test market cases in A3, verify actual eligibility in B3 and keep the workbook on hold. |
 
 Additional reconciliations preserve the prompts. The README’s abbreviated C sequence cannot be used to start C4 before C3. C5 needs A7 even if A4 is complete. A5 and B4 denote families, each split into a and b. E4.3 and E8.8 still require the specified method and data even where unsupported plotted coordinates must be omitted. D1 owns Slide 1 and integrates C5 on Slide 13. D2 challenges every slide independently. D3 produces specifications and datasets only. Any material change in scope, owners, cutoff or gates requires Franz’s approval before propagation.
 

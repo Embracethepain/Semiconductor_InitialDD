@@ -73,7 +73,9 @@ def intake(p, uploads, files, manifest, totals):
     inputs = index(Q / f'INPUTS_{task}_v001.csv')
     assert len(inputs) == manifest
     for name,r in inputs.items():
-        assert sha(ROOT / name) == r['sha256'], name
+        # The v001 launch referenced three registers subsequently updated by PMO.
+        base = Q/'History/bad4f34' if name.startswith('03_Registers/') else ROOT
+        assert sha(base / name) == r['sha256'], name
     if p == B:
         assert {k:r['sha256'] for k,r in inputs.items()} == {k:r['sha256'] for k,r in index(B/'INPUT_REVIEW.csv').items()}
         for line in (p/'SHA256SUMS.txt').read_text().splitlines():

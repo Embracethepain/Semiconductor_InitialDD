@@ -8,7 +8,9 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## Current decision
 
-[A2 and B2 integrated PMO review](05_Quality_Control/WAVE2_REVIEW/REVIEW.md) recommends conditional acceptance for screening. Both v001 submissions await Franz’s decision. A3 and B3 are blocked pending explicit release. The [earlier baseline review](05_Quality_Control/INTEGRATED_REVIEW.md) and [shared definitions](04_Financial_Models/MODEL_DICTIONARY.md) remain in force.
+**[Launch A3 and B3 in separate threads](05_Quality_Control/START_A3_B3_v001.md).** Franz conditionally accepted A2 and B2 v001 on 20 December 2026. [A3](05_Quality_Control/LAUNCH_A3_v001.md) receives the scoped 00, A1 and A2 inputs. [B3](05_Quality_Control/LAUNCH_B3_v001.md) receives the scoped 00, B1 and B2 inputs. Both assignments are ready. GA1 and GB1 follow their respective reviews.
+
+[Integrated review](05_Quality_Control/WAVE2_REVIEW/REVIEW.md) · [Approved corrections and limits](05_Quality_Control/Release_A3_B3_v001/) · [Earlier baseline](05_Quality_Control/INTEGRATED_REVIEW.md) · [Common definitions](04_Financial_Models/MODEL_DICTIONARY.md)
 
 ## Start here
 
@@ -17,7 +19,8 @@ This private repository is the shared record for the 25 assignments. Use the lat
 | What is the decision? | [Project brief](PROJECT_BRIEF.md) and [operating instructions](AGENTS.md) |
 | What must each team deliver? | [Research plan](RESEARCH_PLAN.md), [assignment prompts](01_Prompts/) and [slide blueprint](SLIDE_BLUEPRINT.md) |
 | What did Assignment 00 submit? | [Brief](02_Research/00/v001/repository/ZJI_DD00_brief.pdf), [workbook](02_Research/00/v001/repository/ZJI_DD00.xlsx), [data archive](02_Research/00/v001/repository/ZJI_DD00_data.zip) and [individual tables](02_Research/00/v001/repository/data/) |
-| What did A1 and B1 submit? | [A1 laser baseline](02_Research/A1/v001/repository/), [B1 coherent baseline](02_Research/B1/v001/repository/) and [PMO intake and pending checks](05_Quality_Control/A1_B1_INTAKE.md) |
+| What did A1 and B1 submit? | [A1 laser baseline](02_Research/A1/v001/repository/), [B1 coherent baseline](02_Research/B1/v001/repository/) and [PMO intake](05_Quality_Control/A1_B1_INTAKE.md) |
+| What did A2 and B2 submit? | [A2 v001](02_Research/A2/v001/) and [B2 v001](02_Research/B2/v001/). Use the scoped manifests above for inherited evidence. |
 | What did PMO check? | [G0 review](05_Quality_Control/G0_REVIEW.md), [numerical checks](05_Quality_Control/G0_CHECKS.txt) and [open issues](03_Registers/ISSUE_REGISTER.csv) |
 | Which files can the next assignment use? | [Gate log](05_Quality_Control/GATE_LOG.csv), [register guide](03_Registers/README.md) and the assignment-specific PMO release |
 
@@ -29,7 +32,7 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## File handling
 
-The [source inventory](05_Quality_Control/SOURCE_INVENTORY.csv) lists six included issuer filings and eight offline documents. The restricted proposal and seven licensed research PDFs stay outside Git. Only references and intake metadata are retained for offline sources. The repository brief substitutes INV-014 for the private path. The workbook, ZIP and extracted table redact 14 private URLs and the P08 filename. Keep private originals, additional licensed material, credentials and local backups outside version control. Review embedded links before adding any binary file. Do not force-add ignored inputs.
+The [source inventory](05_Quality_Control/SOURCE_INVENTORY.csv) lists six included issuer filings, eight offline documents and [four public notices](05_Quality_Control/WAVE2_REVIEW/FEDERAL_REGISTER.csv) held locally with official links and hashes in Git. The restricted proposal and seven licensed research PDFs stay outside Git. Only references and intake metadata are retained for offline sources. The repository brief substitutes INV-014 for the private path. The workbook, ZIP and extracted table redact 14 private URLs and the P08 filename. Keep private originals, additional licensed material, credentials and local backups outside version control. Review embedded links before adding any binary file. Do not force-add ignored inputs.
 
 ## Checks
 
@@ -39,6 +42,9 @@ From the repository root, use Python 3.9 or later and Git.
 python3 05_Quality_Control/validate_setup.py
 python3 05_Quality_Control/review_index.py
 python3 05_Quality_Control/check_integration.py
+python3 05_Quality_Control/WAVE2_REVIEW/check_review.py
 ```
+
+On the clean A3/B3 release revision, run `python3 05_Quality_Control/check_release_a3_b3.py` before creating either output folder. It checks both fingerprints, the separate handovers and their decision records.
 
 The optional `python3 05_Quality_Control/check_00.py` reproduces the initial numerical comparisons with PyMuPDF installed. The [change log](05_Quality_Control/CHANGE_LOG.csv) records version and publication changes.
