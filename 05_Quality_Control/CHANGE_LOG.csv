@@ -17,3 +17,7 @@ CHG-015,2026-12-20,PMO,Gate,G0,,SUBMITTED,v001,ACCEPTED_CONDITIONAL,Franz approv
 CHG-016,2026-12-20,PMO,Reconciliation,PMO-010|PMO-011,,Open,v001,Closed for scoped use,Supersede MD09 and map all eleven preliminary rows. Preserve originals.,,00|A1|B1|A2|B2,2|3|8,RECORDED,PMO review
 CHG-017,2026-12-20,PMO,Registers,00|A1|B1,,Schemas and issues,v001,Scoped evidence and review candidates,"Original checks and aliases, claims, assumptions, facts, hypotheses and decisions. Quarantine PMO-012 to 014.",,00|A1|B1,2|3|8,RECORDED,Franz authorized updates only
 CHG-018,2026-12-20,PMO,Preparation,A2|B2,,BLOCKED,v001,BLOCKED,Draft manifests and handovers. Conditional acceptance recommended separately for A1 and B1.,,A2|B2,3|8,RECORDED,No release
+CHG-019,2026-12-20,PMO,Decision,A1-D01,v001,SUBMITTED,v001,ACCEPTED_CONDITIONAL,Accept A1 v001 for A2 only under PMO-012.,,A1|A2,3,RECORDED,Franz 2026-12-20
+CHG-020,2026-12-20,PMO,Decision,B1-D01,v001,SUBMITTED,v001,ACCEPTED_CONDITIONAL,Accept B1 v001 for B2 only under PMO-013 and PMO-014.,,B1|B2,8,RECORDED,Franz 2026-12-20
+CHG-021,2026-12-20,PMO,Gate scope,G0-D02,v001,00 v001 for A1/B1,v001,Extend 00 v001 to A2 and B2,Preserve G0-D01 and the prerequisite graph. Apply only the scoped extracts and shared definitions.,,00|A2|B2,2|3|8,RECORDED,Franz 2026-12-20
+CHG-022,2026-12-20,PMO,Release,A2|B2,,BLOCKED,v001,READY,Finalize separate v001 manifests. No research started. No authorization for additional assignments.,,A2|B2,3|8,RECORDED,Franz 2026-12-20

@@ -8,7 +8,7 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## Current decision
 
-Franz approved G0 for baseline reconciliation. [Read the integrated review](05_Quality_Control/INTEGRATED_REVIEW.md) and [shared financial definitions](04_Financial_Models/MODEL_DICTIONARY.md). Both [A2](05_Quality_Control/LAUNCH_A2_v001.md) and [B2](05_Quality_Control/LAUNCH_B2_v001.md) have draft input packages. Both await authorization.
+[Start A2 and B2 in separate threads](05_Quality_Control/START_A2_B2_v001.md). Franz approved the scoped v001 releases on 20 December 2026. The [integrated review](05_Quality_Control/INTEGRATED_REVIEW.md) and [shared definitions](04_Financial_Models/MODEL_DICTIONARY.md) govern both packages.
 
 ## Start here
 

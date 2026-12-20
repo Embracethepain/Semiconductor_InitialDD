@@ -1,10 +1,10 @@
 # PMO — InnoLight Research Manager
 
-**20 December 2026 · Confidential · G0 approved conditionally by Franz**
+**20 December 2026 · Confidential · A2 and B2 ready for separate research threads**
 
-[Integrated review](INTEGRATED_REVIEW.md) · [A2 draft](LAUNCH_A2_v001.md) · [B2 draft](LAUNCH_B2_v001.md) · [Registers](../03_Registers/README.md)
+[Start instructions](START_A2_B2_v001.md) · [Integrated review](INTEGRATED_REVIEW.md) · [A2 release](LAUNCH_A2_v001.md) · [B2 release](LAUNCH_B2_v001.md) · [Registers](../03_Registers/README.md)
 
-00 v001 is authorized for A1/B1 reconciliation. PMO recommends conditional use of A1 and B1 for their respective next assignments. Both releases await Franz. No financial model, spending or external engagement is approved.
+Franz conditionally accepted A1 and B1. G0-D02 releases 00 v001 with A1 v001 to A2 and with B1 v001 to B2. No financial model, spending or external engagement is approved.
 
 [G0 recommendation](G0_REVIEW.md) · [Thread workflow](THREAD_WORKFLOW.md) · [Tracker](TASK_TRACKER.csv) · [Gate log](GATE_LOG.csv) · [Open issues](../03_Registers/ISSUE_REGISTER.csv) · [Change log](CHANGE_LOG.csv)
 
@@ -12,13 +12,13 @@
 
 | Control | Result | Implication |
 | --- | --- | --- |
-| Assignment queue | 1 conditionally accepted, 2 submitted, 22 blocked | A2 and B2 remain on hold. |
+| Assignment queue | 3 conditionally accepted, 2 ready, 20 blocked | A2 and B2 can run in parallel. Neither has started. |
 | Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline | All 14 passed file access checks. Verify evidence and availability dates during authorized work. |
 | Scope and ownership | 25 v2.0 prompts, 14 slide leads, 79 unique exhibit requirements | All IDs map to the plan. No material conflict requiring a change to 00. |
 | Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. All 11 preliminary handover rows reconciled by PMO. |
-| Publication | 8 populated registers, 10 open issues, 4 closed | Only the scoped 00 baseline is conditionally accepted. |
+| Publication | 8 populated registers, 10 open issues, 4 closed | Releases cover the scoped extracts only. PMO-012 through PMO-014 remain open. |
 
-**Next decision** — Decide A1 and B1 separately and specify whether to release 00 with each approved input to A2 or B2.
+**Next review** — Evaluate each submission against its prompt, original evidence and open conditions before considering A3 or B3.
 
 ## What was checked
 

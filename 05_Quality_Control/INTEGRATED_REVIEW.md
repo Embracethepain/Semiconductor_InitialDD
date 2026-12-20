@@ -2,7 +2,7 @@
 
 **PMO decision paper · 20 December 2026 · Receipts 00, A1 and B1 v001 · Evidence cutoff 19 December 2026**
 
-Franz approved **G0 conditionally** for reconciliation with A1 and B1. PMO recommends accepting each baseline conditionally for its next research assignment. Neither follow-on assignment has been authorized. No finding supports a spending ceiling, reservation, customer approach or trial.
+Franz approved G0 for baseline reconciliation and subsequently accepted A1 and B1 conditionally. G0-D02 extends 00 v001 to A2 with A1 v001 and B2 with B1 v001. Only the scoped inputs below are released. No spending, procurement, customer approach or trial is authorized.
 
 | Decision | Evidence that changes the baseline | What would reverse it |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ Two other routes stay unresolved. A1-E059 places Leixin in a pooled line by infe
 
 | Submission | Data reviewed | Readiness |
 | --- | --- | --- |
-| 00 · E00.1–4, slide 2 | Financial series, roadmap and channels, plan, register, definitions, requests and workbook checks | Accepted conditionally for A1/B1. Actual spending, controlling rights and buyer coverage remain unresolved. |
+| 00 · E00.1–4, slide 2 | Financial series, roadmap and channels, plan, register, definitions, requests and workbook checks | Accepted conditionally for A1/B1 and extended to A2/B2. Actual spending, controlling rights and buyer coverage remain unresolved. |
 | A1 · E3.1–3, slide 3 | 39 control rows, 113 events plus five supplemental observations, 17 matrix rows, 18 arithmetic checks and allocation logic | Suitable for architecture screening with exclusions. All 39 protected quantities remain unknown. A duplicate pool or missing approval must prevent allocation. |
 | B1 · E8.1–3, slide 8 | 44 product rows including six excluded, eight tests, 24 relationship rows, eight fit decisions, buyer and cash-flow formulas | Suitable for segment screening with exclusions. Benchmark configurations separately and recheck originals for every claim used. |
 
@@ -54,4 +54,4 @@ python3 05_Quality_Control/check_integration.py
 python3 05_Quality_Control/validate_setup.py
 ~~~
 
-**Decision requested from Franz.** Accept A1 v001 for A2 and B1 v001 for B2 under these limits, and explicitly extend 00 v001 to each approved branch. The [A2 package](LAUNCH_A2_v001.md) and [B2 package](LAUNCH_B2_v001.md) can be released independently after PMO records the decision and verifies the approved revision.
+**Decision recorded on 20 December 2026.** See [A1-D01, B1-D01 and G0-D02](../03_Registers/DECISION_REGISTER.csv). The [A2 package](LAUNCH_A2_v001.md) and [B2 package](LAUNCH_B2_v001.md) are ready for separate threads. All exclusions and source limits remain in force.
