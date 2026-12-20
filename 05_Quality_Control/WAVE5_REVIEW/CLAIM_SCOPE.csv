@@ -1,0 +1,279 @@
+claim_id,potential_recipient,submitted_class,submitted_inference,proposed_use,unavailable_citations,required_limit,status
+A5a-CLM-001,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-002,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-003,A5b,SUPPORTED_INFERENCE,CONTRADICTED,Reject tested proposition,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-004,A5b,SUPPORTED_INFERENCE,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-005,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-006,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-007,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,A5a-SRC-NA23,"No qualified supply, rights or economics. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+A5a-CLM-008,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-009,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-010,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-011,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,A5a-SRC-NA22,"No qualified supply, rights or economics. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+A5a-CLM-012,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-013,A5b,UNKNOWN,INSUFFICIENT,Unresolved only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-014,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-015,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-016,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-017,A5b,SUPPORTED_INFERENCE,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-018,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-019,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-020,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,A5a-SRC-NA22,"No qualified supply, rights or economics. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+A5a-CLM-101,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-102,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-103,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-104,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-105,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-106,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-107,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-108,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-109,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-110,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-111,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-112,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-113,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-114,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-115,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-116,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-117,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-118,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-119,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-120,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics. Application date proxy. Sensitivity only.",NOT_RELEASED
+A5a-CLM-121,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-122,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-123,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-124,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-125,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-126,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-127,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-128,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-129,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-130,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-131,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-132,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-133,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-134,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-135,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-136,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-138,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-139,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-140,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-141,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-142,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-143,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-144,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-145,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-146,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-147,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-148,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-149,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-150,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-151,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-152,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-154,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-155,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-156,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-157,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-158,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-159,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-160,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-161,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-162,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-163,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-164,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-165,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-166,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-167,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-170,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-171,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-172,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-173,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-174,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-175,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-176,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-177,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-178,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-179,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-180,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-181,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-182,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-183,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-184,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-185,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-186,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-187,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-188,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-189,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-190,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-191,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-192,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-193,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-194,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-195,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-196,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-198,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-200,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-201,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-204,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-206,A5b,VERIFIED_FACT,SUBSTANTIATED,Specialist attribution only,A5a-SRC-NA22,"No qualified supply, rights or economics. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+A5a-CLM-207,A5b,VERIFIED_FACT,SUBSTANTIATED,Specialist attribution only,A5a-SRC-NA23,"No qualified supply, rights or economics. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+A5a-CLM-208,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-209,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-210,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-211,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-212,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-213,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-214,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-215,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-216,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-217,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-218,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-219,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-220,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-221,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-222,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-223,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-224,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-225,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-226,A5b,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No qualified supply, rights or economics.",NOT_RELEASED
+A5a-CLM-301,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-302,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-303,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-304,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-305,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement. Application date proxy. Sensitivity only.,NOT_RELEASED
+A5a-CLM-306,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-307,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-308,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-309,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-310,A5b,SUPPORTED_INFERENCE,CONTRADICTED,Reject tested proposition,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-311,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-312,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-313,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-314,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-315,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-316,A5b,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,A5a-SRC-NA23,Tested route or incentive only. No supplier endorsement. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.,NOT_RELEASED
+A5a-CLM-317,A5b,SUPPORTED_INFERENCE,CONTRADICTED,Timing unresolved in PMO sensitivity,A5a-SRC-NA22,Withhold PATH-17 for H1 2027. Preserve the submitted schedule failure separately. Recheck NA22 before asserting timing.,NOT_RELEASED
+A5a-CLM-318,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-319,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-320,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-321,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-322,A5b,SUPPORTED_INFERENCE,CONTRADICTED,Reject tested proposition,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-323,A5b,SUPPORTED_INFERENCE,CONTRADICTED,Reject tested proposition,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-324,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-325,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-326,A5b,SUPPORTED_INFERENCE,CONTRADICTED,Reject tested proposition,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-327,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-328,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-329,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-330,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-331,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-332,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-333,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-334,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-335,A5b,SUPPORTED_INFERENCE,CONTRADICTED,Reject tested proposition,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-336,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-337,A5b,SUPPORTED_INFERENCE,CONTRADICTED,Reject tested proposition,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-338,A5b,SUPPORTED_INFERENCE,INSUFFICIENT,Unresolved only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-401,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-402,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-403,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement. Application date proxy. Sensitivity only.,NOT_RELEASED
+A5a-CLM-404,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-405,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-406,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-407,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-408,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-409,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,A5a-SRC-NA22|A5a-SRC-NA23,Tested route or incentive only. No supplier endorsement. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.,NOT_RELEASED
+A5a-CLM-410,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-411,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-412,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-413,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-414,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-415,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-416,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-417,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-418,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-419,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-420,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-421,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-422,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-423,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+A5a-CLM-424,A5b,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,Tested route or incentive only. No supplier endorsement.,NOT_RELEASED
+B4b-CLM-001,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-002,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-003,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-004,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-005,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-006,B5,SUPPORTED_INFERENCE,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-007,B5,UNKNOWN,INSUFFICIENT,Unresolved only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-008,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-009,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-010,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-011,B5,SUPPORTED_INFERENCE,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-019,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-020,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-021,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,B4a-SRC-C23|B4b-SRC-SM,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-022,B5,VERIFIED_FACT,SUBSTANTIATED,Specialist attribution only,B4a-SRC-C23|B4a-SRC-C28|B4b-SRC-SM,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-023,B5,WORKING_HYPOTHESIS,CONTRADICTED,No presumption of direct entry,B4b-SRC-EU2,Verify the executed framework and applicable law with counsel. EU2 unavailable. No legal opinion or blanket exclusion.,NOT_RELEASED
+B4b-CLM-024,B5,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,B4b-SRC-EU2,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-025,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-026,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-027,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-028,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-029,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-030,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-031,B5,SUPPORTED_INFERENCE,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-032,B5,WORKING_HYPOTHESIS,CONTRADICTED,Reject tested proposition,B4a-SRC-C23,Reject direct OSFP insertion into the specific QSFP-DD800 interface. C23 unavailable. Do not assign a deployed host from C27 alone.,NOT_RELEASED
+B4b-CLM-033,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-040,B5,VERIFIED_FACT,SUBSTANTIATED,Specialist attribution only,B4b-SRC-NW|B4a-SRC-L01|B4a-SRC-L02,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-041,B5,VERIFIED_FACT,SUBSTANTIATED,Specialist attribution only,B4b-SRC-NW,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-042,B5,VERIFIED_FACT,SUBSTANTIATED,Specialist attribution only,B4b-SRC-NW,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-043,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,B4b-SRC-NW,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-044,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-045,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-046,B5,SUPPORTED_INFERENCE,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-050,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-051,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-052,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-053,B5,WORKING_HYPOTHESIS,CONTRADICTED,Reject tested proposition,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-060,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-061,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-062,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-063,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-064,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-065,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-066,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit. Vacatur is an issuer account. Obtain order and list status.",NOT_RELEASED
+B4b-CLM-067,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-070,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-071,B5,WORKING_HYPOTHESIS,CONTRADICTED,Reject tested proposition,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-072,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-073,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-074,B5,VERIFIED_FACT,SUBSTANTIATED,Within documented scope only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-075,B5,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,B3-SRC-EU,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-076,B5,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-077,B5,MODEL_ASSUMPTION,CONDITIONAL,Hypothesis or test only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-078,B5,SUPPORTED_INFERENCE,SUBSTANTIATED,Within documented scope only,B4b-SRC-NW,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-079,B5,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,B4a-SRC-C23|B4b-SRC-NW,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-081,B5,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,B4a-SRC-C23|B4b-SRC-SM|B4a-SRC-C28|B4b-SRC-EU2|B3-SRC-EU,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-091,B5,UNKNOWN,INSUFFICIENT,Unresolved only,B4a-SRC-C23|B4b-SRC-SM|B4a-SRC-C28|B4b-SRC-EU2|B3-SRC-EU,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-101,B5,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,B4a-SRC-C23|B4b-SRC-SM|B4a-SRC-C28|B4b-SRC-EU2|B3-SRC-EU,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-082,B5,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,B4b-SRC-NW|B4a-SRC-L01|B4a-SRC-L02,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-092,B5,UNKNOWN,INSUFFICIENT,Unresolved only,B4b-SRC-NW|B4a-SRC-L01|B4a-SRC-L02,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-102,B5,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,B4b-SRC-NW|B4a-SRC-L01|B4a-SRC-L02,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-083,B5,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,B3-SRC-EU,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-093,B5,UNKNOWN,INSUFFICIENT,Unresolved only,B3-SRC-EU,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-103,B5,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,B3-SRC-EU,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-084,B5,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,B3-SRC-EU,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-094,B5,UNKNOWN,INSUFFICIENT,Unresolved only,B3-SRC-EU,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-104,B5,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,B3-SRC-EU,"No buyer mandate, incremental demand or sales credit. Withhold unsupported details per ORIGINAL_CHECKS. Keep trace only.",NOT_RELEASED
+B4b-CLM-085,B5,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-095,B5,UNKNOWN,INSUFFICIENT,Unresolved only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-105,B5,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-086,B5,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-096,B5,UNKNOWN,INSUFFICIENT,Unresolved only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-106,B5,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-087,B5,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-097,B5,UNKNOWN,INSUFFICIENT,Unresolved only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-107,B5,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-088,B5,SUPPORTED_INFERENCE,CONDITIONAL,Hypothesis or test only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-098,B5,UNKNOWN,INSUFFICIENT,Unresolved only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED
+B4b-CLM-108,B5,WORKING_HYPOTHESIS,CONDITIONAL,Hypothesis or test only,,"No buyer mandate, incremental demand or sales credit.",NOT_RELEASED

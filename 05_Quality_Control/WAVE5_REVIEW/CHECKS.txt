@@ -1,0 +1,14 @@
+A5a PASS 48 payload hashes, 5 receipts, 49 ZIP entries, 8 sheets, 630 cached formulas
+B4b PASS 35 payload hashes, 5 receipts, 37 ZIP entries, 8 sheets, 29 cached formulas
+A5a PASS 104 released inputs, 11 context files, 141 sources, 199 claims, 10 assumptions
+B4b PASS 85 released inputs, 0 context files, 94 sources, 79 claims, 10 assumptions
+PASS 59 selected source checks logged. 40 matching hashes, 9 matching passages, 10 unavailable. 51 URL aliases.
+A PASS 22 unknowns, 18 controls mapped to 8 profiles, 190 gates, 30 funnel rows, 289 memberships. First stops F6/U32.
+A PASS 8 records across 5 groups, 6 across 4 under joint sensitivity, 0 advances under either test.
+A PASS six set gains [0, 0, 25, 100, 100, 50] and 0 with a binding 9900 test cap. Shijia reference 28.8m, strict > in filing.
+B PASS 46 projects, 45 keys, 38 conditional (5 full, 3 reserve, 30 carried), 7 excluded, 0 included.
+B PASS 64 ratings, 43 edges, 9 link checks, 14 child exclusions. G04 precedent only 019/008/015. All G06–08 unknown.
+B PASS fixed positions [4, 8, 2, 4, 2, 4, 2, 4] and five-year energy of 43.824 kWh per continuous W.
+EXCEPTION W5-05 reproduced at 29% loading, 400 Gbit/s, loads [115, 116, 117] expected [1, 1, 2] v001 [1, 2, 2]
+Static examples unaffected. No permission for live sizing or model import.
+PASS 18 submitted changes and 4 PMO adjustments. Five findings. Review only.
