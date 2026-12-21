@@ -1,0 +1,6 @@
+﻿case_id,decision_or_sample_date,shared_ids,metrics_units,evidence,verdict,limit,recipient
+05-population,2026-12-19,46 project IDs / 45 historical OPP records,"38 conditional, 7 exclusions, 8 detailed, 9 link references, 0 evidenced actionable purchases",T01–03|U001–U046 except U004,supported,Historical sample only. No current purchaser population or market estimate.,PMO
+019,Unknown,B4a-OPP-019|B4b-ACC-019|B4b-REQ-019|B4b-LNK-019-A,0 qualifying lots evidenced. Actual pairs and days unknown,A01–21|A31–38|B01–04|B09,unresolved,"First selection closed, balance and change authority unavailable. No import.",06 / 07 / PMO
+001-A,Unknown,B4a-OPP-001|B4b-REQ-001|B4b-LNK-001-A,"400 Gbit/s service class, Slough leg quantity unknown",A22–25|P02|T11–13,unresolved,"Reported delivered service, no distinct terminal schedule.",06 / PMO
+001-B,Unknown,B4a-OPP-001|B4b-REQ-001|B4b-LNK-001-B,"400 Gbit/s service class, Docklands leg quantity unknown",A22–25|P02|T11–13,unresolved,Same origin as 001-A. No protection pooling.,06 / PMO
+008,Unknown,B4a-OPP-008|B4b-REQ-008|B4b-LNK-008-A,"400G ZR+ incumbent, extra pairs unknown",A26–27|T14,unresolved,Selected Ciena scope closed. No separate uncommitted exception.,06 / PMO

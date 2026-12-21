@@ -1,0 +1,6 @@
+﻿id,type,statement,unit,source_ids,limitations
+M-A,model assumption,"Classify a purchase only with complete key, uncommitted decision rights and a verified usable window.",Screening rule only,INT01|INT07,No presumption that absent records indicate closure.
+M-B,model assumption,"Compare no-growth, then ordinary growth, then traced AI on the same assets, failure plan and slot envelope.","Gbit/s by direction, slot and state",RFC4202|RFC4426|INT02,Order of attribution is explicit. No evidence of actual traffic.
+M-C,model assumption,Synthetic 400 Gbit/s × 0.29 usable fraction. Test ±0.000001 Gbit/s. Duplex pair has two terminals only for one unregenerated equipped segment.,Gbit/s and physical ends,INT02|CALC,Boundary only. Independent from reported SURF traffic growth.
+M-D,hypothesis,"Existing private-label supply, a funded refresh or reuse could cover a future line.",Net accepted units and group margin unknown,Z22|S081|NLpeer|INT06,No assignable probability or invoice history.
+M-E,hypothesis,Two Finnish builds could share an egress. Count no additional line before physical and commercial separation.,"Project IDs, no quantity inference",B4a-SRC-L14|B4a-SRC-L17|INT04,Physical duplication unknown.
