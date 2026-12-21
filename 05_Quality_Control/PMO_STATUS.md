@@ -2,7 +2,7 @@
 
 **21 December 2026 · Confidential · A7 and B7 reviewed provisionally · Partner decisions pending**
 
-[Critical evidence review v002](RESEARCH_GAP_REVIEW_v002/REVIEW.md) · [Public and internal research briefs](RESEARCH_GAP_REVIEW_v002/RESEARCH_QUEUE.csv) · [Controls and open approvals](RESEARCH_GAP_REVIEW_v002/CONTROL_ACTIONS.csv). The 108 unresolved interim items map to 55 briefs. Eight further briefs address later decisions. B01 and C07 flag conflicting SURF term descriptions. Keep the expiry and call-off dates unverified pending documentary reconciliation.
+**[Eight follow-up reviews reconciled](Gap_Review_v002_Reconciliation/REVIEW.md)** · [Current brief status](../03_Registers/GAP_REVIEW_STATUS.csv) · [Controls](Gap_Review_v002_Reconciliation/CONTROL_DISPOSITION.csv) · [Transfer checks](Gap_Review_v002_Reconciliation/HANDOFFS.csv) · [Source checks](Gap_Review_v002_Reconciliation/ORIGINAL_CHECKS.csv). All 36 High briefs remain unresolved at decision level. The [original 63 briefs](RESEARCH_GAP_REVIEW_v002/RESEARCH_QUEUE.csv) are preserved. C07 is resolved only for the published term of three years plus one optional year. Actual exercise and a new purchase remain unproved. Use 24.0 dB for anonymous receiver E and transmitter C. Exclude the disputed June advance splits. Hold live B6 to B7 transfers pending identity and cash reconciliation. See [model controls](../04_Financial_Models/GAP_REVIEW_CONTROLS.md) and PMO-030 through PMO-032. Publication changes no approval or gate.
 
 [Integrated review](WAVE8_REVIEW/REVIEW.md) · [Decision brief](WAVE8_REVIEW/DECISION_BRIEF.pdf) · [Model reconciliation](WAVE8_REVIEW/MODEL_RECONCILIATION.md) · [Findings](WAVE8_REVIEW/FINDINGS.csv) · [Decision sequence](WAVE8_REVIEW/PARTNER_DECISIONS.csv)
 

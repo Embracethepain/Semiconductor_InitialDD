@@ -1,5 +1,7 @@
 # InnoLight | Which evidence could change the decision?
 
+> **Subsequent PMO reconciliation** · [Read the eight returns together](../Gap_Review_v002_Reconciliation/REVIEW.md). This review and its PDF, HTML and queue are the pre-submission record. C07 is now resolved for the advertised term only. Read B01 and B02 as open questions on actual dates, rights and a distinct purchase. [Current brief status](../../03_Registers/GAP_REVIEW_STATUS.csv)
+
 **Independent PMO gap review v002 · 21 December 2026 · Confidential · Evidence cutoff 19 December 2026 · Project snapshot 5107817**
 
 [Full review and 63 briefs (PDF)](GAP_REVIEW.pdf) · [Interactive review (download and open)](GAP_REVIEW.html) · [Research queue](RESEARCH_QUEUE.csv) · [Ready-to-use research prompts](RESEARCH_PROMPTS.md)
@@ -33,7 +35,7 @@ Three apparent supports should be excluded. The original Yuanjie preference was 
 
 The [B7 population](../../02_Research/B7/v001/EXHIBITS/E12.2_population.csv) reconciles 46 project entries to 45 purchase records. Of these, 38 are conditional and seven excluded. None of the eight detailed reviews passes G06–08 or has G09 clearance. The sample says little about private purchases outside it. Treating zero admissions as zero market demand would be as unsound as treating 38 holds as a pipeline.
 
-**A timing contradiction affects the first search.** The [B7 report](../../02_Research/B7/v001/REPORT.md), B4a-SRC-C33 and B3-07 describe three initial years and one optional year. The [Wave 8 summary §3](../WAVE8_REVIEW/REVIEW.md) says four years with an extension option. That wording risks adding a second extension year. Before relying on any date, reconcile TN-484390 §§5–6, commencement, actual exercise and the last permissible call-off. Neither the August 2027 nor August 2028 anniversary demonstrates a purchase. The original review remains preserved. See B01 and C07.
+**The published duration is reconciled.** The original Wave 8 wording suggested a possible fifth year. The [corrected Wave 8 summary §3](../WAVE8_REVIEW/REVIEW.md), [B7 report](../../02_Research/B7/v001/REPORT.md) and TN-484390 agree on three initial years plus one optional year. TED 537336-2024 identifies the award. Establish actual commencement, exercise and the last permissible call-off separately. Neither the August 2027 nor August 2028 anniversary demonstrates a purchase. See B01 and C07.
 
 For SURF, the EUR40m ceiling, completed core work and reported 17 of 46 metro sites can all coexist with fully placed equipment orders. The earlier 55-site plan has a different scope. Check remaining rights, invoice aliases and 017 overlap before exploring the P02 part. The cited P03 OSFP does not fit directly into that QSFP-DD800 port. A different part requires fresh evidence. Existing independent optics also mean a case for pluggables cannot establish savings from switching to InnoLight. Newport is a separate service case and EXATEL is a selection precedent. They create no additional revenue in the SURF comparison.
 

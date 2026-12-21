@@ -1,0 +1,246 @@
+﻿Review,Table within v001,Local ID,Level,Read proposition with verdict,Submitted verdict,Source or test IDs
+1,VERDICTS,O1,component,Management characterized 2027 orders as definite POs,supported,P01 P02 P03
+1,VERDICTS,O2,component,A7 presents populated orders or A3 presents 22 order lines,contradicted,R10 R13
+1,VERDICTS,O3,component,Net enforceable H1 population is known,unresolved,J01 R27
+1,VERDICTS,O4,component,"Cancellations, duplicates, reschedules and penalties identified by line",unresolved,P03 P04 P05 J01
+1,VERDICTS,O5,component,An order remains profitable after service and displacement,unresolved,J01 R24 P13
+1,VERDICTS,T01,component,A latest safe start and remaining fallback time can be dated,unresolved,J05 R14
+1,VERDICTS,N1,component,Need is bounded by released grade and week,unresolved,J02 R19
+1,VERDICTS,C1,component,Protection activity exists at company level,supported,P06 P09 P10 P11 P12
+1,VERDICTS,C2,component,The 2018 Yuanjie preference itself protects this order,contradicted,P15
+1,VERDICTS,C3,component,Industry bookings alone are enough to identify an exposed company line,contradicted,P16 P19 J07
+1,VERDICTS,C4,component,Joint unclaimed cover is bounded,unresolved,J03 R09 R18
+1,VERDICTS,C5,component,All transfers can be linked structurally to annual sensitivities,supported,R11 R12
+1,VERDICTS,T02a,component,Shortage survives maximum coverage with L above zero,unresolved,J02 J03 J04
+1,VERDICTS,T02b,component,S0 covers the line with U equal to zero,unresolved,J02 J03 J04
+1,VERDICTS,T03,component,Additional lasers raise on-time accepted modules under identical constraints,unresolved,J04 J10 R22
+1,VERDICTS,T04,component,The remedy protects the upper residual by the required date,unresolved,R18 R19 J05
+1,VERDICTS,A1,component,An incremental M01 amendment is executable and priced,unresolved,R26 J06
+1,VERDICTS,A2,component,Independent M02 backup is qualified and available on time,unresolved,P17 P19 P20 P21 J05
+1,VERDICTS,A3,component,New Iwate ramp announced for delivery in H1 2027,contradicted,P20 P20E
+1,VERDICTS,V1,component,Delayed collection justifies the full value of permanent loss,contradicted,P12 J08
+1,VERDICTS,V2,component,Attributable dated cash improves over the strongest feasible fallback,unresolved,J06 P04 R15
+1,VERDICTS,T05,component,A numeric fixed pre-fee ceiling is justified,unresolved,J06 R14 R15
+1,VERDICTS,T06,component,"Advance, refund or per-unit premium can be translated to a price",unresolved,P22 J06
+1,VERDICTS,T07,component,Recurring loss duration supports paying for speed,unresolved,J09 J06
+1,VERDICTS,T08a,component,Weekly equality passes corrected A6,contradicted,R07 R14 R15 R28
+1,VERDICTS,T08,component,Funding and downside authority established,unresolved,J12 R15
+1,VERDICTS,T09,component,"Priority, performance and cure are enforceable in shortage",unresolved,R18 P22
+1,VERDICTS,T10,component,Cash actually realized can be attributed to protection,unresolved,J06 R21
+1,VERDICTS,W8,component,Submissions carry a live release or commitment authority,contradicted,R03 R04 R05 R06 R29
+1,VERDICTS,D1,component,A decision-relevant shortage is demonstrated,unresolved,J01 J04 J05 J06
+1,VERDICTS,L01,brief,First profitable order and expiry,unresolved,J01 J05
+1,VERDICTS,L05,brief,Residual shortage at actual bottleneck,unresolved,J02 J03 J04
+1,VERDICTS,L16,brief,Price of speed versus existing rights,unresolved,J05 J06 J08 J09
+2,VERDICTS,T00,component,"An eligible case can be matched across 01, 02 and 03",unresolved,C01|B1|B3|R10|R12
+2,VERDICTS,T01,component,"Group uses several sources, stock and prepayments",supported,H82|S036|HK11|LZ1
+2,VERDICTS,T02,component,"Chengdu successor legal code confirmed, historic seller flows identifiable",supported,C03|ID24|LY4|LY5
+2,VERDICTS,T03,component,2018 Yuanjie preference survives or creates a 15% output floor,contradicted,Y8|C04
+2,VERDICTS,T04,component,Reported 2019 framework or NRE itself supplies a continuing 2027 call,contradicted,YI
+2,VERDICTS,T05,component,June balances cross-foot to HK prepayments at displayed precision,supported,S081|H45|C06
+2,VERDICTS,T06,component,June ageing narrative and top five reconcile to displayed current advances,contradicted,S081|H45
+2,VERDICTS,T07,component,Every supplier prepayment necessarily converts into product or refund,contradicted,YI
+2,VERDICTS,T08,component,CNY852.7471m Shijia November 30 headline and >28.8m threshold on same basis,supported,CN18|CN17|S5|C10
+2,VERDICTS,T09,component,All four order rows are unconditional and fixed by month,contradicted,CN18
+2,VERDICTS,T10,component,Yuanjie converted output is physical 100mW supply,contradicted,Y10|LY5|C11
+2,VERDICTS,T11,component,Yunling 56 GBd project establishes 200G per lane production,contradicted,W2
+2,VERDICTS,T12,component,Iwate announced wafer mass production covers 2027,contradicted,OF2|OF4|OF5|M3
+2,VERDICTS,T13,component,AXT group supplies or has contracts with multiple candidates,supported,C08|LAXC|LAXL|W2|AXQ
+2,VERDICTS,T14,component,Lumentum only has a refund in every disruption,contradicted,LAXL|C13
+2,VERDICTS,T15,component,Peer weighted promise assures a positive 100mW minimum,contradicted,PEER|INQ|PER
+2,VERDICTS,T16,component,Unreserved on-hand stock covers the week,unresolved,S081|S034|C06
+2,VERDICTS,T17,component,An existing no-cost exchange makes extra coverage unnecessary,unresolved,C05|R11|M4|M5
+2,VERDICTS,T18,component,Current advances are collectible or protected after default,unresolved,H45|S081|YI
+2,VERDICTS,T19,component,Physical replacement is timely after concurrent outage and claims,unresolved,C08|C09|R11|R12
+2,VERDICTS,T20,component,EML tightness and a separate upstream permit incident have occurred,supported,LZ3|LAXP|H82
+2,VERDICTS,T21,component,Shijia first two project years are firm 2027 and 2028 quarterly supplies,unresolved,CN17|S14|M1
+2,VERDICTS,A1-01,component,Exact order has an enforceable grade-week minimum,unresolved,H82|LZ1|R11
+2,VERDICTS,A1-02,component,Current and long advances agree by supplier and security,unresolved,LQ1|S081|H45|S034
+2,VERDICTS,A1-03,component,Advance performance converts to accepted delivery or recovery,unresolved,C06|YI
+2,VERDICTS,A1-04,component,A distinct current Yuanjie successor exists,unresolved,Y8|Y9|YI|Y14|Y15
+2,VERDICTS,A1-08,component,D or an intermediary matches the actual manufacturer,unresolved,H82|C03
+2,VERDICTS,A1-09,component,Actual incidents quantify impact and remedy on this line,unresolved,LZ3|LZ2|H82|S036
+2,VERDICTS,A1-10,component,Buyer invoices validate Q1 timing and subsequent purchases,unresolved,ID24|LY4|LY5|Y10
+2,VERDICTS,A3-03,component,Uncommitted saleable supply is measurable,unresolved,C07|W2|Y10
+2,VERDICTS,A3-04,component,Shijia orders consume or release known incremental slots,unresolved,CN18|CN17|C10
+2,VERDICTS,A3-05,component,Domestic expansion translates to approved units,unresolved,Y13|Y2P|W2|S14
+2,VERDICTS,A3-06,component,Overseas merchant release covers the build,unresolved,C14|ON1|ON2|OS3
+2,VERDICTS,A3-07,component,Approved backup survives shared failure,unresolved,C08|AXQ|W2
+2,VERDICTS,A4-02,component,Operative priority survives competing calls and default,unresolved,C09|C13|H82
+2,VERDICTS,L03,brief,Matched signed and inventory protection,unresolved,H82|LZ1|R11
+2,VERDICTS,L04,brief,"Prepaid protection, loss or recovery quantified",unresolved,C06|YI
+2,VERDICTS,L13,brief,Quarterly uncommitted good supply by grade and site,unresolved,C07|W2|Y10
+2,VERDICTS,L14,brief,Backup remains independent and on time,unresolved,C08|AXQ|W2
+2,VERDICTS,L15,brief,Priority and physical replacement survive actual shortage,unresolved,C09|C13|H82
+3,EXHIBITS/Brief_verdicts,L02,brief,Usable released parts per firm order,unresolved,C01 C02 C03 C04
+3,EXHIBITS/Brief_verdicts,L06,brief,DR8 worst-lane split,unresolved,C06 C14
+3,EXHIBITS/Brief_verdicts,L07,brief,FR4 completed sets,unresolved,C07 C15
+3,EXHIBITS/Brief_verdicts,L08,brief,200G EML and switch timing at conservative yield,unresolved,C08 C09 C10 C16
+4,VERDICTS,T01,component,Reported parent H1 and group H1 to Q3 cash bridges tie,supported,C01–03 B01–25
+4,VERDICTS,T02,component,Group equivalents are a parent draw balance,contradicted,C01–03 C13 CAP-I07 RED-W18
+4,VERDICTS,T03,component,Confirmed opening and daily unrestricted cash by payer,unresolved,C01–03 C22 CASH_MAP POST_SEP
+4,VERDICTS,T04,component,"Lawful net routes, FX and hedge cost by value date",unresolved,C04 C21 LAW-01–30 RT01–24
+4,VERDICTS,T05,component,Unused credit and guarantee authority count as opening cash,contradicted,C17 C14
+4,VERDICTS,T06,component,"Issued count, gross and indicative two-tranche net reconcile",supported,C05–07 H_ISSUE
+4,VERDICTS,T07,component,Implementation delegation permits unilateral change of purpose,contradicted,C15 C16 LAW-06–09
+4,VERDICTS,T08,component,"December receipts, mandate residuals and first usable dates established",unresolved,C05–07 C15–18 LAW-01–09
+4,VERDICTS,T09,component,June capital book net of prior advances and Q3 payments is known at cutoff,unresolved,C08 K10–14 CAP-U rows
+4,VERDICTS,T10,component,Plan I cancellation requires another purchase-price debit,contradicted,CAP-B01–06c CAP_trades
+4,VERDICTS,T11,component,All Jones consideration fits Q3 investment payments alone,contradicted,CAP-J01–05 K09
+4,VERDICTS,T12,component,"All dividends, LPs, buybacks, registered capital and other calls roll to a dated maximum",unresolved,C09 C14 CAP-D B I LP U A02 A03 A06
+4,VERDICTS,T13,component,September carrying value fixes redemption amount and date,contradicted,C19 C20 RED-11–15 RED-W01–14
+4,VERDICTS,T14,component,"Net backstop and upstream cash after consents, minority and taxes established",unresolved,RED-01–20 RED-W01–20 R1–7 LAW-24–28
+4,VERDICTS,T15,component,Q3 operating cash after long asset purchases turned positive,supported,C10–12 OC08–09
+4,VERDICTS,T16,component,Conversion improvement is repeatable at the payer,unresolved,C10–12 K15–20 A05
+4,VERDICTS,T17,component,Weekly equality after floor satisfies the control,contradicted,C23 PJ21 C04 PJ24 Access B19 PJ10 §4
+4,VERDICTS,T18,component,"All payer lows clear first 13 weeks, 61 months and tails",unresolved,C22 C23 A04–08 WEEK_13 MONTH_61 TAIL
+4,VERDICTS,T19,component,Executable single or staged incremental draw and loss limit established,unresolved,C21–23 A09 HEADROOM MODEL/frontier.py
+4,VERDICTS,T20,component,A matched joint case qualifies for 08,unresolved,C22–23 PJ10 §§3–4 PJ21 C04–05
+4,VERDICTS,F01,brief,Deployable liquidity at payer on required dates,unresolved,T01–05 T17–20
+4,VERDICTS,F02,brief,Usable uncommitted H proceeds by purpose,unresolved,T06–08
+4,VERDICTS,F03,brief,Unavoidable commitments and peak concurrent use,unresolved,T09–12
+4,VERDICTS,F04,brief,Redemption and legally distributable cash to parent,unresolved,T13–14 R1–7
+4,VERDICTS,F05,brief,Sustainable cash conversion after recurring investment,unresolved,T15–16
+5,EXHIBITS/15_verdicts,T01,component,The historical sample reconciles,supported,INT04|INT05|INT06|INT07
+5,EXHIBITS/15_verdicts,T02,component,Count 004 as a second purchase automatically,contradicted,B4a-SRC-L14|B4a-SRC-L17|INT04
+5,EXHIBITS/15_verdicts,T03,component,At least one supplied record passes the actionable-lot test,contradicted,INT04|INT05|INT07|NLjan|UKpdf|B2-SRC-023
+5,EXHIBITS/15_verdicts,T04,component,Framework has three initial years and one possible extra year,supported,TNprior|B4a-SRC-C33|TED537336-2024|INT02|INT09|INT07|INT11
+5,EXHIBITS/15_verdicts,T05,component,"Signature fixes expiry, last order and service end",contradicted,B4a-SRC-C33|EUorig
+5,EXHIBITS/15_verdicts,T06,component,Framework capacity or rollout counts establish available units,contradicted,B4a-SRC-C33|NLjan|NLpeer|B7-SRC-003|B7-SRC-004
+5,EXHIBITS/15_verdicts,T07,component,Initial SURF technology and core equipment choice remains contestable,contradicted,B4a-SRC-C22|NLjan|NLaug|NLjun
+5,EXHIBITS/15_verdicts,T08,component,Successor or existing channel still has an actionable right,unresolved,B4a-SRC-C33|EUorig|NLact|NL2024|TEDsurf
+5,EXHIBITS/15_verdicts,T09,component,017 justifies counting the same European service again,contradicted,B4a-SRC-C12|B4a-SRC-C29|B4b-SRC-HS
+5,EXHIBITS/15_verdicts,T10,component,Current M0 coverage has been ruled out,unresolved,Z22|S081|INT06|INT07
+5,EXHIBITS/15_verdicts,T11,component,Reported Newport wavelength tranche has been delivered,supported,B4b-SRC-NW|B4a-SRC-L01|B4a-SRC-L02|STORY|UKpdf
+5,EXHIBITS/15_verdicts,T12,component,"Nebius, Neos and Vantage are three independent terminal buyers",contradicted,UKpdf|TABLE|WAVE|B4a-SRC-L03
+5,EXHIBITS/15_verdicts,T13,component,A separate Slough or Docklands component decision remains,unresolved,UKpdf|UKprod|B4b-SRC-NW
+5,EXHIBITS/15_verdicts,T14,component,EXATEL’s original WL5n selection remains open,contradicted,B2-SRC-023|PLnetwork|B4b-SRC-X3|B4a-SRC-E06|B4a-SRC-E07
+5,EXHIBITS/15_verdicts,T15,component,The AI contract or platform request proves an open optical component purchase,contradicted,B2-SRC-007|B3-SRC-EN05|B4a-SRC-N04|B4a-SRC-N14
+5,EXHIBITS/15_verdicts,T16,component,Number of diverse routes determines pairs or automatic 1+1,contradicted,RFC4202|RFC4426|UKprod|UKpdf
+5,EXHIBITS/15_verdicts,T17,component,An AI-specific protected shortfall or compulsory replacement is quantifiable,unresolved,INT05|INT07|RFC4202|RFC4426
+5,EXHIBITS/15_verdicts,T18,component,Exact 116 Gbit/s at 29% of 400 requires two units,contradicted,INT02|CALC
+5,EXHIBITS/15_verdicts,T19,component,Specific part is released on both terminals,unresolved,S081|B4a-SRC-C27|NLpeer
+5,EXHIBITS/15_verdicts,T20,component,An independent G09 release is recorded,contradicted,INT03|INT07|INT08|INT09
+5,EXHIBITS/15_verdicts,T21,component,TED 537349-2024 supports SURF,contradicted,B4b-SRC-TG|TED|TED537336-2024|TE2
+5,EXHIBITS/15_verdicts,T22,component,The award dates alone settle compliance with the notice’s standstill,unresolved,B4a-SRC-C33|TED537336-2024|TNprior
+5,EXHIBITS/15_verdicts,B01,brief,A distinct future SURF call-off or freeze exists under operative terms,unresolved,TNprior|B4a-SRC-C33|NLjan|NLjun|NLpeer|B7-SRC-003|TEDsurf
+5,EXHIBITS/15_verdicts,B02,brief,019 has an identifiable remaining component decision maker,unresolved,B4a-SRC-C33|B7-SRC-006|NLjan|INT07
+5,EXHIBITS/15_verdicts,B03,brief,A new purchase would add to current commercial coverage,unresolved,Z22|S081|INT06|INT07|B4a-SRC-C12
+5,EXHIBITS/15_verdicts,B04,brief,Specific seller and plant can lawfully supply through a permitted route,unresolved,EUorig|NL2012|NLact|B4a-SRC-C33
+5,EXHIBITS/15_verdicts,B09,brief,Any held service supports positive net AI terminal pairs,unresolved,RFC4202|RFC4426|UKpdf|INT05|CALC
+5,EXHIBITS/15_verdicts,P02,brief,Either Newport leg has a separate unawarded terminal lot,unresolved,B4b-SRC-NW|STORY|UKpdf|TABLE|UKprod
+6,CLAIMS,D01,component,A distinct unlocked purchase can be verified from review 05,unresolved,R06 B7 UP
+6,CLAIMS,D02,component,45 historical purchase keys include 38 conditional and 7 excluded. Eight have detailed reviews. Zero G09 releases.,supported,B7 PM
+6,CLAIMS,D03,component,"SURF B.V. signed and pays under a network framework won by Nomios Netherlands B.V. Software, maintenance and support are in scope.",supported,B4a-SRC-C33 B7-SRC-005
+6,CLAIMS,D04,component,The notice supports a four-year initial term plus another year.,contradicted,B4a-SRC-C33 GAP PM
+6,CLAIMS,D05,component,SURF chose independent Salumanus OpenZR+ with Nomios coordinating purchases and lifecycle. First core and border equipment reported purchased 15 Jan 2026. Quanza covers NOC and 24/7 monitoring.,supported,B7-SRC-006 B4a-SRC-C22 B4a-SRC-C24 B4a-SRC-C23
+6,CLAIMS,D06,component,General transponder removal is incremental savings from replacing Salumanus on the selected IP-over-DWDM architecture.,contradicted,B7-SRC-006 B4a-SRC-C24
+6,CLAIMS,D07,component,"The exact current supported optical code, net paid price and remedies can be established.",unresolved,B4a-SRC-C33 B7-SRC-006 B4a-SRC-C22 pl1 B6-SRC-002
+6,CLAIMS,D08,component,Production milestones identify uncommitted unit demand.,contradicted,B7-SRC-001 B7-SRC-002 B7-SRC-003 B7-SRC-004
+6,CLAIMS,T01,component,Issuer offers 400G ZR+ QSFP-DD and describes supplier and product-code approvals.,supported,H82 S081 B6-SRC-001
+6,CLAIMS,T02,component,An orderable P02 pair supports the matched native 400GE configuration in both actual hosts.,unresolved,S081 H82 report B1-S29 B1-S30 B7-SRC-007
+6,CLAIMS,T03,component,PTX10002-36QDD at Equinix AMS7 and Nikhef establishes both hosts of a new lot.,contradicted,B7-SRC-001 B7-SRC-002 B7-SRC-003 B7-SRC-006 ptx8
+6,CLAIMS,T04,component,P03 OSFP inserts directly in the cited PTX10002-36QDD QSFP-DD800 port.,contradicted,B4a-SRC-C27 ar8 S081 B1-S19
+6,CLAIMS,T05,component,An aggregated 2×400GE or 8×100GE setup proves native single-client 800GE operation.,contradicted,B1-S19 B1-S23
+6,CLAIMS,T06,component,"The proposed wavelength passes the actual power, spectrum and thermal budget.",unresolved,B1-S29 report B4a-SRC-C27
+6,CLAIMS,T07,component,"OIF Table 1 Rx E and Tx C is 24.0 dB. Only B1 D9 differs, by +0.3 dB in B1.",supported,B1-S23 WB R06-M
+6,CLAIMS,T08,component,Anonymous protection means establish vendor-specific tail performance.,contradicted,B1-S67 B1-S23
+6,CLAIMS,T09,component,"Named pair meets BER, restart, return rate and uptime commitments.",unresolved,B1-S67 B1-S30 B7
+6,CLAIMS,T10,component,"The strongest documented host-brand comparison is JCO400-QDD-ZR-M 740-157138, conditional on path and release.",supported,report licpdf B4a-SRC-C27 ptx8
+6,CLAIMS,T11,component,Third-party PTX support and thermal liability transfer to the OEM automatically.,contradicted,B4a-SRC-C27 ptx8 licpdf
+6,CLAIMS,S01,component,The 1.367 million Q1 group capacity gap represents available P02 production.,contradicted,H82 S081
+6,CLAIMS,S02,component,"A named seller will deliver allocated spares, escalation, warranty and replacement within service limits.",unresolved,H82 S081 B4a-SRC-C22 UP
+6,CLAIMS,S03,component,"Qualification, allocation and delivery finish before the binding deadlines.",unresolved,B7 B7-SRC-001 PRC
+6,CLAIMS,L01,component,Nomios award automatically gives another supplier direct tender or substitution rights.,contradicted,B4a-SRC-C33 B7-SRC-005 B7-SRC-006 aw aw2 euukp GPA
+6,CLAIMS,L02,component,"A lawful chain from nominated seller and original factory to NL installation, remote support and return is demonstrated.",unresolved,H82 S081 B4a-SRC-C33 B7-SRC-006 PRC SG ecguard ecup
+6,CLAIMS,L03,component,"EU and Dutch sanctions, product conformity, security and data permissions clear this route.",unresolved,ecs EM RO crra GDR B4a-SRC-C33
+6,CLAIMS,L04,component,"Zhongji Innolight Co., Ltd. (Innolight) appears in the June §1260H notice.",supported,FR-2026-11571 H82 FR-2026-22840 FR-2026-25537
+6,CLAIMS,L05,component,The designation alone bans Dutch or ordinary private US sales globally.,contradicted,FR-2026-11571 H82 B1-S83 B2-SRC-031 2-902
+6,CLAIMS,L06,component,DoD direct and included-goods restrictions have distinct statutory dates.,supported,B1-S83 B1-S84 B2-SRC-031
+6,CLAIMS,L07,component,The proposed equipment and laboratory route has FCC clearance.,unresolved,2025-14970 2025-16285 2-902 2-906 2-948 2-949 2-951 2-960 15-101 2-903 FR-2026-18535
+6,CLAIMS,L08,component,"Complete US party, end-use, export and re-export eligibility has been established.",unresolved,OF1 OF2 US-744-4 US-744-7 B3-SRC-LR09 US-EAR US-744 FR-2026-22793
+6,CLAIMS,L09,component,Bounded public-name text scan found two unrelated SURF matches and no other query hits in four snapshots.,supported,OF1 OF2 US-744-4 US-744-7
+6,CLAIMS,V01,component,A verified buyer preference would change the award to InnoLight.,unresolved,B4a-SRC-C33 B7-SRC-006 B7
+6,CLAIMS,V02,component,Salumanus marketing supplies a reliable annual energy saving and purchase price for 019.,contradicted,B6-SRC-002 B7-SRC-006 R06-M
+6,CLAIMS,V03,component,A material independent supply advantage could justify switching even at equal hardware price.,unresolved,B7-SRC-005 B7-SRC-006 H82 B7
+6,CLAIMS,C01,component,Nomios already has a documented coordination role in the incumbent route.,supported,B4a-SRC-C33 B7-SRC-006 UP
+6,CLAIMS,C02,component,"A new partner right or net benefit is demonstrated over M0 direct, resale and embedded coverage.",unresolved,B6-SRC-001 UP B7-SRC-006 B7
+6,CLAIMS,M01,component,Equal underlying price and service with positive switching burden produces higher buyer cost absent an offset.,supported,R06-M
+6,CLAIMS,M02,component,"An added fee buys value with no change in rights, costs, risks or timing.",contradicted,R06-M
+6,CLAIMS,V04,component,A different 800G sizing example or generic supplier lead time establishes price or availability on this lot.,contradicted,eg2 eg3 GAP
+6,CLAIMS,M03,component,A late bid can be recovered solely by lowering price after a binding freeze.,contradicted,R06-M B7
+6,CLAIMS,B05,brief,An orderable P02 pair is supportable on the actual route by freeze.,unresolved,S081 report B4a-SRC-C27 B1-S29 B7
+6,CLAIMS,B07,brief,A named production pair meets field reliability and protection limits.,unresolved,B1-S23 B1-S67 B7
+6,CLAIMS,B08,brief,Commercial units and service are deliverable in time.,unresolved,H82 S081 B7
+6,CLAIMS,B11,brief,A verified buyer-valued switching advantage clears the award test.,unresolved,B4a-SRC-C33 B7-SRC-006 B7 R06-M
+6,CLAIMS,B15,brief,US constraints permit the actual transaction and test path.,unresolved,FR-2026-11571 B1-S83 B2-SRC-031 2-902 2-906 2-903
+6,CLAIMS,B16,brief,"Procurement, origin, export, re-export, end use and services all pass.",unresolved,B4a-SRC-C33 aw2 PRC ecguard US-EAR
+6,CLAIMS,B18,brief,Partner adds net value over M0 for this obligation.,unresolved,B7-SRC-006 UP R06-M
+7,CLAIMS,T01,component,The snapshot provides no admitted 05/06 line or independent G09 for any of the 45 keys.,supported,R01 R02 R04 R05 R06
+7,CLAIMS,T02,component,"One incremental, timely, supported terminal lot and seller can be matched.",unresolved,R04 R05 B4a-SRC-C33 B7-SRC-006 B7-SRC-003 B4b-SRC-NW B2-SRC-023
+7,CLAIMS,T03,component,The four-year estimate permits an additional fifth year that justifies repeat demand.,contradicted,B4a-SRC-C33 R02 R08
+7,CLAIMS,T04,component,A matched binding sell-in converts to a known net receipt.,unresolved,H82 R05 S081
+7,CLAIMS,T05,component,Reported gross margin measures incremental after-tax cash on a winning pair.,contradicted,S081 H45 B6-SRC-005 R03 R05
+7,CLAIMS,T06,component,"M1, M2 or M3 beats continuing M0 and every other feasible route.",unresolved,R03 R05 R06 R08 B6-SRC-001 B7-SRC-006
+7,CLAIMS,T07,component,Independent binding follow-on quantities and delivery slots exist.,unresolved,R04 R05 R07 B6-SRC-005 S034 H82
+7,CLAIMS,T08,component,Level parity and one-order calculations reproduce the 20 timing cells.,supported,R03 R05 R06 R07 R08 R09
+7,CLAIMS,T09,component,The positive 104-pair result is achievable within a 100-pair pool at the stated half retention.,contradicted,B6-SRC-002 PL B6-SRC-003 R08 R09
+7,CLAIMS,T10,component,The service headroom and latest first-date thresholds hold for the specified cash shapes.,supported,R03 R07 R08 R09
+7,CLAIMS,T11,component,Incremental consolidated FCFF can be remitted to the parent and funded on the required dates.,unresolved,R03 R06 R08
+7,CLAIMS,T12,component,Four B6 Pass flags alone certify identical products and complete live paths.,contradicted,R06 R08 R09
+7,CLAIMS,T13,component,Two scaled transfers tie by date and both PV comparisons with a single fee.,supported,R06 R07 R08 R09
+7,CLAIMS,T14,component,A complete tail can overturn the ranking even when the candidate beats M0.,supported,R03 R06 R08 R09
+7,CLAIMS,T15,component,One paid result would change an actual sourcing decision before freeze.,unresolved,B7-SRC-006 S081 R04 R07 R08
+7,CLAIMS,T16,component,The proposed stage figures establish an approved or maximum credible gross loss.,contradicted,R07 R08 R09
+7,CLAIMS,T17,component,A positive manual Pilot B25 authenticates its source.,contradicted,R06 R07 R08 R09
+7,CLAIMS,B12,brief,Incremental after-tax seller and group contribution is established.,unresolved,T02 T04 T05 T06 T11
+7,CLAIMS,B13,brief,Independent repeat releases sustain positive incremental value.,unresolved,T07 T08 T09 T10 T14
+7,CLAIMS,B14,brief,A paid trial has a demonstrable economic basis on the current record.,unresolved,T12 T13 T15 T16 T17
+8,Verdicts,T01,component,The prior 01–07 outputs were available here,contradicted,I02
+8,Verdicts,T02,component,The tracker permits live reliance on A7 and B7,contradicted,I01 I07
+8,Verdicts,T03,component,Supply mitigation and overseas coherent capability predate this proposal,supported,P01 P02 P03 P04
+8,Verdicts,T04,component,A zero starting business on both sides is defensible,contradicted,P01 P02 P08
+8,Verdicts,T05,component,H1 advance narrative can be added to tabulated balances,contradicted,P11 P12
+8,Verdicts,T06,component,All three baselines are costed and authorized,unresolved,U01 P08
+8,Verdicts,T07,component,An uncovered profitable order needs laser intervention,unresolved,P01 P23 I03
+8,Verdicts,T08,component,The 12 variants contain a direct REQ-07 mapping,contradicted,I03 I05 P05
+8,Verdicts,T09,component,The Dutch notice establishes four firm years plus an extra year,contradicted,P06 I07
+8,Verdicts,T10,component,A contestable incremental paid coherent line exists,unresolved,P02 P06 P07 I04
+8,Verdicts,T11,component,A complete joined sale and cash stream is identifiable,unresolved,U02 I03 I04
+8,Verdicts,T12,component,64 hours are approved free capacity,contradicted,I06 I07
+8,Verdicts,T13,component,Weekly resources fit without value-destructive displacement,unresolved,U03 I06
+8,Verdicts,T14,component,Best other use is priced and feasible,unresolved,U01 U03
+8,Verdicts,T15,component,All six group margins and parent flows are measurable,unresolved,U02 U05 P21
+8,Verdicts,T16,component,An identical renewable free exchange beats the same performance with a positive fee,supported,M02 I03
+8,Verdicts,T17,component,Manual Pilot status proves economic eligibility,contradicted,I07 M03
+8,Verdicts,T18,component,Weekly equality is acceptable,contradicted,I07 M01
+8,Verdicts,T19,component,Group cash establishes transferable project funding,contradicted,P09 P10 P14 P19
+8,Verdicts,T20,component,All payer floors and simultaneous calls clear,unresolved,U04 P13 P17 P18 P21
+8,Verdicts,T21,component,"Gross exposure, peak deficit, recourse and exit loss meet limits",unresolved,U04 U05 P20 P21
+8,Verdicts,T22,component,"Approved hurdle, materiality and delegation apply to this case",unresolved,P22 U05
+8,Verdicts,T23,component,Joint outperformance survives credible downside,unresolved,U01 U02 U03 U04 U05
+8,Verdicts,T24,component,Supplied timing and manual-transfer controls are reproducible,supported,M02 M03
+8,Verdicts,X01,brief,X-03 feasible weekly optimum and net interaction,unresolved,I03 I04 I05 I06 U02 U03
+8,Verdicts,X02,brief,X-04 forward baseline and next-best alternative,unresolved,P01 P02 P08 U01
+8,Verdicts,X03,brief,X-05 investment criteria and full loss capacity,unresolved,P20 P21 P22 U04 U05
+3,EXHIBITS/Test_register,T01,component,Selected firm line and unique route,unresolved,C01 C02 P06
+3,EXHIBITS/Test_register,T02,component,"Exact SKU, fab, process, line and site for incumbent and each alternate",unresolved,C03 C04 R07
+3,EXHIBITS/Test_register,T03,component,"Each DR8 CW grade and split on actual PIC, distinguish 800G from 1.6T",unresolved,C06 P07 P10
+3,EXHIBITS/Test_register,T04,component,"Exact one or two banks, each candidate wavelength, mux, split and isolator",unresolved,C07 P09 P11
+3,EXHIBITS/Test_register,T05,component,Matched pool by week and color plus one extra scarce unit,unresolved,C07 C09 C15
+3,EXHIBITS/Test_register,T06,component,"Exact 200G EML die, epitaxy lot, package, driver and firmware for each reach",unresolved,C08 P12 P13 P17
+3,EXHIBITS/Test_register,T07,component,Stored and incoming lots including reworked units,unresolved,C04 P03
+3,EXHIBITS/Test_register,T08,component,Exact new source or changed part and assembled module,unresolved,C08 C10 R14
+3,EXHIBITS/Test_register,T09,component,"Selected module, counterpart, host, DSP settings, connector, fiber and retiming mode",unresolved,C06 C07 C08 P10
+3,EXHIBITS/Test_register,T10,component,Named wafer to module production cohorts by grade and site,unresolved,C09 P19 P21
+3,EXHIBITS/Test_register,T11,component,"Stock, qualified replacement, changed site/part and redesign",unresolved,C10 P15 P18
+3,EXHIBITS/Test_register,T12,component,Matched order before and after additional lasers,unresolved,C09 C13 C15
+3,EXHIBITS/Method_verdicts,V01,component,Issuer reports shipped 1.6T DR8 and differentiates orders from guidance,supported,P02 P06
+3,EXHIBITS/Method_verdicts,V02,component,Q17 confirmed an installed 100 mW CW specification,contradicted,P04
+3,EXHIBITS/Method_verdicts,V03,component,The cited 2.1 dB is a DR8 transmitter allowance,contradicted,P10 P07
+3,EXHIBITS/Method_verdicts,V04,component,A8 description guarantees >100 mW across all four colors,contradicted,P11
+3,EXHIBITS/Method_verdicts,V05,component,The >10 million figure documents use of 200G EMLs,contradicted,P17
+3,EXHIBITS/Method_verdicts,V06,component,A3-09 arithmetic accounts for prior partial sets,supported,C13
+3,EXHIBITS/Method_verdicts,V07,component,Additional lasers necessarily increase accepted output,contradicted,C15 M05 M06
+3,EXHIBITS/Method_verdicts,V08,component,A change from 70 to 100 mW alone pays the ideal cost of doubling the split,contradicted,C14 M02
+3,EXHIBITS/Method_verdicts,V09,component,No actual case can be admitted from the supplied records,supported,C01 C17
