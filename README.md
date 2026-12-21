@@ -8,9 +8,15 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## Current decision
 
-**[Wave 10 approval and corrections](05_Quality_Control/Partner_Release_v005/README.md) · [Start C3](05_Quality_Control/Partner_Release_v005/LAUNCH.md) · 21 December 2026**
+**[Wave 11 approval and corrections](05_Quality_Control/Partner_Release_v006/README.md) · [Start C4](05_Quality_Control/Partner_Release_v006/LAUNCH.md) · 21 December 2026**
 
-C2 v001 is conditionally accepted. Keep Procurement and Sales accountable within existing functions under GC1. **C3 is the only ready assignment.** Use the [seven scoped inputs](05_Quality_Control/Partner_Release_v005/C3_SCOPE.csv) and [corrected hours control](04_Financial_Models/Controls_v005/HANDOVER.md). GC2 awaits C3 and C4. No staffing, file access or operational activity is approved.
+C3 v001 is accepted conditionally. **C4 is the only ready assignment.** Use the [six scoped inputs](05_Quality_Control/Partner_Release_v006/C4_SCOPE.csv), [approved models](04_Financial_Models/Controls_v006/HANDOVER.md) and current registers. GC1 retains existing owners and routine escalation. Both operational checks remain on hold. GC2 awaits C4 review. No KPI target, staffing or financial authority is conferred.
+
+## Earlier C2 and C3 decisions
+
+**[Wave 10 approval and corrections](05_Quality_Control/Partner_Release_v005/README.md) · [Historical C3 launch](05_Quality_Control/Partner_Release_v005/LAUNCH.md) · 21 December 2026**
+
+C2 v001 is conditionally accepted. Keep Procurement and Sales accountable within existing functions under GC1. C3 used the [seven scoped inputs](05_Quality_Control/Partner_Release_v005/C3_SCOPE.csv) and [corrected hours control](04_Financial_Models/Controls_v005/HANDOVER.md). C3 was reviewed under Wave 11. No staffing, file access or operational activity is approved.
 
 ## Earlier C1, C5 and GC1 decisions
 
@@ -50,7 +56,7 @@ The [eight gap returns](05_Quality_Control/Gap_Review_v002_Reconciliation/REVIEW
 
 ## How to contribute
 
-1. Select **Embracethepain/InnoLight_InitialDD** and **main** when creating the Codex task. A separate task has a separate checkout. Check the approved commit and assignment inputs using the [thread workflow](05_Quality_Control/THREAD_WORKFLOW.md).
+1. Select **Embracethepain/Semiconductor_InitialDD** and **main** when creating the Codex task. A separate task has a separate checkout. Check the approved commit and assignment inputs using the [thread workflow](05_Quality_Control/THREAD_WORKFLOW.md).
 2. Work on one assignment branch per version. Keep specialist changes in `02_Research/<ID>/vNNN/`. Commit only reviewed files and open a pull request into `main`. PMO updates consolidated registers, models and releases separately.
 3. Before pushing, inspect the staged files, run the checks below and review the [pull request checklist](.github/pull_request_template.md). Record the resulting commit and pull request in the handover.
 

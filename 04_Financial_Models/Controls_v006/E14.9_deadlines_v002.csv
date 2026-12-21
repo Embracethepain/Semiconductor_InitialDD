@@ -1,0 +1,14 @@
+case_id,file,revision,start_h,finish_h,freeze_h,remaining_h,critical_path_h,effective_decision_h,latest_start_h,time_result,disposition,limit,assumption_ids
+A_ONLY,A,Illustration v001,9,108,240,0,99,240,141,TIME_ONLY,TIME_ONLY,Illustrative hours from common epoch. Recheck both calendars after any change. Never clears a file.,C3-ASM-006|C3-ASM-013
+B_ONLY,B,Illustration v001,9,87,120,0,78,120,42,TIME_ONLY,TIME_ONLY,Illustrative hours from common epoch. Recheck both calendars after any change. Never clears a file.,C3-ASM-006|C3-ASM-013
+DUAL_DISTINCT,A,Illustration v001,9,108,240,0,99,240,141,TIME_ONLY,TIME_ONLY,Illustrative hours from common epoch. Recheck both calendars after any change. Never clears a file.,C3-ASM-006|C3-ASM-013
+DUAL_DISTINCT,B,Illustration v001,9,87,240,0,78,240,162,TIME_ONLY,TIME_ONLY,Illustrative hours from common epoch. Recheck both calendars after any change. Never clears a file.,C3-ASM-006|C3-ASM-013
+DUAL_COLLISION,A,Illustration v001,9,108,240,0,99,240,141,TIME_ONLY,HOLD_CONFLICT,Illustrative hours from common epoch. Recheck both calendars after any change. Never clears a file.,C3-ASM-006|C3-ASM-013
+DUAL_COLLISION,B,Illustration v001,9,87,240,0,78,240,162,TIME_ONLY,HOLD_CONFLICT,Illustrative hours from common epoch. Recheck both calendars after any change. Never clears a file.,C3-ASM-006|C3-ASM-013
+BACKUP_RECHECK,A,Illustration v001,9,108,240,0,99,240,141,TIME_ONLY,RECHECK_ENTRY,Illustrative hours from common epoch. Recheck both calendars after any change. Never clears a file.,C3-ASM-006|C3-ASM-013
+BACKUP_RECHECK,B,Illustration v001,9,111,240,0,102,240,138,TIME_ONLY,RECHECK_ENTRY,Illustrative hours from common epoch. Recheck both calendars after any change. Never clears a file.,C3-ASM-006|C3-ASM-013
+MISSED_FREEZE,A,Illustration v001,9,108,96,0,99,96,-3,STOP_LATE,STOP_LATE,Illustrative hours from common epoch. Recheck both calendars after any change. Never clears a file.,C3-ASM-006|C3-ASM-013
+MISSED_FREEZE,B,Illustration v001,9,111,96,0,102,96,-6,STOP_LATE,STOP_LATE,Illustrative hours from common epoch. Recheck both calendars after any change. Never clears a file.,C3-ASM-006|C3-ASM-013
+CORE_CONFLICT,A,Illustration v001,9,108,240,0,99,240,141,TIME_ONLY,HOLD_CONFLICT,Illustrative hours from common epoch. Recheck both calendars after any change. Never clears a file.,C3-ASM-006|C3-ASM-013
+NO_EVIDENCE,A,Illustration v001,9,108,240,0,99,240,141,TIME_ONLY,HOLD_UNKNOWN,Illustrative hours from common epoch. Recheck both calendars after any change. Never clears a file.,C3-ASM-006|C3-ASM-013
+NO_EVIDENCE,B,Illustration v001,9,87,240,0,78,240,162,TIME_ONLY,HOLD_UNKNOWN,Illustrative hours from common epoch. Recheck both calendars after any change. Never clears a file.,C3-ASM-006|C3-ASM-013

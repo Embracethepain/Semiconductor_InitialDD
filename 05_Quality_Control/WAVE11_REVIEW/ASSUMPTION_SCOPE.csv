@@ -1,0 +1,14 @@
+﻿assumption_id,input_name,value,unit,period,input_class,proposed_restriction
+C3-ASM-001,A envelope,40,person-hours,G1 up to 10 working days,MODEL_ASSUMPTION,G1 only. Stop at 40 h or earlier clock. No award.
+C3-ASM-002,B envelope,24,person-hours,S0 5–10 business days,MODEL_ASSUMPTION,S0 only. Stop at 24 h or earlier freeze. No transfer.
+C3-ASM-003,Entry cash,0,CNY per file,G1 or S0,MODEL_ASSUMPTION,No fresh disbursement or liability. Economic cost can remain unknown.
+C3-ASM-004,Missing effort,Unknown,person-hours,Entry,UNKNOWN,Prove embedded duties or replan. Every residual minute counts.
+C3-ASM-005,Signed capacity,Unknown,hours and CNY,Per event,UNKNOWN,Missing proof holds. No common staff pool or capacity credit.
+C3-ASM-006,Clock,100 / 6,calendar days / months,Portfolio view,MODEL_ASSUMPTION,Independent authorization clocks. Correct W11-02/03 before use.
+C3-ASM-007,Later B design,25000 / 75000,CNY separate step limits,Later contingent stages,MODEL_ASSUMPTION,Unapproved design. No self-authorizing S4 or S5.
+C3-ASM-008,Common basis,8 / 10 / 12 / 15,percent,2027–31 and explicit tails,MODEL_ASSUMPTION,Apply common timeline and matched alternatives. Extend through final liabilities.
+C3-ASM-009,Unit illustration,1,CNY million PV,2026-12-19,MODEL_ASSUMPTION,"Normalization only. No corporate hurdle, forecast or KPI target."
+C3-ASM-010,Operating case,Unknown,CNYm or categorical,DN / REF / UP,UNKNOWN,Require signed schedules. W11-04 applies. No ranking.
+C3-ASM-011,Later A design,Unknown,CNYm and hours,G2–7,UNKNOWN,A later price and loss caps unknown. No spend.
+C3-ASM-012,Handoff,2 or binding equivalent,independent recurring buying chains for B owner test,After collection,MODEL_ASSUMPTION,Terminating handback requires acceptance and obligation reconciliation. No permanent role.
+C3-ASM-013,Collision example,5 / 10,illustrative workdays,Synthetic slots only,MODEL_ASSUMPTION,Synthetic only. Separate clocks and retest W11-03.

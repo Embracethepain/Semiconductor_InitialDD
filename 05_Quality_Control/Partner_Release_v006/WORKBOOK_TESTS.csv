@@ -1,0 +1,48 @@
+test,cell,expected,observed,result
+default,Decision!H10,D0,D0,PASS
+no-calendar-A,Decision!F5,Hold,Hold,PASS
+no-calendar-B,Decision!F6,Hold,Hold,PASS
+compatibility-unknown,Decision!H10,Hold,Hold,PASS
+separate-reviews-only,Decision!H10,Review separately,Review separately,PASS
+invalid-G25-REF-,Decision!H10,Hold,Hold,PASS
+invalid-G25-REF-26,Decision!H10,Hold,Hold,PASS
+invalid-G25-REF-25-space,Decision!H10,Hold,Hold,PASS
+invalid-G26-REF-21,Decision!H10,Hold,Hold,PASS
+invalid-G21-REF-20,Decision!H10,Hold,Hold,PASS
+no-proof,Decision!F6,Hold,Hold,PASS
+over-A,Decision!D5,41,41,PASS
+over-B,Decision!D6,26,26,PASS
+hold-both,Decision!H10,Hold,Hold,PASS
+ceiling-A,Decision!F5,Over cap,Over cap,PASS
+ceiling-B,Decision!F6,Over cap,Over cap,PASS
+overembedded,Decision!F6,Hold,Hold,PASS
+aggregate-overembedded,Decision!D6,Unknown,Unknown,PASS
+conflict,Decision!H10,Refer or hold,Refer or hold,PASS
+single,Decision!H10,Review only,Review only,PASS
+missing-rate,Decision!G5,Unknown,Unknown,PASS
+loaded-A,Decision!G5,80,80,PASS
+loaded-B,Decision!G6,48,48,PASS
+cash-distinct,Decision!H5,0,0,PASS
+residual-displacement,Decision!H5,7,7,PASS
+window-FTE,Cost!C32,0.2,0.2,PASS
+parity-0.08,Parity!B17,2.16547220822385,2.16547220822385,PASS
+parity-0.08,Parity!B18,1025.9273421988378,1025.9273421988378,PASS
+parity-0.08,Parity!B19,29.157035111577255,29.157035111577255,PASS
+parity-0.08,Parity!B20,0.6539389810457775,0.6539389810457775,PASS
+parity-0.08,Parity!B21,0.9076892218328458,0.9076892218328458,PASS
+parity-0.1,Parity!B17,2.206904479693142,2.206904479693142,PASS
+parity-0.1,Parity!B18,844.053481100494,844.053481100494,PASS
+parity-0.1,Parity!B19,24.212732328740667,24.212732328740667,PASS
+parity-0.1,Parity!B20,0.6963957516626076,0.6963957516626076,PASS
+parity-0.1,Parity!B21,0.9764267925879646,0.9764267925879646,PASS
+parity-0.12,Parity!B17,2.248361526397738,2.248361526397738,PASS
+parity-0.12,Parity!B18,723.0107672375948,723.0107672375948,PASS
+parity-0.12,Parity!B19,20.930559985231138,20.930559985231138,PASS
+parity-0.12,Parity!B20,0.740467911614476,0.740467911614476,PASS
+parity-0.12,Parity!B21,1.0487609717521902,1.0487609717521902,PASS
+parity-0.15,Parity!B17,2.310592617742533,2.310592617742533,PASS
+parity-0.15,Parity!B18,602.2760252610768,602.2760252610768,PASS
+parity-0.15,Parity!B19,17.669446718603144,17.669446718603144,PASS
+parity-0.15,Parity!B20,0.8096304914414727,0.8096304914414727,PASS
+parity-0.15,Parity!B21,1.1642299942985066,1.1642299942985066,PASS
+no-time-value,Parity!B18,Unknown,Unknown,PASS

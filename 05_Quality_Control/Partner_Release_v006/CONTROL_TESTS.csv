@@ -1,0 +1,44 @@
+case,expected,observed,result
+B permission alone on G3,HOLD,HOLD,PASS
+Sponsor alone on G3,HOLD,HOLD,PASS
+Quality missing despite sponsor,HOLD,HOLD,PASS
+A07 cannot replace A rights,HOLD,HOLD,PASS
+G3 evidence no permission,EVIDENCE_ONLY,EVIDENCE_ONLY,PASS
+Absent S3 packet,HOLD,HOLD,PASS
+No separate S4 decision,HOLD,HOLD,PASS
+G09 absent,HOLD,HOLD,PASS
+G09 missing with approved learning case,SEPARATE_LEARNING_REVIEW,SEPARATE_LEARNING_REVIEW,PASS
+No S2 clearance,HOLD,HOLD,PASS
+S3 after S2,EVIDENCE_ONLY,EVIDENCE_ONLY,PASS
+Day 100 records S3,S3,S3,PASS
+Day 100 records S2 HOLD,S2 HOLD,S2 HOLD,PASS
+Day 100 records NO START,NO START,NO START,PASS
+A late,STOP_LATE TIME_ONLY,STOP_LATE TIME_ONLY,PASS
+B late,TIME_ONLY STOP_LATE,TIME_ONLY STOP_LATE,PASS
+Both late,STOP_LATE STOP_LATE,STOP_LATE STOP_LATE,PASS
+Boundary,TIME_ONLY TIME_ONLY,TIME_ONLY TIME_ONLY,PASS
+Missing freeze,HOLD_UNKNOWN TIME_ONLY,HOLD_UNKNOWN TIME_ONLY,PASS
+Downstream lead and start bind,"(17, 9, 'STOP_LATE')","(17, 9, 'STOP_LATE')",PASS
+Missing lead,HOLD_UNKNOWN,HOLD_UNKNOWN,PASS
+Adjacent slots,SLOTS_ONLY,SLOTS_ONLY,PASS
+Reverse not interchangeable,OUT_OF_ORDER,OUT_OF_ORDER,PASS
+Protected work,CONFLICT,CONFLICT,PASS
+Concurrent staff clash,CONFLICT,CONFLICT,PASS
+Concurrent distinct staff,SLOTS_ONLY,SLOTS_ONLY,PASS
+Missing file,HOLD,HOLD,PASS
+Separate freeze A_THEN_B,TIME_ONLY STOP_LATE,TIME_ONLY STOP_LATE,PASS
+Separate freeze B_THEN_A,STOP_LATE TIME_ONLY,STOP_LATE TIME_ONLY,PASS
+Separate freeze JOINT,TIME_ONLY TIME_ONLY,TIME_ONLY TIME_ONLY,PASS
+One allocated invoice,10,10,PASS
+Two disjoint invoices,20,20,PASS
+Unsigned cash,None,None,PASS
+"Reject weights [0.8, 0.7]",None,None,PASS
+Reject weights [],None,None,PASS
+Reject invoice I1,None,None,PASS
+Reject event E1,None,None,PASS
+Reject displacement D1,None,None,PASS
+Reject path ALT,None,None,PASS
+Reject sequence A_THEN_B,None,None,PASS
+Reject payer Unknown,None,None,PASS
+Reject cash_cny None,None,None,PASS
+Reject already_in_path True,None,None,PASS

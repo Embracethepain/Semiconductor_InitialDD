@@ -1,0 +1,50 @@
+InnoLight • PMO review 11 • 21 December 2026 UTC • confidential • no approval recorded
+
+Repository Embracethepain/Semiconductor_InitialDD. Legacy InnoLight_InitialDD returns the same heads.
+Verified open PR #26 from assignment/C3-v001. GitHub API, both remote names and local Git objects agree.
+Main and partner release v005     125d1aa86b692ecd636f79d2c6b03e8a4b8ecafd
+PR #26 reviewed head              9a9d5a2784499bb7f6f37e4e344ebf25d617092e
+GitHub preview tree and local merge-tree both 177585195dba8aa0984d1f78803071c0678d9544
+Clean diff check. 48 additions totaling 817,710 bytes. No edits to existing paths or deletions.
+Remote scan of 37 branch and 26 pull request heads yielded 37 unique revisions. Only the PR #26 head populated C3.
+PASS   1830 indexed files screened for restricted paths, offline originals and common private links or credentials
+No PR merge, push, register change, input release or gate decision performed.
+C3 launch input fingerprint c492a222fdd3fdbb269f3844d02805e14211041ea903fdd90a246875e397a8fd
+Specialist ZIP SHA-256 c6f23fea16a3e6f143962aaaa2c7e0205da575bb8f43e44624c4ca3d9db9d39f
+Workbook SHA-256 af4a33a8a68c9619906aafdbb6cff964ff2b5b8293b21a1118197eecdb2ee4eb
+
+PMO REPLAY ON PINNED PROJECT
+PASS   48 pinned files, 46 manifest payloads and 47 matching ZIP members incl. manifest
+PASS   Review coverage of 38 sources, 24 claims, 13 assumptions, 13 corrections
+PASS   23 edges, 15 route walks, 17 withheld powers, 21 activities, 26 fields and 8 purchase checks
+PASS   14 gates match budget, 74 resource rows, B full design 144 h / CNY 100000 gross maximum, no approvals
+PASS   9 scenarios, 88 intervals. W11-03 both files have day 5 duties after the shared day 4 freeze
+LIMIT  W11-04 all 324 cash rows unknown. No distinction between serial orders in AB
+PASS   20 ACT/365 fixed parity results, 140 dated flows, all five economic tests at four rates
+PASS   Saved formula counts [15, 30, 70, 14, 56] and 47 recorded challenge checks. Rerun test_model.mjs to repeat in memory
+LIMIT  W11-01 G3 references S2 right A07. W11-02 S3 sits in P06, compare brief p3 and report section 4
+PASS   Exact set of 231 released files plus four process records, v005 routing and powers, C4 5 of 6 accepted
+PASS   12 excluded A structures, 22 unknown A residuals, 38 conditional and 7 excluded B records, G09 none
+PASS   Recalculated A6 grid / B6 timing / C2 cash rows 120 20 112
+LIMIT  W11-05 Three specialist handover links broken, all targets present at root
+
+EXTERNAL CHECKS AT REVIEW
+Recalculated a disposable workbook with LibreOffice. Compared all 185 formula results to saved caches
+using the Partner_Release_v003 compare routine. Same sheet set. Zero differences outside tolerance.
+No workbook errors or external formula links. Original unchanged. See MODEL_TESTS.csv for the separate
+in-memory challenge with @oai/artifact-tool. Stress cash cost is CNY 2m in the parity challenge,
+double the CNY 1m illustrative entry cost in the supplied workbook. No supplied file was resaved.
+Rendered and reviewed the five supplied committee pages and the two PMO brief pages.
+All 17 public files accessible. 16 exact SHA-256 matches. B4a-SRC-C33 generated PDF bytes changed.
+TenderNed TN-484390 §§5.1.4 and 6 show initial three years and one optional year. No exercise inferred.
+Layout text SHA-256 a004ef7ca8a6944fc81a6645fd7a0e357d387746373b8c9c697887f1e53796ac
+Matched the prior WAVE10_REVIEW text digest. Public records were rechecked without rehosting the downloads.
+All 20 internal source references match v005. C3-D is local method only. No private operational evidence established.
+
+REPRODUCTION
+From the extracted bundle run python3 -B 05_Quality_Control/WAVE11_REVIEW/verify.py
+This checks the supplied assignment and review tables. It skips predecessor assertions without a full checkout.
+To include base checks add a path to an isolated project checkout at the exact reviewed PR head.
+For live in-memory tests run node 05_Quality_Control/WAVE11_REVIEW/test_model.mjs 02_Research/C3/v001/C3_Resources.xlsx
+with @oai/artifact-tool available. No workbook will be written. Remote, PDF and engine checks above
+are observations at review, separate from the offline replay. See FINDINGS.csv for required actions.

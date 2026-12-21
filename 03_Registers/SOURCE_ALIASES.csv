@@ -761,3 +761,41 @@ C2,C2-C6,C2-C6,New source. Use C2 v001 locator and Wave 10 verification.,YES
 C2,C2-C7,C2-C7,New source. Use C2 v001 locator and Wave 10 verification.,YES
 C2,C2-C8,C2-C8,New source. Use C2 v001 locator and Wave 10 verification.,YES
 C2,C2-C9,C2-C9,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C3,C3-P1,C3-P1,New reference from the C3 evidence review.,YES
+C3,C3-P2,C3-P2,New reference from the C3 evidence review.,YES
+C3,C3-P3,C3-P3,New reference from the C3 evidence review.,YES
+C3,C3-P4,C2-P05,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,C3-P5,C3-P5,New reference from the C3 evidence review.,YES
+C3,C3-P6,C3-P6,New reference from the C3 evidence review.,YES
+C3,C3-P7,C3-P7,New reference from the C3 evidence review.,YES
+C3,C3-P8,C3-P8,New reference from the C3 evidence review.,YES
+C3,C3-P9,C3-P9,New reference from the C3 evidence review.,YES
+C3,C3-M0,B2-SRC-015,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,C3-M3,C2-P06,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,C3-M4,C2-P07,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,C3-M5,C3-M5,New reference from the C3 evidence review.,YES
+C3,C3-M2,C1-A8,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,C3-A6,C3-A6,New reference from the C3 evidence review.,YES
+C3,C3-A7,C1-A1,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,C3-B6,C3-B6,New reference from the C3 evidence review.,YES
+C3,C3-B7,C1-B1,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,C3-C1,C3-C1,New reference from the C3 evidence review.,YES
+C3,C3-C2,C3-C2,New reference from the C3 evidence review.,YES
+C3,C3-D,C3-D,New reference from the C3 evidence review.,YES
+C3,H82,H82,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,H45,H45,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,S081,S081,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,S034,S034,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,A7-SRC-08,A3-SRC-105,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,B7-SRC-001,B7-SRC-001,New reference from the C3 evidence review. One SURF program.,YES
+C3,B7-SRC-003,B7-SRC-003,Same URL or path. Retain the C3 locator and review limits. One SURF program.,YES
+C3,B7-SRC-005,B7-SRC-005,New reference from the C3 evidence review. One SURF program.,YES
+C3,B7-SRC-006,B7-SRC-006,Same URL or path. Retain the C3 locator and review limits. One SURF program.,YES
+C3,B4a-SRC-C33,B4a-SRC-C33,Same URL or path. Retain the C3 locator and review limits. Regenerated PDF. Layout text matched. Extension unknown.,YES
+C3,B6-SRC-001,B1-S66,"Same issuer record 2024-003, Q2. Consolidate with C1 and C2.",YES
+C3,S211,S211,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,S029,S029,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,C2-SRC-001,C2-SRC-001,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,C2-SRC-002,C2-SRC-002,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,C2-SRC-003,C2-SRC-003,Same URL or path. Retain the C3 locator and review limits.,YES
+C3,C2-SRC-004,C2-SRC-004,Same URL or path. Retain the C3 locator and review limits.,YES

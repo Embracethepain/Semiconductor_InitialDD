@@ -1,0 +1,47 @@
+C3 acceptance and C4 launch • Partner release v006 • 21 December 2026 UTC • confidential
+
+APPROVAL AND LINEAGE
+Franz approved conditional acceptance, corrections, evidence posting, merge and C4 scoped release.
+GC1-D01 existing owners retained. GC2 pending. No changes to the signed gate log.
+PR 26 head 9a9d5a2784499bb7f6f37e4e344ebf25d617092e
+Parent release 125d1aa86b692ecd636f79d2c6b03e8a4b8ecafd
+Merge e2afda61bba456689c3ce584d9a2248587c9e6a3
+Tree 177585195dba8aa0984d1f78803071c0678d9544 matches the preview merge.
+Base v005 checks passed, then Wave 11 review replayed against the unchanged merge tree.
+No C4 submission or existing C4 branch found in the preflight. No assignment execution started.
+
+RELEASE VALIDATION
+C4-SCOPE-01 • 271 released inputs for A6, A7, B6, B7, C2 and C3 only
+Snapshot 11faa07420849666283fd686b4ebf455ab73da67dff8926b5d32e34ac771aacd
+All 36 shared inputs and 12 schemas intact. All 79 exhibits mapped. Both graph variants acyclic.
+All 48 C3 files match PR head. No original documents, prompts or project gate decisions changed.
+38 source aliases with 16 new records. 23 scoped claims including 4 gaps. C3-CLM-014 excluded.
+13 assumptions, 2 bounded fact rows, 2 diagnostic models, 5 decisions, 13 inherited corrections.
+PMO-042 through PMO-046 closed for technical scope only. 24 issues remain open including 031 and 035.
+36 high-priority evidence tests unresolved. No funding, company case, role or execution release.
+
+MODEL AND CONTROL QA
+Original workbook af4a33a8a68c9619906aafdbb6cff964ff2b5b8293b21a1118197eecdb2ee4eb
+Controlled copy   4ba41af9554cafbbf52e84bc0bc6707e3f6621797ba7a764c82a28d12f33e1c6
+Compared sheet names, cell coordinates, all 185 formulas and defaults. Only seven text values changed.
+Reviewed both edited sheets visually. Recalculated a separate copy in LibreOffice with OOXMLRecalcMode=0.
+All 185 results agree with the workbook caches using the v003 comparison routine. No error cells.
+47 challenge checks passed on the revised workbook. Results match the prior in-memory tests.
+43 control checks passed including wrong-file permissions, S3 requirements, independent freezes,
+parallel conflicts, serial precedence, unverified schedules, invoice reuse and allocation weights.
+Corrected guide resolves all three earlier controls. G3 ownership is a proposed coordination design.
+Cash schedule placeholders remain unpriced. No staffing, permission or ranking inferred.
+
+CLEAN TREE REHEARSAL
+Replayed the staged release in an isolated Git archive. The following seven adverse tests all held.
+Wrong snapshot, D1 start, changed G3 table, changed deadline data, changed claim register,
+C3 reverted to submitted, and existing C4 version. Restored tree passed preflight again.
+
+Run on the launch revision from the repository root before creating any C4 output.
+python3 -B 05_Quality_Control/validate_setup.py
+python3 -B 05_Quality_Control/Partner_Release_v006/verify.py
+python3 -B 05_Quality_Control/thread_check.py C4 --version v001 --expect 11faa07420849666283fd686b4ebf455ab73da67dff8926b5d32e34ac771aacd
+The post-approval v006 validator checks evidence, controls, workbook, recorded results and manifest.
+Historical validators must run on their own base revisions. For optional workbook replication, run
+patch.mjs in an isolated directory with @oai/artifact-tool and the original workbook path as argument.
+Run WAVE11_REVIEW/test_model.mjs on the resulting v002 copy to reproduce WORKBOOK_TESTS.csv.

@@ -1,0 +1,6 @@
+sequence,decision_id,assignment,decision,scope,status,approved_by,approval_date
+1,C3-D01,C3,D0 today with O1 retained,"Zero new work now. C4 research design only. No company work, hiring, outreach, signing, time allocation or capital.",ACCEPTED_CONDITIONAL,Franz,2026-12-21
+2,C3-D02,C3,Defer now. Compare one eligible file first under fresh authority. Leave any contested priority to D1.,"A 40 h or B 24 h separately, no new cash. C4 research design only. No company work, hiring, outreach, signing, time allocation or capital.",ACCEPTED_CONDITIONAL,Franz,2026-12-21
+3,C3-D03,C3,Retain GC1-D01 existing functions and ordinary escalation. Hand back at first stop and defer any dedicated role. GC2 pending.,"No appointment or standing hours. C4 research design only. No company work, hiring, outreach, signing, time allocation or capital.",ACCEPTED_CONDITIONAL,Franz,2026-12-21
+4,C3-PMO-01,C3,Accept C3 v001 conditionally under GC1-D01 with W11-01–05. Maintain D0. GC2 pending.,"C4 research design only. No company work, hiring, outreach, signing, time allocation or capital.",ACCEPTED_CONDITIONAL,Franz,2026-12-21
+5,C4-SCOPE-01,C4,"Release A6, A7, B6, B7, C2 and C3 solely for E14.10–12. Preserve existing owners and GC2 pending.","C4 research design only. No company work, hiring, outreach, signing, time allocation or capital.",ACCEPTED_CONDITIONAL,Franz,2026-12-21

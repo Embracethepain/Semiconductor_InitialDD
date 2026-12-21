@@ -895,3 +895,27 @@ C2,v001,C2-CLM-024,ACCEPTED_CONDITIONAL,"Illustration. Same receipt moves once. 
 C2,v001,C2-CLM-025,ACCEPTED_CONDITIONAL,"Gap only. Payer, immutable obligations, timing and alternative cash paths unresolved.",02_Research/C2/v001/CLAIMS.csv
 C2,v001,C2-CLM-026,ACCEPTED_CONDITIONAL,Conditional design. Use ordinary escalation first. C2-P13 maps a gap only. W10-04.,02_Research/C2/v001/CLAIMS.csv
 C2,v001,C2-CLM-027,ACCEPTED_CONDITIONAL,Scope boundary. C5 has no task or credit here. Check later for actual contention.,02_Research/C2/v001/CLAIMS.csv
+C3,v001,C3-CLM-001,ACCEPTED_CONDITIONAL,"DESIGN ONLY. Preserve D0 and O1. Require a live, avoidable decision loss and signed authority to reconsider.",02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-002,ACCEPTED_CONDITIONAL,BOUNDED USE. Issuer description of controls only. It cannot prove a particular supplier is qualified for a particular order.,02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-003,ACCEPTED_CONDITIONAL,"BOUNDED USE. Forward baseline includes the stated plan. Do not book implementation, incremental coverage or free staff.",02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-004,ACCEPTED_CONDITIONAL,"BOUNDED USE. Historical disclosure and product list only. No present revision, buyer, order, margin or repeatability.",02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-005,ACCEPTED_CONDITIONAL,"DESIGN ONLY. No supply allocation, refund or entity liquidity inference. Retain PMO-031.",02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-006,ACCEPTED_CONDITIONAL,BOUNDED USE. Use as contrary evidence of possible timing pressure. Preserve anonymity and cancellation risk.,02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-007,ACCEPTED_CONDITIONAL,BOUNDED USE. Zero admissions to this screen. Do not generalize to absence of risk or options.,02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-008,ACCEPTED_CONDITIONAL,BOUNDED USE. Zero G09 releases in the frozen 45. Do not infer zero demand or 45 live deals.,02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-009,ACCEPTED_CONDITIONAL,"DESIGN ONLY. G1 design only. Require a single profitable order, dated exposure after alternatives and a useful response window.",02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-010,ACCEPTED_CONDITIONAL,DESIGN ONLY. S0 design only. Resolve 019 against 017 and existing channels before recognizing a separate decision.,02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-011,ACCEPTED_CONDITIONAL,BOUNDED USE. Arithmetic of the fixed proposals. Keep the two ceilings separate and reconcile all additional duties.,02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-012,ACCEPTED_CONDITIONAL,"GAP ONLY. Leave availability, executive effort, displacement, staff costs and calendars unknown. Preserve PMO-035.",02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-013,ACCEPTED_CONDITIONAL,DESIGN ONLY. Use only as a fixed illustrative break-even comparison to end 2031. No forecast or target.,02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-014,CONTRADICTED,"EXCLUDE. Exclude affirmative use. A sponsor does not inherit independent approval, technical or signature powers.",02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-015,ACCEPTED_CONDITIONAL,"DESIGN ONLY. Require fresh permission, protected obligations and disjoint schedules. W11-03/04 apply.",02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-016,ACCEPTED_CONDITIONAL,"DESIGN ONLY. Require matched economics against both alternatives, an approved floor, loss caps and funding by payer. No actual case qualifies here.",02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-017,ACCEPTED_CONDITIONAL,"DESIGN ONLY. Keep S4/S5 outer limits as conditional proposals. No G09, field trial, order or approved funding.",02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-018,ACCEPTED_CONDITIONAL,"GAP ONLY. Do not infer prices, commitments, liability caps, timing or an aggregate A envelope.",02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-019,ACCEPTED_CONDITIONAL,GAP ONLY. Defer role attribution. Missing evidence of incremental value cannot disprove a future need.,02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-020,ACCEPTED_CONDITIONAL,DESIGN ONLY. Use ACT/365 fixed for isolated matched reversals only. Count cash once.,02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-021,ACCEPTED_CONDITIONAL,GAP ONLY. Do not rank opportunities. D1 must compare complete priced sequences and displaced work.,02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-022,ACCEPTED_CONDITIONAL,BOUNDED USE. Incumbency and channel evidence only. No open purchase or alternative supplier access established.,02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-023,ACCEPTED_CONDITIONAL,BOUNDED USE. Implementation indicates existing coverage risk. Do not recognize residual open locations or apply a pipeline weight.,02_Research/C3/v001/CLAIMS.csv
+C3,v001,C3-CLM-024,ACCEPTED_CONDITIONAL,DESIGN ONLY. Keep both horizons as snapshots only. Correct W11-02 and W11-03 before KPI mapping.,02_Research/C3/v001/CLAIMS.csv

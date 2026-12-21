@@ -1,0 +1,6 @@
+﻿item,proposed_disposition,scope,approval,approved_by,approval_date
+C3 v001,ACCEPTED_CONDITIONAL,"Preserve proposed C3-D01 to D03 as research design only. Exclude affirmative use of C3-CLM-014. Keep 012, 018, 019 and 021 unresolved.",PENDING,,
+PR 26,MERGE AFTER APPROVAL,"Confirm unchanged head, preserve originals and publish corrections separately.",PENDING,,
+Evidence controls,AUTHORIZE SCOPED UPDATES,"Publish corrections, decision, source and claim mappings, assumption limits, model control pointers, issue log, gates and tracker. Preserve PMO-031 and PMO-035.",PENDING,,
+C4,RELEASE AFTER VALIDATION,Scope six inputs to E14.10–12 only. Issue verified manifest and fresh launch instructions. C4 remains blocked until then.,PENDING,,
+Governance,RETAIN,GC1-D01 existing owners and routine escalation. GC2 stays pending until C3 and C4 are reconciled. No operating action.,PENDING,,

@@ -10,7 +10,7 @@ After the release is merged, PMO runs `python3 05_Quality_Control/thread_check.p
 
 ## Copy into a fresh thread
 
-> Use the private Embracethepain/InnoLight_InitialDD checkout. Read AGENTS.md and the project controls. Fetch origin/main and compare it with the release commit supplied by PMO. Verify the approved assignment, version, gate and fingerprint before research. If the checkout, permission or release differs, report the discrepancy to PMO. Work only in your assigned output folder on a new branch. After review, return the commit SHA, pull request link, validation results and unresolved questions. Do not edit the shared registers or launch other assignments.
+> Use the private Embracethepain/Semiconductor_InitialDD checkout. Read AGENTS.md and the project controls. Fetch origin/main and compare it with the release commit supplied by PMO. Verify the approved assignment, version, gate and fingerprint before research. If the checkout, permission or release differs, report the discrepancy to PMO. Work only in your assigned output folder on a new branch. After review, return the commit SHA, pull request link, validation results and unresolved questions. Do not edit the shared registers or launch other assignments.
 
 ## Specialist procedure
 
