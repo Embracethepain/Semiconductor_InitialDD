@@ -1,0 +1,6 @@
+﻿id,rule,evidence_ids,limits
+M1,"Under a plan-only scenario tie T+4 to 2030 using the unique 57.6m/8.4m pair and treat T years as consecutive. Cap output at plan, floor at zero, no assumed quarterly profile.",CN17|S14,Shift calendar if project clock differs. Plan is no physical guarantee or hard maximum.
+M2,Condition on partial activation and design never exceeded. Yunling new 100mW contribution cannot exceed the annual 18.75m blended ceiling times activation and 100mW share. Both fractions unknown.,W1|W2,"Shared with 70mW, no credit from separate 56 GBd project."
+M3,No early commercial start on announced new process. Exclude prior quarters only for the defined route. Midyear window spans Q2/Q3.,OF2|OF5|OL5|OL6,"May change, no early slot proof. Does not cover existing sites."
+M4,Each distinct serial or certified indivisible sublot can satisfy one claim once. Jointly optimize over admissible shocks and resources. No interpolation or probability.,B1|B2|B3|R11|R12|R13,Missing scenario population or capacity prevents numeric extrema.
+M5,Compare costs and displaced work against identical demand. Only a documented free redeployment already allowed belongs in baseline. Refunds enter separate dated cash flows.,P6|R5|R7|R8|R11,"No claim of a free remedy, collectible guarantee or realized loss."
