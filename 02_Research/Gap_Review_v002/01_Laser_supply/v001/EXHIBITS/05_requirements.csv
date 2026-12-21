@@ -1,0 +1,9 @@
+﻿claim_id,requirement,family,overlapping_controls,needed_at_same_release,actual_residual,verdict
+R16,A3-REQ-01,DR8 continuous-wave laser,A2-CP-06|A2-CP-04|A2-CP-20|A2-CP-22,"Approved emitter above minimum hot, aged power after attach, splitter and weakest branch. Test 8/4/2 per module by engineering case.",Unknown,unresolved
+R16,A3-REQ-02,Dual FR4 continuous-wave colors,A2-CP-07|A2-CP-20|A2-CP-22,Complete sets across four released wavelengths. Require 2/1/1 of each color in ENG_DN/REF/UP. No substitution across colors.,Unknown,unresolved
+R16,A3-REQ-03,200G per lane EML,A2-CP-10|A2-CP-20|A2-CP-22,"Eight approved sites per selected 1.6T or four per selected 800G. Match lane, wavelength, driver, package, array yield and customer code.",Unknown,unresolved
+R16,A3-REQ-04,Shared InP and test constraint,A2-CP-01|A2-CP-02|A2-CP-03,"Trace released end codes to a disjoint wafer, reactor, fab and test route. Demand only accepted downstream bins lost to common cause.",Unknown,unresolved
+R16,A3-REQ-05,Integrated NPO light,A2-CP-12|A2-CP-19,"Conforming integrated engine at required thermal load, power plane and attach yield. No external-pack conversion.",Unknown,unresolved
+R16,A3-REQ-06,External light and service,A2-CP-18,"Accepted feed, wavelength, polarization, delivered power, failover and independently replaceable pack. Separate feed and pack counts.",Unknown,unresolved
+R16,A3-REQ-07,Coherent gain and tunable source,A2-CP-14|A2-CP-15|A2-CP-16|A2-CP-17,"Customer-approved gain and oscillator path including tuning, Tx and LO sharing, DSP, line mode and host release. Separate gain dies from finished lasers.",Unknown,unresolved
+R16,A3-REQ-08,Other EML generations,A2-CP-09|A2-CP-11,"Distinct rate, released lane package, link budget and customer-approved count. No fungibility with 200G sites.",Unknown,unresolved

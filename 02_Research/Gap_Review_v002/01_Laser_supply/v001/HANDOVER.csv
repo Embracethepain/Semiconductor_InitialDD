@@ -1,0 +1,5 @@
+﻿case_id,decision_instant_UTC,shared_identifiers,metric_and_unit,evidence_ids,verdict,limitation,receiving_review,record_keys
+Not issued,Unknown,"No PO, SKU, revision, buyer or site token","0 visible line IDs, total and coverage share unknown",R13 R27 P02 J01,unresolved,No population export. No rank or release.,PMO / L01,A
+Not issued,Unknown,"No line, release, site, bin, nm, week or serial key","C low and high unknown, approved pieces per week",P10 P11 P15 R18 J03,unresolved,2018 clause excluded. No matched supplier ledger.,02 supply rights,F after A
+Not issued,Unknown,"No line, BOM, revision, plant, customer approval or lot key",N and L/U unknown in pieces. Accepted module increment unknown per week.,R10 R16 R19 J02 J04,unresolved,"22 technical control points, no shipment claim.",03 qualification / L05,E and G after A
+Not issued,Unknown,"No case, alternative or payer token","PV cash at risk, incremental PV and H unknown in CNY m",R07 R15 J05 J06,unresolved,No signed time or cash schedule. No funding conclusion.,PMO / L16,D I J after A

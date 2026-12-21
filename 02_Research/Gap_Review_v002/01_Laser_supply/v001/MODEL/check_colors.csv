@@ -1,0 +1,7 @@
+﻿claim_id,stress,test,initial_sets,resulting_sets,incremental_sets,scope
+R25,A5a-T01,No change,9900,9900,0,Illustrative
+R25,A5a-T02,Add surplus B,9900,9900,0,Illustrative
+R25,A5a-T03,Add 25 each,9900,9925,25,Illustrative
+R25,A5a-T04,Add scarce A,9900,10000,100,Illustrative
+R25,A5a-T05,Exchange B for A,9900,10000,100,Illustrative
+R25,A5a-T06,Exchange with binding test cap,9900,9950,50,Illustrative

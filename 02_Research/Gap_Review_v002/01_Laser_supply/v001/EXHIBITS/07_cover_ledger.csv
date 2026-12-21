@@ -1,0 +1,11 @@
+﻿existing_source_or_control,required_evidence,joint_treatment,C_low_pieces,C_high_pieces,claim_ids
+Opening stock,"Serial-level title, grade, site, shelf life, hold and prior assignment",Reconcile physical free balance. Keep unmatched partial colors.,Unknown,Unknown,P11 R09 J03
+Calls and contracted receipts,"Effective signed floor, call window, location, rank, proration, exclusions and cure","Match delivery to same release. Remove receipts already in stock, senior obligations and other customers.",Unknown,Unknown,P06 P09 P10 J03
+Prepayments,"Draw ID to invoice, net amount, application, delivery lot, remedy and refund",Count material once. A deposit creates no extra units by itself.,Unknown,Unknown,P11 P22 J03
+Internal and in-transit supply,"Approved lot, verified yield, QC release, title, ETA, logistics and cross-border rules","Include only incremental, unclaimed receipts arriving on time.",Unknown,Unknown,P12 P13 J03
+Transfers,"Donor ID, waiver, transport and destination approvals with timestamps","Debit origin, confirm receipt, preserve priority. Match and value displaced work.",Unknown,Unknown,R12 R22 J03
+Existing free swaps,"Signed reciprocal bins, exchange ratio, usable dates and renewals",Consume surrendered bins and exclude swaps already credited. Integrate in S0.,Unknown,Unknown,R26 J10 J03
+Continuing development,"Qualification progress, remaining clock and actual reserved quantity",Keep credible forward plan in S0 states. Unqualified forecasts cannot enter the guaranteed floor.,Unknown,Unknown,P17 P19 P21 J03
+Expired or void rights,Original Yuanjie preference void. No replacement annex verified.,Exclude only that instrument. Separate any later agreement and equity.,Not applicable,Not applicable,P15 J03
+Common exposures,"Wafer and epitaxy, fab, attach, sorter, test, permit, logistics and shared delivery route",Link by pool and shock ID. Do not treat two vendors as independent without genealogy.,Unknown,Unknown,P19 R10 J03
+Joint allocation,"Serial intersections with lot release, time, customer, site and bin masks",Use disjoint allocations through the full horizon. No summation of weekly marginal maxima.,Unknown,Unknown,R22 J03 J03

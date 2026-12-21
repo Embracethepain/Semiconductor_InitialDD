@@ -1,0 +1,13 @@
+﻿component,calculation,unit,native_currency,settlement_date,amount,PV_CNY_m,claim_ids
+Baseline contribution,Accepted modules × (net price − variable build and delivery cost) − incremental service and warranty − displaced contribution. Deduct each once.,CNY per line,Unknown,Unknown,Unknown,Unknown,R15 P13 J06
+Permanent cancellation,"Net receipt never realized less saved avoidable production, delivery and service cash. Deduct salvage and any replacement order value recovered on the miss path.",CNY by date,Unknown,Unknown,Unknown,Unknown,P04 J06
+Delay and catch-up,"PV of earlier net receipts less PV of the same later net receipts, plus dated changes in costs. Reverse recovered volume once. Same dates and terms give no timing gain.",CNY by date,Unknown,Unknown,Unknown,Unknown,P12 J08 J06
+Substitution and recovery,"Replacement price difference, returns, yield, spot costs, refunds or alternate margins only where evidenced. Avoid a second lost-sale charge.",CNY by date,Unknown,Unknown,Unknown,Unknown,P14 J06
+Penalties and cure,"Avoided delivery damages less foregone cancellation compensation and supplier recovery. Cap, fault, notice, enforceability and actual payment dates govern signs.",CNY by date,Unknown,Unknown,Unknown,Unknown,P04 P22 J06
+Displaced work,Deduct foregone alternative cash net of later catch-up. Do not deduct if already reflected in portfolio flows.,CNY by date,Unknown,Unknown,Unknown,Unknown,R15 J06
+Path obligations,"Exercise, all paid pieces, minimums, non-use, expiry, renewal, cancellation, qualification, tooling, freight, collateral, refund, tax, FX and tail.",CNY by date,Unknown,Unknown,Unknown,Unknown,P22 R15 J06
+Cash at risk versus meeting the schedule,PV(net cash if fulfilled) − PV(net cash under actual fallback after mitigation). No gross revenue substitution.,CNY m at cutoff,Unknown,Unknown,Unknown,Unknown,R08 R24 J06
+Right versus S0,PV(right after all costs before separable fee) − PV(S0).,CNY m at cutoff,Unknown,Unknown,Unknown,Unknown,R15 J06
+Right versus best feasible alternative,"PV(right before separable fee) − max(PV of feasible incremental M01, M02 and other documented alternatives).",CNY m at cutoff,Unknown,Unknown,Unknown,Unknown,R15 R26 J06
+Pre-fee differential H,"Minimum of the two margins. If fully evidenced and positive, a fixed net upfront fee must be strictly below H for positive value. Reprice linked fees on actual dates.",CNY m at cutoff,Unknown,Unknown,Unknown,Unknown,R14 R15 J06
+Actual cash preserved,"Recompute right less strongest feasible path after the full dated fee, including tax and any linked terms. Funding tested separately.",CNY m at cutoff,Unknown,Unknown,Unknown,Unknown,J12 J06
