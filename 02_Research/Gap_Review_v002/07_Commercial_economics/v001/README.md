@@ -16,3 +16,9 @@ The evidence cutoff is 19 December 2026. This independent submission retains M0 
 The [assignment](../../../../01_Prompts/Gap_Review_v002/07_Commercial_economics.txt) maps to the [v002 research queue](../../../../05_Quality_Control/RESEARCH_GAP_REVIEW_v002/RESEARCH_QUEUE.csv). The starting gap review was at `92ddbe3`. The submission uses `main` at `7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d`. The original 31 delivered files are preserved byte for byte.
 
 From this directory, run `python3 Reproduction/verify.py`, `sha256sum --check SHA256SUMS.txt` and `sha256sum --check repository/ARCHIVE.sha256`. The separate replay requires the two original source workbooks, as described in the verification notes.
+
+## GitHub handover
+
+[Pull request #19](https://github.com/Embracethepain/InnoLight_InitialDD/pull/19) submits the [delivery commit d8f40ae](https://github.com/Embracethepain/InnoLight_InitialDD/commit/d8f40ae3280907b5756959f8c80933b02fd5ab76) from `assignment/Gap_Review_v002-07-v001` to `main`.
+
+The delivery check matched the 31 files to the archive and all 78 source-file hashes to the intake revision. The workbook verification, project setup, integration, Waves 2–4 and index checks passed. The historical A5a/B4b launch check passed at its own revision `94d4ebb`. The pull request is for review only. The original [handover](HANDOVER.md) and its evidence limits remain unchanged.
