@@ -1,0 +1,5 @@
+﻿case,conditional_low_date,low_delta,total_change,opening_boundary,unit,condition,actual_payer_low,evidence
+Q2,2027-03-14,-5834.524128,-4440.860757,5834.524128,CNY m,"strictly greater than magnitude, before other obligations",UNKNOWN,A05 C10 C12
+Q3,2026-12-19,-2033.969618,1850.054993,2033.969618,CNY m,"strictly greater than magnitude, before other obligations",UNKNOWN,A05 C10 C12
+LATE,2027-03-14,-3224.932398,-1290.209678,3224.932398,CNY m,"strictly greater than magnitude, before other obligations",UNKNOWN,A05 C10 C12
+LATE_STOCK,2027-03-14,-3358.698113,-1423.975393,3358.698113,CNY m,"strictly greater than magnitude, before other obligations",UNKNOWN,A05 C10 C12

@@ -1,0 +1,5 @@
+﻿case_id,decision_date,row_kind,shared_ids,population,metric,value,units,evidence_ids,verdict,limitation,receiver
+,2026-12-19,perimeter,ENT00–ENT42 F01–05,"01, 07, combined",legal entities screened,43,historical keys,C13 C22 PJ19 LC00,supported,Historical perimeter only. No live case ID.,08 / PMO
+,2026-12-19,coverage,ENT00–ENT42 V0 VA VB VAB,100 currency screens incl residuals x 3 purposes,qualifying cases advanced,0,cases,C22 C23 T18–20,unresolved,No signed same-case inputs. Count of handoffs only. No amount inferred.,08 / PMO
+,2026-12-19,constraint,F01 C04,all payer and currency screens,first unsupported low,2026-12-19,local date,C22 C23 T18,unresolved,"Actual binding date unknown. Strict through 20 Mar 2027, then nonnegative through final obligation.",08 / PMO
+,2026-12-19,capacity,ENT00–ENT42 VA VB VAB,see HEADROOM.csv,"single or staged, gross exposed, peak deficit, max loss and authorized cash",UNKNOWN,native by payer,C21–23 T18–20,unresolved,"Missing bank, authority, floor and costs. Do not feed any amount into joint valuation.",08 / PMO

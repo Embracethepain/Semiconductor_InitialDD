@@ -1,0 +1,26 @@
+﻿row,metric,value,unit,period,calculation,claim,limit
+K01,Parent CCE share,2.676520,%,2026 Jun30,170.32498421 / group CCE × 100,C02,Historical ratio only
+K02,Group USD cash over all offshore funds,1638.74526708,CNY m,2026 Jun30,USD monetary funds CNY eq − offshore monetary funds,C03,At least this much USD equivalent outside offshore subset if common scope. Location by holder unknown.
+K03,H financing translation scale,0.866550,CNY/HKD,2026 Q3,Equity receipts / H estimated net,C07,"Diagnostic only, no executable quote"
+K04,NCI receipts delta,-14.80446027,CNY m,2026 Q3,9M − H1 NCI subline,C07,Negative cumulative difference requires GL reclass/FX bridge
+K05,Equity ex NCI delta,52726.76640267,CNY m,2026 Q3,Equity receipts less NCI subline,C07,"Residual, not H credit"
+K06,Paid-in equity and reserve change,52449.53065851,CNY m,2026 Q3,Change in group share capital + capital reserve,C07,"Other capital effects incl awards, fees, minority movements unresolved"
+K07,H reported approximate vs modeled,70.3,HKD m,2026 Q3,"60,900 − net model",C07,Approximation or expenses unverified
+K08,Q3 financing uses after trade prices,82.71881355,CNY m,2026 Q3,Other financing cash − BB1 price,C09,No isolated fee inference
+K09,Q3 investment outlay residual after one Jones payment,518.02727264,CNY m,2026 Q3,Investment purchases less instalment 1 if paid in Q3 on this line,C09,Both exceed total. Check alternative booking and clearing dates
+K10,June PO + recognized long asset AP,11253.209,CNY m,2026 Jun30,"8,582.332 + 221.771 + 2,449.106",C08,"H45 rounded basis. New orders, credits and deposits unknown"
+K11,All Q3 long asset payments applied,6894.49463088,CNY m,2026 Sep30,"June total − 4,358.71436912",C08 A02,"Flat book, no additions, no other changes. Not a lower bound"
+K12,Prepayments cross-foot,2737.73255569,CNY m,2026 Jun30,current + long materials + fixed assets,C08,Agrees to H45 n13 within rounding. No automatic recoveries.
+K13,Prepayments aged >1y current table,4.91781931,CNY m,2026 Jun30,current − within year,C08,Compare narrative 813.56569224
+K14,Prepayment cohort inconsistency,446.12984577,CNY m,2026 Jun30,Top five less cross-foot,C08,"Scope, gross/net and supplier ledger unresolved"
+K15,Q3 commercial spread increase,6421.34307391,CNY m,2026 Q2 to Q3,Change in customer cash less supplier payments,C10,Cohorts differ
+K16,Q3 collections delay to erase proxy,7.212409,%,2026 Q3,OCF less purchases divided by receipts ×100,C10,"All else fixed, delay outside period"
+K17,Unmatched Q3 net profit to OCF after expanded trade movement,1728.32792776,CNY m,2026 Q3,OCF − net income + expanded proxy increase,C10,"Other adjustments, tax, noncash items and noncash balance movements, not normalized earnings"
+K18,H1 PRC less IFRS operating,12.65083202,CNY m,2026 H1,PRC OCF − IFRS OCF,C11,"IFRS investing includes 12.650 other investing receipts, attribution requires GL"
+K19,H1 PRC less IFRS investing,-12.64992425,CNY m,2026 H1,PRC investing − IFRS investing,C11,"Offset within FX, classification and rounding"
+K20,H1 PRC less IFRS FX,-0.00137772,CNY m,2026 H1,PRC FX − IFRS FX,C11,Small presentation difference retained
+K21,Gross less dividend payable,373.65855200,CNY m,2026 Sep30,A + H gross − dividend payable,C09,"Different stocks, clearing and tax remaining unknown"
+K22,Financing mixed line residual,2.64924273,CNY m,2026 Q3,mixed cash line − gross to payable gap,C09,"Possible prefunding, not proof"
+K23,BBII plan residual low,1598.05528106,CNY m,2026 Dec19,"2,000 − executions",C09,Conditional
+K24,BBII plan residual high,3598.05528106,CNY m,2026 Dec19,"4,000 − executions",C09,Mutually exclusive with low
+K25,June raw and work in process,13376.57148142,CNY m,2026 Jun30,"9,072.20667673 + 4,304.36480469",C12,Gross inventory. Not a cash inflow

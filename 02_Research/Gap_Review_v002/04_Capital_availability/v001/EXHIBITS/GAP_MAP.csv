@@ -1,0 +1,12 @@
+﻿prior,brief,topic,inherited_only,independent_tests
+00-01,F01,Deployable liquidity,PARTIAL,T01–T05 T17–T20
+00-02,F02,Use of offering proceeds,PARTIAL,T06–T08
+00-03,F03,Committed capital expenditure,PARTIAL,T09–T12
+00-04,F04,Subsidiary redemption exposure,PARTIAL,T13–T14
+00-05,F05,Cash conversion and customer credit,PARTIAL,T15–T16
+00-06,F05,Inventory quality,PARTIAL,T15–T16
+00-07,F05,Recurring funding capacity,PARTIAL,T15–T16
+00-08,F03,Net call on liquidity,PARTIAL,T09–T12
+00-16,F03,Post-quarter change log,PARTIAL,T09–T12
+00-17,F01,Currency exposure on proceeds,PARTIAL,T01–T05 T17–T20
+X-01,F04,Parent share of economics,PARTIAL,T13–T14

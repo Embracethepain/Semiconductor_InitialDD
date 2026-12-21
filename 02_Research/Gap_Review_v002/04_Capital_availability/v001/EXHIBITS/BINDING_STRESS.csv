@@ -1,0 +1,7 @@
+﻿stress,first_possible_binding_low,opening_surplus_threshold_CNYm,comparison,parameter_condition,threshold_status,actual_shortfall,claim
+A08 time zero,2026-12-19,16761.163894,strictly greater,0 <= p <= 19.781561 approx,conditional group delta only,UNKNOWN,A08 C22
+A08 backstop,2027-06-04,14200.521566 + 129.445921p,at least,p > 19.781561 approx,conditional group delta only,UNKNOWN,A08 C22
+Q2,2027-03-14,5834.524128,strictly greater,isolated operating and capex timing,conditional group delta only,UNKNOWN,A05 C10 C12
+Q3,2026-12-19,2033.969618,strictly greater,isolated operating and capex timing,conditional group delta only,UNKNOWN,A05 C10 C12
+LATE,2027-03-14,3224.932398,strictly greater,isolated operating and capex timing,conditional group delta only,UNKNOWN,A05 C10 C12
+LATE_STOCK,2027-03-14,3358.698113,strictly greater,isolated operating and capex timing,conditional group delta only,UNKNOWN,A05 C10 C12

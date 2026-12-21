@@ -1,0 +1,21 @@
+﻿metric,Jun30_CNYm,Sep30_CNYm,Q3_change_CNYm,evidence,claim,boundary
+Trade AR,15000.89399358,17308.992235,2308.09824142,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+Inventory,19825.90926351,23877.70202848,4051.79276497,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+Trade AP,12032.72172612,13977.85354728,1945.13182116,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+Current advances,953.62283448,1566.98549908,613.36266460,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+Notes AR,90.82650494,54.03642648,-36.79007846,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+AR financing,93.28757881,125.12270691,31.83512810,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+Notes AP,534.15639588,685.2027899,151.04639402,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+Contract liabilities,20.7085618,11.28812651,-9.42043529,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+Other noncurrent assets,1784.10972121,1954.02617149,169.91645028,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+Other payable incl dividends,2564.39352992,5651.26318927,3086.86965935,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+Dividend payable,0,1033.0493416,1033.0493416,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"balance. June dividend component no separate figure, residual of reconciled components is nil"
+Other payable interest,1.22155804,1.85479989,0.63324185,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+Current liabilities,18258.94311863,23751.2874116,5492.34429297,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+Long-term payable,5057.1094423,5063.00063538,5.89119308,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+Monetary funds,6397.13323334,53532.49324356,47135.36001022,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+Cash equivalents,6363.67308079,53489.46712097,47125.79404018,"S081 pp51–53,61,131 | S034 pp7–9,14",C01 C08 C12,"stock, overlaps other rows"
+Funds less equivalents,33.46015255,43.02612259,9.56597004,derived from above,C01 C08 C12,June guarantee deposits. September attribution unknown.
+Trade proxy,22794.08153097,27208.84071620,4414.75918523,derived from above,C01 C08 C12,AR + stock − AP. No notes or advances.
+Expanded operating screen,23376.95349152,28258.49443226,4881.54094074,derived from above,C01 C08 C12,"Trade proxy + current advances + notes AR + AR financing − notes AP − contract liabilities. Excludes capex AP, income tax, cash, financing. No causal inference."
+Other payables ex dividend and interest,2563.17197188,4616.35904778,2053.18707590,derived from above,C01 C08 C12,June includes equipment. Sep composition unknown.
