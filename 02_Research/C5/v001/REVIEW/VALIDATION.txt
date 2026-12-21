@@ -1,0 +1,7 @@
+15 core tables passed. Unique keys, counts, references, provisional exhibit and gate states verified.
+46 dated public primary records, 1 index, 7 separately identified project sources. 6 original CNINFO hash matches.
+57 local project input files matched recorded fingerprints.
+Reader matches all 9 embedded tables.
+Four PDF pages within bounds. 17 source links match the evidence register.
+Markdown file references and public link matches passed.
+Synthetic logic checks passed for expiry, equality, unknowns, fee ceiling, best alternative, joint credit and unit arithmetic.
