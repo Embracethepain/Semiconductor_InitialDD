@@ -1,0 +1,10 @@
+6561 scenarios passed {'Monitor publicly': 4374, 'Check one customer file': 144, 'Reject this route': 684, 'Close the additional option': 486, 'Isolate the cause': 72, 'Hold for evidence': 31, 'Flag a time-sensitive evidence gap': 15, 'Use the current program': 24, 'Request immediate D1 review': 1, 'Request scheduled D1 review': 1, 'Monitor': 729}
+map 12 of 12 records
+opt 7 of 7 records
+questions 10 of 10 records
+timeline 13 of 13 records
+overlap 6 of 6 records
+claims 44 of 44 records
+sources 54 of 54 records
+ass 11 of 11 records
+Filtered CSV and narrow screen checks passed. No page errors.
