@@ -1,0 +1,11 @@
+check,observed,result,b6_claim_ids,b6_source_ids,b6_assumption_ids
+Population keys and versions,45 unique keys across B4a B4b Wave 5 and B5,PASS,B6-CLM-001|B6-CLM-002,B6-CTL-02|B6-CTL-03|B6-CTL-04,B6-ASM-001
+Distinct projects,46. 003 and 004 share one key,PASS,B6-CLM-001|B6-CLM-002,B6-CTL-02|B6-CTL-03|B6-CTL-04,B6-ASM-001
+Classifications,"38 conditional, 7 exclusions, 0 admissions",PASS,B6-CLM-001|B6-CLM-002,B6-CTL-02|B6-CTL-03|B6-CTL-04,B6-ASM-001
+Release,Both import files contain headers only,PASS,B6-CLM-001|B6-CLM-002,B6-CTL-02|B6-CTL-03|B6-CTL-04,B6-ASM-001
+Account keys,8 watch aliases. Legal buyers unknown,PASS,B6-CLM-001|B6-CLM-002,B6-CTL-02|B6-CTL-03|B6-CTL-04,B6-ASM-001
+Link identity,9 non-additive tests under 8 parents,PASS,B6-CLM-001|B6-CLM-002,B6-CTL-02|B6-CTL-03|B6-CTL-04,B6-ASM-001
+B5 mapping,"8 x 4, never 9 x 4 additive lots",PASS,B6-CLM-001|B6-CLM-002,B6-CTL-02|B6-CTL-03|B6-CTL-04,B6-ASM-001
+B5 unknowns,32 rows x 32 economic fields unresolved,PASS,B6-CLM-001|B6-CLM-002,B6-CTL-02|B6-CTL-03|B6-CTL-04,B6-ASM-001
+Child exclusion count,"14, separate from parent exclusions",PASS,B6-CLM-001|B6-CLM-002,B6-CTL-02|B6-CTL-03|B6-CTL-04,B6-ASM-001
+Eight gate tests,3 G04 precedents. All G06-G08 unknown,PASS,B6-CLM-001|B6-CLM-002,B6-CTL-02|B6-CTL-03|B6-CTL-04,B6-ASM-001

@@ -1,0 +1,6 @@
+PASS 5338 exhibit rows, 30 direct sources/controls, 21 claims and 13 assumptions. B6 IDs and inherited source locators resolve.
+PASS Purchase identity, gates, complete panels and unknown-value preservation. 31 snapshot checks and 12 open evidence controls.
+PASS ACT/365, 60 fixed and 60 repeat tests, 240 minimum quantities, 48 payment tails and reported scale.
+PASS Rebuilt every normalized cash flow, cumulative payback, NPV and 576 heat map cells.
+PASS Workbook ZIP, eight tabs, 1177 formulas and caches, eleven controls, no stored errors, headline, 20 timing, 36 heat and eight structural cells.
+All offline checks passed. Commercial evidence remains open.
