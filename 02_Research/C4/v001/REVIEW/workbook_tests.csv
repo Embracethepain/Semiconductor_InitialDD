@@ -1,0 +1,13 @@
+case,expected_cash_screen,actual_cash_screen,vs_SQ_CNY_m,vs_ALT_CNY_m,Laser_delta_units,formula_errors,result,limits
+C4_measurement,Hold,Hold,Unknown,Unknown,Unknown,0,PASS,Arithmetic only. Synthetic inputs except blank delivery.
+valid,Review only,Review only,0.00647291150459299,0.0032945823009186,5,0,PASS,Arithmetic only. Synthetic inputs except blank delivery.
+tie,Stop,Stop,0.00317832920367439,0,5,0,PASS,Arithmetic only. Synthetic inputs except blank delivery.
+weekly,Stop,Stop,0.00647291150459299,0.0032945823009186,5,0,PASS,Arithmetic only. Synthetic inputs except blank delivery.
+month,Stop,Stop,0.00647291150459299,0.0032945823009186,5,0,PASS,Arithmetic only. Synthetic inputs except blank delivery.
+missing,Hold,Hold,Unknown,Unknown,5,0,PASS,Arithmetic only. Synthetic inputs except blank delivery.
+tail,Stop,Stop,-0.00119637210613946,-0.00437470130981385,5,0,PASS,Arithmetic only. Synthetic inputs except blank delivery.
+loss,Stop,Stop,0.00647291150459299,0.0032945823009186,5,0,PASS,Arithmetic only. Synthetic inputs except blank delivery.
+gross,Stop,Stop,0.00647291150459299,0.0032945823009186,5,0,PASS,Arithmetic only. Synthetic inputs except blank delivery.
+invalid,Hold,Hold,Unknown,Unknown,5,0,PASS,Arithmetic only. Synthetic inputs except blank delivery.
+excess,Review only,Review only,0.00647291150459299,0.0032945823009186,Unknown,0,PASS,Arithmetic only. Synthetic inputs except blank delivery.
+stale,Hold,Hold,0.00647291150459299,0.0032945823009186,5,0,PASS,Arithmetic only. Synthetic inputs except blank delivery.

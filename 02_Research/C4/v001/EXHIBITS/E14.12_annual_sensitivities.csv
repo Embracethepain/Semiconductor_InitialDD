@@ -1,0 +1,169 @@
+rate,test,date,unit,incremental_FCFF,df,pv,status,c4_claim_id,c4_source_id,c4_assumption_id
+0.08,A permanent loss avoided,2026-12-19,CNY per CNY 1 cash,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.08,A one-year timing gain,2026-12-19,CNY per CNY 1 cash,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.08,A first-year exchange,2026-12-19,100-set cash blocks,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,A renewable exchange,2026-12-19,100-set cash blocks,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,A differentiated 100 sets,2026-12-19,100-set cash blocks,-1,1,-1,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,B first cash 2028,2026-12-19,CNY at parity,-1000000.0,1,-1000000.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.08,B first cash 2029,2026-12-19,CNY at parity,-1000000.0,1,-1000000.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.08,A permanent loss avoided,2027-12-31,CNY per CNY 1 cash,1,0.9235860854757528,0.9235860854757528,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.08,A one-year timing gain,2027-12-31,CNY per CNY 1 cash,1,0.9235860854757528,0.9235860854757528,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.08,A first-year exchange,2027-12-31,100-set cash blocks,1,0.9235860854757528,0.9235860854757528,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,A renewable exchange,2027-12-31,100-set cash blocks,1,0.9235860854757528,0.9235860854757528,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,A differentiated 100 sets,2027-12-31,100-set cash blocks,1,0.9235860854757528,0.9235860854757528,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,B first cash 2028,2027-12-31,CNY at parity,0,0.9235860854757528,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.08,B first cash 2029,2027-12-31,CNY at parity,0,0.9235860854757528,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.08,A permanent loss avoided,2028-12-31,CNY per CNY 1 cash,0,0.8549920054416732,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.08,A one-year timing gain,2028-12-31,CNY per CNY 1 cash,-1,0.8549920054416732,-0.8549920054416732,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.08,A first-year exchange,2028-12-31,100-set cash blocks,0,0.8549920054416732,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,A renewable exchange,2028-12-31,100-set cash blocks,1,0.8549920054416732,0.8549920054416732,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,A differentiated 100 sets,2028-12-31,100-set cash blocks,1,0.8549920054416732,0.8549920054416732,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,B first cash 2028,2028-12-31,CNY at parity,326969.4905228887,0.8549920054416732,279556.3004204068,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.08,B first cash 2029,2028-12-31,CNY at parity,0,0.8549920054416732,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.08,A permanent loss avoided,2029-12-31,CNY per CNY 1 cash,0,0.7916592642978455,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.08,A one-year timing gain,2029-12-31,CNY per CNY 1 cash,0,0.7916592642978455,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.08,A first-year exchange,2029-12-31,100-set cash blocks,0,0.7916592642978455,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,A renewable exchange,2029-12-31,100-set cash blocks,1,0.7916592642978455,0.7916592642978455,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,A differentiated 100 sets,2029-12-31,100-set cash blocks,1,0.7916592642978455,0.7916592642978455,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,B first cash 2028,2029-12-31,CNY at parity,326969.4905228887,0.7916592642978455,258848.42631519146,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.08,B first cash 2029,2029-12-31,CNY at parity,453844.6109164229,0.7916592642978455,359290.2907836373,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.08,A permanent loss avoided,2030-12-31,CNY per CNY 1 cash,0,0.7330178373128198,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.08,A one-year timing gain,2030-12-31,CNY per CNY 1 cash,0,0.7330178373128198,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.08,A first-year exchange,2030-12-31,100-set cash blocks,0,0.7330178373128198,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,A renewable exchange,2030-12-31,100-set cash blocks,1,0.7330178373128198,0.7330178373128198,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,A differentiated 100 sets,2030-12-31,100-set cash blocks,1,0.7330178373128198,0.7330178373128198,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,B first cash 2028,2030-12-31,CNY at parity,326969.4905228887,0.7330178373128198,239674.46881036242,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.08,B first cash 2029,2030-12-31,CNY at parity,453844.6109164229,0.7330178373128198,332676.1951700345,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.08,A permanent loss avoided,2031-12-31,CNY per CNY 1 cash,0,0.6787202197340924,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.08,A one-year timing gain,2031-12-31,CNY per CNY 1 cash,0,0.6787202197340924,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.08,A first-year exchange,2031-12-31,100-set cash blocks,0,0.6787202197340924,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,A renewable exchange,2031-12-31,100-set cash blocks,1,0.6787202197340924,0.6787202197340924,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,A differentiated 100 sets,2031-12-31,100-set cash blocks,1,0.6787202197340924,0.6787202197340924,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.08,B first cash 2028,2031-12-31,CNY at parity,326969.4905228887,0.6787202197340924,221920.80445403926,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.08,B first cash 2029,2031-12-31,CNY at parity,453844.6109164229,0.6787202197340924,308033.5140463282,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.1,A permanent loss avoided,2026-12-19,CNY per CNY 1 cash,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.1,A one-year timing gain,2026-12-19,CNY per CNY 1 cash,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.1,A first-year exchange,2026-12-19,100-set cash blocks,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,A renewable exchange,2026-12-19,100-set cash blocks,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,A differentiated 100 sets,2026-12-19,100-set cash blocks,-1,1,-1,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,B first cash 2028,2026-12-19,CNY at parity,-1000000.0,1,-1000000.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.1,B first cash 2029,2026-12-19,CNY at parity,-1000000.0,1,-1000000.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.1,A permanent loss avoided,2027-12-31,CNY per CNY 1 cash,1,0.9062467444345799,0.9062467444345799,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.1,A one-year timing gain,2027-12-31,CNY per CNY 1 cash,1,0.9062467444345799,0.9062467444345799,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.1,A first-year exchange,2027-12-31,100-set cash blocks,1,0.9062467444345799,0.9062467444345799,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,A renewable exchange,2027-12-31,100-set cash blocks,1,0.9062467444345799,0.9062467444345799,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,A differentiated 100 sets,2027-12-31,100-set cash blocks,1,0.9062467444345799,0.9062467444345799,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,B first cash 2028,2027-12-31,CNY at parity,0,0.9062467444345799,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.1,B first cash 2029,2027-12-31,CNY at parity,0,0.9062467444345799,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.1,A permanent loss avoided,2028-12-31,CNY per CNY 1 cash,0,0.8236455752296493,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.1,A one-year timing gain,2028-12-31,CNY per CNY 1 cash,-1,0.8236455752296493,-0.8236455752296493,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.1,A first-year exchange,2028-12-31,100-set cash blocks,0,0.8236455752296493,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,A renewable exchange,2028-12-31,100-set cash blocks,1,0.8236455752296493,0.8236455752296493,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,A differentiated 100 sets,2028-12-31,100-set cash blocks,1,0.8236455752296493,0.8236455752296493,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,B first cash 2028,2028-12-31,CNY at parity,348197.8758313038,0.8236455752296493,286791.63973281626,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.1,B first cash 2029,2028-12-31,CNY at parity,0,0.8236455752296493,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.1,A permanent loss avoided,2029-12-31,CNY per CNY 1 cash,0,0.7487687047542265,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.1,A one-year timing gain,2029-12-31,CNY per CNY 1 cash,0,0.7487687047542265,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.1,A first-year exchange,2029-12-31,100-set cash blocks,0,0.7487687047542265,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,A renewable exchange,2029-12-31,100-set cash blocks,1,0.7487687047542265,0.7487687047542265,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,A differentiated 100 sets,2029-12-31,100-set cash blocks,1,0.7487687047542265,0.7487687047542265,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,B first cash 2028,2029-12-31,CNY at parity,348197.8758313038,0.7487687047542265,260719.67248437836,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.1,B first cash 2029,2029-12-31,CNY at parity,488213.3962939823,0.7487687047542265,365558.91238670703,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.1,A permanent loss avoided,2030-12-31,CNY per CNY 1 cash,0,0.6806988225038423,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.1,A one-year timing gain,2030-12-31,CNY per CNY 1 cash,0,0.6806988225038423,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.1,A first-year exchange,2030-12-31,100-set cash blocks,0,0.6806988225038423,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,A renewable exchange,2030-12-31,100-set cash blocks,1,0.6806988225038423,0.6806988225038423,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,A differentiated 100 sets,2030-12-31,100-set cash blocks,1,0.6806988225038423,0.6806988225038423,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,B first cash 2028,2030-12-31,CNY at parity,348197.8758313038,0.6806988225038423,237017.8840767076,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.1,B first cash 2029,2030-12-31,CNY at parity,488213.3962939823,0.6806988225038423,332326.28398791543,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.1,A permanent loss avoided,2031-12-31,CNY per CNY 1 cash,0,0.6188171113671292,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.1,A one-year timing gain,2031-12-31,CNY per CNY 1 cash,0,0.6188171113671292,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.1,A first-year exchange,2031-12-31,100-set cash blocks,0,0.6188171113671292,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,A renewable exchange,2031-12-31,100-set cash blocks,1,0.6188171113671292,0.6188171113671292,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,A differentiated 100 sets,2031-12-31,100-set cash blocks,1,0.6188171113671292,0.6188171113671292,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.1,B first cash 2028,2031-12-31,CNY at parity,348197.8758313038,0.6188171113671292,215470.8037060978,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.1,B first cash 2029,2031-12-31,CNY at parity,488213.3962939823,0.6188171113671292,302114.80362537765,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.12,A permanent loss avoided,2026-12-19,CNY per CNY 1 cash,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.12,A one-year timing gain,2026-12-19,CNY per CNY 1 cash,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.12,A first-year exchange,2026-12-19,100-set cash blocks,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,A renewable exchange,2026-12-19,100-set cash blocks,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,A differentiated 100 sets,2026-12-19,100-set cash blocks,-1,1,-1,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,B first cash 2028,2026-12-19,CNY at parity,-1000000.0,1,-1000000.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.12,B first cash 2029,2026-12-19,CNY at parity,-1000000.0,1,-1000000.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.12,A permanent loss avoided,2027-12-31,CNY per CNY 1 cash,1,0.8895366588149834,0.8895366588149834,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.12,A one-year timing gain,2027-12-31,CNY per CNY 1 cash,1,0.8895366588149834,0.8895366588149834,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.12,A first-year exchange,2027-12-31,100-set cash blocks,1,0.8895366588149834,0.8895366588149834,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,A renewable exchange,2027-12-31,100-set cash blocks,1,0.8895366588149834,0.8895366588149834,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,A differentiated 100 sets,2027-12-31,100-set cash blocks,1,0.8895366588149834,0.8895366588149834,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,B first cash 2028,2027-12-31,CNY at parity,0,0.8895366588149834,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.12,B first cash 2029,2027-12-31,CNY at parity,0,0.8895366588149834,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.12,A permanent loss avoided,2028-12-31,CNY per CNY 1 cash,0,0.7939825980821973,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.12,A one-year timing gain,2028-12-31,CNY per CNY 1 cash,-1,0.7939825980821973,-0.7939825980821973,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.12,A first-year exchange,2028-12-31,100-set cash blocks,0,0.7939825980821973,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,A renewable exchange,2028-12-31,100-set cash blocks,1,0.7939825980821973,0.7939825980821973,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,A differentiated 100 sets,2028-12-31,100-set cash blocks,1,0.7939825980821973,0.7939825980821973,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,B first cash 2028,2028-12-31,CNY at parity,370233.955807238,0.7939825980821973,293959.31813008024,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.12,B first cash 2029,2028-12-31,CNY at parity,0,0.7939825980821973,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.12,A permanent loss avoided,2029-12-31,CNY per CNY 1 cash,0,0.7089130340019618,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.12,A one-year timing gain,2029-12-31,CNY per CNY 1 cash,0,0.7089130340019618,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.12,A first-year exchange,2029-12-31,100-set cash blocks,0,0.7089130340019618,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,A renewable exchange,2029-12-31,100-set cash blocks,1,0.7089130340019618,0.7089130340019618,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,A differentiated 100 sets,2029-12-31,100-set cash blocks,1,0.7089130340019618,0.7089130340019618,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,B first cash 2028,2029-12-31,CNY at parity,370233.955807238,0.7089130340019618,262463.67690185737,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.12,B first cash 2029,2029-12-31,CNY at parity,524380.4858760951,0.7089130340019618,371740.1612138455,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.12,A permanent loss avoided,2030-12-31,CNY per CNY 1 cash,0,0.6329580660731801,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.12,A one-year timing gain,2030-12-31,CNY per CNY 1 cash,0,0.6329580660731801,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.12,A first-year exchange,2030-12-31,100-set cash blocks,0,0.6329580660731801,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,A renewable exchange,2030-12-31,100-set cash blocks,1,0.6329580660731801,0.6329580660731801,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,A differentiated 100 sets,2030-12-31,100-set cash blocks,1,0.6329580660731801,0.6329580660731801,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,B first cash 2028,2030-12-31,CNY at parity,370233.955807238,0.6329580660731801,234342.56866237256,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.12,B first cash 2029,2030-12-31,CNY at parity,524380.4858760951,0.6329580660731801,331910.85822664766,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.12,A permanent loss avoided,2031-12-31,CNY per CNY 1 cash,0,0.5651411304224822,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.12,A one-year timing gain,2031-12-31,CNY per CNY 1 cash,0,0.5651411304224822,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.12,A first-year exchange,2031-12-31,100-set cash blocks,0,0.5651411304224822,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,A renewable exchange,2031-12-31,100-set cash blocks,1,0.5651411304224822,0.5651411304224822,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,A differentiated 100 sets,2031-12-31,100-set cash blocks,1,0.5651411304224822,0.5651411304224822,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.12,B first cash 2028,2031-12-31,CNY at parity,370233.955807238,0.5651411304224822,209234.43630568977,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.12,B first cash 2029,2031-12-31,CNY at parity,524380.4858760951,0.5651411304224822,296348.98055950686,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.15,A permanent loss avoided,2026-12-19,CNY per CNY 1 cash,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.15,A one-year timing gain,2026-12-19,CNY per CNY 1 cash,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.15,A first-year exchange,2026-12-19,100-set cash blocks,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,A renewable exchange,2026-12-19,100-set cash blocks,0,1,0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,A differentiated 100 sets,2026-12-19,100-set cash blocks,-1,1,-1,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,B first cash 2028,2026-12-19,CNY at parity,-1000000.0,1,-1000000.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.15,B first cash 2029,2026-12-19,CNY at parity,-1000000.0,1,-1000000.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.15,A permanent loss avoided,2027-12-31,CNY per CNY 1 cash,1,0.8655788063384431,0.8655788063384431,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.15,A one-year timing gain,2027-12-31,CNY per CNY 1 cash,1,0.8655788063384431,0.8655788063384431,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.15,A first-year exchange,2027-12-31,100-set cash blocks,1,0.8655788063384431,0.8655788063384431,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,A renewable exchange,2027-12-31,100-set cash blocks,1,0.8655788063384431,0.8655788063384431,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,A differentiated 100 sets,2027-12-31,100-set cash blocks,1,0.8655788063384431,0.8655788063384431,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,B first cash 2028,2027-12-31,CNY at parity,0,0.8655788063384431,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.15,B first cash 2029,2027-12-31,CNY at parity,0,0.8655788063384431,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.15,A permanent loss avoided,2028-12-31,CNY per CNY 1 cash,0,0.7523890708673083,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.15,A one-year timing gain,2028-12-31,CNY per CNY 1 cash,-1,0.7523890708673083,-0.7523890708673083,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.15,A first-year exchange,2028-12-31,100-set cash blocks,0,0.7523890708673083,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,A renewable exchange,2028-12-31,100-set cash blocks,1,0.7523890708673083,0.7523890708673083,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,A differentiated 100 sets,2028-12-31,100-set cash blocks,1,0.7523890708673083,0.7523890708673083,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,B first cash 2028,2028-12-31,CNY at parity,404815.24572073633,0.7523890708673083,304578.56660074595,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.15,B first cash 2029,2028-12-31,CNY at parity,0,0.7523890708673083,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.15,A permanent loss avoided,2029-12-31,CNY per CNY 1 cash,0,0.6542513659715725,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.15,A one-year timing gain,2029-12-31,CNY per CNY 1 cash,0,0.6542513659715725,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.15,A first-year exchange,2029-12-31,100-set cash blocks,0,0.6542513659715725,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,A renewable exchange,2029-12-31,100-set cash blocks,1,0.6542513659715725,0.6542513659715725,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,A differentiated 100 sets,2029-12-31,100-set cash blocks,1,0.6542513659715725,0.6542513659715725,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,B first cash 2028,2029-12-31,CNY at parity,404815.24572073633,0.6542513659715725,264850.92747890955,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.15,B first cash 2029,2029-12-31,CNY at parity,582114.9971492533,0.6542513659715725,380849.53203743696,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.15,A permanent loss avoided,2030-12-31,CNY per CNY 1 cash,0,0.5689142312796283,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.15,A one-year timing gain,2030-12-31,CNY per CNY 1 cash,0,0.5689142312796283,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.15,A first-year exchange,2030-12-31,100-set cash blocks,0,0.5689142312796283,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,A renewable exchange,2030-12-31,100-set cash blocks,1,0.5689142312796283,0.5689142312796283,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,A differentiated 100 sets,2030-12-31,100-set cash blocks,1,0.5689142312796283,0.5689142312796283,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,B first cash 2028,2030-12-31,CNY at parity,404815.24572073633,0.5689142312796283,230305.15432948654,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.15,B first cash 2029,2030-12-31,CNY at parity,582114.9971492533,0.5689142312796283,331173.5061195104,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.15,A permanent loss avoided,2031-12-31,CNY per CNY 1 cash,0,0.49470802719967677,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.15,A one-year timing gain,2031-12-31,CNY per CNY 1 cash,0,0.49470802719967677,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-05,C4-ASM-008
+0.15,A first-year exchange,2031-12-31,100-set cash blocks,0,0.49470802719967677,0.0,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,A renewable exchange,2031-12-31,100-set cash blocks,1,0.49470802719967677,0.49470802719967677,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,A differentiated 100 sets,2031-12-31,100-set cash blocks,1,0.49470802719967677,0.49470802719967677,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-04,C4-ASM-008
+0.15,B first cash 2028,2031-12-31,CNY at parity,404815.24572073633,0.49470802719967677,200265.35159085787,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008
+0.15,B first cash 2029,2031-12-31,CNY at parity,582114.9971492533,0.49470802719967677,287976.96184305253,Isolated sensitivity only. Do not sum cases.,C4-CLM-011,C4-SRC-08,C4-ASM-008

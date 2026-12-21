@@ -1,0 +1,9 @@
+gate,test,detailed_keys,specific_pass,conditional,unknown,contrary,scope,claim_ids,source_ids
+G01,Timing,8,0,7,1,0,Eight detailed files only. No extrapolation or weighting.,C4-CLM-015,C4-SRC-08|C4-SRC-17
+G02,Net demand,8,0,7,1,0,Eight detailed files only. No extrapolation or weighting.,C4-CLM-015,C4-SRC-08|C4-SRC-17
+G03,Architecture,8,0,6,2,0,Eight detailed files only. No extrapolation or weighting.,C4-CLM-015,C4-SRC-08|C4-SRC-17
+G04,Plausible purchasing discretion,8,3,5,0,0,Eight detailed files only. No extrapolation or weighting.,C4-CLM-015,C4-SRC-08|C4-SRC-17
+G05,Legal chain and eligibility,8,0,7,1,0,Eight detailed files only. No extrapolation or weighting.,C4-CLM-015,C4-SRC-08|C4-SRC-17
+G06,Technical release by need date,8,0,0,8,0,Eight detailed files only. No extrapolation or weighting.,C4-CLM-015,C4-SRC-08|C4-SRC-17
+G07,Incremental scope outside M0,8,0,0,8,0,Eight detailed files only. No extrapolation or weighting.,C4-CLM-015,C4-SRC-08|C4-SRC-17
+G08,Buyer-valued advantage,8,0,0,8,0,Eight detailed files only. No extrapolation or weighting.,C4-CLM-015,C4-SRC-08|C4-SRC-17
