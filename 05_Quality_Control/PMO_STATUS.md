@@ -1,6 +1,12 @@
 # PMO — InnoLight Research Manager
 
-**20 December 2026 · Confidential · A5b and B5 reviewed provisionally · Partner decisions pending**
+**21 December 2026 · Confidential · A6 and B6 reviewed provisionally · Partner decisions pending**
+
+[Current review](WAVE7_REVIEW/REVIEW.md) · [Decision brief](WAVE7_REVIEW/DECISION_BRIEF.pdf) · [Model validation](WAVE7_REVIEW/MODEL_VALIDATION.md) · [Approval sequence](WAVE7_REVIEW/PARTNER_DECISIONS.csv) · [Readiness](WAVE7_REVIEW/READINESS.md)
+
+PMO recommends conditional acceptance of the fixed tests only, subject to prior decisions. Defer incremental supply capital and a separate commercial effort. Hold both editable models for live use. GA3 and GB3 are assessed, with no change to gate decisions or A7/B7 authority. [All 112 interim dispositions](WAVE7_REVIEW/INTERIM_RECONCILIATION.csv) stand.
+
+### Previous round
 
 [Integrated review](WAVE6_REVIEW/REVIEW.md) · [Decision brief](WAVE6_REVIEW/DECISION_BRIEF.pdf) · [Approval sequence](WAVE6_REVIEW/PARTNER_DECISIONS.csv) · [Readiness](WAVE6_REVIEW/READINESS.md) · [Five findings](WAVE6_REVIEW/FINDINGS.csv)
 
@@ -16,13 +22,13 @@ Franz approved conditional acceptance of A4 and B4a v001 and two scoped research
 
 | Control | Result | Implication |
 | --- | --- | --- |
-| Assignment queue | Approved snapshot has 9 conditionally accepted, 2 ready and 14 blocked | A5a and B4b have returned. A5b and B5 returned provisionally while blocked. A6 and B6 have no release. |
+| Assignment queue | Approved snapshot has 9 conditionally accepted, 2 ready and 14 blocked | A5a and B4b have returned. A5b and B5 returned provisionally while blocked. A6 and B6 also returned provisionally. A7 and B7 remain blocked. |
 | Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline, 4 public notices local | Original 14 inventory entries plus [four checked B2 notices](WAVE2_REVIEW/FEDERAL_REGISTER.csv). |
 | Scope and ownership | 25 v2.0 prompts, 14 slide leads, 79 unique exhibit requirements | All IDs map to the plan. No material conflict requiring a change to 00. |
 | Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. All 11 preliminary handover rows reconciled by PMO. |
 | Publication | 8 formal registers, 22 open issues, 7 closed | 792 claim dispositions, 596 bounded claims. All three opportunity records remain held. |
 
-**Next decision.** Franz can rule on both branches independently using the [decision sequence](WAVE6_REVIEW/READINESS.md). The approved tracker, eight formal registers and gate log retain their prior status until decisions are recorded. The [last release](Release_A5a_B4b_v001/README.md) covered A5a and B4b only.
+**Next decision.** Franz can rule on both branches independently using the [decision sequence](WAVE7_REVIEW/PARTNER_DECISIONS.csv). The approved tracker, eight formal registers and gate log retain their prior status until decisions are recorded. The [last release](Release_A5a_B4b_v001/README.md) covered A5a and B4b only.
 
 ## What was checked
 

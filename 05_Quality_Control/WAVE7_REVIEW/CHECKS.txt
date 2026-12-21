@@ -1,0 +1,36 @@
+PASS 02_Research/A6/v001 5 receipts 60 archive members 59 manifest digests 73 inputs verified at cited commits
+PASS 02_Research/B6/v001 6 receipts 74 archive members 73 manifest digests 74 inputs verified at cited commits
+PASS A6_Economics.xlsx 2888 cached formulas, no stored errors and all values tied to external recalculation
+PASS B6_underwriting.xlsx 1177 cached formulas, no stored errors and all values tied to external recalculation
+PASS 20 gross and net duration boundaries and 40 matched commitments with and without minimum terms
+PASS A6 independent rebuild of 84 annual rows, 56 comparisons including payback and numerical IRRs, 784 bridge steps, 420 reversal/threshold points, buyback sum and 2,016 unpriced records
+PASS B6 independent rebuild of 2,304 cash rows, 384 returns, 576 heat cells, 20 timing, 240 quantities, 60 replication, 60 fixed and 48 settlement tests
+PASS Wave 6 identity, scope and release checks on 12 supplier structures and 45 purchases. Three G04 precedents, 24/24 G06 to G08 unknown. Zero live imports.
+PASS 64 commercial one-factor and combined stresses
+Rate  8% | S2 min sets 49 vs one-year S1 | S2 after 2 years lost +0.279811 | B first 2028/29 CNY 326969/453845 | recurring pairs at 50% net 98 | 2 orders gross net of entry CNY +103699
+Rate 10% | S2 min sets 51 vs one-year S1 | S2 after 2 years lost +0.142038 | B first 2028/29 CNY 348198/488213 | recurring pairs at 50% net 104 | 2 orders gross net of entry CNY +53941
+Rate 12% | S2 min sets 53 vs one-year S1 | S2 after 2 years lost +0.017476 | B first 2028/29 CNY 370234/524380 | recurring pairs at 50% net 111 | 2 orders gross net of entry CNY +7344
+Rate 15% | S2 min sets 56 vs one-year S1 | S2 after 2 years lost -0.147705 | B first 2028/29 CNY 404815/582115 | recurring pairs at 50% net 121 | 2 orders gross net of entry CNY -57173
+PASS 43 claims, 60 cited source/control records, 32 assumptions, 112 interim dispositions, 8 requirements, 12 structures and 45 purchases. No release.
+A-tie Quote B6/F8/G8 Ready 0 None as expected
+A-positive Quote B6/F8/G8 Ready 0.40624674443458 0.90624674443458 as expected
+A-floor Quote B6/F8/G8 Ready 0.40624674443458 0.90624674443458 CONTROL EXCEPTION
+A-negative Quote B6/F8/G8 Hold Unknown Withheld as expected
+A-blank Quote B6/F8/G8 Hold Unknown Withheld as expected
+A-sign Quote B6/F8/G8 Ready 0.40624674443458 0.90624674443458 CONTROL EXCEPTION
+B-internal Comparison E7/G7/H7 0.647291150459299 Unknown Unknown as expected
+B-positive Comparison E7/G7/H7 0.647291150459299 0.32945823009186 0.32945823009186 as expected
+B-case Comparison E7/G7/H7 Unknown Unknown Unknown as expected
+B-excess Comparison E7/G7/H7 Unknown Unknown Unknown as expected
+B-blank Comparison E7/G7/H7 Unknown Unknown Unknown as expected
+B-sign Comparison E7/G7/H7 1.47093672568895 1.15310380532151 1.15310380532151 CONTROL EXCEPTION
+B-tail Comparison E7/G7/H7 -0.119637210613946 -0.437470130981385 -0.437470130981385 as expected
+B-float Comparison E7/G7/H7 -0.522285566366804 -0.840118486734243 -0.840118486734243 as expected
+14 fixtures. Three unsafe control outcomes reproduced. These checks confirm the exceptions, not approval of live models.
+
+Independent run on 21 December 2026. Project revision 55e1287. Evidence through 19 December 2026.
+Options used: --history --recalc <separate Calc exports> --variants <14 disposable Calc exports>.
+Environment: LibreOffice Calc, forced OOXML recalculation. Formula-preserving input copies created with @oai/artifact-tool. No native Excel run.
+Additional replay: A6 diagnostics.py, extend.py (including the separate recalculation) and cashcheck, B6 verify.py. Submitted scripts ran in scratch directories only.
+PASS Prior project checks: validate_setup.py, check_integration.py, Interim_Gap_Review_v001/check_gaps.py, Waves 2–6 check_review.py.
+Scope: 11 of 14 mutations behaved as required. The three exceptions are live-use findings. No source authorization, contract, liquidity or opportunity approval was inferred.

@@ -1,0 +1,14 @@
+﻿sequence,record,recorded_state,pmo_recommendation,exact_scope,decision_or_dependency,owner,approved_here
+1A,A5a v001,Returned / pending,ACCEPTED_CONDITIONAL,"Screen only, no nominations. Retain Wave 5 and 6 exclusions","Confirm limited use of A3, A4 and A5a in the submitted A5b comparison",Franz,NO
+1B,B4b v001,Returned / pending,ACCEPTED_CONDITIONAL,Buyer map and fixed tests only. Retain W5-03..05,Confirm B2/B3/B4a definitions and B4b map,Franz,NO
+2B,GB2,NOT_STARTED,NARROW,"0 include, 38 conditional checks, 7 exclusions. Allow the existing B5 comparison only. No G09",Requires 1B. No live underwriting,Franz,NO
+3A,A5b v001,BLOCKED / returned,ACCEPTED_CONDITIONAL,"Negative screen and fixed comparisons. Keep W6-02, require W6-03 labels",Requires 1A. No eligible financial import,Franz,NO
+3B,B5 v001,BLOCKED / returned,ACCEPTED_CONDITIONAL,Existing M0 and static route comparisons. Preserve all access and price holds,Requires 2B and scoped 00 and B1 through B4b,Franz,NO
+4A,GA2 and scope of A6,NOT_STARTED,DEFER,No qualifying structure. Separately permit review reliance on 00 and A1 through A5b for A6 diagnostic use only,Requires 3A. Explicit scope exception. No retrospective launch or live underwriting,Franz,NO
+4B,GB2 and scope of B6,NOT_STARTED,NARROW,Separately permit 00 and B1 through B5 including both B4 assignments for B6 diagnostic use only,"Requires 3B. Explicit scope exception. No G09, forecast or retrospective launch",Franz,NO
+5A,A6 v001,BLOCKED / returned,ACCEPTED_CONDITIONAL,Fixed E6.1–3 tests and deferral rationale only. Withhold editable quote and funding use,Requires 4A and input reconciliation. W7-03 repair before any live reliance,Franz,NO
+5B,B6 v001,BLOCKED / returned,ACCEPTED_CONDITIONAL,E11.1–4 population and fixed sensitivities only. No editable account valuation,Requires 4B and input reconciliation. W7-05 repair before any live reliance,Franz,NO
+6A,GA3,NOT_STARTED,DEFER,"Approve deferral logic only. Retain S0, no named investment, fee, negotiation or capital",Requires 5A and explicit review of A4 and A5b against A6,Franz,NO
+6B,GB3,NOT_STARTED,NARROW,"Retain M0. Defer separate effort, outreach, pilot and staffing","Requires 5B and explicit review of B2, B3, B4b and B5 against B6",Franz,NO
+7A,A7,BLOCKED,BLOCKED,Possible future release for E7.1–3 internal decision design only,6A plus express A7 release and scoped input manifest. Otherwise stop here,Franz,NO
+7B,B7,BLOCKED,BLOCKED,Possible future release for E12.1–3 internal decision design only,6B plus express B7 release and scoped input manifest. Otherwise stop here,Franz,NO

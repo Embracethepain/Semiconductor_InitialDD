@@ -8,6 +8,8 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## Current decision
 
+**[A6 and B6 integrated review](05_Quality_Control/WAVE7_REVIEW/REVIEW.md)** · PMO recommends conditional use of fixed financial tests and deferral of new commitments. [GA3, GB3 and the A7/B7 decision](05_Quality_Control/WAVE7_REVIEW/READINESS.md) await partner approval. [Decision brief](05_Quality_Control/WAVE7_REVIEW/DECISION_BRIEF.pdf) · [Financial validation and three control exceptions](05_Quality_Control/WAVE7_REVIEW/MODEL_VALIDATION.md)
+
 **[Interim gap review](05_Quality_Control/Interim_Gap_Review_v001/REVIEW.md)** · 4 scoped questions closed, 98 partially answered and 10 open. [Explore the findings](05_Quality_Control/Interim_Gap_Review_v001/GAP_REVIEW.html) or [filter the 112-row register](03_Registers/RESEARCH_GAP_REGISTER.csv). The [supplemental research](02_Research/Interim_Gap_Closing/v001/README.md) confers no new release.
 
 **[A5b and B5 integrated review](05_Quality_Control/WAVE6_REVIEW/REVIEW.md)** · Both v001 submissions are merged for review. The [partner decisions](05_Quality_Control/WAVE6_REVIEW/PARTNER_DECISIONS.csv) are pending. PMO recommends deferring GA2, narrowing GB2 to the provisional comparison and [keeping A6 and B6 blocked](05_Quality_Control/WAVE6_REVIEW/READINESS.md). The [A5a and B4b review](05_Quality_Control/WAVE5_REVIEW/REVIEW.md) remains subject to partner approval.
@@ -27,6 +29,7 @@ This private repository is the shared record for the 25 assignments. Use the lat
 | What did A4 and B4a submit? | [A4 v001](02_Research/A4/v001/) and [B4a v001](02_Research/B4a/v001/) · [Independent checks](05_Quality_Control/WAVE4_REVIEW/CHECKS.txt) · [B4a upload receipts](02_Research/B4a/v001/repository/RECEIPTS.csv) |
 | What did A5a and B4b submit? | [A5a v001](02_Research/A5a/v001/) and [B4b v001](02_Research/B4b/v001/) · [Review and proposed limits](05_Quality_Control/WAVE5_REVIEW/REVIEW.md) |
 | What did A5b and B5 submit? | [A5b v001](02_Research/A5b/v001/HANDOVER.md) and [B5 v001](02_Research/B5/v001/HANDOVER.md) · [Partner brief](05_Quality_Control/WAVE6_REVIEW/DECISION_BRIEF.pdf) · [Reconciliation of 112 gaps](05_Quality_Control/WAVE6_REVIEW/INTERIM_RECONCILIATION.csv) |
+| What did A6 and B6 submit? | [A6 v001](02_Research/A6/v001/HANDOVER.md) and [B6 v001](02_Research/B6/v001/HANDOVER.md) · [Five review findings](05_Quality_Control/WAVE7_REVIEW/FINDINGS.csv) · [Interim reconciliation](05_Quality_Control/WAVE7_REVIEW/INTERIM_RECONCILIATION.csv) |
 | What evidence remains outstanding? | [High-priority actions](05_Quality_Control/Interim_Gap_Review_v001/PRIORITY_ACTIONS.csv) and [mapping to existing controls](05_Quality_Control/Interim_Gap_Review_v001/CONTROL_CROSSWALK.csv) |
 | What did PMO check? | [G0 review](05_Quality_Control/G0_REVIEW.md), [numerical checks](05_Quality_Control/G0_CHECKS.txt) and [open issues](03_Registers/ISSUE_REGISTER.csv) |
 | Which files can the next assignment use? | [Gate log](05_Quality_Control/GATE_LOG.csv), [register guide](03_Registers/README.md) and the assignment-specific PMO release |

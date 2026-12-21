@@ -1,0 +1,33 @@
+﻿assumption_id,name,class_as_submitted,supplied_value,definition_or_limit,pmo_use,release
+A6-ASM-001,Clock,MODEL_ASSUMPTION,2026-12-19 to 2031-12-31,"00-ASM-001. Year ends only. Re-date stubs, no terminal.",Calculation convention or sensitivity only,NO
+A6-ASM-002,Rate,MODEL_ASSUMPTION,8 / 10 / 12 / 15,00-ASM-002. 10 for display. No probability or hurdle.,Calculation convention or sensitivity only,NO
+A6-ASM-003,Order and set,MODEL_ASSUMPTION,"10000, A/B/C/D 9900/10100/10000/10000",A4-ASM-008. One per color. Fully good. Independent non-transferable cohorts.,Calculation convention or sensitivity only,NO
+A6-ASM-004,Conversion and cap,MODEL_ASSUMPTION,9900 / 9950 / 10000,A5b-ASM-004/016. Equal quality. DSP and assembly match demand. One surplus B buys one missing A in a permitted swap.,Calculation convention or sensitivity only,NO
+A6-ASM-005,Cash basis,MODEL_ASSUMPTION,1 for 100 protected sets,"Numeraire. Same effective net cash per set. No incremental saving, distribution or other unpriced difference credited. Actual unknown.",Calculation convention or sensitivity only,NO
+A6-ASM-006,At-risk capital,MODEL_ASSUMPTION,"1 or 2, recovery 0 or 100% in 2028",K paid at t0. Normalized cost test. Lost floor separate for up to 2 years at 1 per fully unused year. No double charge.,Calculation convention or sensitivity only,NO
+A6-ASM-007,Window,MODEL_ASSUMPTION,"0–5 active years, 0–5 missed, access up to 5","See E6.1_scenarios. REF is acceleration only, other cases test otherwise lost cash. No probability.",Calculation convention or sensitivity only,NO
+A6-ASM-008,Sensitivity,MODEL_ASSUMPTION,"0/25/50/51/75/100, 1–5 years",S1 full first year only in gross grid. Net grid already incremental to both. CNY 100m scale from 00.,Calculation convention or sensitivity only,NO
+A6-ASM-009,Release,MODEL_ASSUMPTION,No,"12 independent gates. 13 payer weeks, 61 months including stub. No circular fee or undisclosed tail.",Calculation convention or sensitivity only,NO
+A6-ASM-010,Qualified supply,UNKNOWN,Unknown,A1-ASM-001 and A5b-ASM-007. Intersect lot proofs after senior claims and yield.,Keep unresolved,NO
+A6-ASM-011,Contribution,UNKNOWN,Unknown,"ASP net of rebates less variable production and support, displaced margin separately.",Keep unresolved,NO
+A6-ASM-012,Terms,UNKNOWN,Unknown,"Quote, grade, all paid units, rights, take minimum, refund and expiry.",Keep unresolved,NO
+A6-ASM-013,Tax and working capital,UNKNOWN,Unknown,"With/without tax by entity and date. Net operating assets including advances, collected release only.",Keep unresolved,NO
+A6-ASM-014,Execution,UNKNOWN,Unknown,"Qualification, capex, integration, ongoing, adverse exit and other recoveries.",Keep unresolved,NO
+A6-ASM-015,Investor leg,UNKNOWN,Unknown,"Calls, dividends net of leakage, rights-adjusted exit and matching discount basis.",Keep unresolved,NO
+A6-ASM-016,Funds,UNKNOWN,Unknown,"Local minimum after all uses and downside, transferable cash and remittance.",Keep unresolved,NO
+A6-ASM-017,FX,UNKNOWN,Unknown,00-ASM-003. Hedged forward or dated curve. Verify spot before flat +/-10% fallback.,Keep unresolved,NO
+A6-ASM-018,Hurdle and probabilities,UNKNOWN,Unknown,No hurdle or scenario likelihood verified.,Keep unresolved,NO
+A6-ASM-019,Residual life,UNKNOWN,Unknown,No assumed residual or salvage. Extend all paths for contractual tails.,Keep unresolved,NO
+B6-ASM-001,Entry and identity,MODEL_ASSUMPTION,HOLD,"Require same obligation and independent G09. Count intersection by operator, unordered endpoints, service and overlapping date once.",Calculation convention or sensitivity only,NO
+B6-ASM-002,New transparent span,MODEL_ASSUMPTION,2 ends / new line,"Integer directional residual × 10000 divided by payload × utilization bp, round up, compare with fixed slot count. Sum distinct equipped ends.",Calculation convention or sensitivity only,NO
+B6-ASM-003,Irreversible entry normalization,MODEL_ASSUMPTION,1,PV of extra pilot or entry cost relative to selected comparator. No partner fee duplicated.,Calculation convention or sensitivity only,NO
+B6-ASM-004,Timing and rates,MODEL_ASSUMPTION,8%|10%|12%|15%,"ACT/365 fixed, first comparable cash DN 2029, REF 2028, UP 2027. FAIL has no cash after sunk K.",Calculation convention or sensitivity only,NO
+B6-ASM-005,End-customer price ruler,MODEL_ASSUMPTION,1000,Approximate example per GBC OpenZR+ pair. Exclude transponder savings and services.,Calculation convention or sensitivity only,NO
+B6-ASM-006,Route economics,UNKNOWN,Unknown,"Use net sell-in for resale, fee once for agency. M3 external service only. Matched SKU, territory and time.",Keep unresolved,NO
+B6-ASM-007,Factory cost and warranty,UNKNOWN,Unknown,"Weighted average issued cost at normal overhead. Accrual to GP, cash adjustment accrual less paid.",Keep unresolved,NO
+B6-ASM-008,Net investment and tax,UNKNOWN,Unknown,Economic EBIT + D&A + accrual − warranty paid − tax − cash capex − change OWC − other + recoveries.,Keep unresolved,NO
+B6-ASM-009,Recurring scale and axes,MODEL_ASSUMPTION,0|10|25|50|75|100%,"Replace buyer example by verified all-in cash. 10, 50, 100 independent pairs once or as distinct orders every active year.",Calculation convention or sensitivity only,NO
+B6-ASM-010,Terms stress,MODEL_ASSUMPTION,M1 30–75 | M2 30–100,Assume invoice receipt at issue Dec 31. Use full receipt and include final cash next year. Alternative AR snapshot = sales × days / 365.,Calculation convention or sensitivity only,NO
+B6-ASM-011,FX fallback,MODEL_ASSUMPTION,6.70269,18 Dec CNY/USD close held flat for public illustration only.,Calculation convention or sensitivity only,NO
+B6-ASM-012,Release and liquidity,UNKNOWN,Unknown,"Parent remittance net of minority, controls, withholding, commitments and monthly liquidity minimum.",Keep unresolved,NO
+B6-ASM-013,Deterministic shocks,MODEL_ASSUMPTION,boundary tests only,"Half availability, penetration, mix or performance. 90% price or 75% retained after support, full closure and slipped dates.",Calculation convention or sensitivity only,NO
