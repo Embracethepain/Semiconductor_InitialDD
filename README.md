@@ -8,6 +8,8 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## Current decision
 
+**[A6 and B6 model corrections · v002](05_Quality_Control/WAVE7_MODEL_CORRECTIONS/README.md)** · The [A6 economics](02_Research/A6/v002/HANDOVER.md) and [B6 underwriting](02_Research/B6/v002/HANDOVER.md) workbooks correct the three input failures identified in v001. Use these copies for controlled testing. Live valuations, funding and downstream releases remain on hold.
+
 **[A6 and B6 integrated review](05_Quality_Control/WAVE7_REVIEW/REVIEW.md)** · PMO recommends conditional use of fixed financial tests and deferral of new commitments. [GA3, GB3 and the A7/B7 decision](05_Quality_Control/WAVE7_REVIEW/READINESS.md) await partner approval. [Decision brief](05_Quality_Control/WAVE7_REVIEW/DECISION_BRIEF.pdf) · [Financial validation and three control exceptions](05_Quality_Control/WAVE7_REVIEW/MODEL_VALIDATION.md)
 
 **[Interim gap review](05_Quality_Control/Interim_Gap_Review_v001/REVIEW.md)** · 4 scoped questions closed, 98 partially answered and 10 open. [Explore the findings](05_Quality_Control/Interim_Gap_Review_v001/GAP_REVIEW.html) or [filter the 112-row register](03_Registers/RESEARCH_GAP_REGISTER.csv). The [supplemental research](02_Research/Interim_Gap_Closing/v001/README.md) confers no new release.

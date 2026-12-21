@@ -6,6 +6,12 @@
 
 PMO recommends conditional acceptance of the fixed tests only, subject to prior decisions. Defer incremental supply capital and a separate commercial effort. Hold both editable models for live use. GA3 and GB3 are assessed, with no change to gate decisions or A7/B7 authority. [All 112 interim dispositions](WAVE7_REVIEW/INTERIM_RECONCILIATION.csv) stand.
 
+### Model corrections · 21 December 2026
+
+[Validation and test results](WAVE7_MODEL_CORRECTIONS/README.md) · [A6-M01 v002](../02_Research/A6/v002/HANDOVER.md) · [B6-M02 v002](../02_Research/B6/v002/HANDOVER.md)
+
+The v002 workbooks address the weekly liquidity and reversed cost signs in W7-03 and W7-05. The v001 review remains the record of the original submissions. Treasury and Finance still need to validate payer cash, signed evidence, expense credits, actual order economics and the combined A6/B6 exposure before live use. The prior decision and release limits stand.
+
 ### Previous round
 
 [Integrated review](WAVE6_REVIEW/REVIEW.md) · [Decision brief](WAVE6_REVIEW/DECISION_BRIEF.pdf) · [Approval sequence](WAVE6_REVIEW/PARTNER_DECISIONS.csv) · [Readiness](WAVE6_REVIEW/READINESS.md) · [Five findings](WAVE6_REVIEW/FINDINGS.csv)

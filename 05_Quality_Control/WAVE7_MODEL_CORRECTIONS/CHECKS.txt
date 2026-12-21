@@ -1,0 +1,16 @@
+PMO model corrections v002 | 21 December 2026 | Project base 81c8690 | Evidence through 19 December 2026
+Node 24.22.3 | @oai/artifact-tool 2.8.184 | Python 3.12.14 | LibreOfficeDev 26.8.0.0.alpha0
+Forced OOXML recalculation on disposable copies in separate Calc profiles. Native Microsoft Excel not tested.
+
+A6 PASS | 8 sheets | 2,888 unchanged default results | 19 revised formulas | 14 new entry controls | no other input changes
+A6 PASS | all 2,888 formula outputs agree with independent Calc recalculation
+B6 PASS | 8 sheets | 1,177 unchanged default results | 236 revised formulas | 20 new entry controls | no other input changes
+B6 PASS | all 1,177 formula outputs agree with independent Calc recalculation
+PASS | 101 synthetic cases | 1,112 assertions | 17 cases also recalculated in Calc
+PASS | 33,697 fixture formula outputs checked against Calc | no stored formula errors
+
+PASS 02_Research/A6/v001 5 receipts 60 archive members 59 manifest digests 73 inputs verified at cited commits
+PASS 02_Research/B6/v001 6 receipts 74 archive members 73 manifest digests 74 inputs verified at cited commits
+PASS 43 claims, 60 cited source/control records, 32 assumptions, 112 interim dispositions, 8 requirements, 12 structures and 45 purchases. No release.
+PASS Original project setup, integration and Wave 7 review with input history
+No changes to v001, master registers, scope releases or investment authority.
