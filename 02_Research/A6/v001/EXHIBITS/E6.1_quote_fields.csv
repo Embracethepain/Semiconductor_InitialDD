@@ -1,0 +1,38 @@
+﻿field_id,label,S0_cells,S1_cells,S2_cells,unit,type,formula_S0_2027_or_purpose,status,claim_ids,assumption_ids,source_ids
+A6-FLD-017,"Firm accepted demand, modules",B17:G17,B53:G53,B89:G89,modules,input,Order net of prior claims,Unknown until supported,A6-CLM-019,A6-ASM-010,A6-SRC-01|A6-SRC-04
+A6-FLD-018,"DSP capacity, modules",B18:G18,B54:G54,B90:G90,modules,input,Same order and period,Unknown until supported,A6-CLM-019,A6-ASM-010,A6-SRC-01|A6-SRC-04
+A6-FLD-019,"Assembly limit, modules",B19:G19,B55:G55,B91:G91,modules,input,Same order and period,Unknown until supported,A6-CLM-019,A6-ASM-010,A6-SRC-01|A6-SRC-04
+A6-FLD-020,"Final test slots, modules",B20:G20,B56:G56,B92:G92,modules,input,Same order and period,Unknown until supported,A6-CLM-019,A6-ASM-010,A6-SRC-01|A6-SRC-04
+A6-FLD-021,Eligible complete sets¹,B21:G21,B57:G57,B93:G93,modules,input,Use matched lot records,Unknown until supported,A6-CLM-019,A6-ASM-010,A6-SRC-01|A6-SRC-04
+A6-FLD-022,Billed and accepted modules,B22:G22,B58:G58,B94:G94,modules,formula,"IF(COUNT(C17:C21)=5,MIN(C17:C21),""Unknown"")",Unknown until supported,A6-CLM-019,A6-ASM-010,A6-SRC-01|A6-SRC-04
+A6-FLD-023,"Net ASP, CNY per module",B23:G23,B59:G59,B95:G95,CNY / module,input,Net of rebates and returns,Unknown until supported,A6-CLM-019,A6-ASM-011,A6-SRC-01|A6-SRC-04
+A6-FLD-024,"Variable cost, CNY per module",B24:G24,B60:G60,B96:G96,CNY / module,input,Include standard laser once,Unknown until supported,A6-CLM-019,A6-ASM-011,A6-SRC-01|A6-SRC-04
+A6-FLD-025,Displaced contribution,B25:G25,B61:G61,B97:G97,CNY m,input,Exclude allocated overhead,Unknown until supported,A6-CLM-019,A6-ASM-011,A6-SRC-01|A6-SRC-04
+A6-FLD-026,Net mix or procurement savings,B26:G26,B62:G62,B98:G98,CNY m,input,Only if outside unit cost,Unknown until supported,A6-CLM-019,A6-ASM-012,A6-SRC-01|A6-SRC-04
+A6-FLD-027,Avoided distinct incident expense,B27:G27,B63:G63,B99:G99,CNY m,input,"Separate charge, no lost margin",Unknown until supported,A6-CLM-019,A6-ASM-012,A6-SRC-01|A6-SRC-04
+A6-FLD-028,Separate technology cash benefit,B28:G28,B64:G64,B100:G100,CNY m,input,Exclude yield already in units,Unknown until supported,A6-CLM-019,A6-ASM-012,A6-SRC-01|A6-SRC-04
+A6-FLD-029,"Later sale reversal, pre-tax",B29:G29,B65:G65,B101:G101,CNY m,input,Only if absent in later volume,Unknown until supported,A6-CLM-019,A6-ASM-012,A6-SRC-01|A6-SRC-04
+A6-FLD-030,Development and qualification,B30:G30,B66:G66,B102:G102,CNY m,input,No duplicate capitalized spend,Unknown until supported,A6-CLM-019,A6-ASM-014,A6-SRC-01|A6-SRC-04
+A6-FLD-031,Procurement premium,B31:G31,B67:G67,B103:G103,CNY m,input,All affected purchases,Unknown until supported,A6-CLM-019,A6-ASM-014,A6-SRC-01|A6-SRC-04
+A6-FLD-032,Reservation and unused minimum,B32:G32,B68:G68,B104:G104,CNY m,input,"Net incremental, avoid overlap",Unknown until supported,A6-CLM-019,A6-ASM-014,A6-SRC-01|A6-SRC-04
+A6-FLD-033,Integration and setup,B33:G33,B69:G69,B105:G105,CNY m,input,Include transaction costs,Unknown until supported,A6-CLM-019,A6-ASM-014,A6-SRC-01|A6-SRC-04
+A6-FLD-034,"Ongoing, warranty and service",B34:G34,B70:G70,B106:G106,CNY m,input,No allocated costs,Unknown until supported,A6-CLM-019,A6-ASM-014,A6-SRC-01|A6-SRC-04
+A6-FLD-035,Exit and stranded cash costs,B35:G35,B71:G71,B107:G107,CNY m,input,"Cash only, no write-off",Unknown until supported,A6-CLM-019,A6-ASM-014,A6-SRC-01|A6-SRC-04
+A6-FLD-036,Depreciation and amortization,B36:G36,B72:G72,B108:G108,CNY m,input,Deduct and add back once,Unknown until supported,A6-CLM-019,A6-ASM-013,A6-SRC-01|A6-SRC-04
+A6-FLD-037,"Cash tax, unlevered",B37:G37,B73:G73,B109:G109,CNY m,input,Entity with vs without,Unknown until supported,A6-CLM-019,A6-ASM-013,A6-SRC-01|A6-SRC-04
+A6-FLD-038,Cash capital expenditure,B38:G38,B74:G74,B110:G110,CNY m,input,After payable timing,Unknown until supported,A6-CLM-019,A6-ASM-014,A6-SRC-01|A6-SRC-04
+A6-FLD-039,Other operating investment,B39:G39,B75:G75,B111:G111,CNY m,input,Exclude equity and advances,Unknown until supported,A6-CLM-019,A6-ASM-014,A6-SRC-01|A6-SRC-04
+A6-FLD-040,Closing operating working capital,B40:G40,B76:G76,B112:G112,CNY m,input,"AR, stock, advances less AP",Unknown until supported,A6-CLM-019,A6-ASM-013,A6-SRC-01|A6-SRC-04
+A6-FLD-041,Working capital increase²,B41:G41,B77:G77,B113:G113,CNY m,formula,"IF(COUNT(C40,B40)=2,C40-B40+C48,""Unknown"")",Unknown until supported,A6-CLM-019,A6-ASM-013,A6-SRC-01|A6-SRC-04
+A6-FLD-042,Verified net recovery,B42:G42,B78:G78,B114:G114,CNY m,input,Exclude WC and equity recovery,Unknown until supported,A6-CLM-019,A6-ASM-014,A6-SRC-01|A6-SRC-04
+A6-FLD-043,Contribution before D&A,B43:G43,B79:G79,B115:G115,CNY m,formula,"IF(COUNT(C22:C25)=4,C22*(C23-C24)/1000000-C25,""Unknown"")",Unknown until supported,A6-CLM-019,A6-ASM-014,A6-SRC-01|A6-SRC-04
+A6-FLD-044,EBIT,B44:G44,B80:G80,B116:G116,CNY m,formula,"IF(COUNT(C26:C36,C43)=12,C43+SUM(C26:C28)-SUM(C29:C36),""Unknown"")",Unknown until supported,A6-CLM-019,A6-ASM-014,A6-SRC-01|A6-SRC-04
+A6-FLD-045,Valid row set,B45:G45,B81:G81,B117:G117,flag,formula,"IF(AND(COUNT(C17:C44)=28,MIN(C17:C21)>=0,ISNUMBER(C48),C48>=0,MIN(C29:C36)>=0,MIN(C38:C39)>=0),1,0)",Unknown until supported,A6-CLM-019,A6-ASM-014,A6-SRC-01|A6-SRC-04
+A6-FLD-046,Group FCFF,B46:G46,B82:G82,B118:G118,CNY m,formula,"IF(C45=1,C44+C36-SUM(C37:C39)-C41+C42,""Unknown"")",Unknown until supported,A6-CLM-019,A6-ASM-014,A6-SRC-01|A6-SRC-04
+A6-FLD-048,² WC loss added to change,B48:G48,B84:G84,B120:G120,CNY m,input,² WC loss added to change,Unknown until supported,A6-CLM-019,A6-ASM-013,A6-SRC-01|A6-SRC-04
+A6-FLD-123,Subscription and follow-on calls,N/A,N/A,B123:G123,CNY m,input,Subscription and follow-on calls,Unknown until supported,A6-CLM-019,A6-ASM-015,A6-SRC-01|A6-SRC-04
+A6-FLD-124,Net distributions,N/A,N/A,B124:G124,CNY m,input,Net distributions,Unknown until supported,A6-CLM-019,A6-ASM-015,A6-SRC-01|A6-SRC-04
+A6-FLD-125,Net sale proceeds,N/A,N/A,B125:G125,CNY m,input,Net sale proceeds,Unknown until supported,A6-CLM-019,A6-ASM-015,A6-SRC-01|A6-SRC-04
+A6-FLD-126,Separate investor expenses,N/A,N/A,B126:G126,CNY m,input,Separate investor expenses,Unknown until supported,A6-CLM-019,A6-ASM-015,A6-SRC-01|A6-SRC-04
+A6-FLD-127,Investor cash,N/A,N/A,B127:G127,CNY m,formula,"IF(AND(COUNT(C123:C126)=4,MIN(C123:C126)>=0),C124+C125-C123-C126,""Unknown"")",Unknown until supported,A6-CLM-019,A6-ASM-015,A6-SRC-01|A6-SRC-04
+A6-FLD-128,Investor factor,N/A,N/A,B128:G128,factor,formula,"IF(ISNUMBER($B$10),(1+$B$10)^(-(C13-$B$13)/365),""Unknown"")",Unknown until supported,A6-CLM-019,A6-ASM-015,A6-SRC-01|A6-SRC-04

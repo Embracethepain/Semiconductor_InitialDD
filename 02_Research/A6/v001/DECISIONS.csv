@@ -1,0 +1,3 @@
+﻿decision_id,scope,proposal,change_trigger,owner,status
+A6-D01,A-LAS-001 / A-REQ-001,Retain S0. Only check internal records before expiry. No new spend proposed.,Uncovered positive-margin cohort and timely enforceable incremental solution.,Chairman and designated approval authority,"Conditional, GA2 outstanding"
+A6-D02,GA3 input,Keep M01/M02 first to verify. Reject ownership premium on equal protection.,Positive NPV versus both after full costs and evidence of downside capacity.,GA3 after GA2 and validated model,Proposed only

@@ -1,0 +1,20 @@
+﻿assumption_id,model,name,value_or_range,unit,period,scenarios,source_ids,definition_and_limit,classification
+A6-ASM-001,A6-M01,Clock,2026-12-19 to 2031-12-31,ACT/365 fixed,t0 and 2027–31,"DN, REF, UP",A6-SRC-01,"00-ASM-001. Year ends only. Re-date stubs, no terminal.",MODEL_ASSUMPTION
+A6-ASM-002,A6-M01,Rate,8 / 10 / 12 / 15,nominal CNY %,t0 and 2027–31,"DN, REF, UP",A6-SRC-01|A6-SRC-02,00-ASM-002. 10 for display. No probability or hurdle.,MODEL_ASSUMPTION
+A6-ASM-003,A6-M01,Order and set,"10000, A/B/C/D 9900/10100/10000/10000",accepted modules or emitters,t0 and 2027–31,"DN, REF, UP",A6-SRC-03,A4-ASM-008. One per color. Fully good. Independent non-transferable cohorts.,MODEL_ASSUMPTION
+A6-ASM-004,A6-M01,Conversion and cap,9900 / 9950 / 10000,finished sets,t0 and 2027–31,"DN, REF, UP",A6-SRC-03,A5b-ASM-004/016. Equal quality. DSP and assembly match demand. One surplus B buys one missing A in a permitted swap.,MODEL_ASSUMPTION
+A6-ASM-005,A6-M01,Cash basis,1 for 100 protected sets,post-tax cash unit,t0 and 2027–31,"DN, REF, UP",A6-SRC-06,"Numeraire. Same effective net cash per set. No incremental saving, distribution or other unpriced difference credited. Actual unknown.",MODEL_ASSUMPTION
+A6-ASM-006,A6-M01,At-risk capital,"1 or 2, recovery 0 or 100% in 2028",cash unit,t0 and 2027–31,"DN, REF, UP",A6-SRC-06,K paid at t0. Normalized cost test. Lost floor separate for up to 2 years at 1 per fully unused year. No double charge.,MODEL_ASSUMPTION
+A6-ASM-007,A6-M01,Window,"0–5 active years, 0–5 missed, access up to 5",years,t0 and 2027–31,"DN, REF, UP",A6-SRC-06,"See E6.1_scenarios. REF is acceleration only, other cases test otherwise lost cash. No probability.",MODEL_ASSUMPTION
+A6-ASM-008,A6-M01,Sensitivity,"0/25/50/51/75/100, 1–5 years",sets per year,t0 and 2027–31,"DN, REF, UP",A6-SRC-06,S1 full first year only in gross grid. Net grid already incremental to both. CNY 100m scale from 00.,MODEL_ASSUMPTION
+A6-ASM-009,A6-M01,Release,No,eligibility,t0 and 2027–31,"DN, REF, UP",A6-SRC-04,"12 independent gates. 13 payer weeks, 61 months including stub. No circular fee or undisclosed tail.",MODEL_ASSUMPTION
+A6-ASM-010,A6-M01,Qualified supply,Unknown,"good units by order, bin and week",t0 and 2027–31,"DN, REF, UP",A6-SRC-01|A6-SRC-04|A6-SRC-05,A1-ASM-001 and A5b-ASM-007. Intersect lot proofs after senior claims and yield.,UNKNOWN
+A6-ASM-011,A6-M01,Contribution,Unknown,CNY per accepted module,t0 and 2027–31,"DN, REF, UP",A6-SRC-01|A6-SRC-04|A6-SRC-05,"ASP net of rebates less variable production and support, displaced margin separately.",UNKNOWN
+A6-ASM-012,A6-M01,Terms,Unknown,native currency and CNY,t0 and 2027–31,"DN, REF, UP",A6-SRC-01|A6-SRC-04|A6-SRC-05,"Quote, grade, all paid units, rights, take minimum, refund and expiry.",UNKNOWN
+A6-ASM-013,A6-M01,Tax and working capital,Unknown,CNY m,t0 and 2027–31,"DN, REF, UP",A6-SRC-01|A6-SRC-04|A6-SRC-05,"With/without tax by entity and date. Net operating assets including advances, collected release only.",UNKNOWN
+A6-ASM-014,A6-M01,Execution,Unknown,CNY m,t0 and 2027–31,"DN, REF, UP",A6-SRC-01|A6-SRC-04|A6-SRC-05,"Qualification, capex, integration, ongoing, adverse exit and other recoveries.",UNKNOWN
+A6-ASM-015,A6-M01,Investor leg,Unknown,CNY m and %,t0 and 2027–31,"DN, REF, UP",A6-SRC-01|A6-SRC-04|A6-SRC-05,"Calls, dividends net of leakage, rights-adjusted exit and matching discount basis.",UNKNOWN
+A6-ASM-016,A6-M01,Funds,Unknown,CNY m,t0 and 2027–31,"DN, REF, UP",A6-SRC-01|A6-SRC-04|A6-SRC-05,"Local minimum after all uses and downside, transferable cash and remittance.",UNKNOWN
+A6-ASM-017,A6-M01,FX,Unknown,CNY per native unit,t0 and 2027–31,"DN, REF, UP",A6-SRC-01|A6-SRC-04|A6-SRC-05,00-ASM-003. Hedged forward or dated curve. Verify spot before flat +/-10% fallback.,UNKNOWN
+A6-ASM-018,A6-M01,Hurdle and probabilities,Unknown,%,t0 and 2027–31,"DN, REF, UP",A6-SRC-01|A6-SRC-04|A6-SRC-05,No hurdle or scenario likelihood verified.,UNKNOWN
+A6-ASM-019,A6-M01,Residual life,Unknown,actual cash dates,t0 and 2027–31,"DN, REF, UP",A6-SRC-01|A6-SRC-04|A6-SRC-05,No assumed residual or salvage. Extend all paths for contractual tails.,UNKNOWN
