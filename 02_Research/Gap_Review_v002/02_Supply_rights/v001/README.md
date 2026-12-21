@@ -14,6 +14,6 @@ No signed allocation, prepaid quantity, unreserved stock or substitute could be 
 
 From this directory, run `sha256sum -c SHA256SUMS.txt` and `python3 rebuild.py` to check the original deliverables and replay the calculations.
 
-[Original prompt](../../../../01_Prompts/Gap_Review_v002/02_Supply_rights.txt) · [Original ZIP](repository/InnoLight_02_review.zip) · [Receipts](repository/RECEIPTS.csv)
+[Original prompt](../../../../01_Prompts/Gap_Review_v002/02_Supply_rights.txt) · [Original ZIP](repository/InnoLight_02_review.zip) · [Receipts](repository/RECEIPTS.csv) · [GitHub handover addendum](repository/SUBMISSION.md)
 
 Research cutoff 19 December 2026. This submission leaves project gates and releases unchanged.
