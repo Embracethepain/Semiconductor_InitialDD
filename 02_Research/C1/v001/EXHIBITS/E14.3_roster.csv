@@ -1,0 +1,4 @@
+scenario,order_key,person_or_asset_id,event_id,entity,week,role,hours_A,hours_B,same_event_overlap_h,verified_free_h,incremental_cash_CNYm,displaced_FCFF_CNYm,already_charged_ref,signer,timestamp,assumption_ids,claim_ids,source_ids,status
+DN,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,C1-ASM-007,C1-CLM-021|C1-CLM-022,C1-A2|C1-B2|C1-P04|C1-B3|C1-A4|C1-P06|C1-A3,"Unfilled, proposed internal use only"
+REF,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,C1-ASM-007,C1-CLM-021|C1-CLM-022,C1-A2|C1-B2|C1-P04|C1-B3|C1-A4|C1-P06|C1-A3,"Unfilled, proposed internal use only"
+UP,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,C1-ASM-007,C1-CLM-021|C1-CLM-022,C1-A2|C1-B2|C1-P04|C1-B3|C1-A4|C1-P06|C1-A3,"Unfilled, proposed internal use only"

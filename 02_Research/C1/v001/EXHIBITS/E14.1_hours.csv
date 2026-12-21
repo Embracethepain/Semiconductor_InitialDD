@@ -1,0 +1,18 @@
+track,stage,upstream_id,function,proposed_person_hours,family_comparison,actual_owner,available_hours,displaced_CNYm,assumption_ids,claim_ids,source_ids,status
+A,G1,R01,Procurement,8,Distinct or unresolved,Unknown,Unknown,Unknown,A7-ASM-001|A7-ASM-002|A7-ASM-003|A7-ASM-013,C1-CLM-019|C1-CLM-021,C1-A1|C1-A2|C1-A3|C1-A4|C1-A5|C1-A10|C1-B2|C1-P04|C1-B3,Proposed ceiling only
+A,G1,R02,Account owner,4,Accounts,Unknown,Unknown,Unknown,A7-ASM-001|A7-ASM-002|A7-ASM-003|A7-ASM-013,C1-CLM-019|C1-CLM-021,C1-A1|C1-A2|C1-A3|C1-A4|C1-A5|C1-A10|C1-B2|C1-P04|C1-B3,Proposed ceiling only
+A,G1,R03,Operations planning,5,Distinct or unresolved,Unknown,Unknown,Unknown,A7-ASM-001|A7-ASM-002|A7-ASM-003|A7-ASM-013,C1-CLM-019|C1-CLM-021,C1-A1|C1-A2|C1-A3|C1-A4|C1-A5|C1-A10|C1-B2|C1-P04|C1-B3,Proposed ceiling only
+A,G1,R04,Photonics engineering,5,Distinct or unresolved,Unknown,Unknown,Unknown,A7-ASM-001|A7-ASM-002|A7-ASM-003|A7-ASM-013,C1-CLM-019|C1-CLM-021,C1-A1|C1-A2|C1-A3|C1-A4|C1-A5|C1-A10|C1-B2|C1-P04|C1-B3,Proposed ceiling only
+A,G1,R05,Quality and reliability,5,Distinct or unresolved,Unknown,Unknown,Unknown,A7-ASM-001|A7-ASM-002|A7-ASM-003|A7-ASM-013,C1-CLM-019|C1-CLM-021,C1-A1|C1-A2|C1-A3|C1-A4|C1-A5|C1-A10|C1-B2|C1-P04|C1-B3,Proposed ceiling only
+A,G1,R06,Commercial finance,5,Finance,Unknown,Unknown,Unknown,A7-ASM-001|A7-ASM-002|A7-ASM-003|A7-ASM-013,C1-CLM-019|C1-CLM-021,C1-A1|C1-A2|C1-A3|C1-A4|C1-A5|C1-A10|C1-B2|C1-P04|C1-B3,Proposed ceiling only
+A,G1,R07,Legal and trade,3,Legal,Unknown,Unknown,Unknown,A7-ASM-001|A7-ASM-002|A7-ASM-003|A7-ASM-013,C1-CLM-019|C1-CLM-021,C1-A1|C1-A2|C1-A3|C1-A4|C1-A5|C1-A10|C1-B2|C1-P04|C1-B3,Proposed ceiling only
+A,G1,R08,Treasury,2,Distinct or unresolved,Unknown,Unknown,Unknown,A7-ASM-001|A7-ASM-002|A7-ASM-003|A7-ASM-013,C1-CLM-019|C1-CLM-021,C1-A1|C1-A2|C1-A3|C1-A4|C1-A5|C1-A10|C1-B2|C1-P04|C1-B3,Proposed ceiling only
+A,G1,R09,Existing coordinator,3,Distinct or unresolved,Unknown,Unknown,Unknown,A7-ASM-001|A7-ASM-002|A7-ASM-003|A7-ASM-013,C1-CLM-019|C1-CLM-021,C1-A1|C1-A2|C1-A3|C1-A4|C1-A5|C1-A10|C1-B2|C1-P04|C1-B3,Proposed ceiling only
+A,G1,R10,Specialists by trigger,0,Distinct or unresolved,Unknown,Unknown,Unknown,A7-ASM-001|A7-ASM-002|A7-ASM-003|A7-ASM-013,C1-CLM-019|C1-CLM-021,C1-A1|C1-A2|C1-A3|C1-A4|C1-A5|C1-A10|C1-B2|C1-P04|C1-B3,Proposed ceiling only
+B,S0,1,Account director / Sales operations,8,Accounts,Unknown,Unknown,Unknown,B7-ASM-001|B7-ASM-003,C1-CLM-020|C1-CLM-021,C1-B1|C1-B2|C1-B3|C1-B4|C1-B6|C1-B10|C1-A2|C1-P04|C1-A4,Proposed ceiling only
+B,S0,2,Transport product manager,6,Distinct or unresolved,Unknown,Unknown,Unknown,B7-ASM-001|B7-ASM-003,C1-CLM-020|C1-CLM-021,C1-B1|C1-B2|C1-B3|C1-B4|C1-B6|C1-B10|C1-A2|C1-P04|C1-A4,Proposed ceiling only
+B,S0,3,Controller,6,Finance,Unknown,Unknown,Unknown,B7-ASM-001|B7-ASM-003,C1-CLM-020|C1-CLM-021,C1-B1|C1-B2|C1-B3|C1-B4|C1-B6|C1-B10|C1-A2|C1-P04|C1-A4,Proposed ceiling only
+B,S0,4,Counsel / compliance,4,Legal,Unknown,Unknown,Unknown,B7-ASM-001|B7-ASM-003,C1-CLM-020|C1-CLM-021,C1-B1|C1-B2|C1-B3|C1-B4|C1-B6|C1-B10|C1-A2|C1-P04|C1-A4,Proposed ceiling only
+A,G1,A7-ORD-02,Executive and records permission,Unknown,Confirm inside cap or defer,Unknown,Unknown,Unknown,C1-ASM-007,C1-CLM-019|C1-CLM-021,C1-A1|C1-A2|C1-A3|C1-A4|C1-A5|C1-A10|C1-B2|C1-P04|C1-B3,"Unitemized, never additive"
+B,S0,B7-F06,Quality calendar,Unknown,Confirm inside cap or defer,Unknown,Unknown,Unknown,C1-ASM-007,C1-CLM-020|C1-CLM-021,C1-B1|C1-B2|C1-B3|C1-B4|C1-B6|C1-B10|C1-A2|C1-P04|C1-A4,"Unitemized, never additive"
+B,S0,B7-F10,Unit authorization and sponsor return,Unknown,Confirm inside cap or defer,Unknown,Unknown,Unknown,C1-ASM-007,C1-CLM-020|C1-CLM-021,C1-B1|C1-B2|C1-B3|C1-B4|C1-B6|C1-B10|C1-A2|C1-P04|C1-A4,"Unitemized, never additive"
