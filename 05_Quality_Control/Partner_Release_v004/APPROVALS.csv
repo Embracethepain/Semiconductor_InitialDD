@@ -1,0 +1,9 @@
+sequence,decision_id,assignment,decision,scope,status,approved_by,approval_date
+1,C1-D01,C1,Retain existing owners. No added mandate. Consider only separately permitted file checks.,None released. Separate proposed 40 and 24 hours only.,ACCEPTED_CONDITIONAL,Franz,2026-12-21
+2,C5-D01,C5,"Monitor publicly, propose one internal host check once permitted.",Monitoring only. C5 G0 access blocked. Manual written gates control. Reader v002 is a diagnostic only.,ACCEPTED_CONDITIONAL,Franz,2026-12-21
+3,C5-D02,C5,Reject generic acquisition screening.,Monitoring only. C5 G0 access blocked. Manual written gates control. Reader v002 is a diagnostic only.,ACCEPTED_CONDITIONAL,Franz,2026-12-21
+4,C5-D03,C5,Withhold all C5 financial credit.,Monitoring only. C5 G0 access blocked. Manual written gates control. Reader v002 is a diagnostic only.,ACCEPTED_CONDITIONAL,Franz,2026-12-21
+5,C1-PMO-01,C1,"Accept C1 v001 for functions, alternatives and fixed sensitivities.",W9-03 open. No hours allocated. C1-M01 v002 diagnostics only.,ACCEPTED_CONDITIONAL,Franz,2026-12-21
+6,C5-PMO-01,C5,Accept C5 v001 for public monitoring and written tests only.,"No access, hiring, outreach, funding, transaction or A/B credit.",ACCEPTED_CONDITIONAL,Franz,2026-12-21
+7,GC1-D01,C1,EXISTING FUNCTIONS. Retain current teams and ordinary escalation. Defer a new role.,"Release C2 design research only. No role, endorsement or operating authority.",ACCEPTED_CONDITIONAL,Franz,2026-12-21
+8,C2-SCOPE-01,C2,"Prepare E14.4-6 under the existing-owner alternative using scoped A7, B7 and C1.","Research only. Do not start further tasks, contact anyone, open company files or commit resources.",ACCEPTED_CONDITIONAL,Franz,2026-12-21

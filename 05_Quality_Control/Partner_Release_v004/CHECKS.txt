@@ -1,0 +1,14 @@
+InnoLight  |  Partner release v004  |  21 December 2026 UTC
+
+PASS 78 original files. 19 conditional assignments, C2 READY, five blocked. GC1 existing functions. All 16 corrections mapped.
+PASS 113 source aliases, 77 dispositions, 71 conditional claims, 26 assumptions, 3 company facts, 8 decisions. 36 high-priority tests remain unresolved.
+PASS C1-M01 v002. Original 134 default formula results preserved. Signed and Paths on Hold. 31 cases including 25 holds, four No and two PV-only results.
+PASS independent LibreOffice recalculation of blank model and 8 populated cases. 1476 cached formula results matched.
+PASS 6561 C5 cases plus 6561 independent risk checks | 729 urgent material alerts | 2 scope review cases | 6305 unknown input holds | 0 actions authorized | nine data tables unchanged
+Project .  | assignment C2  | status READY
+Proposed output ./02_Research/C2/v001
+Snapshot 44e1701d4f14573ebc15525c09a10d562feb4a2aae522907bd7707643834171c
+PASS. Inputs match the launch copy. Confirm human authorization and conditions separately. Submit the versioned folder through a pull request.
+PASS 102 C2 handoff checksums. Restricted proposal excluded.
+PASS C5 browser test in Chromium. Six presets, independent materiality and all navigation tabs.
+PASS earlier A and B partner release and C1 and C5 launch hashes at c5c7bd6, before Wave 9 changes.

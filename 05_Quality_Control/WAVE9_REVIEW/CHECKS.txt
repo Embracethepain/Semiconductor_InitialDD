@@ -1,0 +1,48 @@
+InnoLight  |  PMO Wave 9  |  21 December 2026 UTC
+
+Git objects and PMO tests (verify.py)
+C1: 134 formulas inspected, 20 dated tests, 16 ratios, 4 rate cases. H41 blank Hold. Identity limitation reproduced independently.
+C5: 9 embedded tables, 6561 decisions. {'Monitor publicly': 4374, 'Check one customer file': 144, 'Reject this route': 684, 'Close the additional option': 486, 'Isolate the cause': 72, 'Hold for evidence': 31, 'Flag a time-sensitive evidence gap': 15, 'Use the current program': 24, 'Request immediate D1 review': 1, 'Request scheduled D1 review': 1, 'Monitor': 729}
+C5: urgent alert missing for yyyyyyny. Unresolved economics under current ownership for yyyuuunu.
+Historical base verified. No approvals granted by the review.
+C1 42 files 39 ZIP entries 38 manifest items 64 recorded inputs 4 changed 52 released 22 common paths
+C1 60 source records 33 claims. ID links checked.
+C5 36 files 34 ZIP entries 33 manifest items 57 recorded inputs 3 changed 124 released 33 common paths
+C5 54 source records 44 claims. ID links checked.
+Review crosswalks passed. 78 originals, 242 input rows, 77 claims, 26 assumptions, 16 proposals, 114 source records, 5 findings, 4 pending decisions.
+
+C1 original delivery on historical inputs (review/verify.py)
+33 claims, 60 sources including 22 original disclosures, 15 assumptions. All exhibit references resolve.
+Project hash checks and A/B intake counts passed.
+Hours, 20 dated parity schedules and 16 timing / probability pairs passed.
+MODELS/C1_Thresholds.xlsx calculation checks passed
+Deliverable links passed. Unresolved economics remain on Hold.
+
+C5 original archive on historical inputs (REVIEW/validate.py, without later GitHub addendum)
+15 core tables passed. Unique keys, counts, references, provisional exhibit and gate states verified.
+46 dated public primary records, 1 index, 7 separately identified project sources. 6 original CNINFO hash matches.
+57 local project input files matched recorded fingerprints.
+Reader matches all 9 embedded tables.
+Four PDF pages within bounds. 17 source links match the evidence register.
+Markdown file references and public link matches passed.
+Synthetic logic checks passed for expiry, equality, unknowns, fee ceiling, best alternative, joint credit and unit arithmetic.
+Package hashes match the manifest.
+
+Current main (c5c7bd6) project setup, gap review, partner release and input snapshots
+PASS   36 shared files match manifest, 8 offline sources excluded, 12 schemas, 25 assignments, 11 gates
+PASS   14 slide leads, 3 integration maps, 79 unique prompt exhibits with exact line references
+PASS   Assignment and gate graph acyclic with or without C5 overlap. Sole starting ID = 00
+       One feasible order (does not grant releases)
+       00 G0 A1 B1 A2 B2 A3 B3 GA1 GB1 A4 B4a A5a B4b A5b GB2 GA2 B5 A6 B6 GA3 GB3 A7 B7 C5 C1 GC1 C2 C3 C4 GC2 D1 GD1 D2 GD2 D3
+PASS | 8 heads, 326 files, 543 read records, 36 briefs, 112 legacy rows, cross-checks and sensitivities.
+No release. External originals and workbook recalculation are separately recorded tests.
+PASS B4b-M01 / 8 static endpoint cases, residual and unknown checks
+Original formula values preserved B6 1177
+Original formula values preserved B7 192
+Original formula values preserved B1 139
+Original formula values preserved B2 135
+PASS 40 linked-model scenarios, 17 buyer scenarios and 49 OSNR cells
+PASS four gate decisions, historical waiver, 17 scoped decisions, eight returns, no G09, A7 replacements and input manifests
+C1 Snapshot 2f07e0d25062184a1be64b24292e7393f276e24afa4593c8d478458b7ba79e12
+C5 Snapshot 998d76f9266d4d51243a1b4d2816facf6fa36f66dc3b749264ce6a8316dad175
+Both launch fingerprints passed. This check grants no authority.

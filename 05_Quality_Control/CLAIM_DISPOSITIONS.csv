@@ -791,3 +791,80 @@ B4a,v001,B4a-CLM-405,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply on
 B4a,v001,B4a-CLM-406,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
 B4a,v001,B4a-CLM-407,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
 B4a,v001,B4a-CLM-408,ACCEPTED_CONDITIONAL,B4b only. Hypothesis only — Apply only to tested route. Refresh all gates and verify unique obligation and coverage.,02_Research/B4a/v001/CLAIMS.csv
+C1,v001,C1-CLM-001,SUPERSEDED,Historical status only. Apply W9-01. Excluded from the accepted claim ledger.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-002,CONTEXT_ONLY,Evidence limit in original C1. PMO checked proposal scope privately. No candidate inference. Excluded from the accepted claim ledger.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-003,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Governance remits only. Confirm current signatory and threshold.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-004,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Governance remits only. Confirm current signatory and threshold.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-005,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Governance remits only. Confirm current signatory and threshold.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-006,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Governance remits only. Confirm current signatory and threshold.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-007,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Governance remits only. Confirm current signatory and threshold.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-008,ACCEPTED_CONDITIONAL,"GC1 and scoped C2 existing-owner design only. Functional coverage, no availability inference.",02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-009,ACCEPTED_CONDITIONAL,"GC1 and scoped C2 existing-owner design only. Functional coverage, no availability inference.",02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-010,ACCEPTED_CONDITIONAL,"GC1 and scoped C2 existing-owner design only. Functional coverage, no availability inference.",02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-011,ACCEPTED_CONDITIONAL,"GC1 and scoped C2 existing-owner design only. Functional coverage, no availability inference.",02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-012,ACCEPTED_CONDITIONAL,"GC1 and scoped C2 existing-owner design only. Functional coverage, no availability inference.",02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-013,ACCEPTED_CONDITIONAL,"GC1 and scoped C2 existing-owner design only. Functional coverage, no availability inference.",02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-014,ACCEPTED_CONDITIONAL,"GC1 and scoped C2 existing-owner design only. Functional coverage, no availability inference.",02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-015,ACCEPTED_CONDITIONAL,"GC1 and scoped C2 existing-owner design only. Functional coverage, no availability inference.",02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-016,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Confirmed research baseline. No execution rights.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-017,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Confirmed research baseline. No execution rights.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-018,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Confirmed research baseline. No execution rights.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-019,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Confirmed research baseline. No execution rights.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-020,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Confirmed research baseline. No execution rights.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-021,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Ownership counterfactual only. Apply W9-03.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-022,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Evidence gap only. Preserve the unknown and prohibit positive or negative operational conclusions.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-023,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Ownership counterfactual only. Apply W9-03.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-024,INSUFFICIENT,Exclude affirmative claim. Ownership counterfactual only. Apply W9-03. Excluded from the accepted claim ledger.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-025,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Ownership counterfactual only. Apply W9-03.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-026,CONTRADICTED,Exclude affirmative claim. Governance remits only. Confirm current signatory and threshold. Excluded from the accepted claim ledger.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-027,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Illustrative arithmetic only. Apply W9-02.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-028,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Confirmed research baseline. No execution rights.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-029,ACCEPTED_CONDITIONAL,"GC1 and scoped C2 existing-owner design only. Use revised T08 and F5, A6 v002 and B6 v003 to B7 v002. No live release.",02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-030,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Illustrative arithmetic only. Apply W9-02.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-031,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Ownership counterfactual only. Apply W9-03.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-032,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Governance remits only. Confirm current signatory and threshold.,02_Research/C1/v001/CLAIMS.csv
+C1,v001,C1-CLM-033,ACCEPTED_CONDITIONAL,GC1 and scoped C2 existing-owner design only. Governance remits only. Confirm current signatory and threshold.,02_Research/C1/v001/CLAIMS.csv
+C5,v001,C5-CLM-001,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-002,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-003,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-004,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-005,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-006,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-007,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-008,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-009,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-010,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-011,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-012,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-013,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-014,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-015,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-016,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-017,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-018,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-019,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-020,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-021,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-022,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-023,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-024,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-025,ACCEPTED_CONDITIONAL,"Public monitoring and written gate design only. Claim limited to stated stage, date and configuration. Apply W9-05.",02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-026,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Mechanism or precedent only. No transfer of rights.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-027,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Mechanism or precedent only. No transfer of rights.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-028,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Mechanism or precedent only. No transfer of rights.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-029,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Mechanism or precedent only. No transfer of rights.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-030,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Mechanism or precedent only. No transfer of rights.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-031,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Mechanism or precedent only. No transfer of rights.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-032,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Mechanism or precedent only. No transfer of rights.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-033,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Case-specific counsel only.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-034,CONTRADICTED,Exclude affirmative claim. Monitoring or rejection logic only. Apply W9-04 and W9-05. Excluded from the accepted claim ledger.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-035,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Evidence gap only. Preserve the unknown and prohibit positive or negative operational conclusions.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-036,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Monitoring or rejection logic only. Apply W9-04 and W9-05.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-037,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Monitoring or rejection logic only. Apply W9-04 and W9-05.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-038,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Monitoring or rejection logic only. Apply W9-04 and W9-05.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-039,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Monitoring or rejection logic only. Apply W9-04 and W9-05.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-040,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Monitoring or rejection logic only. Apply W9-04 and W9-05.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-041,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Case-specific counsel only.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-042,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Monitoring or rejection logic only. Apply W9-04 and W9-05.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-043,ACCEPTED_CONDITIONAL,Public monitoring and written gate design only. Monitoring or rejection logic only. Apply W9-04 and W9-05.,02_Research/C5/v001/CLAIMS.csv
+C5,v001,C5-CLM-044,SUPERSEDED,Historical status only. Apply W9-01. Excluded from the accepted claim ledger.,02_Research/C5/v001/CLAIMS.csv

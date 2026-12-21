@@ -1,0 +1,32 @@
+case,expected,actual,identity,dates,cash,funding,edge
+valid,PV only,PV only,OK,OK,OK,OK,1.3593701166518697
+placeholder,Hold,Hold,Hold,OK,OK,OK,Unknown
+blankID,Hold,Hold,Hold,OK,OK,OK,Unknown
+malformed,Hold,Hold,Hold,OK,OK,Hold,Unknown
+version,Hold,Hold,Hold,OK,OK,OK,Unknown
+switch,Hold,Hold,Hold,OK,OK,OK,Unknown
+state,Hold,Hold,Hold,OK,OK,OK,Unknown
+rate,Hold,Hold,Hold,OK,OK,OK,Unknown
+floor,Hold,Hold,Hold,OK,OK,OK,Unknown
+date,Hold,Hold,OK,Hold,OK,OK,Unknown
+schedule,Hold,Hold,Hold,OK,OK,OK,Unknown
+wrongOwner,Hold,Hold,Hold,OK,OK,OK,Unknown
+cash,Hold,Hold,OK,OK,Hold,OK,Unknown
+inception,Hold,Hold,OK,OK,Hold,OK,Unknown
+missingZero,Hold,Hold,OK,OK,Hold,OK,Unknown
+missingJoint,Hold,Hold,OK,OK,Hold,OK,Unknown
+negativeCost,Hold,Hold,OK,OK,Hold,OK,Unknown
+cost,Hold,Hold,OK,OK,Hold,OK,Unknown
+displacement,Hold,Hold,OK,OK,Hold,OK,Unknown
+tail,Hold,Hold,OK,OK,Hold,OK,Unknown
+noFunding,Hold,Hold,OK,OK,OK,Hold,Unknown
+weeklyZero,Hold,Hold,OK,OK,OK,Hold,Unknown
+monthly,Hold,Hold,OK,OK,OK,Hold,Unknown
+fundTail,Hold,Hold,OK,OK,OK,Hold,Unknown
+gross,Hold,Hold,OK,OK,OK,Hold,Unknown
+loss,Hold,Hold,OK,OK,OK,Hold,Unknown
+equal,No,No,OK,OK,OK,OK,0
+bestALT,No,No,OK,OK,OK,OK,-1.3593701166518697
+highFloor,No,No,OK,OK,OK,OK,1.3593701166518697
+lateLiability,No,No,OK,OK,OK,OK,-0.6406298833481303
+resetState,PV only,PV only,OK,OK,OK,OK,1.3593701166518697
