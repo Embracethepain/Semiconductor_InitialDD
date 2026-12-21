@@ -1,0 +1,6 @@
+correction_id,old_ids,finding,treatment,impact,status
+B6-REV-001,B1-S66|B1-CLM-033|B5-CLM-001,CNINFO B6-SRC-001 p1 Q2 matches mirror Q3 pp1–2. Question numbering differs.,Use official Q2. Count one management statement.,M0 unchanged. Correct page citations across B1–B7.,PROPOSED
+B6-REV-002,B4b-M01|W5-05,116 Gbps at 29% of 400 equals one line. Float helper may give two.,Use integer input units and basis points. Independent tests 115/116/117 = 1/1/2.,"Local remedy, no general B4b release.",LOCAL ONLY
+B6-REV-003,B4b-SRC-NW|B4b-CLM-040,HyperResearch recovered dated body despite separate 403.,Retain as attributed. Ignore conflicting header. No connection to a component PO.,Newport remains held.,CONFIRM LIMIT
+B6-REV-004,B5-CLM-045|B5-ASM-005,H82 p181 credit from invoice vs p182 from receipt of invoice.,Add transit lag if any. Include the last receipt beyond 2031 once.,Terms example only. No route preference.,REFINEMENT
+B6-REV-005,B2-CLM-040|B2-CLM-042|B3-CLM-020,"Named 400G selection evidence exists, new buyer edge missing.",Keep P02 M02 document check ahead of general aggregate tests. No financial reranking.,Revisit at GB3. No change to held commercial hypotheses.,PROPOSED

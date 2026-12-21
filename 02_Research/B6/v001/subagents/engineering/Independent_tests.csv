@@ -1,0 +1,32 @@
+test,actual,expected,units,result,basis
+115 Gbit/s at 29% of 400,1,1,new lines on one segment,PASS,W5-05 | B4b-ASM-002–004
+116 Gbit/s at 29% of 400,1,1,new lines on one segment,PASS,W5-05 | B4b-ASM-002–004
+117 Gbit/s at 29% of 400,2,2,new lines on one segment,PASS,W5-05 | B4b-ASM-002–004
+missing reverse load,Unknown,Unknown,new lines on one segment,PASS,W5-05 | B4b-ASM-002–004
+missing spare,Unknown,Unknown,new lines on one segment,PASS,W5-05 | B4b-ASM-002–004
+spare fully covers both directions,0,0,new lines on one segment,PASS,W5-05 | B4b-ASM-002–004
+three unfilled fixed clients need two aggregate lines,2,2,new lines on one segment,PASS,W5-05 | B4b-ASM-002–004
+"shared restoration, alternate failures",1,1,new lines on one segment,PASS,W5-05 | B4b-ASM-002–004
+"shared restoration, simultaneous obligations",2,2,new lines on one segment,PASS,W5-05 | B4b-ASM-002–004
+asymmetric reverse binds,2,2,new lines on one segment,PASS,W5-05 | B4b-ASM-002–004
+K2-P1,4,4,all-new line positions,PASS,B4b-CLM-077 | B4b-ASM-002–005
+K2-P2,8,8,all-new line positions,PASS,B4b-CLM-077 | B4b-ASM-002–005
+K3-P1,2,2,all-new line positions,PASS,B4b-CLM-077 | B4b-ASM-002–005
+K3-P2,4,4,all-new line positions,PASS,B4b-CLM-077 | B4b-ASM-002–005
+K4-P1,2,2,all-new line positions,PASS,B4b-CLM-077 | B4b-ASM-002–005
+K4-P2,4,4,all-new line positions,PASS,B4b-CLM-077 | B4b-ASM-002–005
+T1-P1,2,2,all-new line positions,PASS,B4b-CLM-077 | B4b-ASM-002–005
+T1-P2,4,4,all-new line positions,PASS,B4b-CLM-077 | B4b-ASM-002–005
+distinct purchase keys,45,45,"records, not demand",PASS,GB2_DISPOSITIONS | B4b E9.6 | W5-03
+project IDs,46,46,"records, not demand",PASS,GB2_DISPOSITIONS | B4b E9.6 | W5-03
+conditional flags,38,38,"records, not demand",PASS,GB2_DISPOSITIONS | B4b E9.6 | W5-03
+scoped exclusions,7,7,"records, not demand",PASS,GB2_DISPOSITIONS | B4b E9.6 | W5-03
+watch identifiers,8,8,"records, not demand",PASS,GB2_DISPOSITIONS | B4b E9.6 | W5-03
+watch account labels,8,8,"records, not demand",PASS,GB2_DISPOSITIONS | B4b E9.6 | W5-03
+unique link tests,9,9,"records, not demand",PASS,GB2_DISPOSITIONS | B4b E9.6 | W5-03
+Newport legs,2,2,"records, not demand",PASS,GB2_DISPOSITIONS | B4b E9.6 | W5-03
+orphan link parents,0,0,"records, not demand",PASS,GB2_DISPOSITIONS | B4b E9.6 | W5-03
+distinct excluded subcases,14,14,"records, not demand",PASS,GB2_DISPOSITIONS | B4b E9.6 | W5-03
+orphan exclusions,0,0,"records, not demand",PASS,GB2_DISPOSITIONS | B4b E9.6 | W5-03
+G09/B6 permissions,0,0,"records, not demand",PASS,GB2_DISPOSITIONS | B4b E9.6 | W5-03
+B4b eligible rows,0,0,"records, not demand",PASS,GB2_DISPOSITIONS | B4b E9.6 | W5-03

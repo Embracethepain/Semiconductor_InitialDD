@@ -1,0 +1,4 @@
+replacing_fraction,parity_unit_contribution_ratio,parity_concession_fraction_of_M0_contribution,result,inherited_claim_ids,assumption_ids,inherited_source_ids
+0.25,0.25,0.75,PASS,B5-CLM-042,B6-QA-AXIS,B5-CTL-05
+0.50,0.50,0.50,PASS,B5-CLM-042,B6-QA-AXIS,B5-CTL-05
+0.75,0.75,0.25,PASS,B5-CLM-042,B6-QA-AXIS,B5-CTL-05

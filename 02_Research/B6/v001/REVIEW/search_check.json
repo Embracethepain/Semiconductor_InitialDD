@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-20T22:52:35.168889+00:00",
+  "version": "0.13.3",
+  "vault": "/workspace/InnoLight_InitialDD",
+  "ok": true,
+  "provider": "keenable",
+  "command": "hyperresearch research \"OIF 800ZR implementation agreement 2024\" --max 3 --json",
+  "urls": [
+    "https://oiforum.com/wp-content/uploads/OIF-800ZR-01.0.pdf",
+    "https://oiforum.com/oif-releases-800zr-coherent-interface-implementation-agreement-ia-and-key-400zr-ia-updates-addressing-market-demands-for-scalable-interoperable-high-capacity-solutions",
+    "https://oiforum.com/tag/interoperability-agreement"
+  ],
+  "counts_including_synthesis": 4
+}

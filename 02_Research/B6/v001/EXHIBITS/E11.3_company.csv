@@ -1,0 +1,3 @@
+period,scope,sales,operating_cash,long_lived_asset_purchases,proxy,selling_expense_if_used,one_bp_sales,strict_pairs_for_1bp_if_full_reference_sales,b6_claim_ids,b6_source_ids,b6_assumption_ids
+FY2025,"Group PRC • historical CNY m, no annualization",38239.93564067,10896.12616003,2759.99469591,8136.13146412,Unknown,3.8239935640670004,571,B6-CLM-012|B6-CLM-017,A2-SRC-001|B6-SRC-002|B6-SRC-003,B6-ASM-005|B6-ASM-011
+9M 2026,"Group PRC • historical CNY m, no annualization",69547.05772209,8008.44419449,9160.87556449,-1152.43137,231.23792156,6.954705772209,1038,B6-CLM-012|B6-CLM-017,S034|B6-SRC-002|B6-SRC-003,B6-ASM-005|B6-ASM-011
