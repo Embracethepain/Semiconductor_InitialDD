@@ -1,0 +1,44 @@
+﻿test,actual,expected,result,claim_ids,assumption_ids,source_ids,scope
+Partial stock 399 plus 1,1,1,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Partial stock 396 plus 3,0,0,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Partial stock 400 plus 4,1,1,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Partial stock 400 plus 0,0,0,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Only same 20 of two groups of 60,20,20,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Reserved overlap,0,0,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Duplicate serial,1,1,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Missed date,0,0,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 10000 change A 100 B 0,100,100,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 10000 change A 100 B -100,100,100,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 10000 change A 0 B 100,0,0,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 10000 change A 25 B 25,25,25,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 9950 change A 100 B 0,50,50,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 9950 change A 100 B -100,50,50,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 9950 change A 0 B 100,0,0,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 9950 change A 25 B 25,25,25,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 9940 change A 100 B 0,40,40,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 9940 change A 100 B -100,40,40,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 9940 change A 0 B 100,0,0,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 9940 change A 25 B 25,25,25,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 9900 change A 100 B 0,0,0,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 9900 change A 100 B -100,0,0,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 9900 change A 0 B 100,0,0,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+FR4 cap 9900 change A 25 B 25,0,0,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Missing gate 1,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Missing gate 2,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Missing gate 3,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Missing gate 4,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Missing gate 5,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Missing gate 6,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Missing gate 7,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Missing gate 8,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Missing gate 9,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Missing gate 10,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Missing gate 11,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Missing gate 12,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Fixed fee 0.19,Pass,Pass,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Fixed fee 0.20,Reject,Reject,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Fixed fee 0.25,Reject,Reject,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Week missing,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Intra-month deficit,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Deferred deficit,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use
+Circular,Hold,Hold,Pass,A6-CLM-006|A6-CLM-013,A6-ASM-003|A6-ASM-009,A6-SRC-03|A6-SRC-04,Synthetic coefficient only. No GA2 use

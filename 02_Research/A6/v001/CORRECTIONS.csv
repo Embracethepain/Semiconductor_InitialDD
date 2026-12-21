@@ -1,0 +1,7 @@
+﻿record,old_id,evidence_or_scope_change,impact,source_ids
+A6-R01,"PMO-020/021, A3-M01, E3.10_A6","399+1 recovers one, 396+3 none at four parts per set. Preserve overlap and serial lineage.",No use of 630 stand-alone transfer rows. Rebuild weekly before annual aggregation.,A6-SRC-03|A6-SRC-04|A6-SRC-06
+A6-R02,"PMO-026, A4-M01, A5b-M01",Neither a numeric ceiling nor sheet completeness proves authority. W6-02 requires weekly and monthly troughs.,New independent hold tests. No automatic fee release.,A6-SRC-04|A6-SRC-06
+A6-R03,"A5a-CLM-018, A5b-R01, W6-03","8 paths at 5 groups submitted, 7 at 4 dated, 6 at 4 under access stress. 05 parked. 16 verification only.",Keep twelve variants at seven dated paths distinct. Zero nominations.,A6-SRC-04|A6-SRC-05
+A6-R04,"A1-CLM-048, A5b-R04",Original preference invalid from inception. Confirmed in §3.2.,Do not attach coverage to the financial stake. Check later amendments.,A6-SRC-16
+A6-R05,"K05, S081, A1-02",June PRC commitments 8804.103744m versus register K05 8804.103m on another presentation. Advance aging unresolved.,One exposure only. Reconcile deposits and AP before charging payments.,A6-SRC-02|A6-SRC-07
+A6-R06,"00-ASM-004, MD09",A fall from 10 to 8 produces positive 2 only if absent from unit cost.,No duplicate saving on protected volume.,A6-SRC-01

@@ -1,0 +1,1 @@
+Saved workbook and LibreOffice recalculation each passed the 14-case numeric comparison, 84 dated cash rows, 30 cells in the gross reversal grid, reference bridge and empty-data hold. No spreadsheet error cells detected in either copy. 43 separate boundary tests passed.

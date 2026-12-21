@@ -1,0 +1,61 @@
+import csv, itertools, json
+from pathlib import Path
+def emit(p,header,rows):
+ with open(p+'.csv','w',encoding='utf-8-sig',newline='') as f:
+  w=csv.writer(f);w.writerow(header.split())
+  for r in rows:
+   assert len(r)==len(header.split()),r
+   w.writerow(r)
+def ids(prefix,z):return '|'.join('A6-'+prefix+'-'+i for i in z.split('/'))
+def src(z):return ids('SRC',z)
+cls=[
+('No new commitment. Preserve expiring choices by an immediate internal check.','SI','C','01/03/04/05','A4-D02, GA2, A5b-D01','No finance release or dated operating case.','Delay can forfeit a valuable existing option. Check its last safe date.'),
+('The reviewed 22 control points do not establish residual coverage.','VF','S','03','A3 E3.9_heatmap A2-CP-01–22','All 22 A3 residuals unknown.','Neither adequacy nor shortage follows.'),
+('All twelve variants are withheld.','VF','S','04/05','W6-01–03, E5.6 eligible and annual','Seven paths, twelve structures, sixty annual rows and zero eligible rows.','Receipt and proposed acceptance do not release an investment.'),
+('InnoLight reports dual-region CW sourcing and mitigation through stocking, agreements, advances and new sources.','VF/M','S','07/09/10/19','S081 pp.22,24, S036 Q10 and H23 §II','Management differentiates 2027 orders from 2028 guidance.','No bin, minimum, remedy or customer contribution follows.'),
+('A current entitlement follows from the historical Yuanjie preference.','WH','X','16','§3.2 and A1-CLM-048','The parties confirmed the old terms void from inception.','Check replacement agreements separately.'),
+('Scarce-color purchases and a valid exchange add the same sets in the fixed comparison.','MA','C','03/06','A5b-T04/05,09/10,14/15. E6.1_regression','100, 50 and 0 additional sets at test caps of 10000, 9950, 9900.','An unavailable exchange or committed surplus changes the result.'),
+('A 2027 receipt pulled from end-2028 adds 0.082601 per CNY at 10%.','MA','C','01/06','E6.2_waterfall REF','0.906247 less 0.823646. A permanently lost 2027 receipt is worth 0.906247.','Net FCFF only. Costs could consume all of it.'),
+('Renewable matched supply leaves no positive incremental volume premium.','MA','C','01/03/06','E6.3_summary UP-M','S1 3.77818 and S2 2.77818 at K=1 and 10%.','Separate investment returns, verified savings or differentiated terms could reverse this.'),
+('When S1 expires, the five-year scenario can reverse the ranking.','MA','C','06','UP-X, DN-R, E6.3_gross_grid','At 10% and K=1, 50 sets lose 0.01716 and 51 gain 0.02062 vs S1.','Requires new permanent unrecovered deliveries, no offsetting alternatives.'),
+('Delivered sets and years of unique need drive the tested reversal.','MA','C','06','E6.3_materiality, duration and delay','At 10%, full delivery needs three years. Two missed years leave 0.14204 in the five-year case.','Sensitivity spans depend on specified tests. Timing cannot cure an earlier lost order.'),
+('A CNY 100m nonrecoverable outlay needs CNY 26.4678m annual net benefit at 10% for five years.','MA','C','01/02/06','E00.4_PV and E6.3_rates','100 divided by 3.778176958.','Scale check only. No corporate hurdle.'),
+('Full return of principal in 2028 still costs 0.176354 today per unit at 10%.','MA','C','01/06','E6.3_recovery and DN-B','1 less 2028 discount factor.','Complete nonrecovery costs one. Do not book a second write-off.'),
+('Positive pre-fee PV alone does not establish a payable fee.','SI','S','01/04/06','A4-04, W6-02, E6.1_regression','A fee equal to the lower advantage ties. A cash-floor breach blocks.','A fee-dependent rebate requires a fresh cash schedule.'),
+('Competing commitments can make waiting costly.','SI','C','15/18','Shijia Q1 pp.7-1-6–8 and FY25 p.20','100 mW orders of CNY 852.7471m across delivery windows. Historical high-rate EML import reliance.','Different technologies. Backlog, cancellation options and imports do not identify free lots or ZJI losses.'),
+('Aggregate cash does not establish transferable capital.','SI','C','07/08/11','A6-ORIG-001–009, H82 pp.271–275','CNY 53489.467m cash equivalents at Sep end. Nine-month proxy negative despite positive Q3.','Financing, entity restrictions, approved uses and later calls require a dated bridge.'),
+('Reported second-plan trades total CNY 401.94471894m.','VF/M','S','17/'+'/'.join(str(i) for i in range(30,41)),'Section II of 11 HKEX returns, E6.1_buybacks','882662 shares through Dec 18 excluding fees.','Remaining CNY 1598.055–3598.055m only if completed under current terms.'),
+('A strategic investment can accompany separate purchase rights.','VF/M','S','12/13','8-K Ex 99.1 and 10-Q Note 13','NVIDIA and Lumentum describe a purchase commitment and access. Lumentum reports USD 2bn preferred equity.','No contractual economics or comparable access inferred for InnoLight.'),
+('Approval and allocation risk may eliminate value even under a supply agreement.','SI','C','14','Standard §§12.5 and 12.8','Dates can be estimates and limited supply prorated.','Template risk only. Terms and publication date unresolved for actual use.'),
+('Real S1, S2, relative value and downside are unknown.','U','I','01/04/05','A5b-ASM-007–014, A-LAS-001','No validated joint schedule, net price, customer economics or payer limits.','The normalized tests do not establish executable returns.'),
+('The forward plan already contemplates long contracts, supplier equipment and strategic partnerships.','VF/M','S','11','Global Offering p.274','7% of anticipated proceeds with 40%, 30%, 30% within that portion.','Intent only. No incremental right or use of funds is proved.'),
+('Supplier diversity and concentration can coexist.','VF/M','S','11','Global Offering p.178','At least three suppliers per key category. Largest supplier 38.3% of Q1 2026 purchases.','Supplier identity and qualified grade allocation not established.'),
+('Unused minima can make normalization more costly than simply losing the fee.','MA','C','06','DN-N and E6.3_matched_terms','K=1 plus two unused floor years costs 2.72989 PV at 10% and three nominal units.','Joint exposure stress. No observed obligation or recovery value.')]
+emit('CLAIMS','claim_id assignment version slides claim evidence_class conclusion source_ids locator evidence counterevidence_or_limit status',[(f'A6-CLM-{i:03}','A6','v001','6,1,4,5,7',q,{'VF':'VERIFIED_FACT','VF/M':'VERIFIED_FACT (company statement)','SI':'SUPPORTED_INFERENCE','MA':'MODEL_ASSUMPTION','WH':'WORKING_HYPOTHESIS','U':'UNKNOWN'}[a],{'S':'SUBSTANTIATED','C':'CONDITIONAL','X':'CONTRADICTED','I':'INSUFFICIENT'}[b],src(c),d,e,f,'Provisional. No release') for i,(q,a,b,c,d,e,f) in enumerate(cls,1)])
+A=[
+('Clock','2026-12-19 to 2031-12-31','ACT/365 fixed','01','00-ASM-001. Year ends only. Re-date stubs, no terminal.'),
+('Rate','8 / 10 / 12 / 15','nominal CNY %','01/02','00-ASM-002. 10 for display. No probability or hurdle.'),
+('Order and set','10000, A/B/C/D 9900/10100/10000/10000','accepted modules or emitters','03','A4-ASM-008. One per color. Fully good. Independent non-transferable cohorts.'),
+('Conversion and cap','9900 / 9950 / 10000','finished sets','03','A5b-ASM-004/016. Equal quality. DSP and assembly match demand. One surplus B buys one missing A in a permitted swap.'),
+('Cash basis','1 for 100 protected sets','post-tax cash unit','06','Numeraire. Same effective net cash per set. No incremental saving, distribution or other unpriced difference credited. Actual unknown.'),
+('At-risk capital','1 or 2, recovery 0 or 100% in 2028','cash unit','06','K paid at t0. Normalized cost test. Lost floor separate for up to 2 years at 1 per fully unused year. No double charge.'),
+('Window','0–5 active years, 0–5 missed, access up to 5','years','06','See E6.1_scenarios. REF is acceleration only, other cases test otherwise lost cash. No probability.'),
+('Sensitivity','0/25/50/51/75/100, 1–5 years','sets per year','06','S1 full first year only in gross grid. Net grid already incremental to both. CNY 100m scale from 00.'),
+('Release','No','eligibility','04','12 independent gates. 13 payer weeks, 61 months including stub. No circular fee or undisclosed tail.')]
+for n,u,defn in [('Qualified supply','good units by order, bin and week','A1-ASM-001 and A5b-ASM-007. Intersect lot proofs after senior claims and yield.'),('Contribution','CNY per accepted module','ASP net of rebates less variable production and support, displaced margin separately.'),('Terms','native currency and CNY','Quote, grade, all paid units, rights, take minimum, refund and expiry.'),('Tax and working capital','CNY m','With/without tax by entity and date. Net operating assets including advances, collected release only.'),('Execution','CNY m','Qualification, capex, integration, ongoing, adverse exit and other recoveries.'),('Investor leg','CNY m and %','Calls, dividends net of leakage, rights-adjusted exit and matching discount basis.'),('Funds','CNY m','Local minimum after all uses and downside, transferable cash and remittance.'),('FX','CNY per native unit','00-ASM-003. Hedged forward or dated curve. Verify spot before flat +/-10% fallback.'),('Hurdle and probabilities','%','No hurdle or scenario likelihood verified.'),('Residual life','actual cash dates','No assumed residual or salvage. Extend all paths for contractual tails.')]: A.append((n,'Unknown',u,'01/04/05',defn))
+emit('ASSUMPTIONS','assumption_id model name value_or_range unit period scenarios source_ids definition_and_limit classification',[(f'A6-ASM-{i:03}','A6-M01',n,v,u,'t0 and 2027–31','DN, REF, UP',src(s),d,'UNKNOWN' if v=='Unknown' else 'MODEL_ASSUMPTION') for i,(n,v,u,s,d) in enumerate(A,1)])
+cases=json.load(open('MODELS/cases.json'))
+paths=['S0/SQ','S1/ALT','S2/INIT']
+emit('EXHIBITS/E6.1_unpriced','opportunity requirement entity case_id path period need_sets qualified_sets protected_sets contribution procurement avoided_cost technology implementation capex WC tax investor_cash FCFF path_PV delta_vs_SQ status claim_ids source_ids assumption_ids',(
+ ['A-LAS-001',req['requirement_id'],'ENT00, payer unknown',c[0],p,y,*(['Unknown']*14),0 if p=='S0/SQ' else 'Unknown','No release. CNY m except sets. Do not sum.',ids('CLM','002/003/019'),src('03/04/05'),ids('ASM','010/011/012/013/014/015/016/017/018/019')]
+ for req,c,p,y in itertools.product(csv.DictReader(open('EXHIBITS/E6.1_requirements.csv')),cases,paths,['t0',2027,2028,2029,2030,2031])))
+emit('CORRECTIONS','record old_id evidence_or_scope_change impact source_ids',[
+['A6-R01','PMO-020/021, A3-M01, E3.10_A6','399+1 recovers one, 396+3 none at four parts per set. Preserve overlap and serial lineage.','No use of 630 stand-alone transfer rows. Rebuild weekly before annual aggregation.',src('03/04/06')],
+['A6-R02','PMO-026, A4-M01, A5b-M01','Neither a numeric ceiling nor sheet completeness proves authority. W6-02 requires weekly and monthly troughs.','New independent hold tests. No automatic fee release.',src('04/06')],
+['A6-R03','A5a-CLM-018, A5b-R01, W6-03','8 paths at 5 groups submitted, 7 at 4 dated, 6 at 4 under access stress. 05 parked. 16 verification only.','Keep twelve variants at seven dated paths distinct. Zero nominations.',src('04/05')],
+['A6-R04','A1-CLM-048, A5b-R04','Original preference invalid from inception. Confirmed in §3.2.','Do not attach coverage to the financial stake. Check later amendments.',src('16')],
+['A6-R05','K05, S081, A1-02','June PRC commitments 8804.103744m versus register K05 8804.103m on another presentation. Advance aging unresolved.','One exposure only. Reconcile deposits and AP before charging payments.',src('02/07')],
+['A6-R06','00-ASM-004, MD09','A fall from 10 to 8 produces positive 2 only if absent from unit cost.','No duplicate saving on protected volume.',src('01')]])
+emit('DECISIONS','decision_id scope proposal change_trigger owner status',[
+['A6-D01','A-LAS-001 / A-REQ-001','Retain S0. Only check internal records before expiry. No new spend proposed.','Uncovered positive-margin cohort and timely enforceable incremental solution.','Chairman and designated approval authority','Conditional, GA2 outstanding'],
+['A6-D02','GA3 input','Keep M01/M02 first to verify. Reject ownership premium on equal protection.','Positive NPV versus both after full costs and evidence of downside capacity.','GA3 after GA2 and validated model','Proposed only']])

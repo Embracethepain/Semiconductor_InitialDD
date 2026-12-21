@@ -1,0 +1,16 @@
+﻿run,provider,public_query_or_mode,records,failed,execution_utc,limit
+buybacks,builtin,Direct public URLs,10,0,2026-12-20T22:56:06.417029+00:00,Discovery only. Cite original records.
+cn,builtin,NO_SEARCH,0,0,2026-12-20T22:46:44.211184+00:00,"Provider 'builtin' does not support web search. Use your agent's built-in search, then pipe URLs into 'hyperresearch fetch'."
+en,builtin,NO_SEARCH,0,0,2026-12-20T22:46:43.888875+00:00,"Provider 'builtin' does not support web search. Use your agent's built-in search, then pipe URLs into 'hyperresearch fetch'."
+enabled-cn,keenable,site:szse.cn 中际旭创 2026年第三季度报告 300308,4,0,2026-12-20T22:52:21.443866+00:00,Discovery only. Cite original records.
+enabled-search,keenable,site:sec.gov Lumentum future capacity access rights advanced laser components,3,0,2026-12-20T22:52:17.316552+00:00,Discovery only. Cite original records.
+fetched,builtin,Direct public URLs,9,2,2026-12-20T22:47:39.017343+00:00,Discovery only. Cite original records.
+last,builtin,Direct public URLs,1,0,2026-12-20T22:52:40.927448+00:00,Discovery only. Cite original records.
+query0,keenable,中际旭创 2026年12月 供应链 激光器 预付款 长期协议 投资者关系 300308,6,0,2026-12-20T22:51:18.062996+00:00,Discovery only. Cite original records.
+query1,keenable,中际旭创 2026年12月18日 回购 发行人 披露 港交所 03308,6,0,2026-12-20T22:51:19.263109+00:00,Discovery only. Cite original records.
+query2,keenable,site:hkexnews.hk Zhongji InnoLight December 2026 use of proceeds acquisition laser,6,0,2026-12-20T22:51:20.325748+00:00,Discovery only. Cite original records.
+query3,keenable,optical lasers Lumentum Coherent capacity price concessions investment purchase commitment NVIDIA 2026 SEC Form 10-K,6,0,2026-12-20T22:51:21.436169+00:00,Discovery only. Cite original records.
+query4,keenable,中际旭创 半年度报告 2026年8月 300308 巨潮资讯网 公告,6,0,2026-12-20T22:51:22.475442+00:00,Discovery only. Cite original records.
+rep,keenable,site:szse.cn 300308 回购报告书 2026年11月25日 20亿元 40亿元,5,0,2026-12-20T22:55:54.920324+00:00,Discovery only. Cite original records.
+rep2,keenable,中际旭创 2026年11月25日 回购报告书 回购资金总额 300308 600 元,8,0,2026-12-20T22:56:37.456646+00:00,Discovery only. Cite original records.
+yuan,builtin,Direct public URLs,1,0,2026-12-20T22:50:00.346668+00:00,Discovery only. Cite original records.

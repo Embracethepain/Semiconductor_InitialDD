@@ -1,0 +1,18 @@
+Independent arithmetic check, A6 v001
+All comparisons passed on the saved diagnostic rows. No live case or financial authority.
+Discount days: [0, 377, 743, 1108, 1473, 1838]
+Relative and absolute tolerance 1e-10. IRR validation uses direct substitution.
+E6.1_annual: 84 rows
+E6.2_waterfall: 784 rows
+E6.3_summary: 56 rows
+E6.3_grid: 100 rows
+E6.3_delay: 120 rows
+E6.3_thresholds: 60 rows
+E6.3_recovery: 20 rows
+E6.3_rates: 20 rows
+At K=1 and 5 years, strict breakpoints by comparator:
+8%: level net share > 25.113164%. Gross share vs full first-year swap > 48.307332%, at least 49 whole sets out of 100. Maximum full years missed by S2 vs first-year swap: 2.
+10%: level net share > 26.467792%. Gross share vs full first-year swap > 50.454141%, at least 51 whole sets out of 100. Maximum full years missed by S2 vs first-year swap: 2.
+12%: level net share > 27.851030%. Gross share vs full first-year swap > 52.625542%, at least 53 whole sets out of 100. Maximum full years missed by S2 vs first-year swap: 2.
+15%: level net share > 29.977443%. Gross share vs full first-year swap > 55.925283%, at least 56 whole sets out of 100. Maximum full years missed by S2 vs first-year swap: 1.
+One-year net shares above 100% exceed the test block. Annual peak funding is a lower bound. Review intra-period cash separately. Timing-only and permanently avoided losses are alternative cases.
