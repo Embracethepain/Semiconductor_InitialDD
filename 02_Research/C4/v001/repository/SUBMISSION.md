@@ -10,6 +10,8 @@
 | Branch base on main | `46fd87a9111b884e4ff215f4cbcd99ab5a3dd69f` including C3 merge `e2afda61bba456689c3ce584d9a2248587c9e6a3` |
 | Assignment branch | `assignment/C4-v001` |
 | Evidence commit | `9d1b35d0c582b93b526d0617f75075775a24dda0` |
+| Submission commit | `9d5c1c66bdb24f3c1fc0f1fd8d195a0c1a3f733c` |
+| GitHub review | [Pull request #27](https://github.com/Embracethepain/Semiconductor_InitialDD/pull/27) opened as a draft against `main` for PMO reconciliation. |
 | ZIP SHA-256 | `546bf4bbee59d2e17a615594ee701e67851c199b97317962bf394edb16833d3d` |
 | Research disposition | [Original handover](../HANDOVER.md) and [report](../REPORT.md) for preliminary review. No GC2 approval, D1 launch or operating authority. |
 
