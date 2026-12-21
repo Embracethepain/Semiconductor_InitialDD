@@ -1,0 +1,14 @@
+PASS B4b-M01 / 8 static endpoint cases, residual and unknown checks
+Original formula values preserved B6 1177
+Original formula values preserved B7 192
+Original formula values preserved B1 139
+Original formula values preserved B2 135
+PASS 40 linked-model scenarios, 17 buyer scenarios and 49 OSNR cells
+Calc match B1_OSNR_v002.xlsx 139
+Calc match B2_buyer_tests_v002.xlsx 137
+Calc match B6_v003_B7_v002.xlsx 1503
+Calc match valid.xlsx 1503
+Calc match mismatch.xlsx 1503
+Calc match doubleFee.xlsx 1502
+Calc match buyerValid.xlsx 137
+Calc match demand.xlsx 137

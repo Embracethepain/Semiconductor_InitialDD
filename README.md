@@ -8,23 +8,14 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## Current decision
 
-**[Integrated review of all eight gap submissions](05_Quality_Control/Gap_Review_v002_Reconciliation/REVIEW.md)** · [Decision brief](05_Quality_Control/Gap_Review_v002_Reconciliation/DECISION_BRIEF.pdf) · [63 current brief dispositions](03_Registers/GAP_REVIEW_STATUS.csv) · [112 original gaps with updates](03_Registers/RESEARCH_GAP_REGISTER.csv) · [Controls](05_Quality_Control/Gap_Review_v002_Reconciliation/CONTROL_DISPOSITION.csv) · [Model restrictions](04_Financial_Models/GAP_REVIEW_CONTROLS.md). All 36 high-priority decision questions still require evidence. Preserve current coverage. The publication clarifies the SURF term, reconfirms the earlier optical correction and identifies a B6 identity exception. No gate changed.
+**[Partner approvals and financial controls](05_Quality_Control/Partner_Release_v003/README.md) · 21 December 2026**
+GA2 and GA3 defer incremental laser commitments. GB2 and GB3 preserve M0 with 38 conditional tests, seven exclusions and no G09 admission. The eight returned A/B assignments have conditional research acceptance. No company work, outreach, staffing or capital is authorized.
 
-**[Eight research prompts for the 36 high-priority gaps](01_Prompts/Gap_Review_v002/All_eight_prompts.md)** · [Individual prompts](01_Prompts/Gap_Review_v002/) · [Coverage by brief](01_Prompts/Gap_Review_v002/Coverage.csv) · [Download the package](01_Prompts/Gap_Review_v002/InnoLight_eight_research_prompts.zip). The package includes an offline HTML copy tool and preserves the original assignment IDs and release decisions.
+[Linked B6 v003 and B7 v002](04_Financial_Models/Controls_v003/B6_v003_B7_v002.xlsx) · [Required control instructions](04_Financial_Models/Controls_v003/HANDOVER.md) · [C1 and C5 release](05_Quality_Control/Partner_Release_v003/LAUNCH.md)
 
-**[Original gap review through A7 and B7](05_Quality_Control/RESEARCH_GAP_REVIEW_v002/REVIEW.md)** · [Dated review (PDF)](05_Quality_Control/RESEARCH_GAP_REVIEW_v002/GAP_REVIEW.pdf) · [63 original briefs](05_Quality_Control/RESEARCH_GAP_REVIEW_v002/RESEARCH_QUEUE.csv) · [Research prompts](05_Quality_Control/RESEARCH_GAP_REVIEW_v002/RESEARCH_PROMPTS.md). Use the integrated review above for subsequent findings and restrictions.
+The [eight gap returns](05_Quality_Control/Gap_Review_v002_Reconciliation/REVIEW.md) informed the approvals. All [36 high-priority evidence tests](03_Registers/GAP_REVIEW_STATUS.csv) remain unresolved. Historical recommendations below describe the evidence and status on their review dates. Use the current tracker, gate log and release conditions for new work.
 
-**[A7 and B7 PMO review](05_Quality_Control/WAVE8_REVIEW/REVIEW.md)** · Pending partner decision. Retain existing coverage and defer commitments. [Decision brief](05_Quality_Control/WAVE8_REVIEW/DECISION_BRIEF.pdf) · [A6/B6 v002 reconciliation](05_Quality_Control/WAVE8_REVIEW/MODEL_RECONCILIATION.md) · [Proposed decisions](05_Quality_Control/WAVE8_REVIEW/PARTNER_DECISIONS.csv)
-
-**[A6 and B6 model corrections · v002](05_Quality_Control/WAVE7_MODEL_CORRECTIONS/README.md)** · The [A6 economics](02_Research/A6/v002/HANDOVER.md) and [B6 underwriting](02_Research/B6/v002/HANDOVER.md) workbooks correct the three input failures identified in v001. Use these copies for controlled testing. Live valuations, funding and downstream releases remain on hold.
-
-**[A6 and B6 integrated review](05_Quality_Control/WAVE7_REVIEW/REVIEW.md)** · PMO recommends conditional use of fixed financial tests and deferral of new commitments. [GA3, GB3 and the A7/B7 decision](05_Quality_Control/WAVE7_REVIEW/READINESS.md) await partner approval. [Decision brief](05_Quality_Control/WAVE7_REVIEW/DECISION_BRIEF.pdf) · [Financial validation and three control exceptions](05_Quality_Control/WAVE7_REVIEW/MODEL_VALIDATION.md)
-
-**[Interim gap review](05_Quality_Control/Interim_Gap_Review_v001/REVIEW.md)** · 4 scoped questions closed, 98 partially answered and 10 open. [Explore the findings](05_Quality_Control/Interim_Gap_Review_v001/GAP_REVIEW.html) or [filter the 112-row register](03_Registers/RESEARCH_GAP_REGISTER.csv). The [supplemental research](02_Research/Interim_Gap_Closing/v001/README.md) confers no new release.
-
-**[A5b and B5 integrated review](05_Quality_Control/WAVE6_REVIEW/REVIEW.md)** · Both v001 submissions are merged for review. The [partner decisions](05_Quality_Control/WAVE6_REVIEW/PARTNER_DECISIONS.csv) are pending. PMO recommends deferring GA2, narrowing GB2 to the provisional comparison and [keeping A6 and B6 blocked](05_Quality_Control/WAVE6_REVIEW/READINESS.md). The [A5a and B4b review](05_Quality_Control/WAVE5_REVIEW/REVIEW.md) remains subject to partner approval.
-
-[Last approved releases](05_Quality_Control/Release_A5a_B4b_v001/README.md) · [A4 and B4a review](05_Quality_Control/WAVE4_REVIEW/REVIEW.md) · [Common definitions](04_Financial_Models/MODEL_DICTIONARY.md)
+[Wave 8 review](05_Quality_Control/WAVE8_REVIEW/REVIEW.md) · [Wave 7 validation](05_Quality_Control/WAVE7_REVIEW/REVIEW.md) · [Prior model tests](05_Quality_Control/WAVE7_MODEL_CORRECTIONS/README.md) · [Original gap analysis](05_Quality_Control/RESEARCH_GAP_REVIEW_v002/REVIEW.md) · [Interim gap reconciliation](05_Quality_Control/Interim_Gap_Review_v001/REVIEW.md)
 
 ## Start here
 
@@ -57,17 +48,16 @@ The [source inventory](05_Quality_Control/SOURCE_INVENTORY.csv) lists six includ
 
 ## Checks
 
-From the repository root, use Python 3.9 or later and Git.
+From the repository root use Python 3.10+ and a full Git checkout.
 
 ```sh
-python3 05_Quality_Control/validate_setup.py
-python3 05_Quality_Control/review_index.py
-python3 05_Quality_Control/check_integration.py
-python3 05_Quality_Control/WAVE2_REVIEW/check_review.py
-python3 05_Quality_Control/WAVE3_REVIEW/check_review.py
-python3 05_Quality_Control/WAVE4_REVIEW/check_review.py
-python3 05_Quality_Control/check_release_a5a_b4b.py
+python3 -B 05_Quality_Control/validate_setup.py
+python3 -B 05_Quality_Control/Gap_Review_v002_Reconciliation/verify.py
+python3 -B 05_Quality_Control/Partner_Release_v003/verify.py
+python3 -B 05_Quality_Control/review_index.py
 ```
+
+Wave-specific scripts test historical records. Use the review revision for historical status assertions.
 
 Run the release check on its clean launch commit before creating output folders. For a historical release, use its own script and checkout. Run `check_release_a4_b4a.py` at `4519023` or `check_release_a3_b3.py` at `97f45ff` from the quality control folder.
 

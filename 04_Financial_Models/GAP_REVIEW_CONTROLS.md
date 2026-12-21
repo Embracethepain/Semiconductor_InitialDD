@@ -1,6 +1,8 @@
 # Conditions for using the models after the gap review
 
-**PMO review note · 21 December 2026 · Confidential · Evidence cutoff 19 December 2026**
+**21 December 2026 · Diagnostic corrections issued · Evidence cutoff 19 December 2026**
+
+Use the [current model guide](Controls_v003/HANDOVER.md), [B6 v003 and B7 v002](Controls_v003/B6_v003_B7_v002.xlsx) and [partner record](../05_Quality_Control/Partner_Release_v003/README.md). Historical failure examples below refer to prior revisions. PMO-019, PMO-030 and PMO-032 are technically closed. PMO-031 and the live evidence holds remain.
 
 This note accompanies the [integrated findings](../05_Quality_Control/Gap_Review_v002_Reconciliation/REVIEW.md) and [control register](../05_Quality_Control/Gap_Review_v002_Reconciliation/CONTROL_DISPOSITION.csv). It records restrictions for reviewers. The model dictionary, specialist workbooks and releases are unchanged. Monetary illustrations below are synthetic. Preserve unknown results wherever inputs are missing.
 

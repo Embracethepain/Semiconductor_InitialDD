@@ -1,48 +1,26 @@
 # PMO — InnoLight Research Manager
 
-**21 December 2026 · Confidential · A7 and B7 reviewed provisionally · Partner decisions pending**
+**21 December 2026 · Confidential · Four partner decisions recorded**
 
-**[Eight follow-up reviews reconciled](Gap_Review_v002_Reconciliation/REVIEW.md)** · [Current brief status](../03_Registers/GAP_REVIEW_STATUS.csv) · [Controls](Gap_Review_v002_Reconciliation/CONTROL_DISPOSITION.csv) · [Transfer checks](Gap_Review_v002_Reconciliation/HANDOFFS.csv) · [Source checks](Gap_Review_v002_Reconciliation/ORIGINAL_CHECKS.csv). All 36 High briefs remain unresolved at decision level. The [original 63 briefs](RESEARCH_GAP_REVIEW_v002/RESEARCH_QUEUE.csv) are preserved. C07 is resolved only for the published term of three years plus one optional year. Actual exercise and a new purchase remain unproved. Use 24.0 dB for anonymous receiver E and transmitter C. Exclude the disputed June advance splits. Hold live B6 to B7 transfers pending identity and cash reconciliation. See [model controls](../04_Financial_Models/GAP_REVIEW_CONTROLS.md) and PMO-030 through PMO-032. Publication changes no approval or gate.
+[Current decisions and evidence](Partner_Release_v003/README.md) · [C1 and C5 release](Partner_Release_v003/LAUNCH.md) · [Approved scope in sequence](Partner_Release_v003/APPROVALS.csv) · [Tracker](TASK_TRACKER.csv) · [Gate log](GATE_LOG.csv)
 
-[Integrated review](WAVE8_REVIEW/REVIEW.md) · [Decision brief](WAVE8_REVIEW/DECISION_BRIEF.pdf) · [Model reconciliation](WAVE8_REVIEW/MODEL_RECONCILIATION.md) · [Findings](WAVE8_REVIEW/FINDINGS.csv) · [Decision sequence](WAVE8_REVIEW/PARTNER_DECISIONS.csv)
+**Keep the forward supply plan and current commercial routes.** GA2 and GA3 approve deferral. GB2 and GB3 narrow the commercial work to 38 conditional checks and seven exclusions. No G09, live value, company activity or spending is released. GA1 remains skipped for A4 only.
 
-PMO recommends keeping current coverage and deferring commitments. Consider conditional reliance on the two internal review designs only after predecessor decisions and express permission to use the submitted work. Exclude A7's weekly equality rule. Require a signed B6 v002 to B7 cash reconciliation before live use. No new research, record access, spending or external engagement has been released. C1 and C5 remain blocked. [All 112 gap dispositions](WAVE8_REVIEW/INTERIM_RECONCILIATION.csv) stand.
+Use [B6 v003 with B7 v002](../04_Financial_Models/Controls_v003/B6_v003_B7_v002.xlsx), the [corrected controls and A7 funding rules](../04_Financial_Models/Controls_v003/HANDOVER.md) and [A6 v002](../02_Research/A6/v002/HANDOVER.md). PMO-019, PMO-030 and PMO-032 close as technical corrections. PMO-031 remains open. All 36 high-priority research tests remain unresolved.
 
-### A6 and B6 review · Prior decisions outstanding
-
-[A6 and B6 review](WAVE7_REVIEW/REVIEW.md) · [Decision brief](WAVE7_REVIEW/DECISION_BRIEF.pdf) · [Model validation](WAVE7_REVIEW/MODEL_VALIDATION.md) · [Approval sequence](WAVE7_REVIEW/PARTNER_DECISIONS.csv) · [Readiness](WAVE7_REVIEW/READINESS.md)
-
-PMO recommends conditional acceptance of the fixed tests only, subject to prior decisions. Defer incremental supply capital and a separate commercial effort. Hold both editable models for live use. GA3 and GB3 are assessed, with no change to gate decisions or A7/B7 authority. [All 112 interim dispositions](WAVE7_REVIEW/INTERIM_RECONCILIATION.csv) stand.
-
-### Model corrections · 21 December 2026
-
-[Validation and test results](WAVE7_MODEL_CORRECTIONS/README.md) · [A6-M01 v002](../02_Research/A6/v002/HANDOVER.md) · [B6-M02 v002](../02_Research/B6/v002/HANDOVER.md)
-
-The v002 workbooks address the weekly liquidity and reversed cost signs in W7-03 and W7-05. The v001 review remains the record of the original submissions. Treasury and Finance still need to validate payer cash, signed evidence, expense credits, actual order economics and the combined A6/B6 exposure before live use. The prior decision and release limits stand.
-
-### Previous round
-
-[Integrated review](WAVE6_REVIEW/REVIEW.md) · [Decision brief](WAVE6_REVIEW/DECISION_BRIEF.pdf) · [Approval sequence](WAVE6_REVIEW/PARTNER_DECISIONS.csv) · [Readiness](WAVE6_REVIEW/READINESS.md) · [Five findings](WAVE6_REVIEW/FINDINGS.csv)
-
-A5b and B5 v001 are merged as provisional work. PMO recommends conditional acceptance of the bounded comparisons once the earlier [A5a and B4b decisions](WAVE5_REVIEW/REVIEW.md) and permitted use are confirmed. Keep current sourcing and commercial coverage. Defer GA2, narrow GB2 to the B5 comparison and withhold both underwriting launches. [Reconciliation of all 112 gaps](WAVE6_REVIEW/INTERIM_RECONCILIATION.csv) leaves 39 unresolved high-priority items.
-
-The interim evidence answers four narrow questions. Of the 108 unresolved, 39 are high priority. Keep the buyer model withheld and use the [corrected anonymous OIF table](Interim_Gap_Review_v001/B1_E8.1_OSNR_corrected.csv) for reference. No new supply, purchase, model or assignment has been approved.
-
-Franz approved conditional acceptance of A4 and B4a v001 and two scoped research releases. A4-D02 permits supplier screening. B4a-D02 permits public evidence checks. GA1-W01 was specific to A4 and GB1-D01 to B4a. No qualified opportunity, model, investment, external contact, staffing or pilot is approved.
-
-[G0 recommendation](G0_REVIEW.md) · [Thread workflow](THREAD_WORKFLOW.md) · [Tracker](TASK_TRACKER.csv) · [Gate log](GATE_LOG.csv) · [Open issues](../03_Registers/ISSUE_REGISTER.csv) · [Change log](CHANGE_LOG.csv)
+**Historical record.** The new approvals supersede pending-decision language in the [eight follow-ups](Gap_Review_v002_Reconciliation/REVIEW.md), [Wave 8](WAVE8_REVIEW/REVIEW.md), [Wave 7](WAVE7_REVIEW/REVIEW.md), [prior control corrections](WAVE7_MODEL_CORRECTIONS/README.md), [Wave 6](WAVE6_REVIEW/REVIEW.md), [Wave 5](WAVE5_REVIEW/REVIEW.md) and [interim gap review](Interim_Gap_Review_v001/REVIEW.md). Preserve their source qualifications.
 
 ## Readiness at a glance
 
 | Control | Result | Implication |
 | --- | --- | --- |
-| Assignment queue | Approved snapshot has 9 conditionally accepted, 2 ready and 14 blocked | A5a and B4b have returned. A5b and B5 returned provisionally while blocked. A6 and B6 also returned provisionally. A7 and B7 remain blocked. |
+| Assignment queue | 17 conditionally accepted, 2 ready and 6 blocked | C1 and C5 may start independently. GC1, GC2, GD1 and GD2 await future deliverables. |
 | Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline, 4 public notices local | Original 14 inventory entries plus [four checked B2 notices](WAVE2_REVIEW/FEDERAL_REGISTER.csv). |
 | Scope and ownership | 25 v2.0 prompts, 14 slide leads, 79 unique exhibit requirements | All IDs map to the plan. No material conflict requiring a change to 00. |
 | Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. All 11 preliminary handover rows reconciled by PMO. |
-| Publication | 8 formal registers, 22 open issues, 7 closed | 792 claim dispositions, 596 bounded claims. All three opportunity records remain held. |
+| Publication | Eight formal registers, 22 open issues and 10 closed | Current decision extracts are indexed separately. Review-only claims retain the original qualifications. |
 
-**Next decision.** Franz can rule on both branches independently using the [decision sequence](WAVE7_REVIEW/PARTNER_DECISIONS.csv). The approved tracker, eight formal registers and gate log retain their prior status until decisions are recorded. The [last release](Release_A5a_B4b_v001/README.md) covered A5a and B4b only.
+**Next decision.** GC1 follows the C1 assessment of existing coverage, alternate ownership and any incremental gap. C5 supplies the separate technology option review.
 
 ## What was checked
 
@@ -64,7 +42,7 @@ The [assignment cross-check](ASSIGNMENT_CHECKS.csv) pairs each prompt question, 
 | PMO-008–009 | Private proposal scope and handover format. | Follow the limits and corrective actions in the G0 review. |
 | PMO-010–011 | Closed for scoped use. PMO corrected the savings sign and mapped all eleven inherited rows. | Apply the shared dictionary and reconciliation table. |
 | PMO-012–014 | Advances, product margins, cash-flow conventions and channel overlap. | See [material findings and owners](INTEGRATED_REVIEW.md). |
-| PMO-015–019 | Scenario separation, source mapping, diagram correction, regulatory applicability and buyer model. | PMO-016 and PMO-017 closed for scoped use. A3 scenario grid passed. PMO-015 closed for that grid. PMO-018 and PMO-019 stay open. Hold live use of both buyer and A3 coverage models. |
+| PMO-015–019 | Scenario separation, source mapping, diagram correction, regulatory applicability and buyer model. | PMO-016 and PMO-017 closed for scoped use. A3 scenario grid passed. PMO-015 closed for that grid. PMO-018 remains open. PMO-019 closed for technical controls only. Hold live use of both buyer and A3 coverage models. |
 
 PMO-020–024 remain open for recovered sets, transfer lineage, evidence of net need, purchasing access and legal scope. [PMO-025–029](WAVE4_REVIEW/FINDINGS.csv) add matched rights, fee eligibility, procurement evidence, overlap and technical scope. GA2 and GB2 carry these checks forward.
 

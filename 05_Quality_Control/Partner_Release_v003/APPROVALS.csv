@@ -1,0 +1,18 @@
+sequence,decision_id,subject,approved_scope,review_basis,limits,owner,recorded
+1,G0-D05,G0,"Extend scoped 00 v001 conventions to returned A5b–A7, B5–B7 and C1/C5.","W7 4A–B, W8 1, GR01–08","Retain the June dispute, missing payer proof and all 00 reliance limits.",Franz,2026-12-21
+2,A5a-PMO-01,A5a,Supplier screening only for the existing A5b comparison.,"W7 1A, GR01–03",Retain W5 and W6 exclusions. No supplier nomination.,Franz,2026-12-21
+3,B4b-PMO-01,B4b,"Buyer map, exclusions and fixed tests only.","W7 1B, GR05–06",Apply W5-03 through W5-05. Exclude live sizing and opportunities.,Franz,2026-12-21
+4,GB2-D01,GB2,"NARROW. Approve 0 included, 38 conditional and 7 excluded for historical B5 and B6 diagnostics.","W7 2B and 4B, GR05–07","Apply GB2_POPULATION.csv. No G09, ranking, underwriting or outreach.",Franz,2026-12-21
+5,A5b-PMO-01,A5b,Accept negative screen and fixed comparisons.,"W7 3A, GR01–03",Apply W6-02 and W6-03. No transaction or financial import.,Franz,2026-12-21
+6,B5-PMO-01,B5,Keep M0 and the static route comparisons.,"W7 3B, GR05–07","Retain existing and planned support. No access, price or buyer economics inferred.",Franz,2026-12-21
+7,GA2-D01,GA2,DEFER. Preserve M00. Admit no structure for live valuation.,"W7 4A, GR01–04",Allow the returned A6 fixed tests only by scope exception. No transaction or supplier preference.,Franz,2026-12-21
+8,A6-PMO-01,A6,Use E6.1–3 fixed sensitivities and the deferral rationale.,"W7 5A, GR01–04 and GR08","Use A6 v002 for testing only. No live quote, fee, valuation or funding.",Franz,2026-12-21
+9,B6-PMO-01,B6,Use E11.1–4 population and fixed timing tests.,"W7 5B, GR05–08","Use B6 v003 for testing only. No conversion, revenue, margin or pipeline.",Franz,2026-12-21
+10,GA3-D01,GA3,DEFER. Retain the S0 forward purchasing plan.,"W7 6A, W8 2A, GR01–04 and GR08","Returned A7 decision design only under W8-01. No rights purchase, negotiations or external validation.",Franz,2026-12-21
+11,GB3-D01,GB3,NARROW. Retain M0 and allow an internal file-check design only.,"W7 6B, W8 2B, GR04–08","Returned B7 design only. No live pilot, channel, outreach or scale claim.",Franz,2026-12-21
+12,A7-SCOPE-01,A7,Permit present reliance on the already returned A7 submission within the new limits.,"W8 3, W8-00, GR01–08",No retrospective launch or operating delegation. Use the corrected controls with the historical results.,Franz,2026-12-21
+13,B7-SCOPE-01,B7,Permit present reliance on the already returned B7 submission within the new limits.,"W8 3, W8-00, GR01–08",No retrospective launch or operating delegation. Use the corrected controls with the historical results.,Franz,2026-12-21
+14,A7-PMO-01,A7,"Accept deferral, the one-order G1 design and illustrative tests for C1 and C5.","W8 4A, GR01–04 and GR08","A7 v002 terms replace T08, F5 and handover funding wording. No G1 activity or spending.",Franz,2026-12-21
+15,B7-PMO-01,B7,"Accept M0, the SURF duplicate check design and verified thresholds for C1.","W8 4B, GR04–08","W8-02–05. Use Pilot v002 only for diagnostics. No S0 work, repeatability, staffing or funding.",Franz,2026-12-21
+16,C1-SCOPE-01,C1,Release organizational coverage research only.,"W8 5, GR04 and GR08","W8-05. Test existing owners first. No appointment, mandate or hours allocated. Stop before GC1.",Franz,2026-12-21
+17,C5-SCOPE-01,C5,Release parallel ecosystem and overlap research only.,"W8 6, GR01–03, GR06 and GR08",B1/B2 only for demonstrated overlap. No activation or spending.,Franz,2026-12-21
