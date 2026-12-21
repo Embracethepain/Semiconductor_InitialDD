@@ -1,0 +1,65 @@
+from evidence import *
+def ids(v,p):return '|'.join('A7-'+p+'-'+i.zfill(3) if p!='SRC' else 'A7-SRC-'+i for i in v.split())
+def cl(v):return ids(v,'CLM')
+def sr(v):return ids(v,'SRC')
+def ass(v):return ids(v,'ASM')
+def parse(t):return [r.split('~') for r in t.strip().splitlines()]
+C=[]; classification=dict(V='VERIFIED_FACT',W='WORKING_HYPOTHESIS',S='SUPPORTED_INFERENCE',U='UNKNOWN',M='MODEL_ASSUMPTION')
+ratings=dict(S='SUBSTANTIATED',C='CONDITIONAL',X='CONTRADICTED',I='INSUFFICIENT')
+for n,status,src,statement,basis,limit,counter in parse("""1~VS~I1 I2 I3~A7 lacks a formal research release.~A3 and A4 released only to named successors. GA2 and GA3 not started.~Administrative status at snapshot. Standalone work requested.~2
+2~VI~I6 I11~A profitable residual shortage remains unproved.~All 22 A3 residual fields read Unknown.~Control points overlap. Neither shortage nor sufficiency established.~7 8
+3~VS~I8 I9 I10 I23 I3~No reviewed structure is eligible for underwriting.~Submitted 8 paths at 5 groups, dated 7 at 4, strict 6 at 4. Dated 12 variants include 5 comparator additions, zero nominations.~Changes in public coverage do not change eligibility.~7
+4~VS~01 02 03 04 05 06~InnoLight reports multiple sourcing and contracted mitigation.~Typical master plus purchase orders, at least three qualified suppliers per key category, domestic and foreign CW, purchases in advance and additions.~Company statements. No grade-level entitlement.~7
+5~VS~01~InnoLight planned to direct about 7% of anticipated offering proceeds to supply resilience.~p.274 assigns that portion 40% to frameworks, 30% to equipment and 30% to partnerships.~No available cash, laser earmark or supplier right follows.~18
+6~WX~07~Claim under test is that the original Yuanjie preference remains enforceable.~June 2022 clarification reports terms void from inception.~Contradicted for those clauses only. Check later contracts.~4
+7~VS~08~Shijia disclosed competing bookings across periods.~30 Nov 2026 100 mW CW DFB book CNY 852.7471m. K deliveries through Oct 2028 and differing adjustment clauses.~No spot price, capacity subtraction or free lot implied.~4
+8~SC~01 08 I4~Waiting could foreclose the last timely solution.~Allocation risk and qualification delay can coincide. Review earliest expiry at once.~No actual expiry identified.~4
+9~VS~09 29~Public examples pair equity and separately specified commercial rights.~NVIDIA announcement and CIG Shanghai proposal specify supply arrangements alongside investment.~No inference that ownership is necessary or sufficient.~6
+10~VS~29 30 31 32~The peer linked its last CNY 220m tranche to supply priority and a revenue condition.~220 / 1520 = 14.47% of proposed consideration. Exchange questioned rationale and downside protection. Extension request reported 18 Dec.~Original terms only. Unverified performance. Peer excluded from current opportunity list.~6
+11~VS~29 32 A7~A 100m weighted annual promise can be met by 80m physical chips in the peer example.~70m at 1 plus 10m at 3. No 100 mW chips in that example.~No actual shipments. Other contract terms may constrain the mix.~4
+12~SC~13 14 I14 I19~Public optical power descriptions cannot certify interchangeable lots.~A8 differentiates 1311 nm from grid coverage. Furukawa gives four peaks. Test after attach, aging and temperature.~No customer acceptance limit available.~4
+13~SC~I4 I7 I11 I15 I17 I21~Test current rights, then a targeted amendment against an independent alternative.~An existing swap belongs in S0. Fresh M01 and M02 compete on accepted sets, timing and cash.~No actionable ranking. Test by requirement and state.~8
+14~VS~I12 I17 I24 I25 A7~Timing alone yields 0.082601 versus 0.906247 per unit permanently saved at 10%.~19 Dec 2026 present value of end-2027 less end-2028 versus end-2027 alone.~Synthetic net cash, before intervention costs.~15
+15~VS~I12 I25 I26 A7~An expiring exchange can change the ranking of a recurring right.~At 10% and K=1, 51 of 100 annual sets clear mathematical parity over five years versus one swap. Equal renewable access loses K.~Unit illustration. No operating threshold or company hurdle.~14
+16~VS~I13 I17 A7~Period totals can overstate on-time output.~Nontransferable week example, 100 by annual minimum and 0 by weekly match.~Method test only. A6 already instructs weekly reconciliation.~15
+17~VS~I18 I12 A7~Peak cumulative annual deficit can understate contractual exposure.~DN-A uses one unit up front and one unused minimum despite annual peak deficit one. DN-N risks three.~Gross exposure excludes unpriced obligations in these synthetic cases.~15
+18~UI~I5 I9 I12 I13~Actual net value, budget, approvals, receipts and loss capacity are unknown.~No eligible commercial terms and payer-level headroom file.~Reported group balances do not answer this question.~5
+19~SC~I7 I17 I20 A7~A funding request must beat both alternatives and survive downside tests.~Strict smaller PV difference positive, enforceable upper cover, dated liquidity and cap clearance.~All prerequisites open. No fee authorized.~17
+20~SC~02 01 I4~Use existing functions for the first order file if capacity permits.~H1 p.22 describes cross-functional engineering, test and manufacturing traceability. Prospectus p.203 describes trade controls.~Staff availability, delegations and reporting lines unknown.~18
+21~VS~01 26 27 28~The June US Section 1260H notice named Zhongji InnoLight.~The issuer disputes the basis. Reviewed removals concern WuXi and Novogene.~Separate procurement review. No blanket prohibition or current status inferred.~4
+22~SC~16 17 18 19 20 21 22 23 26 I16~Counsel must assess the specific item, entity, rights and route.~Goods, data, service and investment triggers differ.~No determination of licensability, sanctions or merger clearance.~18
+23~WC~10 11 12 15 24 25~Supplier templates or changes of control could weaken access and data rights.~Investigate dates, proration, evaluation data, successor and authority before any release.~Undated templates excluded as operative facts. No assumption of specific consent.~4
+24~SC~I1 I3 I4 I7 I9 I15 A7~Request only one internal order review and defer external action and new capital.~End by earlier irreversible deadline or ten authorized working days. No incremental cash or liability.~Requires actual company approval and available staff. All later stages conditional.~8 15
+25~MC~A7 I4~Reserve at most 40 existing staff hours for the proposed review.~One order, one revision, two-quarter scope and one return. Role caps in E7.2.~A7 proposal only. No overtime or addition. Stop at limit.~18
+26~SC~I7 I17 29 A7~Link any later payment to verified delivery rights and retain a termination route.~Stop on a failed mandatory test pending disposition. No automatic capital conversion.~May require a smaller separately authorized test before qualification. No vendor acceptance evidenced.~8
+27~VS~I7 I12 A7~An exchange can match extra purchases across three test limits.~With 10000 requested and weakest color 9900, gains are 100, 50 and 0 under 10000, 9950 and 9900 ceilings.~Synthetic one-for-one exchange, approved mixing assumed.~12"""):
+ st='INSUFFICIENT' if n=='2' else ratings[status[1]]
+ C.append(['A7-CLM-'+n.zfill(3),'A7','v001','1|7|14' if n in ['1','18','20','24','25'] else '7',statement,'UNKNOWN' if n=='2' else classification[status[0]],st,'Peer 603083' if n in ['10','11'] else 'ENT00 assessment','A-LAS-001 / A-REQ-001','See dated source or 2027–31 synthetic case','Group or named jurisdiction','As stated','See supporting evidence',sr(src),'SOURCES.csv page_or_section for cited IDs',basis,cl(counter),'See evidence class and limits',limit,'C1|C2|C3|C4|D1','PROVISIONAL',''])
+write('CLAIMS.csv','claim_id assignment_id version slide_ids claim evidence_class inference_status entity_id scope period geography unit value source_ids source_locator supporting_evidence counterevidence_ids confidence limitations dependent_assignments review_status accepted_version',C)
+assumptions=[]
+for n,name,val,unit,period,definition,source,claim,stress in parse("""1~Review limit~10~working days maximum~after authorization~Earlier of hard deadline or day 10. Identify expiry before substantive work. Next two quarters.~I4~24~Stop sooner on expiry, no access or loss of slack
+2~Internal capacity~40~existing person hours maximum~G1 only~Single case and one decision file. No extra time by default.~A7~25~Functional refusal means defer
+3~New cash and guarantees~0~CNY~G1 request~Deliberate authorization limit. No incremental expense, calls, legal obligations or commercial discretion.~A7~24~Any exception requires new authority
+4~Physical bounds~Unknown~released good units by bin, lot, site and week~rolling~L=max(0,Nlo−Chi), U=max(0,Nhi−Clo). Joint constraints, integer output, no duplicate entitlement.~I4 I6 I7~2 16~Change yield, mix, qualifying date and overlap
+5~Company value~Unknown~nominal CNY m group~stub and 2027–31 plus tail~Separate operating and investor PV. Compare with S0 and highest feasible alternative on same shocks.~I5 I17~18 19~Rerank and redate all flows including exit
+6~Discount convention~8/10/12/15~percent per year~19 Dec 2026 to 31 Dec 2031~ACT/365 fixed. 10 for display. A6-ASM-001/002. No terminal credit or probability in tests.~I5 I12~14 15~Official hurdle unknown
+7~Four-color set~10000/9900/10100/10000/10000~demand modules then good emitters A/B/C/D~separate synthetic years~One of each, permitted equal swap. A6-ASM-003/004. All good. DSP and assembly meet demand.~I12~27~Change test ceiling or reject mixing
+8~Block cash~1 per 100~post-tax cash index unit~year ends~A6-ASM-005..009. One independent full gap per exposed year. Costs outside specified stress excluded.~I12~14 15 17~K, renewal, delay, recovery and unused minima per Cases.csv
+9~Early and later exposure~Unknown~gross nominal CNY m per binding package~before first spend to last tail~Lrn, D, B, Q, O are separately approved non-overlapping maxima. No addition authorized now.~A7 I7 I18~17 26~Stress full loss, steps and non-stacking
+10~Liquidity and loss limits~Unknown~payer native and CNY m~13 weeks and monthly through tail~Minimum transferable surplus after local floor by period, plus intraperiod checks. Loss tolerance and approval delegation required.~I5 I17~18 19~No recovery or late refund
+11~Technical and commercial limits~Unknown~approved revision, lots, tests, dates~each order~Sample size, aging criteria, thresholds, delivery slack, terms and consents require signed evidence.~I14 I7~12 23~Worst corner, delay, qualification failure
+12~Timing test~100~noncarryable modules per week~two synthetic weeks~Disjoint availability and test slots. No catch-up permitted.~A7~16~Joint weekly allocation
+13~Management cadence~1~decision return~G1 and every later release~All durations after G1 are unknown. Event gates, no assumed industry timeline.~A7~24~Earliest binding milestone controls"""):
+ assumptions.append(['A7-ASM-'+n.zfill(3),'A7','A7-M01',name,definition,'DN|REF|UP' if n in ['5','6','7','8','10'] else 'All',val,'Unknown or as specified','Unknown or as specified',unit,'CNY if monetary, otherwise n/a',period,'Group or specified entity',sr(source),cl(claim),'UNKNOWN' if val=='Unknown' else 'MODEL_ASSUMPTION','Provisional decision test','Unsigned records or authority' if val=='Unknown' else 'n/a',stress,'v001','PROVISIONAL','E7.1|E7.2|E7.3'])
+write('ASSUMPTIONS.csv','assumption_id assignment_id model_id input_name definition scenario_id value low high unit currency period geography source_ids claim_ids input_class rationale unknown_reason sensitivity version review_status dependent_outputs',assumptions)
+def table(file,headers,raw,claim,source,asm,st='Proposed • no approval'):
+ data=parse(raw)
+ write('EXHIBITS/'+file+'.csv',headers+' claim_ids source_ids assumption_ids status',[r+[cl(claim),sr(source),ass(asm),st] for r in data])
+def inherit(file,source,fields,claim,sid,asm):
+ data=read(source);fields=fields.split()
+ write('EXHIBITS/'+file+'.csv',fields+['claim_ids','source_ids','assumption_ids','A7_disposition'],[[r[k] for k in fields]+[cl(claim),sr(sid),ass(asm),'Evidence test only. No release.'] for r in data])
+inherit('E7.1_requirements','../../A6/v001/EXHIBITS/E6.1_requirements.csv','crosswalk_id requirement_id requirement control_ids route_ids unit_gate_conditional latest_test S0_M00_verify S1_ALT_candidates_only S2_differentiated_test_only A5b_structure_ids_context actual_residual','2 13','I11 I15','4 11')
+inherit('E7.2_variants','../../A6/v001/EXHIBITS/E6.1_structures.csv','structure_id requirement_id physical_path group_id group mechanism origin unit comparator_to_prove required_test kill cash_test_A6 access_stress A6_import','3 13','I10 I15','4 5 11')
+inherit('E7.2_controls','../../A6/v001/EXHIBITS/E6.1_controls.csv','control_id control A1_anchor requirement_ids actual_residual latest_disposition reopen_test evidence_check route_ids','2','I6 I11 I22','4 11')
+inherit('E7.2_rights','../../A4/v001/EXHIBITS/E4.1_rights.csv','test dimension minimum_effective_condition proof_of_right_or_performance failure_or_limit actual_status','13 19 26','I7','4 5 9 10 11')
+

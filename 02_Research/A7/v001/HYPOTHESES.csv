@@ -1,0 +1,8 @@
+﻿id,hypothesis,strongest_support,counterevidence,decision_test,conclusion,claim_ids
+H1,Forward plan covers order,Multiple suppliers and mitigation,Bookings and qualification risk,U=0 closes case,INSUFFICIENT,A7-CLM-004|A7-CLM-007
+H2,Urgency warrants a paid option now,Rare slot may expire,"No residual, timing or quote","Show nonrenewable date, strict margin and protected fallback",INSUFFICIENT,A7-CLM-008|A7-CLM-018
+H3,Mix solves delivery,Fixed exchange matches a new purchase,Mix rights and surplus unknown,"Signed, free and on time after displacement",CONDITIONAL,A7-CLM-027
+H4,Recurring control beats exchange,Expiring first-year swap stress,Renewable swap removes premium,Demonstrate repeated loss over feasible cycle,CONDITIONAL,A7-CLM-015
+H5,Ownership itself confers priority,Peer links last payment to supply,Separate contract and void historic preference,Require distinct enforceable right vs same contract,CONTRADICTED,A7-CLM-006|A7-CLM-009
+H6,Special role essential,Cross-functional dependencies,Existing product introduction capability,Show unresolved mandate conflict and better net outcome,INSUFFICIENT,A7-CLM-020
+H7,Zero volume uplift rules out all value,No protected shipments,Verified price or technology savings could stand alone,"Open separate, priced counterfactual only on independent evidence",CONDITIONAL,A7-CLM-013|A7-CLM-019
