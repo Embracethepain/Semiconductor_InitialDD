@@ -1,0 +1,28 @@
+﻿Wave,Source ID,Recorded access or review status,Restriction or alternate evidence,Record path
+5,A5a-SRC-CN20,match,Date proxy. Verify original publication before inclusion in a dated screen.,05_Quality_Control/WAVE5_REVIEW/SOURCE_CROSSWALK.csv
+5,A5a-SRC-NA22,inaccessible,LNC supports issuer timing as a reported plan only. No qualified production inference.,05_Quality_Control/WAVE5_REVIEW/SOURCE_CROSSWALK.csv
+5,A5a-SRC-NA23,inaccessible,Retrieval candidate only. No grade or allocation upgrade.,05_Quality_Control/WAVE5_REVIEW/SOURCE_CROSSWALK.csv
+5,B3-SRC-EU,inaccessible,PMO checked text via J43 and Dutch correction J239. Retain party-specific legal review.,05_Quality_Control/WAVE5_REVIEW/SOURCE_CROSSWALK.csv
+5,B4b-SRC-NW,inaccessible,E01 supports a reported service. Preserve the dateline caveat and one origin with L01 and L02.,05_Quality_Control/WAVE5_REVIEW/SOURCE_CROSSWALK.csv
+5,B4b-SRC-SM,inaccessible,Index metadata only. No independent proof of a commercial role.,05_Quality_Control/WAVE5_REVIEW/SOURCE_CROSSWALK.csv
+5,B4a-SRC-C23,inaccessible,Retain attributed PTX and coordination claims. No new supplier permission.,05_Quality_Control/WAVE5_REVIEW/SOURCE_CROSSWALK.csv
+5,B4a-SRC-C28,inaccessible,Keep the same framework origin. No additional procurement.,05_Quality_Control/WAVE5_REVIEW/SOURCE_CROSSWALK.csv
+5,B4b-SRC-EU2,inaccessible,PMO checked the governing provision via J136. Executed call-off terms are missing.,05_Quality_Control/WAVE5_REVIEW/SOURCE_CROSSWALK.csv
+5,B4a-SRC-L01,inaccessible,One reported event with E01. No extra purchase.,05_Quality_Control/WAVE5_REVIEW/SOURCE_CROSSWALK.csv
+5,B4a-SRC-L02,inaccessible,One reported event with E01. No extra purchase.,05_Quality_Control/WAVE5_REVIEW/SOURCE_CROSSWALK.csv
+6,A5b-SRC-US07,HTTP_403,Specialist digest matches interim retrieval only. Preserve six-path sensitivity.,05_Quality_Control/WAVE6_REVIEW/SOURCE_CROSSWALK.csv
+6,A5b-SRC-US08,HTTP_403,Specialist digest matches interim retrieval only. Preserve six-path sensitivity.,05_Quality_Control/WAVE6_REVIEW/SOURCE_CROSSWALK.csv
+6,A5b-SRC-CN20,CACHED,Date proxy. Verify original publication before inclusion in a dated screen. Exclude proxy date from base evidence.,05_Quality_Control/WAVE6_REVIEW/SOURCE_CROSSWALK.csv
+6,B4a-SRC-C23,HTTP_403,Use as attributed lead only. No independent text in this review.,05_Quality_Control/WAVE6_REVIEW/SOURCE_CROSSWALK.csv
+6,B4a-SRC-C28,HTTP_403,Use as attributed lead only. No independent text in this review.,05_Quality_Control/WAVE6_REVIEW/SOURCE_CROSSWALK.csv
+6,B4b-SRC-SM,HTTP_403,Use as attributed lead only. No independent text in this review.,05_Quality_Control/WAVE6_REVIEW/SOURCE_CROSSWALK.csv
+6,B4b-SRC-NW,HTTP_403,Use as attributed lead only. No independent text in this review.,05_Quality_Control/WAVE6_REVIEW/SOURCE_CROSSWALK.csv
+6,B5-SRC-04,HTTP_403,Use as attributed lead only. No independent text in this review.,05_Quality_Control/WAVE6_REVIEW/SOURCE_CROSSWALK.csv
+6,B5-SRC-05,HTTP_403,Use as attributed lead only. No independent text in this review.,05_Quality_Control/WAVE6_REVIEW/SOURCE_CROSSWALK.csv
+7,B4b-SRC-NW,HTTP 403 on PMO retry,"B6-REV-003 attributed service lead only. Do not infer a buyer, capacity order or PO.",05_Quality_Control/WAVE7_REVIEW/SOURCE_CROSSWALK.csv
+7,B6-SRC-002,Retrieved cited edition,"Undated illustrative price. Do not use for a live sale. Approximate USD 1,000 per pair. Marketing illustration, original date unknown.",05_Quality_Control/WAVE7_REVIEW/SOURCE_CROSSWALK.csv
+8,B1-S19,Restricted evidence use,Posting date unresolved. Exclude from dated commercial evidence.,05_Quality_Control/WAVE8_REVIEW/SOURCE_CROSSWALK.csv
+8,B6-SRC-002,PMO spot check,"Undated illustrative price. Do not use for a live sale. Undated vendor scenario, hardware per link and ZR+ pair. Exclude from dated base.",05_Quality_Control/WAVE8_REVIEW/SOURCE_CROSSWALK.csv
+8,B4b-SRC-EU2,Restricted evidence use,Inherited only. Original sections unavailable to the specialist. Counsel to check exact applicable procedure.,05_Quality_Control/WAVE8_REVIEW/SOURCE_CROSSWALK.csv
+8,B7-SRC-007,Restricted evidence use,Undated marketing. No customer release.,05_Quality_Control/WAVE8_REVIEW/SOURCE_CROSSWALK.csv
+8,B1-S30,Restricted evidence use,Partial original in the submission. Check test configuration before reliance.,05_Quality_Control/WAVE8_REVIEW/SOURCE_CROSSWALK.csv

@@ -8,6 +8,8 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## Current decision
 
+**[Critical gap review through A7 and B7](05_Quality_Control/RESEARCH_GAP_REVIEW_v002/REVIEW.md)** · [Full review (PDF)](05_Quality_Control/RESEARCH_GAP_REVIEW_v002/GAP_REVIEW.pdf) · [63 follow-up briefs](05_Quality_Control/RESEARCH_GAP_REVIEW_v002/RESEARCH_QUEUE.csv) · [Research prompts](05_Quality_Control/RESEARCH_GAP_REVIEW_v002/RESEARCH_PROMPTS.md). Begin public work with B01, L13 and P02. Verify the conflicting SURF framework term before relying on any renewal date. The assessment leaves all release decisions unchanged.
+
 **[A7 and B7 PMO review](05_Quality_Control/WAVE8_REVIEW/REVIEW.md)** · Pending partner decision. Retain existing coverage and defer commitments. [Decision brief](05_Quality_Control/WAVE8_REVIEW/DECISION_BRIEF.pdf) · [A6/B6 v002 reconciliation](05_Quality_Control/WAVE8_REVIEW/MODEL_RECONCILIATION.md) · [Proposed decisions](05_Quality_Control/WAVE8_REVIEW/PARTNER_DECISIONS.csv)
 
 **[A6 and B6 model corrections · v002](05_Quality_Control/WAVE7_MODEL_CORRECTIONS/README.md)** · The [A6 economics](02_Research/A6/v002/HANDOVER.md) and [B6 underwriting](02_Research/B6/v002/HANDOVER.md) workbooks correct the three input failures identified in v001. Use these copies for controlled testing. Live valuations, funding and downstream releases remain on hold.

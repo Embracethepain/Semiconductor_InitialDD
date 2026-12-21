@@ -2,6 +2,8 @@
 
 **21 December 2026 · Confidential · A7 and B7 reviewed provisionally · Partner decisions pending**
 
+[Critical evidence review v002](RESEARCH_GAP_REVIEW_v002/REVIEW.md) · [Public and internal research briefs](RESEARCH_GAP_REVIEW_v002/RESEARCH_QUEUE.csv) · [Controls and open approvals](RESEARCH_GAP_REVIEW_v002/CONTROL_ACTIONS.csv). The 108 unresolved interim items map to 55 briefs. Eight further briefs address later decisions. B01 and C07 flag conflicting SURF term descriptions. Keep the expiry and call-off dates unverified pending documentary reconciliation.
+
 [Integrated review](WAVE8_REVIEW/REVIEW.md) · [Decision brief](WAVE8_REVIEW/DECISION_BRIEF.pdf) · [Model reconciliation](WAVE8_REVIEW/MODEL_RECONCILIATION.md) · [Findings](WAVE8_REVIEW/FINDINGS.csv) · [Decision sequence](WAVE8_REVIEW/PARTNER_DECISIONS.csv)
 
 PMO recommends keeping current coverage and deferring commitments. Consider conditional reliance on the two internal review designs only after predecessor decisions and express permission to use the submitted work. Exclude A7's weekly equality rule. Require a signed B6 v002 to B7 cash reconciliation before live use. No new research, record access, spending or external engagement has been released. C1 and C5 remain blocked. [All 112 gap dispositions](WAVE8_REVIEW/INTERIM_RECONCILIATION.csv) stand.
