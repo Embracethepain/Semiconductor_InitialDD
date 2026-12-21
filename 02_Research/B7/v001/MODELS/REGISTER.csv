@@ -1,0 +1,2 @@
+﻿model_id,assignment_id,version,accepted_model_path,input_register_version,valuation_date,currency,forecast_period,scenario_ids,cash_flow_perimeter,baseline_id,formula_or_script_path,validation_status,reviewer,limitations
+B7-M01,B7,v001,Unreleased,B7 v001,2026-12-19,CNY,2027–31 and explicit pilot tail to 2033,DN|REF|UP|LATE|LAST|FAIL,Group unlevered. Test only. No account forecast.,M0,MODELS/B7_decision.xlsx | MODELS/recalculate.py,Arithmetic checked. Commercial validation pending.,B7 internal replay. No D2.,Customer data absent. Annual approximation. No authorization.

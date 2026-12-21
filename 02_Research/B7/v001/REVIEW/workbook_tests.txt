@@ -1,0 +1,10 @@
+start 348197.8758313038
+thin 982.2121053428273
+missing Unknown
+delay -286091.11784773006
+pairs 146
+fractional Check
+no sales -1000000
+complete Review
+parity Stop
+tail reversal Stop

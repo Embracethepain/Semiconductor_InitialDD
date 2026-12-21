@@ -1,0 +1,16 @@
+# B7 | Internal requests in decision order
+
+**Begin with records the group is entitled to hold.** No contact or representation. The proposed named owner is a function until the company designates a person. Keep sensitive supporting documents in authorized company systems. The working form needs evidence IDs and conclusions only.
+
+| Priority | Question and control | Proposed owner and proof | Decision if unresolved |
+|---|---|---|---|
+| 1 · S0 | Is any 019 terminal release separately changeable, before what freeze and with whose authority? B4a-03, W5-03 | Existing EMEA account director. Check signed option, scope, committed balance, new call-off, role map, design date and evidence of an allowed alternate or successor process. | Confirmed full commitment closes the file. Unknown by day 10 means park until a new dated record. |
+| 2 · S0 | Would the same unit or margin already be delivered? B1-01, G07 | Sales operations and controller. Reconcile aliases, 017, service, endpoints, nomination, invoices, serials, private-label part, forecast, planned support, rebates and later displaced work. | No double credit. Return unchanged economics to M0. |
+| 3 · S0 | Is the driver an AI-linked residual, an unavoidable replacement or an ordinary upgrade? B2-01, B2-03 | Network engineering. Obtain actual service and protected spare by direction, slot and failure state. Distinguish purchased line equipment from terminals. | No AI attribution without evidence. Hold unmatched needs. |
+| 4 · S0 | Can an identifiable part and supplier qualify in time? B1-02, B1-07, W5-04 | Product, quality and operations. Obtain code, line mode, actual hosts, software, peer, release site, approval history, allocation, test slot and support recourse. | Reject hard mismatch or missed freeze. Do not promise stock. |
+| 5 · Before S1 | Who can authorize contact, sale, qualification and data exchange? B3-02, B3-05 | Counsel and channel director. Identify contracting and test jurisdictions, permitted seller and factory, end use, sanctions, existing partner consent and tender constraints. | No external action until separately cleared. |
+| 6 · S1–S3 | Which improvement changes the award, at what net terms? B2-04, B2-08, B1-06 | If authorized, account owner and finance obtain comparable bid, switching cost, decision owner, written interest, net sell-in, service, support step and opportunity cost. | Defer without measurable advantage or a meaningful trial outcome. |
+| 7 · Before S4 | What is the approved materiality, maximum loss and available cash? MD14–18 | Controller and treasury. Return matched whole paths, timed cost and loss, test quote, alternative lab use, monthly remittance bridge and downside floor. | Unknown or nonpositive ceiling gives no authority. |
+| 8 · Before S5–S6 | Can the order repeat after actual costs and transfer? G09 and GB3 | PMO for evidence, corporate signatories for action. Unit head verifies binding lot and repeats, usable approvals, capacity, actual cash and coverage gap. | No rollout, permanent staff or attributed benefit without release and repeat proof. |
+
+[Working record](EXHIBITS/E12.1_record.csv) · [Gate questions](EXHIBITS/E12.2_checklist.csv) · [Functional handoff](EXHIBITS/E12.3_handoff.csv)
