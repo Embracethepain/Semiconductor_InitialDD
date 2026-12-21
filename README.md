@@ -8,10 +8,16 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## Current decision
 
+**[Wave 9 approvals and controls](05_Quality_Control/Partner_Release_v004/README.md) · [Launch C2](05_Quality_Control/Partner_Release_v004/LAUNCH.md) · 21 December 2026**
+
+C1 and C5 v001 are conditionally accepted. GC1 retains existing functions and ordinary escalation. C2 is ready for scoped research only. C5 remains on public monitoring. No staffing, operational checks or spending are approved. Apply [C1-M01 v002](04_Financial_Models/Controls_v004/HANDOVER.md) and [C5 reader v002](05_Quality_Control/Partner_Release_v004/C5_review_v002.html) to the [Wave 9 review](05_Quality_Control/WAVE9_REVIEW/REVIEW.md).
+
+## Continuing A and B limits
+
 **[Partner approvals and financial controls](05_Quality_Control/Partner_Release_v003/README.md) · 21 December 2026**
 GA2 and GA3 defer incremental laser commitments. GB2 and GB3 preserve M0 with 38 conditional tests, seven exclusions and no G09 admission. The eight returned A/B assignments have conditional research acceptance. No company work, outreach, staffing or capital is authorized.
 
-[Linked B6 v003 and B7 v002](04_Financial_Models/Controls_v003/B6_v003_B7_v002.xlsx) · [Required control instructions](04_Financial_Models/Controls_v003/HANDOVER.md) · [C1 and C5 release](05_Quality_Control/Partner_Release_v003/LAUNCH.md)
+[Linked B6 v003 and B7 v002](04_Financial_Models/Controls_v003/B6_v003_B7_v002.xlsx) · [Required control instructions](04_Financial_Models/Controls_v003/HANDOVER.md) · [Historical C1 and C5 launch](05_Quality_Control/Partner_Release_v003/LAUNCH.md)
 
 The [eight gap returns](05_Quality_Control/Gap_Review_v002_Reconciliation/REVIEW.md) informed the approvals. All [36 high-priority evidence tests](03_Registers/GAP_REVIEW_STATUS.csv) remain unresolved. Historical recommendations below describe the evidence and status on their review dates. Use the current tracker, gate log and release conditions for new work.
 

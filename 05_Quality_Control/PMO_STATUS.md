@@ -1,8 +1,10 @@
 # PMO — InnoLight Research Manager
 
-**21 December 2026 · Confidential · Four partner decisions recorded**
+**21 December 2026 · Confidential · GC1 approved · C2 ready for research**
 
-[Current decisions and evidence](Partner_Release_v003/README.md) · [C1 and C5 release](Partner_Release_v003/LAUNCH.md) · [Approved scope in sequence](Partner_Release_v003/APPROVALS.csv) · [Tracker](TASK_TRACKER.csv) · [Gate log](GATE_LOG.csv)
+[Current partner record](Partner_Release_v004/README.md) · [C2 launch](Partner_Release_v004/LAUNCH.md) · [Approvals](Partner_Release_v004/APPROVALS.csv) · [Tracker](TASK_TRACKER.csv) · [Gate log](GATE_LOG.csv)
+
+**Keep existing functional ownership.** C1 and C5 are conditionally accepted. GC1 retains ordinary escalation and defers a dedicated mandate. Use the [corrected C1 model](../04_Financial_Models/Controls_v004/HANDOVER.md) and [C5 reader](Partner_Release_v004/C5_review_v002.html) only for diagnostics. Keep C5 on public monitoring. W9-03 and W9-05 remain open. [Wave 9](WAVE9_REVIEW/REVIEW.md) is the original pre-approval record. Its status and the submitted handovers are superseded by [v004](Partner_Release_v004/README.md) and the [continuing A and B limits](Partner_Release_v003/README.md).
 
 **Keep the forward supply plan and current commercial routes.** GA2 and GA3 approve deferral. GB2 and GB3 narrow the commercial work to 38 conditional checks and seven exclusions. No G09, live value, company activity or spending is released. GA1 remains skipped for A4 only.
 
@@ -14,17 +16,17 @@ Use [B6 v003 with B7 v002](../04_Financial_Models/Controls_v003/B6_v003_B7_v002.
 
 | Control | Result | Implication |
 | --- | --- | --- |
-| Assignment queue | 17 conditionally accepted, 2 ready and 6 blocked | C1 and C5 may start independently. GC1, GC2, GD1 and GD2 await future deliverables. |
+| Assignment queue | 19 conditionally accepted, 1 ready and 5 blocked | C2 alone is ready. GC2, GD1 and GD2 await future deliverables. |
 | Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline, 4 public notices local | Original 14 inventory entries plus [four checked B2 notices](WAVE2_REVIEW/FEDERAL_REGISTER.csv). |
 | Scope and ownership | 25 v2.0 prompts, 14 slide leads, 79 unique exhibit requirements | All IDs map to the plan. No material conflict requiring a change to 00. |
 | Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. All 11 preliminary handover rows reconciled by PMO. |
-| Publication | Eight formal registers, 22 open issues and 10 closed | Current decision extracts are indexed separately. Review-only claims retain the original qualifications. |
+| Publication | Eight formal registers, 24 open issues and 13 closed | Current decision extracts are indexed separately. Review-only claims retain the original qualifications. |
 
-**Next decision.** GC1 follows the C1 assessment of existing coverage, alternate ownership and any incremental gap. C5 supplies the separate technology option review.
+**Next step.** Run C2 in a separate thread for E14.4–6. Return to PMO before C3. No implementation, appointment or C5 activation follows.
 
 ## What was checked
 
-The four v1.0 root documents, README and 25 complete prompts agree on the 19 December 2026 inclusive research cutoff. PMO verified 44 originals at intake. The [repository manifest](INPUT_MANIFEST.csv) identifies 36 shared files, including the brief with the restricted path removed, and 8 offline sources. The [source inventory](SOURCE_INVENTORY.csv) separates file access from evidentiary review. The first 13 PDFs opened, cover images rendered, and first and last pages yielded text. The proposal passed a structural check of all 17 pages. Its contents have not been reviewed.
+The four v1.0 root documents, README and 25 complete prompts agree on the 19 December 2026 inclusive research cutoff. PMO verified 44 originals at intake. The [repository manifest](INPUT_MANIFEST.csv) identifies 36 shared files, including the brief with the restricted path removed, and 8 offline sources. The [source inventory](SOURCE_INVENTORY.csv) separates file access from evidentiary review. The first 13 PDFs opened, cover images rendered, and first and last pages yielded text. The proposal passed a structural check of all 17 pages. PMO later checked the relevant scope privately during Wave 9. Candidate fit remains unverified.
 
 The [assignment cross-check](ASSIGNMENT_CHECKS.csv) pairs each prompt question, slide role and prerequisite wording with the plan, expanded hard dependencies, gate triggers, exceptions and completion test. The [exhibit index](EXHIBIT_INDEX.csv) gives each owner, source prompt, line and full dataset requirement. The [slide map](SLIDE_MAP.csv) separates substantive ownership, D2 audit and D3 integration. The three D prompt matrices agree with the reconstructed blueprint on the decision questions and owners.
 
@@ -56,7 +58,7 @@ Additional reconciliations preserve the prompts. The README’s abbreviated C se
 | Laser control | A1 → A2 → A3 → GA1 (skipped for A4) → A4 → A5a → A5b → GA2 → A6 → GA3 → A7 | Revisit A4 at GA2 and A4/A5b at GA3. Stop or narrow where exposure, rights or economics fail. |
 | Commercial | B1 → B2 → B3 → GB1 → B4a → B4b → GB2 → B5 → B6 → GB3 → B7 | B3 informs B2 later. Revisit B2/B3 at GB2 and B2/B3/B4b/B5 at GB3. GB2 alone cannot release B6 without B5. |
 | Ownership | A7 and B7 → C1 → GC1 → C2 → C3 → C4 → GC2 | C3 uses A6/B6, C4 needs C3 and released registers. C2 remains provisional through GC2 and D1. |
-| Optionality | 00, A1–A4 and A7 → C5 | Add B1/B2 only for demonstrated overlap. C5 can run alongside the ownership work. |
+| Optionality | 00, A1–A4 and A7 → C5 | Add B1/B2 only for demonstrated overlap. C5 conditionally accepted for monitoring only. |
 | Integration | All 22 substantive dispositions → D1 → GD1 → fresh D2 → GD2 → D3 | Owners and D1 repair material findings before GD2 release. D3 cannot resolve disputes. Franz separately approves final publication. |
 
 The tracker lists direct handovers and entry gates. All tasks inherit released 00 conventions. Named gates and prerequisites are cumulative. A conditional, stopped or deferred upstream case requires a documented, explicitly released disposition for the proposed use. PMO reviews every submission even without a named gate. Keep at most two to three primary assignments active initially, with separate specialist threads. Revisions stay with the owner in a new version folder. Suspend stale dependent inputs and record affected IDs when evidence changes.

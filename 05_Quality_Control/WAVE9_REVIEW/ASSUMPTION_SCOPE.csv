@@ -1,0 +1,27 @@
+assignment,assumption_id,name,submitted_value,source_ids,pmo_use,formal_release
+C1,C1-ASM-001,Anchor,2026-12-19,C1-P10|C1-A9|C1-B9|C1-P05,Diagnostic only. Use actual dated case and validated funding before any ranking.,NO
+C1,C1-ASM-002,Discount rate,0.10,C1-P10|C1-A9|C1-B9|C1-P05,Diagnostic only. Use actual dated case and validated funding before any ranking.,NO
+C1,C1-ASM-003,Economic path,Unknown,C1-P06|C1-A3|C1-B3|C1-P04|C1-P10|C1-A9|C1-B9|C1-P05,Diagnostic only. Use actual dated case and validated funding before any ranking.,NO
+C1,C1-ASM-004,K,1,C1-P10|C1-A9|C1-B9|C1-P05,Diagnostic only. Use actual dated case and validated funding before any ranking.,NO
+C1,C1-ASM-005,Timing,10,C1-P10,Diagnostic only. Use actual dated case and validated funding before any ranking.,NO
+C1,C1-ASM-006,Exposure multiple,100,C1-P10,Diagnostic only. Use actual dated case and validated funding before any ranking.,NO
+C1,C1-ASM-007,Time and cost,Unknown,C1-A2|C1-B2|C1-P04|C1-B3|C1-A4|C1-P06|C1-A3,"Time proposals only. Require people, events and signed calendars.",NO
+C1,C1-ASM-008,Operating states,Unknown,C1-P10|C1-A9|C1-B9|C1-P05|C1-A8|C1-B8|C1-P04|C1-A5,Diagnostic only. Use actual dated case and validated funding before any ranking.,NO
+C1,C1-ASM-009,Boundary,0,C1-P10|C1-A9|C1-B9|C1-P05,Diagnostic only. Use actual dated case and validated funding before any ranking.,NO
+C1,C1-ASM-010,Probability and spread,Unknown,C1-P06|C1-A3|C1-B3|C1-P04|C1-P10|C1-A9|C1-B9|C1-P05,Diagnostic only. Use actual dated case and validated funding before any ranking.,NO
+C1,C1-ASM-011,A7-ASM-001–003,40,C1-A1|C1-A2|C1-A3|C1-A4|C1-A5|C1-A10,"Time proposals only. Require people, events and signed calendars.",NO
+C1,C1-ASM-012,B7-ASM-003,24,C1-B1|C1-B2|C1-B3|C1-B4|C1-B6|C1-B10,"Time proposals only. Require people, events and signed calendars.",NO
+C1,C1-ASM-013,B7-ASM-011,2,C1-B7|C1-B12|C1-A10|C1-P04,Repeatability challenge only. No empirical prior.,NO
+C1,C1-ASM-014,Materiality,Unknown,C1-P10|C1-A9|C1-B9|C1-P05|C1-A8|C1-B8|C1-P04|C1-A5,Diagnostic only. Use actual dated case and validated funding before any ranking.,NO
+C1,C1-ASM-015,Tail,Unknown,C1-P10|C1-A9|C1-B9|C1-P05|C1-A8|C1-B8|C1-P04|C1-A5,Diagnostic only. Use actual dated case and validated funding before any ranking.,NO
+C5,C5-ASM-001,Comparison set,SQ / ALT / INIT,C5-SRC-090|H82|C5-SRC-001,"Apply once per unique order, resource and event.",NO
+C5,C5-ASM-002,Accepted whole systems,Unknown,C5-SRC-090|C5-SRC-091|C5-SRC-092,"Apply once per unique order, resource and event.",NO
+C5,C5-ASM-003,Latest start,Unknown,A2-SRC-006|C5-SRC-096,"Unverified threshold or test. No buyer milestone, booking or approval.",NO
+C5,C5-ASM-004,Urgency,Unknown,A2-SRC-006|C5-SRC-096,"Unverified threshold or test. No buyer milestone, booking or approval.",NO
+C5,C5-ASM-005,Economic headroom,Unknown,C5-SRC-090|C5-SRC-094,"Unverified threshold or test. No buyer milestone, booking or approval.",NO
+C5,C5-ASM-006,Comparable dated cash,Unknown,C5-SRC-090,"Unverified threshold or test. No buyer milestone, booking or approval.",NO
+C5,C5-ASM-007,Technical limits,Unknown,A2-SRC-026|A2-SRC-021|C5-SRC-004,"Unverified threshold or test. No buyer milestone, booking or approval.",NO
+C5,C5-ASM-008,Funding guard,Unknown,C5-SRC-090|C5-SRC-094,"Use current strict payer control, all months and tails.",NO
+C5,C5-ASM-009,Review clock,Event driven,C5-SRC-094|C5-SRC-095|C5-SRC-096,"Unverified threshold or test. No buyer milestone, booking or approval.",NO
+C5,C5-ASM-010,One cash owner,Deduplicate,C5-SRC-090|C5-SRC-091|C5-SRC-093|C5-SRC-094,"Apply once per unique order, resource and event.",NO
+C5,C5-ASM-011,Access risk,Unknown,C5-SRC-007|C5-SRC-008|C5-SRC-096,"Unverified threshold or test. No buyer milestone, booking or approval.",NO

@@ -1,0 +1,17 @@
+assignment,correction_id,affected,pmo_treatment,source_ids,upstream_change
+C1,C1-REV-01,00-CLM-012 / G-ORG-001 / E00.4 Rules G05,Preserve the open ownership question. Existing investment mechanisms raise the burden for a new role.,C1-SRC-02|S099|H45|H23|H82|S211|C1-SRC-01|C1-P15|C1-A10|C1-B7|C1-B12,NONE
+C1,C1-REV-02,E00.4 Rules G01 / S211 art 6,Retain 10% ambiguity for counsel. No automatic signing rights.,S211|C1-SRC-01|S082|S167|C1-P12,NONE
+C1,C1-REV-03,A7 T08 / E7.2 F5 / A7-CLM-019 / A7-ASM-010 / A7-R05,Already reflected by revised A7 terms. Bind T08 and F5 to v002.,C1-A8|C1-B8|C1-P04|C1-A5,NONE
+C1,C1-REV-04,B7-CLM-020 / B7-ASM-006/014 / Pilot,Replace B6 v002 reference with B6 v003 and B7 v002. No G09.,C1-B5|C1-B11|C1-B1|C1-A8|C1-B8|C1-P04|C1-A5,NONE
+C1,C1-REV-05,W8 REVIEW §3 / B01 / C07 / B4a-SRC-C33,Already reflected by GR05. Use three plus one. Exercise unknown.,C1-B5|C1-B11|C1-B1|B4a-SRC-C33|B7-SRC-003|B7-SRC-006|C1-P07|C1-P05,NONE
+C1,C1-REV-06,A7-D01 R09 / B7-DEC-001 / B7-F06/F10 / W8-05,Require a reconciled calendar including approvals in the caps.,C1-A1|C1-A2|C1-A3|C1-A4|C1-A5|C1-A10|C1-B1|C1-B2|C1-B3|C1-B4|C1-B6|C1-B10|C1-P04,NONE
+C1,C1-REV-07,W8 REVIEW §5 / INV-014,Local inventory and scope verified by PMO. Keep private. No candidate finding.,C1-P01|C1-P02|C1-P03|C1-P04|C1-P08|C1-P09,NONE
+C1,C1-REV-08,E00.4 Rules G02–03 / G05,Limit the Investment Department finding to covered securities.,S211|C1-SRC-01|S029|C1-SRC-03|S082|S040|S024,NONE
+C5,C5-R01,A1-CLM-007/008 | A1-R005 | A3 E3.9,Record the distinct Tower device milestone. No attribution to earlier pluggables.,A2-SRC-020|C5-SRC-001|A5a-SRC-SP15,NONE
+C5,C5-R02,00 T09/T12/T17 | A2-CLM-015 | A3-CLM-021,Distinguish PH18M from the 300 mm tape-outs. Qualification unproved.,A2-SRC-019|A2-SRC-024|H82|S034|A2-SRC-006|C5-SRC-001|A2-SRC-005|H23|S090,NONE
+C5,C5-R03,A2-CLM-070 | A2-AR-14 | A2-CLM-016,Keep OIF Demo 4 and 5 separate. No buyer host inferred.,A2-SRC-054|C5-SRC-004|C5-SRC-005|S036|C5-SRC-001,NONE
+C5,C5-R04,A4 E4.1 A3-REQ-05/06 | A7 A6-RGT-05/06 | A2-CP-12/18/19,Carry device-stage update only. No change to qualified laser units.,C5-SRC-001|A2-SRC-005|H23|S090|A2-SRC-006|H82,NONE
+C5,C5-R05,00 T04 | A1-CLM-017 | A2-SRC-011,"Separate dateline, posting, specification and release.",C5-SRC-002|C5-SRC-003|A2-SRC-011|T146|A2-SRC-014|H82|S081|A2-SRC-026,NONE
+C5,C5-R06,A7-CLM-019 | A7-ASM-010 | T08 | F5 | W8-01,Apply revised A7 T08 and F5 to affected payer and joint commitments.,C5-SRC-094|C5-SRC-095|C5-SRC-096,NONE
+C5,C5-R07,B1-CLM-033–035 | B2-CLM-012 | B2 G01–09,Retain the MCF diagram separately. No B pipeline credit.,A2-SRC-006|A2-SRC-019|C5-SRC-006,NONE
+C5,C5-R08,X06 | L10 | C-PKG-001,Preserve X06 and L10. Reopen on a dated buyer requirement only.,A2-SRC-026|C5-SRC-004|C5-SRC-005|C5-SRC-001|A2-SRC-005|A2-SRC-006|H82|C5-SRC-094|C5-SRC-095|C5-SRC-096,NONE
