@@ -1,0 +1,7 @@
+PASS hashes for 102 scoped files and 6 administrative checks
+PASS schema, links and exclusion checks. 27 claims, 54 sources, 12 assumptions
+PASS 21 activities, 26 fields, 15 functions, 6 mechanisms, 6 branches, 11 skills and 23 rights with exactly one A and at least one R. Separate 40/24 caps and 3 unknowns.
+PASS independent office recalc of 51 formula results
+PASS 16 isolated parity schedules, 112 dated rows, four workbook examples. No company forecast.
+PASS five PDF pages, no off-page words or embedded links.
+PASS internal Markdown link targets.

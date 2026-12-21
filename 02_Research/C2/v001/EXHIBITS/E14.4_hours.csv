@@ -1,0 +1,18 @@
+﻿file,line,duty,proposed_person_hours,available_person_hours,signer,displacement_CNYm,limit,claim_ids,source_ids,assumption_ids,status
+A,R01,Procurement,8,Unknown,Unknown,Unknown,Proposed ceiling only,C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-002|C2-ASM-005,PROVISIONAL
+A,R02,Account owner,4,Unknown,Unknown,Unknown,Proposed ceiling only,C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-002|C2-ASM-005,PROVISIONAL
+A,R03,Operations planning,5,Unknown,Unknown,Unknown,Proposed ceiling only,C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-002|C2-ASM-005,PROVISIONAL
+A,R04,Photonics engineering,5,Unknown,Unknown,Unknown,Proposed ceiling only,C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-002|C2-ASM-005,PROVISIONAL
+A,R05,Quality and reliability,5,Unknown,Unknown,Unknown,Proposed ceiling only,C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-002|C2-ASM-005,PROVISIONAL
+A,R06,Commercial finance,5,Unknown,Unknown,Unknown,Proposed ceiling only,C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-002|C2-ASM-005,PROVISIONAL
+A,R07,Legal and trade,3,Unknown,Unknown,Unknown,Proposed ceiling only,C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-002|C2-ASM-005,PROVISIONAL
+A,R08,Treasury,2,Unknown,Unknown,Unknown,Proposed ceiling only,C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-002|C2-ASM-005,PROVISIONAL
+A,R09,Existing coordinator,3,Unknown,Unknown,Unknown,Proposed ceiling only,C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-002|C2-ASM-005,PROVISIONAL
+A,R10,Specialists by trigger,0,Unknown,Unknown,Unknown,Proposed ceiling only,C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-002|C2-ASM-005,PROVISIONAL
+B,1,Account director / Sales operations,8,Unknown,Unknown,Unknown,Proposed ceiling only,C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-003|C2-ASM-005,PROVISIONAL
+B,2,Transport product manager,6,Unknown,Unknown,Unknown,Proposed ceiling only,C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-003|C2-ASM-005,PROVISIONAL
+B,3,Controller,6,Unknown,Unknown,Unknown,Proposed ceiling only,C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-003|C2-ASM-005,PROVISIONAL
+B,4,Counsel / compliance,4,Unknown,Unknown,Unknown,Proposed ceiling only,C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-003|C2-ASM-005,PROVISIONAL
+A,A7-ORD-02,Executive and records permission,Unknown,Unknown,Unknown,Unknown,"Unitemized, never additive",C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-002|C2-ASM-005,PROVISIONAL
+B,B7-F06,Quality calendar,Unknown,Unknown,Unknown,Unknown,"Unitemized, never additive",C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-003|C2-ASM-005,PROVISIONAL
+B,B7-F10,Unit authorization and sponsor return,Unknown,Unknown,Unknown,Unknown,"Unitemized, never additive",C2-CLM-012|C2-CLM-013,C2-C3|C2-A3|C2-B3|C2-P03|C2-C8,C2-ASM-003|C2-ASM-005,PROVISIONAL
