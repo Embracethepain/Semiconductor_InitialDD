@@ -1,0 +1,10 @@
+sequence,decision,recommendation,conditions,authority,recorded
+1,Pending prior decisions,Resolve W7 sequence 1A–5B in order,"Confirm conditional A5a and B4b use, GA2 deferral, GB2 narrow scope, A5b and B5 comparisons and A6/B6 fixed diagnostics. No eligible financial case or G09 admission.",Franz,NO
+2A,GA3,DEFER new capital. Retain existing supply plan,"After 1. Apply W8-01. No supplier nomination, payment or external validation.",Franz,NO
+2B,GB3,NARROW to M0 and a possible internal file check,"After 1. No pipeline, pilot or channel launch. Preserve 38 conditional checks and seven exclusions.",Franz,NO
+3,Scope of returned A7/B7 work,Permit limited review reliance by exception,Replace prospective Wave 7 launch proposals 7A and 7B only on explicit approval. Recognize historical submissions without backdating launch or conferring operating authority.,Franz,NO
+4A,A7 v001,ACCEPTED_CONDITIONAL for deferral and G1 design only,After 2A and 3. Exclude submitted floor wording and live economics. Require W8-01 as controlling qualification and specialist correction before funded use.,Franz,NO
+4B,B7 v001,ACCEPTED_CONDITIONAL for M0 and S0 design only,"After 2B and 3. Apply W8-02 to W8-04. Withhold live Pilot, conversion, spending and repeatability claims.",Franz,NO
+5,C1 eligibility,BLOCKED until separate release,"Require approved 00 and both decision extracts, W8-05 limits, governance evidence and authorized local role material. Compare existing owners first. No appointment.",Franz and PMO,NO
+6,C5 eligibility,BLOCKED until separate release,"Require scoped 00, A1–A4 and A7, original technology evidence and relevant B1/B2 if shared. C5 may run in parallel with C1 once independently ready.",Franz and PMO,NO
+7,Actual company work,Separate corporate permission required,"Verify managers, time, records and delegations before either proposed check. No contact, disbursement or liability from research approval.",Authorized company officers,NO

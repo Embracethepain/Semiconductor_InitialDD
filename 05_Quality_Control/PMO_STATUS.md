@@ -1,8 +1,14 @@
 # PMO — InnoLight Research Manager
 
-**21 December 2026 · Confidential · A6 and B6 reviewed provisionally · Partner decisions pending**
+**21 December 2026 · Confidential · A7 and B7 reviewed provisionally · Partner decisions pending**
 
-[Current review](WAVE7_REVIEW/REVIEW.md) · [Decision brief](WAVE7_REVIEW/DECISION_BRIEF.pdf) · [Model validation](WAVE7_REVIEW/MODEL_VALIDATION.md) · [Approval sequence](WAVE7_REVIEW/PARTNER_DECISIONS.csv) · [Readiness](WAVE7_REVIEW/READINESS.md)
+[Integrated review](WAVE8_REVIEW/REVIEW.md) · [Decision brief](WAVE8_REVIEW/DECISION_BRIEF.pdf) · [Model reconciliation](WAVE8_REVIEW/MODEL_RECONCILIATION.md) · [Findings](WAVE8_REVIEW/FINDINGS.csv) · [Decision sequence](WAVE8_REVIEW/PARTNER_DECISIONS.csv)
+
+PMO recommends keeping current coverage and deferring commitments. Consider conditional reliance on the two internal review designs only after predecessor decisions and express permission to use the submitted work. Exclude A7's weekly equality rule. Require a signed B6 v002 to B7 cash reconciliation before live use. No new research, record access, spending or external engagement has been released. C1 and C5 remain blocked. [All 112 gap dispositions](WAVE8_REVIEW/INTERIM_RECONCILIATION.csv) stand.
+
+### A6 and B6 review · Prior decisions outstanding
+
+[A6 and B6 review](WAVE7_REVIEW/REVIEW.md) · [Decision brief](WAVE7_REVIEW/DECISION_BRIEF.pdf) · [Model validation](WAVE7_REVIEW/MODEL_VALIDATION.md) · [Approval sequence](WAVE7_REVIEW/PARTNER_DECISIONS.csv) · [Readiness](WAVE7_REVIEW/READINESS.md)
 
 PMO recommends conditional acceptance of the fixed tests only, subject to prior decisions. Defer incremental supply capital and a separate commercial effort. Hold both editable models for live use. GA3 and GB3 are assessed, with no change to gate decisions or A7/B7 authority. [All 112 interim dispositions](WAVE7_REVIEW/INTERIM_RECONCILIATION.csv) stand.
 

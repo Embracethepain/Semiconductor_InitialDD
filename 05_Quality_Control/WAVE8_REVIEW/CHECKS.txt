@@ -1,0 +1,19 @@
+Wave 8 | PMO review | 21 December 2026 | Project base 6a0e1b8 | Evidence through 19 December 2026
+Model baseline v002 at 06b1297. Node 24.22.3 and @oai/artifact-tool 2.8.184 for disposable cases.
+LibreOfficeDev 26.8 forced OOXML recalculation for both submitted decision workbooks. No native Excel run.
+A7 intake PR 14 and B7 intake PR 13. Existing submission files unchanged.
+
+A6 PASS | 8 sheets | 2,888 unchanged default results | 19 revised formulas | 14 new entry controls | no other input changes
+B6 PASS | 8 sheets | 1,177 unchanged default results | 236 revised formulas | 20 new entry controls | no other input changes
+PASS A7 7 uploads, 59 ZIP members, 58 payload hashes, 60 inputs verified at 55e1287
+PASS B7 6 uploads, 52 ZIP members, 51 payload hashes, 85 inputs verified at 55e1287
+PASS A7_Gates.xlsx 160 formulas, no stored errors and full Calc match
+PASS B7_decision.xlsx 192 formulas, no stored errors and full Calc match
+PASS 8 requirements, 22 unknown controls, 12 held structures, 3 peer mixes, 46 projects / 45 decisions, no G09. Hours and caps add.
+PASS A7 84 annual rows versus A6, 56 independent value and gross exposure tests, 20 duration thresholds.
+PASS B6 v002 to B7: 20 timing, 20 threshold and 20 pilot cases, 240 scale (80 matched base FX), 60 repeat orders and 144 timing rows.
+PASS 1,112 v002 expectations in 101 fresh cases. All 17 handoff and boundary test results reproduced.
+PASS 62 claims, 27 assumptions, 98 source records, 14 corrections and all 112 prior gap statuses. One critical blocker and five material findings. No release.
+
+The transfer tests include intentional misuse. An expected Review result is not operational clearance.
+Public source review is selective. See SOURCE_CROSSWALK.csv and REPLAY.md.

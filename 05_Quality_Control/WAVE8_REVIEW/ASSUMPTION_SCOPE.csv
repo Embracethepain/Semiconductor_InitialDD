@@ -1,0 +1,28 @@
+assumption_id,model_id,input_name,submitted_value,units,submitted_class,source_ids,pmo_limit,released
+A7-ASM-001,A7-M01,Review limit,10,working days maximum,MODEL_ASSUMPTION,A7-SRC-I4,Policy only. No capacity or authority.,NO
+A7-ASM-002,A7-M01,Internal capacity,40,existing person hours maximum,MODEL_ASSUMPTION,A7-SRC-A7,Policy only. No capacity or authority.,NO
+A7-ASM-003,A7-M01,New cash and guarantees,0,CNY,MODEL_ASSUMPTION,A7-SRC-A7,Policy only. No capacity or authority.,NO
+A7-ASM-004,A7-M01,Physical bounds,Unknown,"released good units by bin, lot, site and week",UNKNOWN,A7-SRC-I4|A7-SRC-I6|A7-SRC-I7,"Requires signed dates, commercial and operational evidence.",NO
+A7-ASM-005,A7-M01,Company value,Unknown,nominal CNY m group,UNKNOWN,A7-SRC-I5|A7-SRC-I17,"Requires signed dates, commercial and operational evidence.",NO
+A7-ASM-006,A7-M01,Discount convention,8/10/12/15,percent per year,MODEL_ASSUMPTION,A7-SRC-I5|A7-SRC-I12,Diagnostic only. Preserve units and dated reversals.,NO
+A7-ASM-007,A7-M01,Four-color set,10000/9900/10100/10000/10000,demand modules then good emitters A/B/C/D,MODEL_ASSUMPTION,A7-SRC-I12,Diagnostic only. Preserve units and dated reversals.,NO
+A7-ASM-008,A7-M01,Block cash,1 per 100,post-tax cash index unit,MODEL_ASSUMPTION,A7-SRC-I12,Diagnostic only. Preserve units and dated reversals.,NO
+A7-ASM-009,A7-M01,Early and later exposure,Unknown,gross nominal CNY m per binding package,UNKNOWN,A7-SRC-A7|A7-SRC-I7|A7-SRC-I18,"Requires signed dates, commercial and operational evidence.",NO
+A7-ASM-010,A7-M01,Liquidity and loss limits,Unknown,payer native and CNY m,UNKNOWN,A7-SRC-I5|A7-SRC-I17,Apply W8-01. Weeks strictly positive. Loss limit still unknown.,NO
+A7-ASM-011,A7-M01,Technical and commercial limits,Unknown,"approved revision, lots, tests, dates",UNKNOWN,A7-SRC-I14|A7-SRC-I7,"Requires signed dates, commercial and operational evidence.",NO
+A7-ASM-012,A7-M01,Timing test,100,noncarryable modules per week,MODEL_ASSUMPTION,A7-SRC-A7,"Requires signed dates, commercial and operational evidence.",NO
+A7-ASM-013,A7-M01,Management cadence,1,decision return,MODEL_ASSUMPTION,A7-SRC-A7,"Requires signed dates, commercial and operational evidence.",NO
+B7-ASM-001,B7-DEC-001,Identity,One key,key,MODEL_ASSUMPTION,B7-CTL-02|B7-CTL-05|B7-CTL-06|B7-CTL-07,"Require the same obligation, part, service, owner and approval.",NO
+B7-ASM-002,B7-M01,Physical design,2,positions per pair,MODEL_ASSUMPTION,B7-CTL-07|B7-CTL-08,"Require the same obligation, part, service, owner and approval.",NO
+B7-ASM-003,B7-DEC-001,Review caps,24/8/16/16/40/24/16,person-hours,MODEL_ASSUMPTION,B7-CTL-10,Unapproved cap or cadence. Never transfer budget across stages.,NO
+B7-ASM-004,B7-DEC-001,Maximum gross calls,0/0/0/0/25000/75000/0,gross nominal local-equivalent limit,MODEL_ASSUMPTION,B7-CTL-10,Unapproved cap or cadence. Never transfer budget across stages.,NO
+B7-ASM-005,B7-DEC-001,Design scope,1,test configuration,MODEL_ASSUMPTION,B7-CTL-08|B7-CTL-10|B1-S30,Unapproved cap or cadence. Never transfer budget across stages.,NO
+B7-ASM-006,B7-M01,Dual value,>0 each,PV,MODEL_ASSUMPTION,B7-CTL-03|B7-CTL-07,Reconcile B6 v002 in CNY. No account forecast.,NO
+B7-ASM-007,B7-M01,Valuation,8/10/12/15,% nominal annual,MODEL_ASSUMPTION,B7-CTL-03|B7-CTL-07,Reconcile B6 v002 in CNY. No account forecast.,NO
+B7-ASM-008,B7-M01,Normalization,1000000,t0 test cost,MODEL_ASSUMPTION,B7-CTL-03|B7-CTL-07,Reconcile B6 v002 in CNY. No account forecast.,NO
+B7-ASM-009,B7-M01,Vendor illustration,6702.69,per two-plug pair,MODEL_ASSUMPTION,B6-SRC-002|B6-SRC-003|B7-CTL-12,Illustrative stress only. No live denominator or margin.,NO
+B7-ASM-010,B7-M01,Boundary tests,50% all-in / 75% pre-support,fraction of illustration,MODEL_ASSUMPTION,B7-CTL-07|B7-CTL-09,Illustrative stress only. No live denominator or margin.,NO
+B7-ASM-011,B7-DEC-001,Repeat,1 / 2,repeat / chains,MODEL_ASSUMPTION,B7-CTL-10,Illustrative stress only. No live denominator or margin.,NO
+B7-ASM-012,B7-DEC-001,Commercial evidence,Unknown,mixed,UNKNOWN,B7-CTL-06|B7-CTL-07,"Require the same obligation, part, service, owner and approval.",NO
+B7-ASM-013,B7-M01,Sensitivity grid,"100 pairs, 75 or 100 wins. 50-pair lots. 25/50/75/100% retained.",pairs and cash fractions,MODEL_ASSUMPTION,B7-CTL-07|B7-CTL-09,Illustrative stress only. No live denominator or margin.,NO
+B7-ASM-014,B7-M01,Pilot threshold,Unknown,net PV and nominal calls,UNKNOWN,B7-CTL-03|B7-CTL-07|B7-CTL-10,Reconcile B6 v002 in CNY. No account forecast.,NO

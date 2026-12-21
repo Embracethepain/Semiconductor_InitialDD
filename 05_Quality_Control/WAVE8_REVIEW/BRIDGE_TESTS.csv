@@ -1,0 +1,18 @@
+Test,Expected,Trial_PV_CNY,Lower_pre_fee_CNY,Net_vs_M0_CNY,Net_vs_ALT_CNY,Gross_calls_CNY,Actual,Result
+B6 positive scaled to 1 percent,Review,10000,13294.582300918597,6472.911504592987,3294.5823009185974,10000,Review,PASS
+Duplicate trial charge,Stop,10000,3294.582300918597,-3527.0884954070134,-6705.417699081403,10000,Stop,PASS
+Negative trial,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,PASS
+Funding short by CNY 1,Stop,10000,13294.582300918597,6472.911504592987,3294.5823009185974,10000,Stop,PASS
+Loss above limit by CNY 1,Stop,10000,13294.582300918597,6472.911504592987,3294.5823009185974,10000,Stop,PASS
+Loss below gross cost,Stop,10000,13294.582300918597,6472.911504592987,3294.5823009185974,10000,Stop,PASS
+Missing last cash date,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,PASS
+Exact alternative tie,Stop,10000,10000,6472.911504592987,0,10000,Stop,PASS
+Above proposed S4 cap,Stop,25001,79186.22831929055,57363.557522964926,54185.228319290545,25001,Stop,PASS
+At proposed S4 cap,Review,25000,79186.22831929055,57364.557522964926,54186.228319290545,25000,Review,PASS
+Zero trial payment with unsupported cash,Review,0,79186.22831929055,82364.55752296493,79186.22831929055,0,Review,PASS
+B6 tail scaled to 1 percent,Stop,10000,5625.2986901861495,-1196.3721061394617,-4374.7013098138505,10000,Stop,PASS
+Reject B6 sign before transfer,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,PASS
+Reject B6 case before transfer,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,PASS
+Reject B6 below before transfer,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,PASS
+Unverified signed FCFF only,Review,10000,16472.911504592987,6472.911504592987,6472.911504592987,10000,Review,PASS
+Superior whole alternative,Stop,10000,-0.82364557523033,6472.911504592987,-10000.82364557523,10000,Stop,PASS
