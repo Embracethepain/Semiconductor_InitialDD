@@ -1,0 +1,11 @@
+﻿control_in_memory,M0_E20,M1_E21,M2_E22,M3_E23,M1_Case,M1_product,M1_E7_m,M1_F7_m,M1_G7_m,independent_disposition,claim
+as supplied,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,block,T12
+positive,Pass,Pass,Pass,Pass,2,X,0.6472911504592986,0.6472911504592986,0.3294582300918596,fixture only,T12
+tail,Pass,Pass,Pass,Pass,2,X,-0.11963721061394628,-0.11963721061394628,-0.4374701309813853,fixture only,T12
+negative trial,Pass,Check cost,Pass,Pass,2,X,Unknown,Unknown,Unknown,block,T12
+stale case,Unknown,Unknown,Unknown,Unknown,2,X,Unknown,Unknown,Unknown,block,T12
+excess,Pass,Unknown,Pass,Pass,2,X,Unknown,Unknown,Unknown,block,T12
+missing expense,Pass,Unknown,Pass,Pass,2,X,Unknown,Unknown,Unknown,block,T12
+product mismatch,Pass,Pass,Pass,Pass,2,Y,0.6472911504592986,0.6472911504592986,0.3294582300918596,block despite Pass,T12
+29%,Pass,Pass,Pass,Pass,2,X,-0.5222855663668035,-0.5222855663668035,-0.8401184867342425,29 units arithmetic only,T12
+below,Pass,Unknown,Pass,Pass,2,X,Unknown,Unknown,Unknown,block,T12

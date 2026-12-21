@@ -1,0 +1,8 @@
+﻿fixture,Pilot_B19_CNY,Pilot_B20_CNY,Pilot_B25,valid_baseline_F7_scaled,valid_baseline_G7_scaled,treatment,claim
+positive,6472.911504592987,3294.5823009185974,Review,6472.911504592987,3294.582300918596,"tied, fixture only",T13
+double,-3527.0884954070134,-6705.417699081403,Stop,6472.911504592987,3294.582300918596,"negative control, exclude",T13
+tie,6472.911504592987,0,Stop,6472.911504592987,3294.582300918596,"negative control, exclude",T13
+missing last,Unknown,Unknown,Unknown,6472.911504592987,3294.582300918596,"negative control, exclude",T13
+manual unsupported,6472.911504592987,6472.911504592987,Review,6472.911504592987,3294.582300918596,"negative control, exclude",T13
+negative,Unknown,Unknown,Unknown,6472.911504592987,3294.582300918596,"negative control, exclude",T13
+tail,-1196.3721061394617,-4374.7013098138505,Stop,-1196.3721061394629,-4374.701309813853,"tied, fixture only",T13

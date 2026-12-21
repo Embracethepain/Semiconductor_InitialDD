@@ -1,0 +1,7 @@
+﻿case_id,decision_date,shared_keys,entity,cash_date,cash_id,metric,unit,evidence_IDs,verdict,limits,recipient
+none,2026-12-19,B4a-OPP universe,unidentified,unknown,none,46 projects / 45 keys / 38 conditional / 7 scoped exclusions / 8 detailed / 0 admitted,records,T01 R04,supported,"Historical screen only, no case",08 / PMO
+none,2026-12-19,B4a-OPP-019 / B4b-REQ-019 / B4b-LNK-019-A / P02 M02,seller unknown,unknown,none,unknown,pairs and accepted ends,T02 T03 T07,unresolved,"Research key only. Buyer line, seller, slot and freeze not matched",05 / 06 / PMO
+none,2026-12-19,45 keys / no live release,consolidated group,unknown,none,unknown,after-tax CNY FCFF,B12 T06,unresolved,No VB or VAB input,08 / X01
+none,2026-12-19,45 keys / no live release,ENT00 parent,unknown,none,unknown,CNY accessible,T11,unresolved,No transfer or funding evidence,08 / X02
+none,2026-12-19,8 reviews / 32 route rows,production and service entity unknown,unknown,none,unknown,pairs/year and lab hours,B13 T07,unresolved,No signed repeats or capacity,08 / X01
+none,2026-12-19,S4 and S5 proposals,payer unknown,unknown,none,unknown,CNY no-recovery loss,B14 T16,unresolved,"No spend, limit or approval recorded",08 / PMO
