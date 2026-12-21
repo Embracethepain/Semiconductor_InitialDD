@@ -1,0 +1,5 @@
+﻿case_ID,decision_date,row_type,shared_IDs,metric,value,units,evidence,verdict,limitation,receiver
+,2026-12-19,population,X01 / A3-REQ-01..08 / A5b-ST-01..12,direct REQ-07 matches,0,of 12 variants,I03 I05,contradicted,No direct mapping in received variants. No assertion about actual supply,PMO / 01 / 03
+,2026-12-19,population,X01 / B4a-OPP-019 / B4b-ACC-019 / B4b-REQ-019 / B4b-LNK-019-A,G09 cleared,0,of 45 tests,I04 P06 P07,unresolved,019 is a screening key only. No qualified order,PMO / 05 / 07
+,2026-12-19,population,X02 / S0 / M0,costed C F I baselines,unknown,CNY by date,U01 P08,unresolved,No signed scope and alternative,PMO / FP&A
+,2026-12-19,population,X03 / ENT00 / ENT03 / ENT08,certified headroom and loss,unknown,native currency by payer,P21 U04 U05,unresolved,"No 04 return, matched transfer or loss approval",PMO / 04

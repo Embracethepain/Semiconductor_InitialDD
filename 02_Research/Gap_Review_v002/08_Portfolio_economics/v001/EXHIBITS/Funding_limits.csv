@@ -1,0 +1,12 @@
+﻿test,signed_evidence_required,binding_rule,actual,claim
+Transfer,"bank, account, purpose, authority, sender and recipient, remittance dates, FX and tax",Net usable only after receipt. No double draw on shared origin. No pre-settlement netting,unresolved,U04
+Inception and week,each post-floor low including first event,strict > 0 all W001–W013,unresolved,M01 U04
+Month and tails,intraperiod low after local floor,≥ 0 M01–M61 and each later month. Both rules apply in overlap,unresolved,M01 U04
+Single permanent draw,headroom at all affected events and route cap,minimum across dated permitted resources. Binding week is an open bound,unresolved,M01 U04
+Staged uses,"joint draw factors, notices, collateral and irrevocable dates","simultaneous system in REPORT, no addition of independent maxima",unresolved,M01 U04
+Gross,"distinct paid commitments, unpaid calls, collateral, contingencies",at or below own signed cap before uncertain receipts or rebates,unresolved,U04
+Peak,transaction-order cumulative cash,largest negative balance magnitude vs facility and local cash by date,unresolved,U04
+Exit loss,"irrecoverable, unavoidable run-off and exit, enforceable recoveries",worst coherent failure vs standalone and combined applicable loss budgets,unresolved,U04
+Recourse,"primary, contingent, notice and cure periods, collateral priority","one outstanding claim across obligors, within authorized exposure",unresolved,P21 U04
+Delegation,"current instrument, cumulative authority, signatures and expiry",all permissions effective before decision and at each call,unresolved,P22 U04
+Economics,"approved hurdle and materiality, all lawful competitors","positive vs V0, best alternative and both standalones for VAB. Satisfy downside criteria",unresolved,U05

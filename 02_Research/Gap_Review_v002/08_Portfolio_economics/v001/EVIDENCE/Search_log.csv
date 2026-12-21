@@ -1,0 +1,11 @@
+﻿channel,method,scope,result,access_UTC
+HyperResearch,research / builtin,中际旭创 300308 2026 半年度报告 激光器 预付款 相干,No search supported by builtin. DuckDuckGo provider not supported. No account access.,2026-12-21
+HyperResearch,fetch + local search,"B4a-SRC-C33, B7-SRC-003, H23, B6-SRC-001. Local search SURFnet",First three fetched. CNINFO DNS failure recovered using direct HTTPS PDF. Relevant public files checked in original language.,2026-12-21
+Codex native,"--search, isolated read only",InnoLight 800ZR coherent OIF OFC demonstrations / 中际旭创 2026年 激光器 预付款 投资者关系活动记录 / SURF optische transceivers raamovereenkomst,Native web_search unavailable in tool list. CLI returned HTTP 401. No login attempted or results used.,2026-12-21
+Web,"Google, Bing, DuckDuckGo public GET",中际旭创 300308 2026 激光器 预付款 长协 site:cninfo.com.cn,"Challenge, script shell or irrelevant. No snippet used.",2026-12-21
+Web,"Google, Bing, DuckDuckGo public GET",InnoLight 800ZR overseas coherent InnoLight site:hkexnews.hk,"Challenge, script shell or irrelevant results. No snippet used.",2026-12-21
+Web,"Google, Bing, DuckDuckGo public GET",SURF levering netwerkapparatuur raamovereenkomst 2024 site:tenderned.nl,Challenge or script shell. No snippet used.,2026-12-21
+Site search,OIF and SURF,https://www.oiforum.com/?s=800ZR and https://www.surf.nl/zoeken?search=netwerkapparatuur,Public results pages reached. No restricted link used. Rely on OIF agreement and operator update.,2026-12-21
+Site search,CNINFO and TenderNed,https://www.cninfo.com.cn/new/fulltextSearch?notautosubmit=&keyWord=300308 and https://www.tenderned.nl/aankondigingen/overzicht/347957,Search shells only. Direct filing PDFs and Dutch original retrieved.,2026-12-21
+Originals,"CNINFO, HKEX, mirror, SURF, TenderNed and OIF","Issuer and source indexes used as leads. See SOURCES URLs, locators, SHA-256 and dates.",Use primary texts. Unknown release day of mirror records flagged. No later market evidence admitted.,2026-12-21
+GitHub,"Private supplied repository, read only","main history through 7a0d054c, 25 listed branches, pinned gap files, W7/W8 and submission inventories, supplied workspace",No separate 01–07 returns located. Actual main head rechecked. Administrative data isolated.,2026-12-21

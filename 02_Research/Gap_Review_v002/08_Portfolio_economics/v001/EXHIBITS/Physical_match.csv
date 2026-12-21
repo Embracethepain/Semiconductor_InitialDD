@@ -1,0 +1,9 @@
+﻿requirement,subject,controls,variants_in_screen,disposition,residual,evidence
+A3-REQ-01,DR8 continuous-wave laser,A2-CP-06|A2-CP-04|A2-CP-20|A2-CP-22,7,DR8 hot-bin sets. No inferred coherent substitution,Unknown,I03 I05 P05
+A3-REQ-02,Dual FR4 continuous-wave colors,A2-CP-07|A2-CP-20|A2-CP-22,3,Each wavelength required. No cross-color netting,Unknown,I03 I05 P05
+A3-REQ-03,200G per lane EML,A2-CP-10|A2-CP-20|A2-CP-22,2,Emitter lane and driver specific,Unknown,I03 I05 P05
+A3-REQ-04,Shared InP and test constraint,A2-CP-01|A2-CP-02|A2-CP-03,0,"Test indirect common wafer, reactor, fab or fixture failure",Unknown,I03 I05 P05
+A3-REQ-05,Integrated NPO light,A2-CP-12|A2-CP-19,0,Separate integrated engine,Unknown,I03 I05 P05
+A3-REQ-06,External light and service,A2-CP-18,0,Separate external serviceable feed,Unknown,I03 I05 P05
+A3-REQ-07,Coherent gain and tunable source,A2-CP-14|A2-CP-15|A2-CP-16|A2-CP-17,0,Direct coherent candidate. No mapped variant or shared bill of materials,Unknown,I03 I05 P05
+A3-REQ-08,Other EML generations,A2-CP-09|A2-CP-11,0,Other lane generations held separately,Unknown,I03 I05 P05
