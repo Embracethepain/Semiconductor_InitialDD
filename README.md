@@ -8,6 +8,8 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## Current decision
 
+**[Eight research prompts for the 36 high-priority gaps](01_Prompts/Gap_Review_v002/All_eight_prompts.md)** · [Individual prompts](01_Prompts/Gap_Review_v002/) · [Coverage by brief](01_Prompts/Gap_Review_v002/Coverage.csv) · [Download the package](01_Prompts/Gap_Review_v002/InnoLight_eight_research_prompts.zip). The package includes an offline HTML copy tool and preserves the original assignment IDs and release decisions.
+
 **[Critical gap review through A7 and B7](05_Quality_Control/RESEARCH_GAP_REVIEW_v002/REVIEW.md)** · [Full review (PDF)](05_Quality_Control/RESEARCH_GAP_REVIEW_v002/GAP_REVIEW.pdf) · [63 follow-up briefs](05_Quality_Control/RESEARCH_GAP_REVIEW_v002/RESEARCH_QUEUE.csv) · [Research prompts](05_Quality_Control/RESEARCH_GAP_REVIEW_v002/RESEARCH_PROMPTS.md). Begin public work with B01, L13 and P02. Verify the conflicting SURF framework term before relying on any renewal date. The assessment leaves all release decisions unchanged.
 
 **[A7 and B7 PMO review](05_Quality_Control/WAVE8_REVIEW/REVIEW.md)** · Pending partner decision. Retain existing coverage and defer commitments. [Decision brief](05_Quality_Control/WAVE8_REVIEW/DECISION_BRIEF.pdf) · [A6/B6 v002 reconciliation](05_Quality_Control/WAVE8_REVIEW/MODEL_RECONCILIATION.md) · [Proposed decisions](05_Quality_Control/WAVE8_REVIEW/PARTNER_DECISIONS.csv)

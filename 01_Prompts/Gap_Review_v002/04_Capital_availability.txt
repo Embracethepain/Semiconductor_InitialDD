@@ -1,0 +1,29 @@
+Zhongji InnoLight | 04 — Capital availability
+
+How much unrestricted cash can each legal entity deploy for these initiatives on each required date without breaching obligations, transfer rules or operating floors?
+
+Work as an independent senior due diligence specialist for Zhongji InnoLight (中际旭创, 300308.SZ). Complete this one evidence review and stop. The question below is a hypothesis to test. A documented negative finding is useful.
+
+Use Embracethepain/InnoLight_InitialDD if accessible. Record the branch, revision and materials actually read. The starting gap review is at 92ddbe3 in 05_Quality_Control/RESEARCH_GAP_REVIEW_v002. Read the relevant RESEARCH_QUEUE.csv rows, GAP_CROSSWALK.csv and CONTROL_ACTIONS.csv. Check the root project instructions, current tracker, gate log, relevant versioned handovers and Wave 8 PMO limits. Use later submissions as provisional leads unless explicitly released. If project access or a prior result is missing, say so and complete the independent portion with available evidence. Never assume another thread’s findings.
+
+Review v002 brief IDs · F01, F02, F03, F04, F05
+
+Use Assignment 00, 04_Financial_Models/MODEL_DICTIONARY.md, A6 and B6 v002, 05_Quality_Control/WAVE8_REVIEW/MODEL_RECONCILIATION.md and control C04. Treat reported June parent cash equivalents of CNY170.3m and group equivalents of CNY6.364bn as historical checks. Reconcile September figures and subsequent movements through the cutoff. Do not equate group funds with spendable parent cash.
+
+1. Map ownership, payer, bank location, account, currency and recipient for each funding route. Reconcile opening balances to bank confirmations and daily movements. Isolate pledged, pooled, restricted, minority-controlled, offshore and operational cash. Document transfer approvals, lawful limits, timing, taxes, hedge settlements and FX costs. Keep undrawn facilities separate from cash.
+2. Bridge the H-share issue from gross proceeds through final expenses, net receipts, remittance, permitted purposes, existing draws and remaining commitments. Identify who can authorize a different use. Reconcile capex, prior supplier advances, dividends, Jones Tech instalments, fund subscriptions including Guanghe III, executed buybacks and uncalled obligations. Distinguish authorization, payment, registration and cancellation.
+3. Rebuild the subsidiary redemption waterfall by tranche, trigger, holder, return tier and currency. Show cash legally distributable to the parent after minorities and withholding. Separate amortized-cost liabilities from actual dated calls. Reconcile operating cash conversion to collections, inventory use, supplier payments and recurring investment needs.
+4. Build a dated cash schedule by payer and currency from 19 December 2026. Stress simultaneous commitments, delayed collections, trapped funds, adverse FX and redemption. Require strictly positive surplus after the local floor at every low in the first 13 weeks including inception. Require nonnegative monthly minima over all 61 periods and later obligations. Test intra-period lows and every irreversible call. Apply the stricter A6 v002 rule where A7 wording differs.
+5. Compute feasible single-payment and staged funding capacity under route limits and actual competing uses. Never add mutually exclusive maxima. Distinguish gross cash exposed, peak deficit, maximum loss and approved authority. If 01 or 07 costs are missing, derive a conditional capacity frontier and show the fields needed to test an actual draw.
+
+Return the sources-and-uses bridge, 13-week and monthly schedules, stress results, first binding date and authorized headroom by entity, currency and purpose. Provide a redacted funding file for 08. If bank evidence, transfer rights or minimum cash policy is missing, explain why no positive amount can be certified without calling cash zero.
+
+Evidence and deliverable rules
+
+Use only evidence available by 19 December 2026 for the base case. Keep later events, publications and administrative reviews separate. Search relevant public originals in English, Chinese and local languages where possible. Record what you could actually verify. Prefer signed or primary records, consolidate repeated origins and test the strongest contrary explanation. Keep confidential information out of searches. Use only authorized, supplied internal records. No outreach, account access, live testing, spending, gate approvals or shared project edits.
+
+Return a one-page decision memo, the requested tables in reusable CSV or spreadsheet form, traceable calculations and a concise handover. For every material claim give its ID, evidence type (fact, inference, hypothesis, model assumption or unknown), source issuer, title, URL or redacted record ID, exact page or clause, publication, event, period and access dates, units, confidence and limitations. Cite contrary evidence. Preserve unknowns as unknown.
+
+End with a separate verdict for each material test and each mapped brief. Use supported, contradicted or unresolved. State the decision impact, what would reverse it and the smallest missing record, its custodian, required fields and date. Distinguish an unavailable document from a failed test. Use redacted identifiers consistently. Return the files in this thread. Propose no release or commitment.
+
+Make the handover usable by another thread. Include a small redacted table with the case ID, decision date, shared identifiers, metrics and units, evidence IDs, verdict, limitations and the receiving review or PMO. If no qualifying case exists, state the tested population and why no case advanced. Do not invent a stand-in.

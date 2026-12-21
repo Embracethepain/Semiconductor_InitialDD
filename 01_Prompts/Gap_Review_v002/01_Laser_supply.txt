@@ -1,0 +1,29 @@
+Zhongji InnoLight | 01 — Laser supply
+
+Which profitable customer order faces a dated laser shortage after all existing protection, and how much cash would an additional right actually preserve?
+
+Work as an independent senior due diligence specialist for Zhongji InnoLight (中际旭创, 300308.SZ). Complete this one evidence review and stop. The question below is a hypothesis to test. A documented negative finding is useful.
+
+Use Embracethepain/InnoLight_InitialDD if accessible. Record the branch, revision and materials actually read. The starting gap review is at 92ddbe3 in 05_Quality_Control/RESEARCH_GAP_REVIEW_v002. Read the relevant RESEARCH_QUEUE.csv rows, GAP_CROSSWALK.csv and CONTROL_ACTIONS.csv. Check the root project instructions, current tracker, gate log, relevant versioned handovers and Wave 8 PMO limits. Use later submissions as provisional leads unless explicitly released. If project access or a prior result is missing, say so and complete the independent portion with available evidence. Never assume another thread’s findings.
+
+Review v002 brief IDs · L01, L05, L16
+
+Begin with Assignment 00 and A3–A7. Inspect 02_Research/A7/v001/EXHIBITS/E7.1_order_file.csv and E7.1_decision_tests.csv, A6 v002 and the Wave 8 model reconciliation. The earlier analysis left 22 balances unknown. Test both coverage and shortage independently.
+
+1. Screen the complete available Q1–Q2 2027 firm order population. Identify cancellations, duplication, penalties, rescheduling rights and contribution after incremental service and displaced work. Rank positive-contribution orders by the earliest irreversible deadline, then cash at risk. Explain exclusions and how much of the population you could see. Reconcile any industry shortage claims with actual company orders.
+2. Select the first eligible order. Calculate its last safe decision date as the earliest of call expiry less execution time, buyer freeze less release work and last intake less all remaining supply and process lead times. Respect calendars, time zones and parallel steps. Show the closest fallback and time remaining.
+3. Issue a redacted case record with order line, product and revision, approved site, customer release, grade, wavelength, week, acceptance date, quantity, baseline contribution and evidence IDs. This is the common input for the supply-rights and qualification reviews. If their returns are available, match each field. Otherwise do the checks below directly where possible and state what remains provisional.
+4. Calculate low and high approved-unit need N and jointly usable, unclaimed cover C by grade and week. Include existing calls, transfers, usable stock and free swaps. Compute the conservative residual interval from max(0, Nlow − Chigh) to max(0, Nhigh − Clow). Preserve common shocks and exclusive allocations across weeks. If any bound is unsupported, leave it unknown. Test complete accepted modules before and after the remedy under identical constraints including partner colors, DSPs, assembly, testing and shipment.
+5. Compare current arrangements with a timing or mix amendment and an independent qualified backup. Separate cancellation from delayed collection, recovery, displacement and penalties. For a delayed sale value only the dated cash difference. Estimate any pre-fee value ceiling against the stronger feasible alternative only if scope, costs, delivery and eligibility are evidenced. Keep a funding decision separate.
+
+Return the order screen, selected case record, weekly shortage and bottleneck bridge, last-safe-date calendar and dated cash-at-risk calculation. Confirm a decision-relevant shortage only if the lower bound is positive, extra lasers raise accepted shipments in time and attributable cash improves. A zero upper bound closes this order’s shortage case. A range including zero remains unresolved. If another bottleneck binds, identify it. Never generalize from one file to the entire company.
+
+Evidence and deliverable rules
+
+Use only evidence available by 19 December 2026 for the base case. Keep later events, publications and administrative reviews separate. Search relevant public originals in English, Chinese and local languages where possible. Record what you could actually verify. Prefer signed or primary records, consolidate repeated origins and test the strongest contrary explanation. Keep confidential information out of searches. Use only authorized, supplied internal records. No outreach, account access, live testing, spending, gate approvals or shared project edits.
+
+Return a one-page decision memo, the requested tables in reusable CSV or spreadsheet form, traceable calculations and a concise handover. For every material claim give its ID, evidence type (fact, inference, hypothesis, model assumption or unknown), source issuer, title, URL or redacted record ID, exact page or clause, publication, event, period and access dates, units, confidence and limitations. Cite contrary evidence. Preserve unknowns as unknown.
+
+End with a separate verdict for each material test and each mapped brief. Use supported, contradicted or unresolved. State the decision impact, what would reverse it and the smallest missing record, its custodian, required fields and date. Distinguish an unavailable document from a failed test. Use redacted identifiers consistently. Return the files in this thread. Propose no release or commitment.
+
+Make the handover usable by another thread. Include a small redacted table with the case ID, decision date, shared identifiers, metrics and units, evidence IDs, verdict, limitations and the receiving review or PMO. If no qualifying case exists, state the tested population and why no case advanced. Do not invent a stand-in.

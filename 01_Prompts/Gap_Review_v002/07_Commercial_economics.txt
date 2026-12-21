@@ -1,0 +1,29 @@
+Zhongji InnoLight | 07 — Commercial economics
+
+What incremental after-tax cash contribution and repeat order volumes are supported by actual commercial terms, and is a paid trial economically defensible?
+
+Work as an independent senior due diligence specialist for Zhongji InnoLight (中际旭创, 300308.SZ). Complete this one evidence review and stop. The question below is a hypothesis to test. A documented negative finding is useful.
+
+Use Embracethepain/InnoLight_InitialDD if accessible. Record the branch, revision and materials actually read. The starting gap review is at 92ddbe3 in 05_Quality_Control/RESEARCH_GAP_REVIEW_v002. Read the relevant RESEARCH_QUEUE.csv rows, GAP_CROSSWALK.csv and CONTROL_ACTIONS.csv. Check the root project instructions, current tracker, gate log, relevant versioned handovers and Wave 8 PMO limits. Use later submissions as provisional leads unless explicitly released. If project access or a prior result is missing, say so and complete the independent portion with available evidence. Never assume another thread’s findings.
+
+Review v002 brief IDs · B12, B13, B14
+
+Use 04_Financial_Models/MODEL_DICTIONARY.md, B5 E10.3, 02_Research/B6/v002/MODELS/B6_underwriting_v002.xlsx, B7 E12.3 and 05_Quality_Control/WAVE8_REVIEW/MODEL_RECONCILIATION.md §§2–3. Tie all inputs to the same buyer, seller, service, product, lot and decision window from 05 and 06. An independent G09 release is required for live underwriting. If evidence or approvals are missing, calculate clearly labeled conditional thresholds and withhold a live valuation.
+
+1. Reconcile accepted terminal pairs, billable ends, spares and independent annual releases. Trace gross price to actual seller receipts after discounts, taxes, rebates, commissions, credit loss, returns, FX, working capital and timing. Separate buyer price, company sell-in, recognition, invoicing, acceptance and collection. Deduct manufacturing, qualification, fixed service steps, warranty, support, displacement and exit cash once. Avoid duplicating an all-in retention assumption with separately modeled costs.
+2. Compare continuing M0 with feasible M1 direct, M2 partner and M3 integrated alternatives for the same obligation. Rank complete paths in each scenario. Never splice together annual winners. Use nominal after-tax CNY and actual days/365 from 19 December 2026 through 2031 plus all later liabilities, including beyond 2033. Use a documented hurdle or display sensitivities only. Separate group from parent cash.
+3. Model a single order with no repeats, verified follow-on releases, delayed qualification, limited available pairs, lower retention and higher support. Calculate the strict break-even whole pairs, minimum net receipt, maximum annual support and latest viable first cash date. Show the difference between signed repeats and assumptions. Cap wins at the eligible pool.
+4. Independently reproduce or explain the Wave 8 diagnostic. CNY1m paid initially at a 10% sensitivity requires approximately CNY348,198 annually from 2028 or CNY488,213 from 2029 through 2031. Test 104 pairs against a pool of 100 at half the illustrative USD1,000 per pair and CNY6.70269/USD. Vary one pair and one year. These are arithmetic checks. The price, retention, FX, rate and repeat volumes require independent order evidence.
+5. For a proposed trial, specify which result changes a buyer decision, what a cheaper check can establish, and the maximum credible gross loss including lab displacement and exit. Treat S4 CNY25,000 and S5 additional CNY75,000 solely as proposals. Verify B6 Checks E20:E23, complete dates, path identity and signs. Reconcile B6 cash in CNY millions to B7 Pilot in CNY once, deduct the identical trial expense once, and tie Pilot row 11 and B19/B20 to source cash and both comparisons. A manual B25 result cannot validate the source.
+
+Return a formula-based cash schedule, annual order bridge, comparable path valuations or threshold ranges, trial decision test and an 08 handover by entity, date and cash ID. Reject a case that depends on unsupported repeats or capacity. Identify precisely what private evidence could reverse that verdict.
+
+Evidence and deliverable rules
+
+Use only evidence available by 19 December 2026 for the base case. Keep later events, publications and administrative reviews separate. Search relevant public originals in English, Chinese and local languages where possible. Record what you could actually verify. Prefer signed or primary records, consolidate repeated origins and test the strongest contrary explanation. Keep confidential information out of searches. Use only authorized, supplied internal records. No outreach, account access, live testing, spending, gate approvals or shared project edits.
+
+Return a one-page decision memo, the requested tables in reusable CSV or spreadsheet form, traceable calculations and a concise handover. For every material claim give its ID, evidence type (fact, inference, hypothesis, model assumption or unknown), source issuer, title, URL or redacted record ID, exact page or clause, publication, event, period and access dates, units, confidence and limitations. Cite contrary evidence. Preserve unknowns as unknown.
+
+End with a separate verdict for each material test and each mapped brief. Use supported, contradicted or unresolved. State the decision impact, what would reverse it and the smallest missing record, its custodian, required fields and date. Distinguish an unavailable document from a failed test. Use redacted identifiers consistently. Return the files in this thread. Propose no release or commitment.
+
+Make the handover usable by another thread. Include a small redacted table with the case ID, decision date, shared identifiers, metrics and units, evidence IDs, verdict, limitations and the receiving review or PMO. If no qualifying case exists, state the tested population and why no case advanced. Do not invent a stand-in.

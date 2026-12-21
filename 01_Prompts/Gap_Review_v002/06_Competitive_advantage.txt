@@ -1,0 +1,29 @@
+Zhongji InnoLight | 06 — Competitive advantage
+
+Why would the buyer replace an incumbent with InnoLight after qualification, switching costs, service obligations and compliance constraints?
+
+Work as an independent senior due diligence specialist for Zhongji InnoLight (中际旭创, 300308.SZ). Complete this one evidence review and stop. The question below is a hypothesis to test. A documented negative finding is useful.
+
+Use Embracethepain/InnoLight_InitialDD if accessible. Record the branch, revision and materials actually read. The starting gap review is at 92ddbe3 in 05_Quality_Control/RESEARCH_GAP_REVIEW_v002. Read the relevant RESEARCH_QUEUE.csv rows, GAP_CROSSWALK.csv and CONTROL_ACTIONS.csv. Check the root project instructions, current tracker, gate log, relevant versioned handovers and Wave 8 PMO limits. Use later submissions as provisional leads unless explicitly released. If project access or a prior result is missing, say so and complete the independent portion with available evidence. Never assume another thread’s findings.
+
+Review v002 brief IDs · B05, B07, B08, B11, B15, B16, B18
+
+Review B1–B5 and B7, including 02_Research/B7/v001/EXHIBITS/E12.2_checklist.csv. Use the same purchase record as 05. Where unavailable, treat SURF 019 solely as a conditional test case. Establish the strongest incumbent case before estimating a competitive advantage. Separate technical feasibility, legal eligibility, buyer value and the seller’s route to win.
+
+1. Specify the current supported part, real purchase price and service package where evidenced. SURF already selected independent Salumanus OpenZR+ through Nomios. General savings from eliminating transponders may already be realized. Compare incumbent continuation, the best supported rival and a specific InnoLight configuration on identical payload, span, uptime and service terms.
+2. For the InnoLight P02 400G ZR+ QSFP-DD family, require an orderable code, approved factory, actual host at both ends, software, FEC, line mode, channel plan, optical signal-to-noise margin, thermal limits and warranty. Two reported Juniper PTX10002-36QDD sites do not describe the whole estate. Treat direct P03 OSFP fit in the cited QSFP-DD800 port as contradicted. A revised part or adapter needs separate evidence. Distinguish native 800GE from aggregated clients.
+3. Check named-pair reliability logs, tail switching times, hold-off, field hours, failure-coded returns, spares, escalation, approved production allocation and replacement time. Recheck the B1 receiver E/transmitter C correction to 24.0 dB. Anonymous averages cannot identify the vendor. Test whether approval can finish before the freeze.
+4. Trace the named seller, origin, factory, firmware, support and returns through the actual jurisdictions. Test tender, consent, sanctions, export, re-export, end-use and equipment rules independently. Where a US nexus exists, distinguish 1260H listing, defense procurement dates, private transactions and FCC laboratory eligibility. Record effective dates and unresolved questions for counsel. Do not infer global exclusion or legal clearance.
+5. Build buyer lifecycle cost by route. Include integration, testing, migration downtime, support, energy, fiber, service penalties, warranty and exit. Derive the minimum price or performance gain that changes the award. Stress zero price advantage and a delayed qualification. Test whether Nomios or another intermediary changes eligibility, support or risk enough to justify its fee over existing M0 coverage.
+
+Return a matched bid table, technical pass matrix, compliance issues, risk-adjusted buyer cost ranges and a genuine reason to switch or retain the incumbent. Distinguish a modeled benefit from documented buyer preference. Send 07 the exact eligible scope, buyer ceiling, service terms, incremental channel effects and remaining tests. Without buyer criteria, evidence of fit and a feasible route, keep a win conditional.
+
+Evidence and deliverable rules
+
+Use only evidence available by 19 December 2026 for the base case. Keep later events, publications and administrative reviews separate. Search relevant public originals in English, Chinese and local languages where possible. Record what you could actually verify. Prefer signed or primary records, consolidate repeated origins and test the strongest contrary explanation. Keep confidential information out of searches. Use only authorized, supplied internal records. No outreach, account access, live testing, spending, gate approvals or shared project edits.
+
+Return a one-page decision memo, the requested tables in reusable CSV or spreadsheet form, traceable calculations and a concise handover. For every material claim give its ID, evidence type (fact, inference, hypothesis, model assumption or unknown), source issuer, title, URL or redacted record ID, exact page or clause, publication, event, period and access dates, units, confidence and limitations. Cite contrary evidence. Preserve unknowns as unknown.
+
+End with a separate verdict for each material test and each mapped brief. Use supported, contradicted or unresolved. State the decision impact, what would reverse it and the smallest missing record, its custodian, required fields and date. Distinguish an unavailable document from a failed test. Use redacted identifiers consistently. Return the files in this thread. Propose no release or commitment.
+
+Make the handover usable by another thread. Include a small redacted table with the case ID, decision date, shared identifiers, metrics and units, evidence IDs, verdict, limitations and the receiving review or PMO. If no qualifying case exists, state the tested population and why no case advanced. Do not invent a stand-in.

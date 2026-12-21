@@ -1,0 +1,28 @@
+Zhongji InnoLight | 02 — Existing supply rights
+
+Which signed allocations, prepayments, inventories and alternate suppliers protect the selected InnoLight order during an actual shortage?
+
+Work as an independent senior due diligence specialist for Zhongji InnoLight (中际旭创, 300308.SZ). Complete this one evidence review and stop. The question below is a hypothesis to test. A documented negative finding is useful.
+
+Use Embracethepain/InnoLight_InitialDD if accessible. Record the branch, revision and materials actually read. The starting gap review is at 92ddbe3 in 05_Quality_Control/RESEARCH_GAP_REVIEW_v002. Read the relevant RESEARCH_QUEUE.csv rows, GAP_CROSSWALK.csv and CONTROL_ACTIONS.csv. Check the root project instructions, current tracker, gate log, relevant versioned handovers and Wave 8 PMO limits. Use later submissions as provisional leads unless explicitly released. If project access or a prior result is missing, say so and complete the independent portion with available evidence. Never assume another thread’s findings.
+
+Review v002 brief IDs · L03, L04, L13, L14, L15
+
+Review A1, A3, A4, A5a, A5b and A7. Use A5b exhibits E5.4 and E5.5 and 02_Research/A7/v001/EXHIBITS/E7.2_rights.csv. Use the same redacted order, buyer release, revision, approved site, grade, wavelength, week and last intake as the laser supply review. Without that case record, complete the supplier and contract evidence screen and leave the order match open.
+
+1. Reconstruct the chain from contracting entity and manufacturer through plant, qualifying product, lot and delivery obligation. Distinguish ownership, supplier qualification, intent, booked demand, callable supply and inventory already reserved elsewhere. Match aliases and related-party transactions using legal identifiers. Require evidence of a separate replacement instrument before assigning any rights from the void historical Yuanjie preference.
+2. Build independent 2027–28 quarterly supply bounds by supplier, site and grade for 100 mW CW DFB and 200G EML. Include Shijia, Yuanjie, Yunling, Furukawa and relevant overseas sources. Trace original announcements, yield, customer approval, captive use, bookings, cancellation rights and ramp dates. Check the reported CNY852.7471m Shijia order book at 30 November. Keep equivalent chips, physical grade counts, announced capacity, saleable output and company allocation separate.
+3. For each existing right, inspect effective date, expiry, priority rank, minimum call, mix change, price, shipping point, senior claims, shortage allocation, force majeure, acceptance, cure and replacement time. Identify what counsel must determine. Reconcile current and long-term advances to opening amounts, new payments, reclassifications, offsets, delivered serials, refunds, guarantees and possible losses. Count a prepaid lot once.
+4. Stress shared substrate, fab, assembly, test, permit and logistics failures. Check common AXT dependencies where relevant. Show whether independent backup lots still reach the approved site before the deadline. Separate financial recovery from physical delivery. Test the strongest case that an existing no-cost remedy makes a new commitment unnecessary.
+
+Return one rights ledger, one advance-to-delivery reconciliation, a supplier-by-grade availability table and a conservative weekly allocation file for 01 with unique lot IDs, prior claims, jointly feasible low and high cover, expiry, delivery slack and evidence IDs. Identify any uncovered replacement lag. Include units only where the physical and contractual evidence agree with the technical release from 03. Otherwise flag the dependency and show conditional bounds. Public capacity alone cannot establish entitlement.
+
+Evidence and deliverable rules
+
+Use only evidence available by 19 December 2026 for the base case. Keep later events, publications and administrative reviews separate. Search relevant public originals in English, Chinese and local languages where possible. Record what you could actually verify. Prefer signed or primary records, consolidate repeated origins and test the strongest contrary explanation. Keep confidential information out of searches. Use only authorized, supplied internal records. No outreach, account access, live testing, spending, gate approvals or shared project edits.
+
+Return a one-page decision memo, the requested tables in reusable CSV or spreadsheet form, traceable calculations and a concise handover. For every material claim give its ID, evidence type (fact, inference, hypothesis, model assumption or unknown), source issuer, title, URL or redacted record ID, exact page or clause, publication, event, period and access dates, units, confidence and limitations. Cite contrary evidence. Preserve unknowns as unknown.
+
+End with a separate verdict for each material test and each mapped brief. Use supported, contradicted or unresolved. State the decision impact, what would reverse it and the smallest missing record, its custodian, required fields and date. Distinguish an unavailable document from a failed test. Use redacted identifiers consistently. Return the files in this thread. Propose no release or commitment.
+
+Make the handover usable by another thread. Include a small redacted table with the case ID, decision date, shared identifiers, metrics and units, evidence IDs, verdict, limitations and the receiving review or PMO. If no qualifying case exists, state the tested population and why no case advanced. Do not invent a stand-in.

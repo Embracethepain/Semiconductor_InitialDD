@@ -1,0 +1,29 @@
+Zhongji InnoLight | 03 — Technology qualification
+
+For the actual customer-released design, which laser configurations are usable, in what quantities and by what date?
+
+Work as an independent senior due diligence specialist for Zhongji InnoLight (中际旭创, 300308.SZ). Complete this one evidence review and stop. The question below is a hypothesis to test. A documented negative finding is useful.
+
+Use Embracethepain/InnoLight_InitialDD if accessible. Record the branch, revision and materials actually read. The starting gap review is at 92ddbe3 in 05_Quality_Control/RESEARCH_GAP_REVIEW_v002. Read the relevant RESEARCH_QUEUE.csv rows, GAP_CROSSWALK.csv and CONTROL_ACTIONS.csv. Check the root project instructions, current tracker, gate log, relevant versioned handovers and Wave 8 PMO limits. Use later submissions as provisional leads unless explicitly released. If project access or a prior result is missing, say so and complete the independent portion with available evidence. Never assume another thread’s findings.
+
+Review v002 brief IDs · L02, L06, L07, L08
+
+Use A2 exhibits E3.4–E3.6, the A3 recovered-set correction A3-09, A6 requirements and 02_Research/A7/v001/EXHIBITS/E7.2_qualification.csv. Start from the exact order line, product revision, approved site, customer and acceptance week in the laser supply review. Where these are missing, build an architecture-specific qualification matrix without inventing a company bill of materials.
+
+1. Obtain the controlled bill of materials, engineering changes, customer release, accepted alternates and mix restrictions. Reconcile required accepted modules to complete sets by wavelength and bin. Separate 800G from 1.6T and apply only architectures relevant to the order. Treat alternative architectures separately. Document any residual shelf-life, burn-in and rework restrictions.
+2. For DR8, reconstruct launched power at the defined reference plane for each lane using worst-case operating temperature, age, fan-out, coupling, connector and path losses, reflection, imbalance and safety margin. Test each proposed split against the signed limit. Neither a typical CW rating nor a marketing claim of 100 mW confirms production suitability.
+3. For FR4, verify the number of banks and wavelengths per module, thermal drift, masks, bin compatibility and joint yields. Show complete matched sets, leftover bins and the effect of one additional scarce wavelength. For 200G EML, test the exact die, driver, thermal range, link compliance, reliability release and customer change rules. Report any irrelevant branch as out of scope.
+4. Derive conservative yields from named cohorts with sample sizes, process stages, rejects and dependency between stages. Avoid applying a loss twice. Compare stock, a qualified alternate and a redesign under identical downstream limits. Calculate sample, qualification, reliability, change approval, manufacturing and arrival dates including retests.
+5. Recompute output before and after with partial stock, exclusive serials, prior claims, common defects and fixed tester hours. Challenge the assumption that extra lasers will yield an additional accepted product. Identify the first failed specification or bottleneck.
+
+Return a revision-by-site approval matrix, optical budget, supply-to-good-module bridge, weekly grade-level need bounds for 01 and dated qualification path. For each missing test specify configuration, control, conditions, sample basis, measured variable, owner and pass criterion from the applicable release. Declare a part usable only with matching approval, technical evidence and sufficient time. Distinguish a technical failure from absence of a test report.
+
+Evidence and deliverable rules
+
+Use only evidence available by 19 December 2026 for the base case. Keep later events, publications and administrative reviews separate. Search relevant public originals in English, Chinese and local languages where possible. Record what you could actually verify. Prefer signed or primary records, consolidate repeated origins and test the strongest contrary explanation. Keep confidential information out of searches. Use only authorized, supplied internal records. No outreach, account access, live testing, spending, gate approvals or shared project edits.
+
+Return a one-page decision memo, the requested tables in reusable CSV or spreadsheet form, traceable calculations and a concise handover. For every material claim give its ID, evidence type (fact, inference, hypothesis, model assumption or unknown), source issuer, title, URL or redacted record ID, exact page or clause, publication, event, period and access dates, units, confidence and limitations. Cite contrary evidence. Preserve unknowns as unknown.
+
+End with a separate verdict for each material test and each mapped brief. Use supported, contradicted or unresolved. State the decision impact, what would reverse it and the smallest missing record, its custodian, required fields and date. Distinguish an unavailable document from a failed test. Use redacted identifiers consistently. Return the files in this thread. Propose no release or commitment.
+
+Make the handover usable by another thread. Include a small redacted table with the case ID, decision date, shared identifiers, metrics and units, evidence IDs, verdict, limitations and the receiving review or PMO. If no qualifying case exists, state the tested population and why no case advanced. Do not invent a stand-in.
