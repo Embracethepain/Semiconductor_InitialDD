@@ -1,0 +1,28 @@
+﻿test,comparison_route,net_bid_symbol,actual_delivered_EUR_pair,common_service_C_EUR,extra_EUR_vs_equal_reorder_price,avoided_minutes_for_parity,W_saved_pair_for_parity,actual_ceiling_EUR,actual_risk_adjusted_TCO_EUR,claims,source
+Frictionless boundary,Reuse,R,unknown,unknown,0,0.0,0.0,unknown,unknown,M01 M02 M03,R06-M
+Frictionless boundary,Incumbent reorder,I,unknown,unknown,0,0.0,0.0,unknown,unknown,M01 M02 M03,R06-M
+Frictionless boundary,Juniper alternate,J,unknown,unknown,0.0,0.0,0.0,unknown,unknown,M01 M02 M03,R06-M
+Frictionless boundary,P02 M0-D,P_D,unknown,unknown,0.0,0.0,0.0,unknown,unknown,M01 M02 M03,R06-M
+Frictionless boundary,P02 M0-R,P_R,unknown,unknown,0.0,0.0,0.0,unknown,unknown,M01 M02 M03,R06-M
+Frictionless boundary,P02 M0-E,P_E,unknown,unknown,0.0,0.0,0.0,unknown,unknown,M01 M02 M03,R06-M
+Frictionless boundary,P02 M2-R,P_N,unknown,unknown,0.0,0.0,0.0,unknown,unknown,M01 M02 M03,R06-M
+Frictionless boundary,P02 M2-O,P_O,unknown,unknown,0.0,0.0,0.0,unknown,unknown,M01 M02 M03,R06-M
+Frictionless boundary,P02 M2-R extended,P_N with approved extension,unknown,unknown,0.0,0.0,0.0,unknown,unknown,M01 M02 M03,R06-M
+Limited change,Reuse,R,unknown,unknown,0,0.0,0.0,unknown,unknown,M01 M02 M03,R06-M
+Limited change,Incumbent reorder,I,unknown,unknown,0,0.0,0.0,unknown,unknown,M01 M02 M03,R06-M
+Limited change,Juniper alternate,J,unknown,unknown,1410.0,70.5,319.362905,unknown,unknown,M01 M02 M03,R06-M
+Limited change,P02 M0-D,P_D,unknown,unknown,1410.0,70.5,319.362905,unknown,unknown,M01 M02 M03,R06-M
+Limited change,P02 M0-R,P_R,unknown,unknown,1410.0,70.5,319.362905,unknown,unknown,M01 M02 M03,R06-M
+Limited change,P02 M0-E,P_E,unknown,unknown,1410.0,70.5,319.362905,unknown,unknown,M01 M02 M03,R06-M
+Limited change,P02 M2-R,P_N,unknown,unknown,1610.0,80.5,364.662608,unknown,unknown,M01 M02 M03,R06-M
+Limited change,P02 M2-O,P_O,unknown,unknown,1610.0,80.5,364.662608,unknown,unknown,M01 M02 M03,R06-M
+Limited change,P02 M2-R extended,P_N with approved extension,unknown,unknown,1910.0,95.5,432.612162,unknown,unknown,M01 M02 M03,R06-M
+Disruption,Reuse,R,unknown,unknown,0,0.0,0.0,unknown,unknown,M01 M02 M03,R06-M
+Disruption,Incumbent reorder,I,unknown,unknown,0,0.0,0.0,unknown,unknown,M01 M02 M03,R06-M
+Disruption,Juniper alternate,J,unknown,unknown,6356.49024,317.824512,1439.735595,unknown,unknown,M01 M02 M03,R06-M
+Disruption,P02 M0-D,P_D,unknown,unknown,6356.49024,317.824512,1439.735595,unknown,unknown,M01 M02 M03,R06-M
+Disruption,P02 M0-R,P_R,unknown,unknown,6356.49024,317.824512,1439.735595,unknown,unknown,M01 M02 M03,R06-M
+Disruption,P02 M0-E,P_E,unknown,unknown,6356.49024,317.824512,1439.735595,unknown,unknown,M01 M02 M03,R06-M
+Disruption,P02 M2-R,P_N,unknown,unknown,6756.49024,337.824512,1530.335,unknown,unknown,M01 M02 M03,R06-M
+Disruption,P02 M2-O,P_O,unknown,unknown,6756.49024,337.824512,1530.335,unknown,unknown,M01 M02 M03,R06-M
+Disruption,P02 M2-R extended,P_N with approved extension,unknown,unknown,7356.49024,367.824512,1666.234109,unknown,unknown,M01 M02 M03,R06-M
