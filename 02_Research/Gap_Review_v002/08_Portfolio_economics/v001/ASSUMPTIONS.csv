@@ -1,0 +1,7 @@
+﻿ID,convention,unit,basis,decision_limit,claim
+AS01,2026-12-19 t0. Seven-day intervals from Saturday. December stub for monthly lows. ACT/365 fixed,days,MD01 and 04,Dates at actual settlement and irreversible commitment control,M01
+AS02,"C, F, I nested scopes. REF UP DN share exogenous demand, grade requirements, FX and shocks across paths",units and CNY,MD04–05,No probabilities. No demand assigned,M01 U01
+AS03,"8%, 10%, 12%, 15% only for diagnostics, K=1m for B timing, unit blocks for A",nominal per year,"MD14, AX, BX","No approved cost, FX or hurdle",M02
+AS04,No terminal credit without evidence. Carry later obligations without a fixed end,dates,MD15,Tail unresolved,M01 U05
+AS05,"Signed external event method, or equivalent operating bridge, never both. January onward weekly capacity continues through tails",native then CNY,MD09–13,No imputed zeros,M01
+AS06,No new discretionary commitment in decision posture,scope,08,No assumption of zero continuing cost or ability to fund,I08

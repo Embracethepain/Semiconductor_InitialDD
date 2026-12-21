@@ -1,0 +1,121 @@
+route,basis,step,finish_UTC,deadline_UTC,slack_hours,disposition,latest_common_start_ceiling_UTC
+S0 stock,earliest,A,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,earliest,X,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,earliest,B,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,earliest,C,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,earliest,D,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,earliest,E,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,earliest,F,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,earliest,G,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,earliest,H,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,earliest,I,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,earliest,J,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,earliest,K,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,stressed,A,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,stressed,X,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,stressed,B,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,stressed,C,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,stressed,D,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,stressed,E,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,stressed,F,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,stressed,G,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,stressed,H,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,stressed,I,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,stressed,J,Unknown,Unknown,Unknown,Unknown,Unknown
+S0 stock,stressed,K,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,earliest,A,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,earliest,X,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,earliest,B,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,earliest,C,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,earliest,D,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,earliest,E,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,earliest,F,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,earliest,G,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,earliest,H,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,earliest,I,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,earliest,J,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,earliest,K,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,stressed,A,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,stressed,X,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,stressed,B,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,stressed,C,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,stressed,D,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,stressed,E,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,stressed,F,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,stressed,G,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,stressed,H,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,stressed,I,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,stressed,J,Unknown,Unknown,Unknown,Unknown,Unknown
+SW01 listed alternate,stressed,K,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,earliest,A,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,earliest,X,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,earliest,B,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,earliest,C,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,earliest,D,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,earliest,E,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,earliest,F,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,earliest,G,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,earliest,H,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,earliest,I,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,earliest,J,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,earliest,K,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,stressed,A,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,stressed,X,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,stressed,B,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,stressed,C,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,stressed,D,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,stressed,E,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,stressed,F,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,stressed,G,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,stressed,H,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,stressed,I,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,stressed,J,Unknown,Unknown,Unknown,Unknown,Unknown
+SW02 new source or fab,stressed,K,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,earliest,A,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,earliest,X,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,earliest,B,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,earliest,C,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,earliest,D,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,earliest,E,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,earliest,F,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,earliest,G,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,earliest,H,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,earliest,I,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,earliest,J,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,earliest,K,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,stressed,A,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,stressed,X,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,stressed,B,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,stressed,C,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,stressed,D,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,stressed,E,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,stressed,F,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,stressed,G,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,stressed,H,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,stressed,I,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,stressed,J,Unknown,Unknown,Unknown,Unknown,Unknown
+SW03 changed component,stressed,K,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,earliest,A,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,earliest,X,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,earliest,B,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,earliest,C,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,earliest,D,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,earliest,E,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,earliest,F,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,earliest,G,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,earliest,H,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,earliest,I,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,earliest,J,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,earliest,K,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,stressed,A,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,stressed,X,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,stressed,B,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,stressed,C,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,stressed,D,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,stressed,E,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,stressed,F,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,stressed,G,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,stressed,H,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,stressed,I,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,stressed,J,Unknown,Unknown,Unknown,Unknown,Unknown
+SW04 redesign,stressed,K,Unknown,Unknown,Unknown,Unknown,Unknown

@@ -1,0 +1,1 @@
+﻿case_ID,tier,state,shock,payer,bank_location,account_token,recipient,currency,timestamp_zone,event_ID,purpose,unrestricted_open,blocked,inflow,outflow,transfer_ID,route_cap,drawn_confirmed,local_floor,gross,peak,loss_exit,recourse,authority,expiry,source

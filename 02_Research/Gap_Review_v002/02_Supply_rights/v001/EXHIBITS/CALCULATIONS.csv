@@ -1,0 +1,27 @@
+﻿id,description,expression,result,units,evidence_ids,limit
+K1,Q2 current net,Jun current - Mar current,-534301724.07,CNY,LQ1|S081,No implied delivery
+K2,Q2 noncurrent net,Jun other NC - Mar other NC,1640288184.54,CNY,LQ1|S081,Includes equipment
+K3,Q2 broad change,K1 + K2,1105986460.47,CNY,LQ1|S081,No cash attribution
+K4,June combined,953622834.48 + 1605456503.58 + 178653217.63,2737732555.69,CNY,S081,Materials cannot be inferred from total
+K50,2025-12-31 PRC less HK,broad - HK × 1000,750.29,CNY,H45|S081,"Compare display precision. Dec variance exceeds nearest-thousand tolerance, no forced plug."
+K52,2026-06-30 PRC less HK,broad - HK × 1000,-444.31,CNY,H45|S081,"Compare display precision. Dec variance exceeds nearest-thousand tolerance, no forced plug."
+K6,Top five excess even vs broad,3183862401.46 - K4,446129845.77,CNY,S081,Quarantine concentration
+K7,Age over one year per table,4582264.54 + 166083 + 169471.77,4917819.31,CNY,S081,Quarantine ageing
+K8,Age gap,813565692.24 - K7,808647872.93,CNY,S081,"Narrative minus table, scope unresolved"
+K9,September broad,1566985499.08 + 1954026171.49,3521011670.57,CNY,S034,Other noncurrent split unknown
+K10,Historical NRE supplier deductions,3654000 - 3434500,219500,CNY,YI,"Tax and sample costs combined, not a buyer loss"
+K11,Direct related sales,260270 + 200000,460270,CNY,LY4|LY5,Seller side Q1 2024. Timing boundary March 10
+K12,Including analogous Chuhan,460270 + 2105024.31,2565294.31,CNY,LY4,Do not call total direct related sales
+K13,Shijia headline,85274.71 × 10000,852747100.00,CNY,CN18|S5,November 30 2026
+K14,Displayed line sum less headline,Σ BOOK.CNY_10000 × 10000 - K13,100.00,CNY,CN18|S5,"Consistent with display rounding, not an additional claim"
+K15,"Strict lower threshold, book exceeds",0.40 × 72000000,28800000.00,chips,CN17|CN18,Same product and design denominator. No forecast or entitlement
+K16,First two additions,7200000 + 21600000,28800000,planned chips,CN17|M1,Any same-pool claim above this exceeds these tranches. Existing line and 2026 shipments remain possible.
+K17,Yuanjie physical FY25,(3112 + 1926 + 2) × 10000,50400000,chips approximate,LY5,No grade mix
+K18,Yuanjie converted utilization,103934 / 115306 × 100,90.1375,%,Y10,Test work only
+K19,Yunling named Tongmei codes,45.32 + 34.03,79.35,% H1 substrate value,W2,"Selected codes only, not count share"
+K20,Peer equivalent example,70000000 × 1 + 10000000 × 3,100000000,CW equivalents,PEER,"80m physical, zero at 100mW is feasible in this example only"
+K21,AXT aggregate unreceived difference,179.5 - 92.4,87.1,USD m approximate,AXQ,Schedule unknown. Not overdue by inference.
+K22,Hebi mixed utilization,2220.31 / 2394.34 × 100,92.73,%,CN17,No grade yield
+K23FY25,Yunling starts FY25,4221 / 4538 × 100,93.01,%,W2,"Lasers across types, not usable dies"
+K23H126,Yunling starts H126,3045 / 3216 × 100,94.68,%,W2,"Lasers across types, not usable dies"
+K24,June raw inventory net,9072206676.73 - 123825484.53,8948381192.20,CNY,S081,Accounting reserve is distinct from a physical hold.

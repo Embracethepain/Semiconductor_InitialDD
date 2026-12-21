@@ -1,0 +1,4 @@
+﻿comparison,pair_W,claimed_EUR_year,recomputed_EUR_year,formula,scope,source,claim
+Transponders,120,1763,176.6016,W / 1000 × 8760 × 1.4 × 0.12,Excluded marketing illustration,B6-SRC-002,V02
+Pluggables,44,647,64.75392,W / 1000 × 8760 × 1.4 × 0.12,Excluded marketing illustration,B6-SRC-002,V02
+Difference,76,1116,111.84768,W / 1000 × 8760 × 1.4 × 0.12,Excluded marketing illustration,B6-SRC-002,V02

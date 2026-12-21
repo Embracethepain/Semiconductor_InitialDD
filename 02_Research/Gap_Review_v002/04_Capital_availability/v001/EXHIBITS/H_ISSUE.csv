@@ -1,0 +1,4 @@
+﻿tranche,issue_date,shares_m,HKD_each,gross_HKDm,implied_cost_HKDm,net_est_HKDm,status,issuer,final_expense,verified_bank_credit,remittance_date,converted_CNY,draws_Dec19,unspent_committed,free_permitted,evidence,claims
+H1,2026-07-30,54.5,980,53410.0,519.0,52891,Approximate receipt reported,ENT00,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,"H73 p2 H45 pp29–30,81",C05 C06 C07
+H2,2026-08-31,8.175,980,8011.500,72.800,7938.7,Estimated incremental,ENT00,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,H63 pp1–3 AM p8,C05 C06 C07
+TOTAL,by 2026-08-31,62.675,980,61421.500,591.800,60829.7,Nonfinal envelope,ENT00,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,"H11 pp1,3 H30 p9",C05 C06 C07

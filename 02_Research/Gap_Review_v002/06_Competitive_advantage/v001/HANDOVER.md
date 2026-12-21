@@ -1,0 +1,15 @@
+# Review 06 → Review 07 and PMO
+
+**Result as of 19 December 2026. No eligible financial record.** The purchase decision date is unknown. To_07.csv is a redacted status transfer for this thread only. No external delivery, release or shared edit occurred.
+
+- The requested 05 output was unavailable. The historical B7 file has 45 purchase keys, 38 conditional and seven excluded. Eight had detailed work, zero G09. Only the conditional 019 question was independently tested in 06. No fresh screen of the remaining 44 was performed. No 019 lot advanced because an open obligation, buyer criterion, exact supported pair, release window, lawful seller and additional channel right were unverified. [D01–02]
+- Preserve B4a-PROJ-019 / NET-019 / OPP-019, B4b-ACC-019 / REQ-019 / LNK-019-A and P02 M02. Historical G01–08 = CCCPCUUU with G04 limited to the role precedent. Preserve X-01–05 covering the initial purchase, direct P03 mismatch, Groningen facility/compute, 017 service overlap and demonstrations or existing foreign paths. Do not treat 001 or 008 as rival bids. Preserve B-COH-001 and B-LIT-001 on hold. [UP, B7]
+- Eligible units, customer price ceiling, net sell-in, buyer weights, uptime, support and RMA terms, end use, plant, management software, dates and fee are unknown. Do not feed the synthetic stresses or anonymous optical data into underwriting. The ceiling formula is in REPORT.md §5. No operator acceptance or M0 approval was inferred. Any newly identified 05 record must replace the conditional comparison and be re-tested on its own scope. [T02, T06, S01–03, V01, C02]
+- Compare M0-D/R/E, the best lawful rival and a permitted M2-R or M2-O path on the same obligation. Charge incremental rights, support, inventory, displacement and exit once. A buyer-side willingness to pay is distinct from a seller-side fee ceiling. Trial cost can appear only once. [M01–03, C01–02]
+- PMO controls remain unchanged. No B2-M01/B4b-M01 live sizing. Any future reliance requires the corrected B6 v002 controls, authenticated same-version obligations, exact dates, one conversion from CNY millions to CNY and separate loss, funding and reconciliation checks. B7's manual input does not establish eligibility. Independent G09 and GB decisions remain separate. [GAP C01–07, PM]
+
+## What would change the verdict
+
+The first discriminating record is the signed sourcing line described in D01 and D07. A previously contracted, duplicate or line-system-only lot ends the inquiry for that scope. A genuinely open and authorized lot still requires the matched release, field evidence, service, legal and buyer comparison tests in CLAIMS.csv. No inferred approval, revenue, fee, trial, staffing or purchase follows.
+
+The last seven rows of CLAIMS.csv give the seven separate brief verdicts. EXHIBITS/Checklist_map.csv aligns the 19 B7 questions with the material tests. EXHIBITS/Claim_citations.csv expands evidence sources. No authorization to act is implied.

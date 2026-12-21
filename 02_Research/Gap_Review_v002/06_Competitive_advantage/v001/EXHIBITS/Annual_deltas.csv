@@ -1,0 +1,28 @@
+﻿test,comparison_route,Y0,Y1,Y2,Y3,sum,units,claims,source
+Frictionless boundary,Reuse,0,0,0,0,0,EUR per pair beyond common costs and net bid,M01,R06-M
+Frictionless boundary,Incumbent reorder,0,0,0,0,0,EUR per pair beyond common costs and net bid,M01,R06-M
+Frictionless boundary,Juniper alternate,0,0.0,0.0,0.0,0.0,EUR per pair beyond common costs and net bid,M01,R06-M
+Frictionless boundary,P02 M0-D,0,0.0,0.0,0.0,0.0,EUR per pair beyond common costs and net bid,M01,R06-M
+Frictionless boundary,P02 M0-R,0,0.0,0.0,0.0,0.0,EUR per pair beyond common costs and net bid,M01,R06-M
+Frictionless boundary,P02 M0-E,0,0.0,0.0,0.0,0.0,EUR per pair beyond common costs and net bid,M01,R06-M
+Frictionless boundary,P02 M2-R,0,0.0,0.0,0.0,0.0,EUR per pair beyond common costs and net bid,M01,R06-M
+Frictionless boundary,P02 M2-O,0,0.0,0.0,0.0,0.0,EUR per pair beyond common costs and net bid,M01,R06-M
+Frictionless boundary,P02 M2-R extended,0,0.0,0.0,0.0,0.0,EUR per pair beyond common costs and net bid,M01,R06-M
+Limited change,Reuse,0,0,0,0,0,EUR per pair beyond common costs and net bid,M01,R06-M
+Limited change,Incumbent reorder,0,0,0,0,0,EUR per pair beyond common costs and net bid,M01,R06-M
+Limited change,Juniper alternate,1160,50.0,50.0,150.0,1410.0,EUR per pair beyond common costs and net bid,M01,R06-M
+Limited change,P02 M0-D,1160,50.0,50.0,150.0,1410.0,EUR per pair beyond common costs and net bid,M01,R06-M
+Limited change,P02 M0-R,1160,50.0,50.0,150.0,1410.0,EUR per pair beyond common costs and net bid,M01,R06-M
+Limited change,P02 M0-E,1160,50.0,50.0,150.0,1410.0,EUR per pair beyond common costs and net bid,M01,R06-M
+Limited change,P02 M2-R,1360,50.0,50.0,150.0,1610.0,EUR per pair beyond common costs and net bid,M01,R06-M
+Limited change,P02 M2-O,1360,50.0,50.0,150.0,1610.0,EUR per pair beyond common costs and net bid,M01,R06-M
+Limited change,P02 M2-R extended,1660,50.0,50.0,150.0,1910.0,EUR per pair beyond common costs and net bid,M01,R06-M
+Disruption,Reuse,0,0,0,0,0,EUR per pair beyond common costs and net bid,M01,R06-M
+Disruption,Incumbent reorder,0,0,0,0,0,EUR per pair beyond common costs and net bid,M01,R06-M
+Disruption,Juniper alternate,3780,258.83008,1808.83008,508.83008,6356.49024,EUR per pair beyond common costs and net bid,M01,R06-M
+Disruption,P02 M0-D,3780,258.83008,1808.83008,508.83008,6356.49024,EUR per pair beyond common costs and net bid,M01,R06-M
+Disruption,P02 M0-R,3780,258.83008,1808.83008,508.83008,6356.49024,EUR per pair beyond common costs and net bid,M01,R06-M
+Disruption,P02 M0-E,3780,258.83008,1808.83008,508.83008,6356.49024,EUR per pair beyond common costs and net bid,M01,R06-M
+Disruption,P02 M2-R,4180,258.83008,1808.83008,508.83008,6756.49024,EUR per pair beyond common costs and net bid,M01,R06-M
+Disruption,P02 M2-O,4180,258.83008,1808.83008,508.83008,6756.49024,EUR per pair beyond common costs and net bid,M01,R06-M
+Disruption,P02 M2-R extended,4780,258.83008,1808.83008,508.83008,7356.49024,EUR per pair beyond common costs and net bid,M01,R06-M

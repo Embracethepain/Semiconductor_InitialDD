@@ -1,0 +1,15 @@
+﻿required_field,unit,order_review,02_rights_return,03_qualification_return,matching_result,custodian,evidence_ids
+Case or shared order token,ID,Not issued,Unavailable,Unavailable,No case to join,Sales Ops,R13 J01
+"Legal seller, buyer token, channel, PO, line, parent and revision",stable IDs,Unknown,Unavailable,Unavailable,No case to join,Sales Ops,R13 P04 P05 J01
+"SKU, module and BOM revision, build and acceptance location",ID,Unknown,Unavailable,Unavailable,No case to join,Design authority,R19 P13 J01
+"Approved source, fab, process, assembly and test site",ID,Unknown,Unavailable,Unavailable,No case to join,Quality,R18 R19 J01
+"Customer release, exception and expiry",ID and timestamp,Unknown,Unavailable,Unavailable,No case to join,Account quality,R19 P13 J01
+"Part, bin, grade, power reference plane and temperature","part, mW, °C",Unknown,Unavailable,Unavailable,No case to join,Photonics,P14 P18 R19 J01
+"Wavelength, color bank and permitted mixing",nm and IDs,Unknown,Unavailable,Unavailable,No case to join,Photonics,P18 R16 J01
+"Lot, serial pool and competing allocation keys",IDs,Unknown,Unavailable,Unavailable,No case to join,Materials control,R09 R18 J01
+Acceptance week and latest accepted date,"week, local timestamp and IANA zone",Unknown,Unavailable,Unavailable,No case to join,Customer operations,R13 P01 J01
+Firm quantity net of authorized changes and overlap,modules,Unknown,Unavailable,Unavailable,No case to join,Sales Ops,P02 P03 J01
+"Net price, service, returns and displaced work",native currency and CNY,Unknown,Unavailable,Unavailable,No case to join,Controller,R24 P04 P13 J01
+Contribution before any new right,CNY per line,Unknown,Unavailable,Unavailable,No case to join,Controller,R15 R24 J01
+"Expiry, freeze, last intake and last decision",local and UTC,Unknown,Unavailable,Unavailable,No case to join,Procurement,R14 J01
+"Signed source, revision, evidence date and owners",IDs and date,Unknown,Unavailable,Unavailable,No case to join,Record owners,R13 R27 J01

@@ -1,0 +1,23 @@
+﻿claim_id,control_point_ID,control_point,original_residual,independent_low,independent_high,specific_discriminator,verdict
+R10,A2-CP-01,InP substrate,Unknown,Unknown,Unknown,"Lot genealogy, defects, wafer uniformity and requalification by growth line",unresolved
+R10,A2-CP-02,InP epitaxy,Unknown,Unknown,Unknown,"Map recipe IP, composition and thickness spread to lifetime and bin yield",unresolved
+R10,A2-CP-03,Laser fabrication and screening,Unknown,Unknown,Unknown,"Control wavelength, facet loss, thermal resistance, burn-in and lot escapes",unresolved
+R10,A2-CP-04,"SiPh PIC, splitters and modulator",Unknown,Unknown,Unknown,"Foundry rules, PDK and IP licenses, coupling geometry, driver and loss corners",unresolved
+R10,A2-CP-05,Short-reach VCSEL,Unknown,Unknown,Unknown,"Modal launch, alignment, temperature and lane BER",unresolved
+R10,A2-CP-06,CW or DFB for parallel SiPh,Unknown,Unknown,Unknown,"Minimum coupled end-of-life power, RIN, isolation, wavelength, permitted loss and split",unresolved
+R10,A2-CP-07,Wavelength-selected CW for WDM,Unknown,Unknown,Unknown,"Over-temperature center wavelength, mux passband, drift, reflected power and launch",unresolved
+R10,A2-CP-08,Historical 25G DFB,Unknown,Unknown,Unknown,Separate CW illumination from directly modulated data transmission,unresolved
+R10,A2-CP-09,100G-per-lane EML,Unknown,Unknown,Unknown,"Check existing backups by package, wavelength, driver and line",unresolved
+R10,A2-CP-10,200G-per-lane EML,Unknown,Unknown,Unknown,"Electro-absorption bias, chirp, extinction, stressed eye, dispersion, FEC and customer release",unresolved
+R10,A2-CP-11,400G-per-lane EML,Unknown,Unknown,Unknown,"Bandwidth, drive and EAM loss at temperature, FEC margin, customer design freeze",unresolved
+R10,A2-CP-12,Higher-power CW for NPO,Unknown,Unknown,Unknown,"Measure at operating case temperature and lifetime, isolate laser, alignment and electronics fallout",unresolved
+R10,A2-CP-13,Ultra-high-output grades,Unknown,Unknown,Unknown,"Bound maximum as well as minimum, eye safety, cooling and common-mode failures",unresolved
+R10,A2-CP-14,Coherent gain element,Unknown,Unknown,Unknown,"Verify make-or-buy, cavity return, facet coating, gain range, linewidth and license scope",unresolved
+R10,A2-CP-15,Tunable source and local oscillator,Unknown,Unknown,Unknown,"Frequency accuracy, noise versus offset, drift, lock time and shared-path power",unresolved
+R10,A2-CP-16,Coherent engine and calibration,Unknown,Unknown,Unknown,"Validate COSA coupling, DSP tracking, power, link budget and interoperability",unresolved
+R10,A2-CP-17,Coherent-lite source topology,Unknown,Unknown,Unknown,"Obtain line map, actual frequency mask, power split and local oscillator design",unresolved
+R10,A2-CP-18,"ELS module, delivery and controls",Unknown,Unknown,Unknown,"Interlock, regulation, polarization, loss, telemetry, redundancy and connector life",unresolved
+R10,A2-CP-19,NPO internal-source integration,Unknown,Unknown,Unknown,"Thermal resistance, dimensions, access, rework and burn-in by bank",unresolved
+R10,A2-CP-20,"Alignment, bonding, package and final test",Unknown,Unknown,Unknown,"Post-attach loss distribution, burn-in, thermal cycles, accelerated life and outgoing pass rate",unresolved
+R10,A2-CP-21,Heterogeneous III-V on silicon,Unknown,Unknown,Unknown,"Bond defects, wafer compatibility, process rights, wafer-level test and correlated scrap",unresolved
+R10,A2-CP-22,Customer release and materials plan,Unknown,Unknown,Unknown,"Match change notices, released BOM, material coverage, factory and customer records",unresolved

@@ -1,0 +1,15 @@
+﻿scope,row,role,gross_person_hours_ceiling,status,person_and_week,displacement_CNY,evidence
+A,R01,Procurement,8,"proposed, unapproved",unassigned,unknown,I06
+A,R02,Account owner,4,"proposed, unapproved",unassigned,unknown,I06
+A,R03,Operations planning,5,"proposed, unapproved",unassigned,unknown,I06
+A,R04,Photonics engineering,5,"proposed, unapproved",unassigned,unknown,I06
+A,R05,Quality and reliability,5,"proposed, unapproved",unassigned,unknown,I06
+A,R06,Commercial finance,5,"proposed, unapproved",unassigned,unknown,I06
+A,R07,Legal and trade,3,"proposed, unapproved",unassigned,unknown,I06
+A,R08,Treasury,2,"proposed, unapproved",unassigned,unknown,I06
+A,R09,Existing coordinator,3,"proposed, unapproved",unassigned,unknown,I06
+A,R10,Specialists by trigger,0,"proposed, unapproved",unassigned,unknown,I06
+B,1,Account director / Sales operations,8,"proposed, unapproved",unassigned,unknown,I06
+B,2,Transport product manager,6,"proposed, unapproved",unassigned,unknown,I06
+B,3,Controller,6,"proposed, unapproved",unassigned,unknown,I06
+B,4,Counsel / compliance,4,"proposed, unapproved",unassigned,unknown,I06

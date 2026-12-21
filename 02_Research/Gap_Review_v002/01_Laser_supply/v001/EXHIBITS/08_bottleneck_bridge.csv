@@ -1,0 +1,10 @@
+﻿constraint,weekly_unit,same_cohort_rule,S0,M01,M02,additional_right,binding,claim_ids
+Outstanding released demand,modules,"Remove duplicates, cancellations and already accepted units. Preserve valid recoveries.",Unknown,Unknown,Unknown,Unknown,Unknown,P02 P04 J04
+Eligible target laser,modules,Floor jointly assigned conforming pieces divided by released intensity after partial stock.,Unknown,Unknown,Unknown,Unknown,Unknown,R16 R22 J04
+"Partner colors, lanes, splitters and other optics",modules,Minimum across compatible banks. Enforce hot end-of-life power and actual mixing rules.,Unknown,Unknown,Unknown,Unknown,Unknown,P14 P18 R19 J04
+"DSP, driver and firmware",modules,Same revision and time. Convert approved unclaimed pieces to kits.,Unknown,Unknown,Unknown,Unknown,Unknown,P03 J04
+"Assembly, attach and burn-in",modules,"Released shifts less prior loads, changeover, rework and coupled yields.",Unknown,Unknown,Unknown,Unknown,Unknown,P07 J04
+Final test and retest,modules,Available approved tester minutes and sockets after competing claims divided by minutes per good set.,Unknown,Unknown,Unknown,Unknown,Unknown,P07 J10 J04
+"Shipping, acceptance and customer release",modules,"Include freight cutoffs, customs, acceptance slots, returns and final buyer sign-off.",Unknown,Unknown,Unknown,Unknown,Unknown,P12 P13 J04
+Simultaneously feasible accepted shipments,modules,"Optimize complete integer kits under the same constraints and priorities, including carry and displacement.",Unknown,Unknown,Unknown,Unknown,Unknown,R22 J04
+Increment over S0,modules,Subtract complete results after reallocation. No rounding of the isolated increment.,Not applicable,Unknown,Unknown,Unknown,Unknown,J10 J04

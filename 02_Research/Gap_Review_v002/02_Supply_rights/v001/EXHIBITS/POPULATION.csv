@@ -1,0 +1,12 @@
+﻿record_id,path,rows,inspected_field,result,scope
+R1,02_Research/A1/v001/repository/data/E3.1.csv,39,Protected units / quarter,Unknown × 39,no order-lot-release join
+R3,02_Research/A3/v001/EXHIBITS/E3.8_supply.csv,1025,ZJI_access,Unknown × 1025,no order-lot-release join
+R4,02_Research/A3/v001/EXHIBITS/E3.9_heatmap.csv,22,A3_residual,Unknown × 22,no order-lot-release join
+R5,02_Research/A4/v001/EXHIBITS/E4.1_rights.csv,9,actual_status,Unknown × 9,no order-lot-release join
+R6,02_Research/A5a/v001/EXHIBITS/E5.1_paths.csv,38,actual_approved_lot,Unknown × 38,no order-lot-release join
+R7,02_Research/A5b/v001/EXHIBITS/E5.4_chain.csv,12,conclusion,Conditional • no nomination × 12,no order-lot-release join
+R8,02_Research/A5b/v001/EXHIBITS/E5.5_rights.csv,12,structure_id,A5b-ST-01 × 1 | A5b-ST-02 × 1 | A5b-ST-03 × 1 | A5b-ST-04 × 1 | A5b-ST-05 × 1 | A5b-ST-06 × 1 | A5b-ST-07 × 1 | A5b-ST-08 × 1 | A5b-ST-09 × 1 | A5b-ST-10 × 1 | A5b-ST-11 × 1 | A5b-ST-12 × 1,no order-lot-release join
+R9,02_Research/A5b/v001/EXHIBITS/E5.5_sensitivity.csv,3,nominated,0 × 3,no order-lot-release join
+R10,02_Research/A7/v001/EXHIBITS/E7.1_order_file.csv,16,value,Unknown × 16,no order-lot-release join
+R11,02_Research/A7/v001/EXHIBITS/E7.2_rights.csv,9,actual_status,Unknown × 9,no order-lot-release join
+R12,02_Research/A7/v001/EXHIBITS/E7.2_qualification.csv,10,status,Proposed • no approval × 10,no order-lot-release join

@@ -1,0 +1,48 @@
+﻿screen,example_center_nm_or_band,technology,lane_Gbps,active_per_module_in_grade,unit,grouping,signed_mask_grade,purchase_pieces_per_module,claims
+AR02-K1,DR single band,EML,100,8,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR03-K1,DR single band,CW,100,8,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR03-K2,DR single band,CW,100,4,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR03-K4,DR single band,CW,100,2,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR04-K1,DR single band,EML,200,4,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR05-K1,DR single band,CW,200,4,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR05-K2,DR single band,CW,200,2,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR05-K4,DR single band,CW,200,1,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR06-K1,1271,EML,200,1,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR06-K1,1291,EML,200,1,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR06-K1,1311,EML,200,1,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR06-K1,1331,EML,200,1,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR07-K1,1271,CW,200,1,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR07-K1,1291,CW,200,1,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR07-K1,1311,CW,200,1,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR07-K1,1331,CW,200,1,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR25-K1,1271,EML,100,2,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR25-K1,1291,EML,100,2,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR25-K1,1311,EML,100,2,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR25-K1,1331,EML,100,2,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR26-K1,1271,CW,100,2,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR26-K1,1291,CW,100,2,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR26-K1,1311,CW,100,2,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR26-K1,1331,CW,100,2,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR26-K2,1271,CW,100,1,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR26-K2,1291,CW,100,1,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR26-K2,1311,CW,100,1,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR26-K2,1331,CW,100,1,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR08-K1,DR single band,EML,200,8,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR09-K1,DR single band,CW,200,8,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR09-K2,DR single band,CW,200,4,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR09-K4,DR single band,CW,200,2,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR10-K1,1271,EML,200,2,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR10-K1,1291,EML,200,2,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR10-K1,1311,EML,200,2,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR10-K1,1331,EML,200,2,active EML site,No pooling,Unknown,Unknown,M01 C03
+AR11-K1,1271,CW,200,2,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR11-K1,1291,CW,200,2,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR11-K1,1311,CW,200,2,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR11-K1,1331,CW,200,2,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR11-K2,1271,CW,200,1,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR11-K2,1291,CW,200,1,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR11-K2,1311,CW,200,1,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR11-K2,1331,CW,200,1,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR27-K1,DR single band,CW,200,8,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR27-K2,DR single band,CW,200,4,CW emitter,No pooling,Unknown,Unknown,M01 C03
+AR27-K4,DR single band,CW,200,2,CW emitter,No pooling,Unknown,Unknown,M01 C03

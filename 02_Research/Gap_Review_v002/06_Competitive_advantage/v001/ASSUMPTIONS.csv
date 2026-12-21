@@ -1,0 +1,23 @@
+﻿id,driver,units,boundary,limited,disruption,basis,class,origin,decision_date,confidence
+A01,Elapsed service years,years,3,3,3,"Short comparison window, no forecast. Year 0 cutover and year 3 exit.",model assumption,R06-M,2026-12-19,arithmetic only
+A02,Integration and coding,hours,0,4,12,Additional buyer work relative to a supported reorder.,model assumption,R06-M,2026-12-19,arithmetic only
+A03,"Lab, documentation and release",hours,0,8,24,Incremental shared qualification effort charged once.,model assumption,R06-M,2026-12-19,arithmetic only
+A04,Loaded resource cost,EUR/hour,80,80,80,"Round conversion unit, no local wage or approved burden.",model assumption,R06-M,2026-12-19,arithmetic only
+A05,Planned service impact,minutes,0,5,30,Net of protection. Any unacceptable interruption vetoes the route.,model assumption,R06-M,2026-12-19,arithmetic only
+A06,Value of lost service,EUR/minute,20,20,20,Internal opportunity cost only. Excludes external claims.,model assumption,R06-M,2026-12-19,arithmetic only
+A07,Extra licence and spare pool,EUR up front,0,100,300,"Net incremental, excludes reusable assets.",model assumption,R06-M,2026-12-19,arithmetic only
+A08,Support and assurance,EUR/year,0,50,150,Extra spend to match incumbent obligations.,model assumption,R06-M,2026-12-19,arithmetic only
+A09,Extra power for both ends,W per pair,0,0,6,Additional meter load before facility overhead. No product data.,model assumption,R06-M,2026-12-19,arithmetic only
+A10,Facility multiplier,ratio,1.4,1.4,1.4,Illustrative multiplier.,model assumption,R06-M + B6-SRC-002 unit sensitivity only,2026-12-19,arithmetic only
+A11,Electricity,EUR/kWh,0.12,0.12,0.12,Unit stress only.,model assumption,R06-M + B6-SRC-002 unit sensitivity only,2026-12-19,arithmetic only
+A12,Additional fiber or spectrum,EUR/year,0,0,100,Same span. Extra charge only if equivalent service needs additional reservations.,model assumption,R06-M,2026-12-19,arithmetic only
+A13,Extra restoration events,events in year 2,0,0,1,"Count stress, no failure probability.",model assumption,R06-M,2026-12-19,arithmetic only
+A14,Residual service loss per event,minutes/event,0,0,60,Unprotected minutes after switchover and spares.,model assumption,R06-M,2026-12-19,arithmetic only
+A15,Net external penalty,EUR/event,0,0,250,"Downstream claims after supplier credits, excluding lost use.",model assumption,R06-M,2026-12-19,arithmetic only
+A16,Unrecovered warranty and RMA,EUR/event,0,0,100,Freight and uncovered repair net of recovery. No duplicate spare.,model assumption,R06-M,2026-12-19,arithmetic only
+A17,Exit and write-off,EUR final year,0,100,250,Removal and retraining less salvage.,model assumption,R06-M,2026-12-19,arithmetic only
+A18,Added channel charge,EUR up front,0,200,400,Separate net fee only. Use zero if embedded in delivered bid.,model assumption,R06-M,2026-12-19,arithmetic only
+A19,Qualified partner offset,EUR up front,0,0,0,No incremental right assumed in unchanged-coverage test.,model assumption,R06-M,2026-12-19,arithmetic only
+A20,Delayed cutover bridge,EUR up front,0,300,600,Only if written extension permits same service on time. No second migration charge.,model assumption,R06-M,2026-12-19,arithmetic only
+A21,Equivalent outage avoided,minutes,0,0,0,Separate buyer-valued service improvement once only.,model assumption,R06-M,2026-12-19,arithmetic only
+A22,Operating hours per year,h/year,8760,8760,8760,365-day convention. No seasonality.,model assumption,R06-M,2026-12-19,arithmetic only

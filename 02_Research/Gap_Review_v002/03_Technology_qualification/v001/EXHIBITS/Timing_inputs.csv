@@ -1,0 +1,121 @@
+﻿route,basis,step,milestone,predecessors,deadline_kind,disposition,earliest_ready_UTC,elapsed_hours,additional_retest_hours,completed_UTC,deadline_UTC,record_id,references
+S0 stock,earliest,A,Confirm scope and start,,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,earliest,X,Execute existing right,A,expiry,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,earliest,B,Receive samples,A,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,earliest,C,Technical qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,earliest,D,Reliability qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,earliest,E,Failure analysis and reports,C D,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,earliest,F,Customer change effective,E,freeze,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,earliest,G,Line released,F,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,earliest,H,Eligible component intake,X F,safe intake,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,earliest,I,Production and test,G H,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,earliest,J,Shipment and arrival,I,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,earliest,K,Buyer acceptance,J,acceptance,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,stressed,A,Confirm scope and start,,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,stressed,X,Execute existing right,A,expiry,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,stressed,B,Receive samples,A,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,stressed,C,Technical qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,stressed,D,Reliability qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,stressed,E,Failure analysis and reports,C D,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,stressed,F,Customer change effective,E,freeze,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,stressed,G,Line released,F,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,stressed,H,Eligible component intake,X F,safe intake,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,stressed,I,Production and test,G H,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,stressed,J,Shipment and arrival,I,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+S0 stock,stressed,K,Buyer acceptance,J,acceptance,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,earliest,A,Confirm scope and start,,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,earliest,X,Execute existing right,A,expiry,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,earliest,B,Receive samples,A,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,earliest,C,Technical qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,earliest,D,Reliability qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,earliest,E,Failure analysis and reports,C D,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,earliest,F,Customer change effective,E,freeze,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,earliest,G,Line released,F,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,earliest,H,Eligible component intake,X F,safe intake,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,earliest,I,Production and test,G H,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,earliest,J,Shipment and arrival,I,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,earliest,K,Buyer acceptance,J,acceptance,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,stressed,A,Confirm scope and start,,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,stressed,X,Execute existing right,A,expiry,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,stressed,B,Receive samples,A,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,stressed,C,Technical qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,stressed,D,Reliability qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,stressed,E,Failure analysis and reports,C D,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,stressed,F,Customer change effective,E,freeze,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,stressed,G,Line released,F,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,stressed,H,Eligible component intake,X F,safe intake,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,stressed,I,Production and test,G H,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,stressed,J,Shipment and arrival,I,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW01 listed alternate,stressed,K,Buyer acceptance,J,acceptance,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,earliest,A,Confirm scope and start,,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,earliest,X,Execute existing right,A,expiry,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,earliest,B,Receive samples,A,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,earliest,C,Technical qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,earliest,D,Reliability qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,earliest,E,Failure analysis and reports,C D,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,earliest,F,Customer change effective,E,freeze,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,earliest,G,Line released,F,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,earliest,H,Eligible component intake,X F,safe intake,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,earliest,I,Production and test,G H,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,earliest,J,Shipment and arrival,I,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,earliest,K,Buyer acceptance,J,acceptance,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,stressed,A,Confirm scope and start,,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,stressed,X,Execute existing right,A,expiry,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,stressed,B,Receive samples,A,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,stressed,C,Technical qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,stressed,D,Reliability qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,stressed,E,Failure analysis and reports,C D,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,stressed,F,Customer change effective,E,freeze,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,stressed,G,Line released,F,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,stressed,H,Eligible component intake,X F,safe intake,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,stressed,I,Production and test,G H,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,stressed,J,Shipment and arrival,I,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW02 new source or fab,stressed,K,Buyer acceptance,J,acceptance,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,earliest,A,Confirm scope and start,,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,earliest,X,Execute existing right,A,expiry,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,earliest,B,Receive samples,A,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,earliest,C,Technical qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,earliest,D,Reliability qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,earliest,E,Failure analysis and reports,C D,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,earliest,F,Customer change effective,E,freeze,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,earliest,G,Line released,F,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,earliest,H,Eligible component intake,X F,safe intake,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,earliest,I,Production and test,G H,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,earliest,J,Shipment and arrival,I,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,earliest,K,Buyer acceptance,J,acceptance,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,stressed,A,Confirm scope and start,,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,stressed,X,Execute existing right,A,expiry,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,stressed,B,Receive samples,A,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,stressed,C,Technical qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,stressed,D,Reliability qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,stressed,E,Failure analysis and reports,C D,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,stressed,F,Customer change effective,E,freeze,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,stressed,G,Line released,F,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,stressed,H,Eligible component intake,X F,safe intake,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,stressed,I,Production and test,G H,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,stressed,J,Shipment and arrival,I,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW03 changed component,stressed,K,Buyer acceptance,J,acceptance,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,earliest,A,Confirm scope and start,,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,earliest,X,Execute existing right,A,expiry,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,earliest,B,Receive samples,A,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,earliest,C,Technical qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,earliest,D,Reliability qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,earliest,E,Failure analysis and reports,C D,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,earliest,F,Customer change effective,E,freeze,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,earliest,G,Line released,F,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,earliest,H,Eligible component intake,X F,safe intake,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,earliest,I,Production and test,G H,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,earliest,J,Shipment and arrival,I,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,earliest,K,Buyer acceptance,J,acceptance,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,stressed,A,Confirm scope and start,,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,stressed,X,Execute existing right,A,expiry,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,stressed,B,Receive samples,A,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,stressed,C,Technical qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,stressed,D,Reliability qualification,B,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,stressed,E,Failure analysis and reports,C D,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,stressed,F,Customer change effective,E,freeze,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,stressed,G,Line released,F,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,stressed,H,Eligible component intake,X F,safe intake,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,stressed,I,Production and test,G H,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,stressed,J,Shipment and arrival,I,none,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15
+SW04 redesign,stressed,K,Buyer acceptance,J,acceptance,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,T11 C10 R15

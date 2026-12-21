@@ -1,0 +1,31 @@
+﻿row,key,reference_only,event,date_or_bound,parent_claim,limitation_or_missing_record,type,confidence,source_ids,as_of
+C07-01,B4a-OPP-019,LOT-0000 or separately proved successor,Original offer cutoff,2024-06-21 10:00 UTC,A33,Original solicitation only,fact,High for disclosure,TNprior|TED272564-2024|B4a-SRC-C33,2026-12-19
+C07-02,B4a-OPP-019,LOT-0000 or separately proved successor,Winner chosen,2024-08-13,A01,One named prime,fact,High for disclosure,B4a-SRC-C33,2026-12-19
+C07-03,B4a-OPP-019,LOT-0000 or separately proved successor,Contract conclusion as reported,2024-08-20,A02,Formal notice date for conclusion,fact,High for disclosure,B4a-SRC-C33|NL2024,2026-12-19
+C07-04,B4a-OPP-019,LOT-0000 or separately proved successor,Executed signatures and effective conditions verified,Unknown,A02,Countersigned page and conditions precedent,unknown,Unassessable,B4a-SRC-C33|NL2024,2026-12-19
+C07-05,B4a-OPP-019,LOT-0000 or separately proved successor,Dispatch of award publication,2024-09-04,A03,Separate from notification to bidders,fact,High for disclosure,B4a-SRC-C33|B4b-SRC-TG,2026-12-19
+C07-06,B4a-OPP-019,LOT-0000 or separately proved successor,Award notice published,2024-09-06,A03,See UUID and notice exception A34,fact,High for disclosure,B4a-SRC-C33|B4b-SRC-TG,2026-12-19
+C07-07,B4a-OPP-019,LOT-0000 or separately proved successor,Commencement,Unknown,A05,Effective date clause and fulfilment record,unknown,Unassessable,B4a-SRC-C33|EUorig,2026-12-19
+C07-08,B4a-OPP-019,LOT-0000 or separately proved successor,Initial period end,Unknown,A04,Initial three years require actual start and term definition,unknown,Unassessable,B4a-SRC-C33,2026-12-19
+C07-09,B4a-OPP-019,LOT-0000 or separately proved successor,Option decision deadline,Unknown,A06,"Exercise clause, notice period and delivery rule",unknown,Unassessable,B4a-SRC-C33|EUorig,2026-12-19
+C07-10,B4a-OPP-019,LOT-0000 or separately proved successor,Option exercise or waiver,Unknown,A06,One optional year. Obtain dated exercise or waiver if any,unknown,Unassessable,B4a-SRC-C33|EUorig,2026-12-19
+C07-11,B4a-OPP-019,LOT-0000 or separately proved successor,Amendment or early termination,Unknown,A06,Complete operative change log and revised coverage,unknown,Unassessable,B4a-SRC-C33|EUorig,2026-12-19
+C07-12,B4a-OPP-019,LOT-0000 or separately proved successor,Final expiry,Unknown,A06,Effective dates and extension or termination evidence,unknown,Unassessable,B4a-SRC-C33|EUorig,2026-12-19
+C07-13,B4a-OPP-019,LOT-0000 or separately proved successor,Last permissible call-off,Unknown,A07,Order window and any earlier budget or ceiling exhaustion,unknown,Unassessable,B4a-SRC-C33|EUorig,2026-12-19
+C07-14,B4a-OPP-019,LOT-0000 or separately proved successor,Last actual call-off,Unknown,A08,Accepted releases by line and cancellability,unknown,Unassessable,B4a-SRC-C33|EUorig,2026-12-19
+C07-15,B4a-OPP-019,LOT-0000 or separately proved successor,Selection of routing and optics,2025 by 2025-12-04,A11,"Selection bound, not part-level design freeze",fact,High for disclosure,B4a-SRC-C22|B7-SRC-006|B4a-SRC-C23|NLpeer,2026-12-19
+C07-16,B4a-OPP-019,LOT-0000 or separately proved successor,First equipment purchase bound,By 2026-01-15,A12,Buyer disclosure only,fact,High for disclosure,NLjan|B4a-SRC-C24,2026-12-19
+C07-17,B4a-OPP-019,LOT-0000 or separately proved successor,First actual order date,Unknown,A12,"PO identifier, acceptance and order lines",unknown,Unassessable,NLjan|B4a-SRC-C24,2026-12-19
+C07-18,B4a-OPP-019,LOT-0000 or separately proved successor,Most recent actual order and remaining balance,Unknown,A08,PO register and latest amendment,unknown,Unassessable,B4a-SRC-C33|EUorig,2026-12-19
+C07-19,B4a-OPP-019,LOT-0000 or separately proved successor,Core acceptance,2026-08-05,A15,Network event only,fact,High for disclosure,NLaug|B7-SRC-001,2026-12-19
+C07-20,B4a-OPP-019,LOT-0000 or separately proved successor,First Breda nodes,2026-08-06,A15,Metro installation event,fact,High for disclosure,NLaug|B7-SRC-001,2026-12-19
+C07-21,B4a-OPP-019,LOT-0000 or separately proved successor,First production traffic and ring migration,2026-08-07,A15,Observed network use,fact,High for disclosure,NLaug|B7-SRC-001,2026-12-19
+C07-22,B4a-OPP-019,LOT-0000 or separately proved successor,Metro update,2026-11-23,A17,Deployment only,fact,High for disclosure,B7-SRC-003|B7-SRC-004,2026-12-19
+C07-23,B4a-OPP-019,LOT-0000 or separately proved successor,Later optical and access replacement,"Years after 2027, plan published 2026-01-15",A13,"Outlook, not an actual procurement date",fact,High for disclosure,NLjan,2026-12-19
+C07-24,B4a-OPP-019,LOT-0000 or separately proved successor,Other new call-off or next competition,Unknown,A18,"Identifiable buyer, object and open window",unknown,Unassessable,NLjan|NLjun|B7-SRC-003|B4a-SRC-C33,2026-12-19
+C07-25,B4a-OPP-019,LOT-0000 or separately proved successor,Design freeze,Unknown,A18,Last technically changeable configuration,unknown,Unassessable,NLjan|NLjun|B7-SRC-003|B4a-SRC-C33,2026-12-19
+C07-26,B4a-OPP-019,LOT-0000 or separately proved successor,Last nomination and commercial freeze,Unknown,A18,Actual accepted cutoff and delegated rights,unknown,Unassessable,NLjan|NLjun|B7-SRC-003|B4a-SRC-C33,2026-12-19
+C07-27,B4a-OPP-019,LOT-0000 or separately proved successor,Next order due,Unknown,A18,Order and lead-time calendar,unknown,Unassessable,NLjan|NLjun|B7-SRC-003|B4a-SRC-C33,2026-12-19
+C07-28,B4a-OPP-019,LOT-0000 or separately proved successor,Final delivery,Unknown,A09,"Delivery, installation and acceptance schedules",unknown,Unassessable,B4a-SRC-C33|EUorig,2026-12-19
+C07-29,B4a-OPP-019,LOT-0000 or separately proved successor,"Service, warranty or support end",Unknown,A09,Operative service and survival clauses,unknown,Unassessable,B4a-SRC-C33|EUorig,2026-12-19
+C07-30,B4a-OPP-019,LOT-0000 or separately proved successor,Notice to bidders triggering standstill,Unknown,A38,"Dispatch, legal basis, applicable clock or correction",unknown,Unassessable,B4a-SRC-C33|TED537336-2024|TNprior|EUorig,2026-12-19

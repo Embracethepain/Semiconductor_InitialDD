@@ -1,0 +1,10 @@
+﻿source_group,evidence_seen,missing_or_excluded,visible_individually_identifiable_H1_PO_lines,screen_result,claim_ids
+Requested population,"All firm delivery or acceptance lines, including releases rescheduled into or out of H1 2027","No reconciled source count, modules, sales value or last revision ledger",0,"No rank. Population size, share, duplicates, cancellations and contribution unknown.",J01 R27
+2027 customer orders,"July monthly schedules, October definite POs, November mix update","One issuer series. Line identities, schedule and signed amendments withheld or absent.",0,Do not sum successive updates or manufacture quarterly releases.,P01 P02 P03
+Direct and distribution terms,Channel-level summaries only,"No buyer token, specific penalties, price, acceptance, cancellation or reschedule history",0,"Keep cancellation, schedule discretion and return rights separate.",P04 P05 P13
+2028 guidance and new formats,"Guidance and expectations, including H2 2027 launches",Guidance is not a firm H1 release,0,Exclude. No conversion assumption.,P01 P02 P03
+History,"H2 2024 EML, Q4 2025 chips, Q3 2026 logistics","Periods outside target, no joined customer outcomes",0,Challenge attribution and permanent loss.,P08 P09 P12
+Upstream records,Shijia order book and AXT contract,"Other suppliers or buyers, no matched customer release",0,Do not infer buyer identity or carry over peer penalties.,P16 P22
+Templates,"12 A1 tranche slots, 16 A7 fields and ten proposed tests",No populated signed order file,0,No A7 field ID is an order line.,R09 R13 R14
+Model records,"Annual grids, normalized order realization, assumed bounds, A4 lead-time grid and A5a color examples","Conditional units, dates and paths",0,No order selected from scenarios. See audit.,R11 R12 R24 R25 R27
+Rights and qualification,"A5b eligibility header only, A7 nine rights unknown and ten proposed qualification tests",No completed 02 or 03 return identified in the checked material,0,No match attempted against invented keys.,R17 R18 R19 R23 R27

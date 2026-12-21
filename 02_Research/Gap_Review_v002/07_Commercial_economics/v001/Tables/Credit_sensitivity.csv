@@ -1,0 +1,5 @@
+﻿direct_from_invoice,resale_from_receipt,delta_days_before_invoice_lag,delta_AR_per_CNY1m_equal_billing,claim
+30,30,0,0.0,T04 H82 R05
+30,100,70,191780.8219178082,T04 H82 R05
+75,30,-45,-123287.67123287672,T04 H82 R05
+75,100,25,68493.1506849315,T04 H82 R05

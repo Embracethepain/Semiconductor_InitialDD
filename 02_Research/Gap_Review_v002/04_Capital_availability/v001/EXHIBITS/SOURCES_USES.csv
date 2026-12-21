@@ -1,0 +1,40 @@
+﻿row,scope,period,item,signed,running_balance_or_subtotal,unit,type,evidence,limit
+B01,ENT00,2026 H1,Opening CCE,63.95975155,63.95975155,CNY m,VERIFIED_FACT,C02 S081 pp61–62,"Parent cash flows alone. FX line blank, no residual."
+B02,ENT00,2026 H1,Operating,-38.39444162,25.56530993,CNY m,VERIFIED_FACT,C02 S081 pp61–62,"Parent cash flows alone. FX line blank, no residual."
+B03,ENT00,2026 H1,Investing,1197.72223885,1223.28754878,CNY m,VERIFIED_FACT,C02 S081 pp61–62,"Parent cash flows alone. FX line blank, no residual."
+B04,ENT00,2026 H1,Financing,-1052.96256457,170.32498421,CNY m,VERIFIED_FACT,C02 S081 pp61–62,"Parent cash flows alone. FX line blank, no residual."
+B05,ENT00,2026 Jul 1–Dec 19,Jun CCE,170.32498421,170.32498421,CNY m,SUPPORTED_INFERENCE,C02 C22,Aggregate receipts and uses cannot be assigned to accounts.
+B06,ENT00,2026 Jul 1–Dec 19,Q3 parent net,UNKNOWN,UNKNOWN,CNY m,UNKNOWN,C02 C22,Aggregate receipts and uses cannot be assigned to accounts.
+B07,ENT00,2026 Jul 1–Dec 19,Sep parent to current cut incl treasury and settlements,UNKNOWN,UNKNOWN,CNY m,UNKNOWN,C02 C22,Aggregate receipts and uses cannot be assigned to accounts.
+B08,ENT00,2026 Jul 1–Dec 19,Restrictions overlap-adjusted,UNKNOWN,UNKNOWN,CNY m,UNKNOWN,C02 C22,Aggregate receipts and uses cannot be assigned to accounts.
+B09,ENT00,2026 Jul 1–Dec 19,Local floor,UNKNOWN,UNKNOWN,CNY m,UNKNOWN,C02 C22,Aggregate receipts and uses cannot be assigned to accounts.
+B10,ENT00,2026 Jul 1–Dec 19,Incremental purpose and transfer constraints,UNKNOWN,UNKNOWN,CNY m,UNKNOWN,C02 C22,Aggregate receipts and uses cannot be assigned to accounts.
+B11,GROUP,H1 2026,Opening CCE,10943.80743304,10943.80743304,CNY m,VERIFIED_FACT,C01 S081 pp59–61,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B12,GROUP,H1 2026,Operating,1799.67483202,12743.48226506,CNY m,VERIFIED_FACT,C01 S081 pp59–61,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B13,GROUP,H1 2026,Investing,-6816.32592425,5927.15634081,CNY m,VERIFIED_FACT,C01 S081 pp59–61,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B14,GROUP,H1 2026,Financing,839.0921177,6766.24845851,CNY m,VERIFIED_FACT,C01 S081 pp59–61,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B15,GROUP,H1 2026,FX effect,-402.57537772,6363.67308079,CNY m,VERIFIED_FACT,C01 S081 pp59–61,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B16,GROUP,Q3 2026,Opening CCE,6363.67308079,6363.67308079,CNY m,SUPPORTED_INFERENCE,C01 S034 pp12–14 less S081 pp59–61,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B17,GROUP,Q3 2026,Operating,6208.76936247,12572.44244326,CNY m,SUPPORTED_INFERENCE,C01 S034 pp12–14 less S081 pp59–61,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B18,GROUP,Q3 2026,Investing,-5600.97221064,6971.47023262,CNY m,SUPPORTED_INFERENCE,C01 S034 pp12–14 less S081 pp59–61,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B19,GROUP,Q3 2026,Financing,47107.13564553,54078.60587815,CNY m,SUPPORTED_INFERENCE,C01 S034 pp12–14 less S081 pp59–61,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B20,GROUP,Q3 2026,FX effect,-589.13875718,53489.46712097,CNY m,SUPPORTED_INFERENCE,C01 S034 pp12–14 less S081 pp59–61,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B21,GROUP,9M 2026,Opening CCE,10943.80743304,10943.80743304,CNY m,VERIFIED_FACT,C01 S034 pp12–14,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B22,GROUP,9M 2026,Operating,8008.44419449,18952.25162753,CNY m,VERIFIED_FACT,C01 S034 pp12–14,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B23,GROUP,9M 2026,Investing,-12417.29813489,6534.95349264,CNY m,VERIFIED_FACT,C01 S034 pp12–14,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B24,GROUP,9M 2026,Financing,47946.22776323,54481.18125587,CNY m,VERIFIED_FACT,C01 S034 pp12–14,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B25,GROUP,9M 2026,FX effect,-991.7141349,53489.46712097,CNY m,VERIFIED_FACT,C01 S034 pp12–14,Choose H1 + Q3 OR 9M only. FX line separate from P&L.
+B26,GROUP,Q3 2026 financing detail,Equity in,52711.96194240,52711.96194240,CNY m,SUPPORTED_INFERENCE,C01 C07 S034 p13 less S081 p60,Within Q3. Includes mixed equity origins and repurchase effects.
+B27,GROUP,Q3 2026 financing detail,Borrowings,87.72376442,52799.68570682,CNY m,SUPPORTED_INFERENCE,C01 C07 S034 p13 less S081 p60,Within Q3. Includes mixed equity origins and repurchase effects.
+B28,GROUP,Q3 2026 financing detail,Principal paid,-236.27660333,52563.40910349,CNY m,SUPPORTED_INFERENCE,C01 C07 S034 p13 less S081 p60,Within Q3. Includes mixed equity origins and repurchase effects.
+B29,GROUP,Q3 2026 financing detail,Dividends/profit/interest,-376.30779473,52187.10130876,CNY m,SUPPORTED_INFERENCE,C01 C07 S034 p13 less S081 p60,Within Q3. Includes mixed equity origins and repurchase effects.
+B30,GROUP,Q3 2026 financing detail,Other financing payments,-5079.96566323,47107.13564553,CNY m,SUPPORTED_INFERENCE,C01 C07 S034 p13 less S081 p60,Within Q3. Includes mixed equity origins and repurchase effects.
+B31,GROUP,Oct 1–Dec 19 2026,Sep CCE,53489.46712097,53489.46712097,CNY m,VERIFIED_FACT,C01 C08 C09 C22 CAP_actions,See POST_SEP and trade detail. No verified Q4 cash-flow total or Dec bank bridge.
+B32,GROUP,Oct 1–Dec 19 2026,Operations incl tax and working capital,UNKNOWN,UNKNOWN,CNY m,UNKNOWN,C01 C08 C09 C22 CAP_actions,See POST_SEP and trade detail. No verified Q4 cash-flow total or Dec bank bridge.
+B33,GROUP,Oct 1–Dec 19 2026,Capex clearing,UNKNOWN,UNKNOWN,CNY m,UNKNOWN,C01 C08 C09 C22 CAP_actions,See POST_SEP and trade detail. No verified Q4 cash-flow total or Dec bank bridge.
+B34,GROUP,Oct 1–Dec 19 2026,Investments incl Jones and LPs,UNKNOWN,UNKNOWN,CNY m,UNKNOWN,C01 C08 C09 C22 CAP_actions,See POST_SEP and trade detail. No verified Q4 cash-flow total or Dec bank bridge.
+B35,GROUP,Oct 1–Dec 19 2026,"Debt, leases and external finance",UNKNOWN,UNKNOWN,CNY m,UNKNOWN,C01 C08 C09 C22 CAP_actions,See POST_SEP and trade detail. No verified Q4 cash-flow total or Dec bank bridge.
+B36,GROUP,Oct 1–Dec 19 2026,Interim distributions after prior clearing,UNKNOWN,UNKNOWN,CNY m,UNKNOWN,C01 C08 C09 C22 CAP_actions,See POST_SEP and trade detail. No verified Q4 cash-flow total or Dec bank bridge.
+B37,GROUP,Oct 1–Dec 19 2026,Buyback II value dated incl fees,UNKNOWN,UNKNOWN,CNY m,UNKNOWN,C01 C08 C09 C22 CAP_actions,See POST_SEP and trade detail. No verified Q4 cash-flow total or Dec bank bridge.
+B38,GROUP,Oct 1–Dec 19 2026,"FX, margin, other reconciling",UNKNOWN,UNKNOWN,CNY m,UNKNOWN,C01 C08 C09 C22 CAP_actions,See POST_SEP and trade detail. No verified Q4 cash-flow total or Dec bank bridge.
+B39,GROUP,Oct 1–Dec 19 2026,Restricted / availability reclass to usable cash,UNKNOWN,UNKNOWN,CNY m,UNKNOWN,C01 C08 C09 C22 CAP_actions,See POST_SEP and trade detail. No verified Q4 cash-flow total or Dec bank bridge.

@@ -1,0 +1,15 @@
+﻿test,expression,scope,claim
+VA vs V0,a,standalone laser increment,M01
+VB vs V0,b,standalone sales increment,M01
+VAB vs V0,j = a + b + i,joint increment,M01
+VAB vs VA,b + i,add B given A,M01
+VAB vs VB,a + i,add A given B,M01
+interaction,i = j − a − b,do not subtract V0 again,M01
+VAB wins on value,"i > max(0,a,b,o) − a − b",o = highest feasible other use vs V0. Exclude only documented infeasible paths. Unknown ranking if incomplete,M01 U01
+VA wins on value,"a > max(0,b,j,o)",all four feasible,M01
+VB wins on value,"b > max(0,a,j,o)",all four feasible,M01
+V0 weakly dominates,"max(a,b,j,o) ≤ 0",all four feasible,M01
+Fee at date d,fee < H / DF(d),H = lower of pre-fee PV margins over continuation and best other whole path,M01
+Break-even rate,r = (X/K)^(365/days) − 1,one later positive net X against positive upfront K,M01
+Annual net,net > Hcost / sum(DF),Hcost = incremental net PV cost vs binding alternative,M02
+Resource price,after-tax CNY per hour < H / sum(hour_d × DF_d),for constant price on uncharged extra hours only. Positive denominator,M01 U03

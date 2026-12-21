@@ -1,0 +1,11 @@
+# Smallest records capable of changing the result
+
+This is a guide to [VERDICTS](VERDICTS.csv), which records the exact question, custodian, required fields and date for every test. These are evidence gaps only. No contact or new execution is requested. Only records available by 19 December 2026 can alter this base case.
+
+1. **Order identity comes first.** T00 needs one redacted firm line from 01 and corresponding signed 03 release. The coverage denominator requires the firm-line register. Preserve quantity, cancellation status, site, revision, grade, wavelength, week, acceptance, freeze, last intake and time zone. A legal right without this match cannot close any brief.
+2. **L03 and L15.** A1-01, A1-04, A1-08, A1-10, A4-02 and T16–17 need the legal identifier crosswalk, applicable signed call and precedence page, supplier allocation after competing claims or dated stock reservation. A new Yuanjie instrument must stand on its own. Counsel must identify any discretion, exemption, step-in, title, insolvency or timing defect. Exhausted rights on one source alone cannot establish total shortage.
+3. **L04.** A1-02, A1-03 and T18 need the controller's corrected 30 June note 9 bridge and one bank reference through accepted serial or default settlement. Preserve offset, reclassification, refund, loss, priority, security expiry and recovery date. Financial protection alone cannot close a delivery gap.
+4. **L13.** A3-03 through A3-06 need one manufacturer and site production record by quarter matched to the same bin's reservation register. For Shijia start with the 30 November monthly quantities and modifications through cutoff. Separate existing output, incremental plans, internally consumed units and claims that can legally be moved.
+5. **L14 and L15.** A1-09, A3-07 and T19 need the original exception, common-node genealogy and replacement timestamps through incoming inspection. [The stress supplement](EXHIBITS/TEST_DETAIL.csv) identifies the minimum evidence for each shock and A7 test.
+
+The binding deadline is the earliest of effective call expiry less execution, release freeze less approval work and last intake less critical-path lead. Each term is unknown. A document first published later belongs in a separate update regardless of its event date. [B1, R13, C12]

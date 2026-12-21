@@ -1,0 +1,8 @@
+﻿work_path,inspection,header_matches,context_only
+02_Research/A5a/v001/EXHIBITS/E5.3_sets.csv,CSV header,order_sets,case_id | test | delta_A | delta_B
+02_Research/A5b/v001/EXHIBITS/E5.6_backlog.csv,CSV header,order_date / strict_order_share_gt,group | order_date | amount_CNYm | mature_addition_m_chips_per_year
+02_Research/A6/v001/EXHIBITS/E6.2_waterfall.csv,CSV header,order,case_id | comparison | rate | order
+02_Research/Interim_Gap_Closing/v001/InnoLight_workpapers/Procurement/buyer_audit.csv,CSV header,Watch order / Implication for verification order,Opportunity | Project IDs | Name | Evidence layer
+02_Research/Interim_Gap_Closing/v001/InnoLight_workpapers/X-06_claim_check.csv,CSV header,retained_candidates_in_date_order,claim_id | prior_inference | prior_scope | claim
+05_Quality_Control/Inputs_v001/B2_E8.1.csv,CSV header,Family or order code and use,Product ID | Disclosing entity | Family or order code and use | Line or service Gbit/s
+05_Quality_Control/WAVE5_REVIEW/GB2_DISPOSITIONS.csv,CSV header,information_order,opportunity_id | project_ids | scope | review_depth

@@ -1,0 +1,5 @@
+﻿PMO_fixture,charges,end_2033_exit_CNY,vs_M0_CNY,vs_other_CNY,no_approval,claim
+once,1,0,6472.911504592987,3294.582300918597,strict value test only,M03
+duplicate error,2,0,-3527.0884954070134,-6705.417699081403,strict value test only,M03
+exit in 2033,1,15000,-1196.3721061394617,-4374.701309813851,strict value test only,M03
+tie,1,0,6472.911504592987,0.0,strict value test only,M03

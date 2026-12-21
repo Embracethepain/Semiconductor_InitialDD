@@ -1,0 +1,9 @@
+﻿brief,queue_row,prior_gap,topic,inherited_label,current_verdict_on_live_question,finding,tests,record_key,evidence_ids
+L01,5,00-09,Forward order book,PARTIAL,unresolved,Only management PO characterization and standard terms verified.,O3 O4,A,R01 R02
+L05,9,00-13,Manufacturing baseline,PARTIAL,unresolved,Historical site group production is not allocated tester capacity.,T03,G,R01 R02
+L05,9,A3-01,Company-specific net shortfall,OPEN,unresolved,Neither exposure nor full coverage can be shown.,T02a T02b,F,R01 R02
+L01,5,A3-10,Economic consequence of a miss,PARTIAL,unresolved,"Historical constraint and logistics delay verified, economic split absent.",V1 V2,J,R01 R02
+L05,9,A3-11,Economic transfer integrity,PARTIAL,unresolved,"Structural links supported. Unit outcomes, eligibility and costs absent.",C5 T03,G,R01 R02
+L16,35,A4-01,Comparable remedies,PARTIAL,unresolved,No comparable signed schedule.,A1 A2 T05,I,R01 R02
+L16,35,A4-03,Cost of waiting,PARTIAL,unresolved,Booking pressure has no attached expiry or loss clock.,T01 V2,D,R01 R02
+L16,35,A4-05,Persistent versus temporary losses,PARTIAL,unresolved,No evidence of persistence after swaps and qualification.,T07,I,R01 R02

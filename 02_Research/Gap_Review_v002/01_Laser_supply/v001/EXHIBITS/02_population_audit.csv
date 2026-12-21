@@ -1,0 +1,17 @@
+﻿claim_id,record_under_02_Research,all_data_rows,annual_2027_rows,fields_tested,unknown_cells,tested_cells,identifiable_PO_lines_here,boundary
+R11,A3/v001/EXHIBITS/E3.8_InnoLight.csv,1215,243,actual_portfolio_volume actual_route_share actual_gross qualified_supply accessible actual_gap,7290,7290,0,Counts of fields only. Overlap across files and controls.
+R27,A3/v001/EXHIBITS/E3.8_Global.csv,1215,243,actual_portfolio_volume actual_route_share actual_gross qualified_supply accessible actual_gap,7290,7290,0,Counts of fields only. Overlap across files and controls.
+R27,A3/v001/EXHIBITS/E3.8_supply.csv,1025,205,qualified uncommitted ZJI_access global_deficit,4100,4100,0,Counts of fields only. Overlap across files and controls.
+R27,A3/v001/EXHIBITS/E3.7_capacity.csv,41,Not applicable,accessible_ZJI,41,41,0,Counts of fields only. Overlap across files and controls.
+R12,A3/v001/EXHIBITS/E3.8_stresses.csv,630,126,actual_cover actual_gap,1260,1260,0,Counts of fields only. Overlap across files and controls.
+R27,A3/v001/EXHIBITS/E3.8_scenarios.csv,360,72,actual_demand actual_qualified actual_access actual_gap,1440,1440,0,Counts of fields only. Overlap across files and controls.
+R12,A3/v001/EXHIBITS/E3.10_A6.csv,630,126,contribution_CNY_per_product actual_CNYm incremental_FCFF_CNYm actual_alternative_supply,2520,2520,0,Counts of fields only. Overlap across files and controls.
+R27,A3/v001/EXHIBITS/E3.10_thresholds.csv,270,54,actual_eligible_supply actual_residual,540,540,0,Counts of fields only. Overlap across files and controls.
+R10,A3/v001/EXHIBITS/E3.9_heatmap.csv,22,Not applicable,A3_residual,22,22,0,Counts of fields only. Overlap across files and controls.
+R10,A3/v001/EXHIBITS/E3.9_controls.csv,37,Not applicable,SQ_qualified,37,37,0,Counts of fields only. Overlap across files and controls.
+R12,Interim_Gap_Closing/v001/InnoLight_workpapers/A3-11_transfer_join.csv,630,126,actual_eligibility unit_fate_evidence,1260,1260,0,Counts of fields only. Overlap across files and controls.
+R24,A6/v001/EXHIBITS/E6.1_unpriced.csv,2016,336,need_sets qualified_sets protected_sets contribution FCFF path_PV,12096,12096,0,Counts of fields only. Overlap across files and controls.
+R13,A7/v001/EXHIBITS/E7.1_order_file.csv,16,Not applicable,value evidence_reference signed_by as_of,64,64,0,Counts of fields only. Overlap across files and controls.
+R16,A7/v001/EXHIBITS/E7.1_requirements.csv,8,Not applicable,actual_residual,8,8,0,Counts of fields only. Overlap across files and controls.
+R18,A7/v001/EXHIBITS/E7.2_rights.csv,9,Not applicable,actual_status,9,9,0,Counts of fields only. Overlap across files and controls.
+R21,A7/v001/EXHIBITS/E7.3_values.csv,56,Not applicable,actual_CNYm,56,56,0,Counts of fields only. Overlap across files and controls.

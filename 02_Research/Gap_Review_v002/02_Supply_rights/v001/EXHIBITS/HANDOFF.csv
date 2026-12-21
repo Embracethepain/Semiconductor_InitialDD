@@ -1,0 +1,5 @@
+﻿case_id,decision_date,order_line,buyer_release,revision,site,grade,wavelength_nm,week,last_intake,metric,value,units,evidence_ids,verdict,limitation,receiver
+Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,joint low and high cover,Unknown,accepted physical chips per bin-week,C01|C12|R10|R11,unresolved,No firm line or accepted serial. Do not initialize to zero.,01
+Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,BOM eligibility and set yield,Unknown,good sets per released revision,R12|C01,unresolved,No signed site and technical release,03
+Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,replacement lag / slack,Unknown,elapsed hours,C08|C09|C12,unresolved,No timed dependency path or freeze,01 and PMO
+Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,protected or recoverable advances,Unknown,CNY by entity and contract,C06|H45|S081|S034,unresolved,No supplier subledger or collateral proof,PMO and Procurement Finance

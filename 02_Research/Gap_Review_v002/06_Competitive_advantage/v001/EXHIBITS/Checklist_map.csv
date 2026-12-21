@@ -1,0 +1,20 @@
+﻿id,stage,gates,test_topic,review06_claims,result_in_B7,authority,source
+B7-Q01,S0,G07,"Who already covers the same end use and via which invoice, OEM part or bid?",C02,Unknown,Provisional design only,B7
+B7-Q02,S0,G01,Which signed schedule or decision remains open and when does the design freeze?,D01 D04 S03,Unknown,Provisional design only,B7
+B7-Q03,S0,G05,Are we free to use this data and approach this route?,L01 L02 L03,Unknown,Provisional design only,B7
+B7-Q04,S1,G04|G05,"Who sets the specification, can approve another source, signs the purchase and pays?",D03 L01,Unknown,Provisional design only,B7
+B7-Q05,S1,G01|G02,"Is this a new pluggable lot, mandatory backup source, line-system work or an existing order?",D08 D01,Unknown,Provisional design only,B7
+B7-Q06,S1,G08,"What performance, supply or cost gap would change the award?",V01 V03,Unknown,Provisional design only,B7
+B7-Q07,S2,G02,"What do both directions and all protection states require after spare, lease, reuse and regeneration?",D08 T03,Unknown,Provisional design only,B7
+B7-Q08,S2,G03,"Which card, cage, OS, software, P02 firmware, peer, modulation, FEC and mapping are required?",T02 T06,Unknown,Provisional design only,B7
+B7-Q09,S2,G05,"Can this entity, factory, part and test lab supply this end use?",L01 L02 L03 L04 L05 L06 L07 L08,Unknown,Provisional design only,B7
+B7-Q10,S2,G08,What equal-service price and remedy beat the supported incumbent or reuse?,D07 V01 M01,Unknown,Provisional design only,B7
+B7-Q11,S2,G05|G08,"Who takes title and handles coding, spares, escalation, penalties and returns?",C01 C02 S02,Unknown,Provisional design only,B7
+B7-Q12,S3,G03|G06,Can both ends pass on the actual line before freeze?,T06 T11,Unknown,Provisional design only,B7
+B7-Q13,S3,G06,"Which site, version and usable allocated lots will be ready on the last safe start?",S01 S03,Unknown,Provisional design only,B7
+B7-Q14,S3,G07|G08,Will this decision repay all cash against both routes and survive failure?,D02 M01 M02,Unknown,Provisional design only,B7
+B7-Q15,S4,G06,Does one pair meet every agreed limit at steady state and restart?,T07 T08 T09,Unknown,Provisional design only,B7
+B7-Q16,S4,G06|G08,Did the trial change sourcing eligibility?,T01 T02,Unknown,Provisional design only,B7
+B7-Q17,S5,G09,Is this the same eligible obligation and released route?,D02,Unknown,Provisional design only,B7
+B7-Q18,S5,Conversion,Is there a binding paid release and separate evidence at each milestone?,D01 D07,Unknown,Provisional design only,B7
+B7-Q19,S6,Replication,Which approval survives a second independent order and at what cost?,C02,Unknown,Provisional design only,B7

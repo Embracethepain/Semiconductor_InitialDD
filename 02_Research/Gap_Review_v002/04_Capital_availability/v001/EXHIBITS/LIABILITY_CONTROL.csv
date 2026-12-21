@@ -1,0 +1,17 @@
+﻿row,group_stock_2026_09_30,CNYm,trace,owner,unpaid_Dec19,value_date,claim
+L01,Short borrowing,336.17855521,principal and interest ladder,UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L02,Notes AP,685.2027899,"match bills, margin and underlying PO",UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L03,Trade AP,13977.85354728,"supplier register incl early pay, credits",UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L04,Contract liabilities,11.28812651,delivery or refund,UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L05,Payroll,314.48356549,pay dates,UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L06,Taxes payable,1887.14187234,tax calendar and offsets,UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L07,Other payable incl dividend,5651.26318927,"split dividend, interest, capex and retentions",UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L08,Current portion noncurrent,870.49255875,"split leases, provisions and debt. June 710.573 / 58.506 / 82.657 debt, lease, provision",UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L09,Other current,17.38320685,endorsements and other,UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L10,Long borrowing,485.93369004,"maturity, covenants and refinancing separate",UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L11,Noncurrent leases,163.56126835,native rentals incl extensions,UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L12,Long payable,5063.00063538,"see RED, replace with actual calls",UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L13,Noncurrent provisions,244.96488496,warranty and other expected cash,UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L14,Deferred income,196.60649039,performance or repayment,UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L15,Deferred tax,534.74554845,actual tax bridge,UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134
+L16,Other noncurrent,0.33212073,identify nature,UNKNOWN,UNKNOWN,UNKNOWN,C14 S034 pp8–9 S081 pp133–134

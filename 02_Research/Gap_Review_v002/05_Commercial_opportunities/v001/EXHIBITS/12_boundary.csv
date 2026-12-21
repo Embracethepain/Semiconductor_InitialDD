@@ -1,0 +1,5 @@
+﻿claim_id,type,scope,net_Gbit_s,nominal_Gbit_s,utilization_fraction,usable_Gbit_s,whole_pairs,two_ends_if_one_unregenerated_span,expected_pairs,pass,source
+C02-1,model assumption,Boundary check only,115.999999,400,0.29,116,1,2,1,YES,INT02
+C02-2,model assumption,Boundary check only,116,400,0.29,116,1,2,1,YES,INT02
+C02-3,model assumption,Boundary check only,116.000001,400,0.29,116,2,4,2,YES,INT02
+C02-4,model assumption,Boundary check only,0,400,0.29,116,0,0,0,YES,INT02

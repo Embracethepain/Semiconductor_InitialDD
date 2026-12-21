@@ -1,0 +1,46 @@
+﻿research_key,project_keys,review_depth,provisional_scope,G01_08,independent_G09_on_file,B6_Population_row,B5_routes,requirement_test,link_tests,07_credit,claims
+B4a-OPP-001,B4a-PROJ-001,Full,CONDITIONAL,CCCCCUUU,NO,6,4,B4b-REQ-001,B4b-LNK-001-A|B4b-LNK-001-B,none admitted,T01|T02
+B4a-OPP-002,B4a-PROJ-002,Carry only,CONDITIONAL,UNREVIEWED,NO,7,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-003,B4a-PROJ-003|B4a-PROJ-004,Carry only,CONDITIONAL,UNREVIEWED,NO,8,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-005,B4a-PROJ-005,Carry only,CONDITIONAL,UNREVIEWED,NO,9,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-006,B4a-PROJ-006,Carry only,EXCLUDE,UNREVIEWED,NO,10,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-007,B4a-PROJ-007,Reserve,CONDITIONAL,CUUCUUUU,NO,11,4,B4b-REQ-007,B4b-LNK-007-A,none admitted,T01|T02
+B4a-OPP-008,B4a-PROJ-008,Full,CONDITIONAL,CCCPCUUU,NO,12,4,B4b-REQ-008,B4b-LNK-008-A,none admitted,T01|T02
+B4a-OPP-009,B4a-PROJ-009,Full,CONDITIONAL,CCCCCUUU,NO,13,4,B4b-REQ-009,B4b-LNK-009-A,none admitted,T01|T02
+B4a-OPP-010,B4a-PROJ-010,Carry only,CONDITIONAL,UNREVIEWED,NO,14,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-011,B4a-PROJ-011,Carry only,EXCLUDE,UNREVIEWED,NO,15,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-012,B4a-PROJ-012,Carry only,EXCLUDE,UNREVIEWED,NO,16,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-013,B4a-PROJ-013,Carry only,EXCLUDE,UNREVIEWED,NO,17,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-014,B4a-PROJ-014,Carry only,CONDITIONAL,UNREVIEWED,NO,18,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-015,B4a-PROJ-015,Reserve,CONDITIONAL,UCUPCUUU,NO,19,4,B4b-REQ-015,B4b-LNK-015-A,none admitted,T01|T02
+B4a-OPP-016,B4a-PROJ-016,Carry only,CONDITIONAL,UNREVIEWED,NO,20,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-017,B4a-PROJ-017,Carry only,CONDITIONAL,UNREVIEWED,NO,21,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-018,B4a-PROJ-018,Carry only,CONDITIONAL,UNREVIEWED,NO,22,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-019,B4a-PROJ-019,Full,CONDITIONAL,CCCPCUUU,NO,23,4,B4b-REQ-019,B4b-LNK-019-A,none admitted,T01|T02
+B4a-OPP-020,B4a-PROJ-020,Reserve,CONDITIONAL,CCCCCUUU,NO,24,4,B4b-REQ-020,B4b-LNK-020-A,none admitted,T01|T02
+B4a-OPP-021,B4a-PROJ-021,Carry only,CONDITIONAL,UNREVIEWED,NO,25,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-022,B4a-PROJ-022,Carry only,CONDITIONAL,UNREVIEWED,NO,26,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-023,B4a-PROJ-023,Carry only,CONDITIONAL,UNREVIEWED,NO,27,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-024,B4a-PROJ-024,Carry only,CONDITIONAL,UNREVIEWED,NO,28,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-025,B4a-PROJ-025,Carry only,CONDITIONAL,UNREVIEWED,NO,29,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-026,B4a-PROJ-026,Carry only,CONDITIONAL,UNREVIEWED,NO,30,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-027,B4a-PROJ-027,Carry only,CONDITIONAL,UNREVIEWED,NO,31,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-028,B4a-PROJ-028,Carry only,CONDITIONAL,UNREVIEWED,NO,32,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-029,B4a-PROJ-029,Carry only,EXCLUDE,UNREVIEWED,NO,33,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-030,B4a-PROJ-030,Carry only,CONDITIONAL,UNREVIEWED,NO,34,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-031,B4a-PROJ-031,Full,CONDITIONAL,CCCCCUUU,NO,35,4,B4b-REQ-031,B4b-LNK-031-A,none admitted,T01|T02
+B4a-OPP-032,B4a-PROJ-032,Carry only,EXCLUDE,UNREVIEWED,NO,36,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-033,B4a-PROJ-033,Carry only,CONDITIONAL,UNREVIEWED,NO,37,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-034,B4a-PROJ-034,Carry only,CONDITIONAL,UNREVIEWED,NO,38,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-035,B4a-PROJ-035,Carry only,CONDITIONAL,UNREVIEWED,NO,39,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-036,B4a-PROJ-036,Carry only,CONDITIONAL,UNREVIEWED,NO,40,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-037,B4a-PROJ-037,Carry only,CONDITIONAL,UNREVIEWED,NO,41,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-038,B4a-PROJ-038,Carry only,CONDITIONAL,UNREVIEWED,NO,42,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-039,B4a-PROJ-039,Carry only,CONDITIONAL,UNREVIEWED,NO,43,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-040,B4a-PROJ-040,Carry only,CONDITIONAL,UNREVIEWED,NO,44,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-041,B4a-PROJ-041,Carry only,EXCLUDE,UNREVIEWED,NO,45,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-042,B4a-PROJ-042,Carry only,CONDITIONAL,UNREVIEWED,NO,46,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-043,B4a-PROJ-043,Carry only,CONDITIONAL,UNREVIEWED,NO,47,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-044,B4a-PROJ-044,Carry only,CONDITIONAL,UNREVIEWED,NO,48,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-045,B4a-PROJ-045,Carry only,CONDITIONAL,UNREVIEWED,NO,49,0,unknown,unknown,none admitted,T01|T02
+B4a-OPP-046,B4a-PROJ-046,Carry only,CONDITIONAL,UNREVIEWED,NO,50,0,unknown,unknown,none admitted,T01|T02

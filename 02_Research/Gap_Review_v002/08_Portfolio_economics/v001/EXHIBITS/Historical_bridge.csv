@@ -1,0 +1,24 @@
+﻿item,calculation,result,unit,claim,boundary
+Sep group CCE,10943807433.04 + 8008444194.49 - 12417298134.89 + 47946227763.23 - 991714134.90,53489467120.97,CNY,P10,opening + operating + investing + financing + FX
+June to Sep movement,Sep less 6363673080.79,47125794040.18,CNY,P09 P10,Historical only
+Sep monetary funds less CCE,53532493243.56 less Sep CCE,43026122.59,CNY,P10,Composition unresolved
+9M operating cash less long asset purchases,8008444194.49 - 9160875564.49,-1152431370.00,CNY,P10,Historical proxy only. Not project FCFF
+H1 current prepayments aged over one year,4582264.54 + 166083 + 169471.77,4917819.31,CNY,P11,Text says 813565692.24. Scope unresolved
+H1 combined prepayment proxy,953622834.48 + 178653217.63 + 1605456503.58,2737732555.69,CNY,P11,Rounds to HK statement 2737733 thousand. Exclude top-five narrative until tied
+Increase in current prepayments,1566985499.08 - 953622834.48,613362664.60,CNY,P11 P12,"Change in balance, no inferred laser cash"
+June asset commitments,8582332 + 221771 in thousands,8804103000,CNY,P13,No second charge to paid capex
+Offer base net,53410 - 519,52891,HKD million,P14,Estimated expenses
+Option gross,8.175m shares times HKD 980,8011.500,HKD million,P14,Proceeds before costs
+Option implied cost,8011.5 - 7938.7,72.800,HKD million,P14,Estimate
+Estimated combined net,52891 + 7938.7,60829.7,HKD million,P14,Do not add to September cash or treat as final receipts
+Supplier pro rata planning reference,60829.7 x 7%,4258.079,HKD million,P08 P14,Intention only. Same envelope as 10% combined
+Commercial pro rata planning reference,60829.7 x 3%,1824.891,HKD million,P08 P14,Intention only. Same envelope as 10% combined
+Jones Tech,873724236 + 873724237,1747448473,CNY,P15,Reconcile actual settlement with investments
+H dividend gross,62675000 x 1.20,75210000.00,CNY,P16,Default HKD settlement. Not additional to original plan
+Revised combined dividend,1331497893.60 + 75210000,1406707893.60,CNY,P16,Before tax. Payment and outstanding payable must tie
+Second plan trades,sum of 11 HKEX trade rows,401944718.94,CNY,P17,Excludes fees. Check settlement in opening balance
+Conditional second plan remainder,2000000000 less disclosed trades,1598055281.06,CNY,P17,"Alternate endpoints, not simultaneous calls"
+Conditional second plan remainder,4000000000 less disclosed trades,3598055281.06,CNY,P17,"Alternate endpoints, not simultaneous calls"
+Guanghe III indicative tranche,50000000 x 50%,25000000,CNY,P18,Notice controls
+Guanghe III indicative tranche,50000000 x 30%,15000000,CNY,P18,Notice controls
+Guanghe III indicative tranche,50000000 x 20%,10000000,CNY,P18,Notice controls
