@@ -1,0 +1,65 @@
+path,scope,sha256
+00_Sources/2025_FY_Report.pdf,"pp23–24, 36–38, 42–43, 46, 67–68",0290f380253dde79613d43a1c6203674ae36cb89f849f063668ccde9a8789b5e
+00_Sources/2026_HY1_Report.pdf,"pp11–12, 22–25, 28, 30, 33, 48, 156–158, 184",e0ecd7c365c65e90b1fa4b4616ba3f4649449d64451e0ba0b1b78ba9ce3170bf
+00_Sources/2026_Q3_Report.pdf,"p4 other non-current assets, p10 signatories",7a133d74da02f470eea4bd237b1f9285b3656368fee247dc3bdfacf55ee495c8
+01_Prompts/ZJI_DD_C1_organizational_coverage_and_incremental_execution_gap_assessment.txt,"Assignment governance, control or source IDs. C1 scope",a852cfacc1b2938d077a11b5795d7eaf512562ac7b794646c01d9c9ce33a0cc0
+02_Research/00/v001/repository/data/E00.1_Entities.csv,ENT00–10,ae9e45db531b6099704925073a59dcb1c170448d5f5d20948183d591a5a4647b
+02_Research/00/v001/repository/data/E00.3_Plan.csv,"Selected 00 definitions, locators, scope and forward baseline",9cdd825bb0b520888d429bb60f3dd96c3cb816e9dcd5625a5035e813775cb937
+02_Research/00/v001/repository/data/E00.3_Residual.csv,"A-LAS-001, B-COH-001, B-LIT-001, G-ORG-001",2369be380b8361706ad186823dd5f7838039a04bf6e123b0ac39566693e4d4a5
+02_Research/00/v001/repository/data/E00.4_Claims.csv,"00-CLM-006, 007, 012",94f5e688ec1e2dafdc9d04f5f6c45131a45c2fe04478bc0b00553c4163040414
+02_Research/00/v001/repository/data/E00.4_Rates.csv,"Selected 00 definitions, locators, scope and forward baseline",1aece7b445f1850b88a47ddfdc5ff67559de3cd996ead54ddfd8e481a29d238d
+02_Research/00/v001/repository/data/E00.4_Rules.csv,"G01–03, G05",b1dcd405ba50b4bfa4ee656b08417934836e0cfa99c0ab8fc3686c8ae692399c
+02_Research/00/v001/repository/data/E00.4_Sources.csv,"Selected 00 definitions, locators, scope and forward baseline",f13ab9681ff4cfa0584edcca9677ff7179828bd8264303576511cb55ed380f6c
+02_Research/00/v001/repository/data/Handover_Guide.csv,"Selected 00 definitions, locators, scope and forward baseline",91613d8fa0867b64f6f092b304e171417a93c97708f17d33b1c1835731473bc0
+02_Research/00/v001/repository/data/Slide_14_display.csv,"Selected 00 definitions, locators, scope and forward baseline",cd9abff0bb841d61af2e48c57ef39f5176e0987788664b6f4fe87d880ae314bc
+02_Research/A3/v001/EXHIBITS/E3.9_heatmap.csv,A2-CP-01–22,3aaf7eedbb1ca77a771e7b6e9f17837a72d3361c3f3128518a97bb5a1e9fb434
+02_Research/A5b/v001/EXHIBITS/E5.6_eligible.csv,Intake header check,277941154dd546b9f6082b0ef092c803b9833e29a7e42da6ec36c7ec0bf0492c
+02_Research/A6/v001/EXHIBITS/E6.1_structures.csv,A5b-ST-01–12,543e837590996dcfb4cd915a2eb894bed76c9a87bb68d3b77a28a11f1660050f
+02_Research/A6/v001/MODELS/README.md,"Cash economics, execution and equity",46bec7da0cbf6a5daae71ad4f746fb6c829a1bbb5a68e4e5c74a8627dcc607de
+02_Research/A6/v002/HANDOVER.md,Access and Quote instructions,7aef0e7bd82dc97e3530e3139f40d904d9cf7ff93742e85df015e149d6f219a7
+02_Research/A7/v001/ASSUMPTIONS.csv,"Scoped verification of inherited fields, qualifiers and IDs",7613ab2ce8d74d448832b9de53d3dda20d847d766846701f66da07837b7b707c
+02_Research/A7/v001/CLAIMS.csv,"Scoped verification of inherited fields, qualifiers and IDs",efaac33dd828788f259b173daf5e8d68a7da185240281cf287f77e234857f55d
+02_Research/A7/v001/DECISIONS.csv,"Scoped verification of inherited fields, qualifiers and IDs",88d6b4afd1571bc1934fa2498be782c74bb1e248c7666c8932774bc1b639b71e
+02_Research/A7/v001/EXHIBITS/E7.1_decision_tests.csv,T01–T10,8f4b77eef8340aeeacf25c0eb50755a4511fc52efdec7ba99eb38c72795fbdb9
+02_Research/A7/v001/EXHIBITS/E7.1_order_file.csv,A7-ORD-01–16,00682424429768e7cbab2e8832fc0bb2c092d20ec1ce2e1a48068933a8fb3269
+02_Research/A7/v001/EXHIBITS/E7.1_requirements.csv,"Control tests and named evidence fields, no promotion",e11823ddbe279fb2460de88c7cf77c44e432df766a778e7d15278679dfef4dfe
+02_Research/A7/v001/EXHIBITS/E7.1_roadmap.csv,G1–G7,c4a4ac841e54a806f3bbf0f05bd1d35a11bb3b9dffedc69530b7c5d0a090b70f
+02_Research/A7/v001/EXHIBITS/E7.2_controls.csv,"Control tests and named evidence fields, no promotion",10c3555947ce88bd5f2a046c0b45115fe1c18297bc707fcbfabff718a16f5c41
+02_Research/A7/v001/EXHIBITS/E7.2_finance.csv,"Control tests and named evidence fields, no promotion",1221aea1ef0f5653fa0cad61b9060f7cc642501c18a414fbd21dbb8125584e5d
+02_Research/A7/v001/EXHIBITS/E7.2_resources.csv,R01–R10,b4be3eb84375047d6e68c89b5309afa2a3e470a1e6f19223e1e0724be44e0f3d
+02_Research/A7/v001/EXHIBITS/E7.2_rights.csv,"Control tests and named evidence fields, no promotion",42d32c63bccc8af3d2af1c6f947d63885343171c24192a73d86bec721cc8d581
+02_Research/A7/v001/HANDOVER.md,A7-D01–04 and decision limits,b4b4e5c1f62780652926963501136c6639c7d7ab5ce2ee640d79da196bdd8eb9
+02_Research/A7/v001/REPORT.md,"§§1, 3, 7",2fb2b96b695d9c3071ddd9fdbd61fdb946ddc228b89d8808444e34c78a2f768f
+02_Research/A7/v001/SOURCES.csv,"Scoped verification of inherited fields, qualifiers and IDs",8b7c4e0378fa4367a3208351aad42485edd4a2f9c5c51027ea5781613a72e4c1
+02_Research/B6/v001/MODELS/README.md,Cash +22 to +55,63d5781e10a839ae25431c4952534f3cf99f655d9103e36b0d7c6a4737ac6479
+02_Research/B6/v002/HANDOVER.md,Cash and path checks,512b8c0401dcc60ae5c110bbc298c14c91006e36711e926e4d7721e20be06f9f
+02_Research/B7/v001/ASSUMPTIONS.csv,"B7-ASM-003, 011",2af832eba02a053184b718374237ee1599566531a8f72150b840672edd4ef2fe
+02_Research/B7/v001/CLAIMS.csv,"Scoped verification of inherited fields, qualifiers and IDs",95a80840b960919f3920cd733760742dbfc0e3a616ab0fff76b60e2979272a3a
+02_Research/B7/v001/DECISIONS.csv,"Scoped verification of inherited fields, qualifiers and IDs",1a28e791e7e9ce4567135731ee16ca2fe84645a1e9397e85cb96ccc850342433
+02_Research/B7/v001/EXHIBITS/E12.1_data.csv,S0–S6,7133476496c23ad1254ae81165e4d91fa4b066cbc2e071951a7d873173e590f3
+02_Research/B7/v001/EXHIBITS/E12.1_internal.csv,Steps 1–4,6a9e3f6a4c2c30511057128b1f179be5caf11ecdd08a03783f1ac6db2dfa88c2
+02_Research/B7/v001/EXHIBITS/E12.1_record.csv,B7-F01–10,4ef5a50bb36cd175416b88f5723f7726a062d30180e0722bf8d5a93d50080128
+02_Research/B7/v001/EXHIBITS/E12.1_spec.md,Calculation and interpretation,698bb44ffcd29bb9e731550bd650dde8388ba391bc299b8733bf7727bed10c5e
+02_Research/B7/v001/EXHIBITS/E12.2_accounts.csv,019,b25e6bd2542fa9e5cdc3aee737084d7794391a6ff6ed417fa139ecc5bcd71a98
+02_Research/B7/v001/EXHIBITS/E12.2_population.csv,All 45 keys,6dae831d4b28355b5275d8dea69efd7490063bb1abd08cc59ef93c92aaf62f8d
+02_Research/B7/v001/EXHIBITS/E12.3_data.csv,"All states, esp. final row",d6ee791e0b045fe5b13ae1ebe1a125ce9792c05a4e69d82283923ad99ecffe37
+02_Research/B7/v001/HANDOVER.md,B7-DEC-001,65f600a90b151e0f7a2793eb72e563d66519d05544d8a7cff09bc954612efdf7
+02_Research/B7/v001/REPORT.md,"§§1, 3, 5",dc948eaa5df843e44de296d64b1cdd44764193cc9f52b5bb4cc6d595bbe303c3
+02_Research/B7/v001/SOURCES.csv,"Scoped verification of inherited fields, qualifiers and IDs",11b4d6206444e83f7be760111879713c4830d9987546b0c86604ff1189d40542
+02_Research/B7/v001/research/METHOD.md,Access and public discovery method,afaa55acf038d611007a58dfffc321be5d285b071f4ba37d13ab5246f3f3698e
+03_Registers/SOURCE_REGISTER.csv,"Assignment governance, control or source IDs. C1 scope",4a9c6d423e154368add20186f8de30ffd1638f153b58186723050698565bddf7
+04_Financial_Models/MODEL_DICTIONARY.md,MD01–18,5fe33b390b74db80338a551e3a163a32fa8480ba22fd9bd20e2609655b5d728a
+05_Quality_Control/ASSIGNMENT_CHECKS.csv,"Assignment governance, control or source IDs. C1 scope",2e5d3b7b0874459a7e2519ba2600695fed5e51961c5d29c5a876cda4b46d1ec7
+05_Quality_Control/GATE_LOG.csv,"G0, GA2–3, GB2–3, GC1",fe5e95de5130dca4f32abb966f18c4f276067fdc71a254e07b14eae3cda6102c
+05_Quality_Control/PMO_STATUS.md,"Assignment governance, control or source IDs. C1 scope",5c61f1d7c086045494fac7e2449ba9594b8d4eefc16e158f6942ceaf4cc1de18
+05_Quality_Control/RESEARCH_GAP_REVIEW_v002/CONTROL_ACTIONS.csv,C07,e8985164df91d13bc6bbddef4450134c4fb59cf09ee7676e4043eba56603ee10
+05_Quality_Control/RESEARCH_GAP_REVIEW_v002/RESEARCH_QUEUE.csv,"B01, B02, X01, X05",0b4692d5411d8950c227839cf5a4a7f596f51052d44a152c2db62d1643e78159
+05_Quality_Control/SOURCE_INVENTORY.csv,INV-014,af30da1e6f829f6865f6a10dd4a34216db7548c49044e2d00e6e46feff032bbb
+05_Quality_Control/TASK_TRACKER.csv,"00, A7, B7, C1",755f217842d6309677a17385370f3eb10337077204d0a70b31ed6573d65bc6a4
+05_Quality_Control/WAVE8_REVIEW/FINDINGS.csv,W8-00–05,ca2cce685a3df25f78abb0bb3af0448821deb4cfe7fe2b461f54da1f96ac3370
+05_Quality_Control/WAVE8_REVIEW/PARTNER_DECISIONS.csv,1–7,118ea5f2cc80d1397ec78b44446dc6877711c5cf215d673be36e6b77269f17fb
+05_Quality_Control/WAVE8_REVIEW/REVIEW.md,§§1–5,e7093710a3848f080a2f60ea03b4cd32d1f5e7863b810ee644cd4a30529782a3
+AGENTS.md,"Assignment governance, control or source IDs. C1 scope",5862b657bc6dbb1dbf081f52301e28340b7cddef1b7699feb5110d15034f6b8b
+PROJECT_BRIEF.md,"§§1–6, especially §2",583a2c8861ddf0d6ed0bffad3973a8a3324497a4f1abf21f227cfe2b942239fc
+RESEARCH_PLAN.md,"Assignment governance, control or source IDs. C1 scope",96b94190e81d192a5cbbda5cad00b65c50131f1b03f26e6f97c23e9f3d4fb81e
+SLIDE_BLUEPRINT.md,"Slides 2, 14",ea9ee6c4c5e5bcbfafaf296432049596e27703c4a0c9dcc23492f0c2e49c2bd9
