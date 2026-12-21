@@ -1,0 +1,4 @@
+﻿record,scenario,physical_70mW_m,physical_100mW_m,physical_200mW_m,physical_400mW_m,chips_m,weighted_m,required_100mW_m,credited_100mW_m,claim_ids,source_ids,assumption_ids,status
+P1,Issuer illustration,70,0,10,0,80,100,100,0,A7-CLM-010|A7-CLM-011,A7-SRC-29|A7-SRC-30|A7-SRC-31|A7-SRC-A7,A7-ASM-004|A7-ASM-011,"Illustrative mix only. 100m required is hypothetical, not a buyer order."
+P2,A7 equal weight alternative,0,100,0,0,100,100,100,100,A7-CLM-010|A7-CLM-011,A7-SRC-29|A7-SRC-30|A7-SRC-31|A7-SRC-A7,A7-ASM-004|A7-ASM-011,"Illustrative mix only. 100m required is hypothetical, not a buyer order."
+P3,A7 equal weight extreme,0,0,0,20,20,100,100,0,A7-CLM-010|A7-CLM-011,A7-SRC-29|A7-SRC-30|A7-SRC-31|A7-SRC-A7,A7-ASM-004|A7-ASM-011,"Illustrative mix only. 100m required is hypothetical, not a buyer order."

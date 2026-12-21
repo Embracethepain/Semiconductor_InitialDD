@@ -1,0 +1,4 @@
+﻿tranche,CNY_m,share,condition,claim_ids,source_ids,assumption_ids,status
+1,390,0.2565789473684211,Initial conditions including disclosures and applicable approvals,A7-CLM-009|A7-CLM-010,A7-SRC-29|A7-SRC-30|A7-SRC-31,A7-ASM-009,"Original 3 Dec peer proposal, neither completion nor price benchmark"
+2,910,0.5986842105263158,"Further documents, approvals and registration",A7-CLM-009|A7-CLM-010,A7-SRC-29|A7-SRC-30|A7-SRC-31,A7-ASM-009,"Original 3 Dec peer proposal, neither completion nor price benchmark"
+3,220,0.14473684210526316,Additional FY27 adjusted audited sales > CNY1200m AND priority under separate supply terms. See pp.10–11 for waiver and full conditions.,A7-CLM-009|A7-CLM-010,A7-SRC-29|A7-SRC-30|A7-SRC-31,A7-ASM-009,"Original 3 Dec peer proposal, neither completion nor price benchmark"

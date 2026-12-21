@@ -1,0 +1,28 @@
+﻿query,indexed_documents,hits,source_keys,additional_literal_matches,use
+qualifying new suppliers,29,3,A5b-SRC-RG04|A5b-SRC-US06|A6-SRC-11,,Discovery only. Inspect original before reliance.
+master purchase agreement,29,3,A5b-SRC-USL|A6-SRC-11|A6-SRC-14,,Discovery only. Inspect original before reliance.
+supply chain resilience,29,3,A5b-SRC-US06|A6-SRC-10|A6-SRC-11,,Discovery only. Inspect original before reliance.
+advance,29,11,A5b-SRC-JP13|A5b-SRC-JP14|A5b-SRC-RG02|A5b-SRC-RG04|A5b-SRC-US06|A5b-SRC-US11|A5b-SRC-USL|A6-SRC-10|A6-SRC-11|A6-SRC-12|A6-SRC-14,,Discovery only. Inspect original before reliance.
+capacity access rights,29,3,A5b-SRC-US06|A6-SRC-11|A6-SRC-12,,Discovery only. Inspect original before reliance.
+prorate,29,2,A5b-SRC-US11|A6-SRC-14,,Discovery only. Inspect original before reliance.
+non-binding estimates,29,3,A5b-SRC-US06|A5b-SRC-US11|A6-SRC-14,,Discovery only. Inspect original before reliance.
+Evaluation Information,29,11,A5b-SRC-JP13|A5b-SRC-JP14|A5b-SRC-JP27|A5b-SRC-RG04|A5b-SRC-US06|A5b-SRC-US11|A5b-SRC-USL|A6-SRC-11|A6-SRC-14|INV-016|INV-018,,Discovery only. Inspect original before reliance.
+1271,29,4,A5b-SRC-JP13|A5b-SRC-US02|A5b-SRC-USL|A6-SRC-11,,Discovery only. Inspect original before reliance.
+1311,29,3,A5b-SRC-JP13|A5b-SRC-US02|A5b-SRC-USL,A5b-SRC-JP31|A6-SRC-11,Discovery only. Inspect original before reliance.
+firm order,29,5,A5b-SRC-US06|A5b-SRC-US11|A5b-SRC-USL|A6-SRC-11|A6-SRC-14,,Discovery only. Inspect original before reliance.
+prior consent,29,3,A5b-SRC-US06|A6-SRC-11|A6-SRC-14,,Discovery only. Inspect original before reliance.
+Mergers,29,2,A5b-SRC-US06|A6-SRC-11,,Discovery only. Inspect original before reliance.
+1260H,29,5,A6-SRC-11|A6-SRC-16|INV-016|INV-017|INV-018,,Discovery only. Inspect original before reliance.
+non-controlling,29,2,A5b-SRC-RG02|A6-SRC-11,,Discovery only. Inspect original before reliance.
+end-use,29,4,A5b-SRC-RG04|A5b-SRC-US11|A5b-SRC-USL|A6-SRC-11,,Discovery only. Inspect original before reliance.
+受限,29,2,A6-SRC-07|A6-SRC-16,,Discovery only. Inspect original before reliance.
+供应商,29,3,A6-SRC-07|A6-SRC-15|A6-SRC-16,A6-SRC-09|A6-SRC-19,Discovery only. Inspect original before reliance.
+预付款,29,5,A6-SRC-07|A6-SRC-08|A6-SRC-09|A6-SRC-19|CNINFO,A6-SRC-15,Discovery only. Inspect original before reliance.
+导入新供应商,29,2,A6-SRC-09|A6-SRC-19,A6-SRC-15,Discovery only. Inspect original before reliance.
+自始无效,29,1,A6-SRC-16,,Discovery only. Inspect original before reliance.
+30 天,29,4,A5b-SRC-JP31|A6-SRC-09|A6-SRC-15|A6-SRC-16,,Discovery only. Inspect original before reliance.
+在手订单,29,2,A6-SRC-15|A6-SRC-16,A6-SRC-08|CNINFO,Discovery only. Inspect original before reliance.
+决定性影响,29,0,,A5b-SRC-CMA,Discovery only. Inspect original before reliance.
+两用物项,29,1,A5b-SRC-RG01,,Discovery only. Inspect original before reliance.
+预付条款,29,0,,A6-SRC-15,Discovery only. Inspect original before reliance.
+100mW,29,6,A5b-SRC-JP13|A5b-SRC-JP14|A5b-SRC-US02|A5b-SRC-USL|A6-SRC-15|A6-SRC-16,,Discovery only. Inspect original before reliance.
