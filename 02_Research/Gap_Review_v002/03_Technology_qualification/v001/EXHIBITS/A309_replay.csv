@@ -1,0 +1,12 @@
+﻿control,cap,before,after,delta_or_NA,expected_delta_or_result,unit,claims
+399 + 1 at 4 per set,100,99,100,1,1,sets,M05
+396 + 3 at 4 per set,100,99,99,0,0,sets,M05
+400 + 8 at 4 per set,100,100,100,0,0,sets,M05
+"60 timely, 60 qualified, same 20",100,n/a,20,n/a,20,joint units,M05
+Unproved intersection,100,n/a,Unknown,n/a,Unknown,units,M05
+Overlapping serials,100,n/a,blocked,n/a,blocked,control,M05
+wrong bin,10000,9900,9900,0,0,sets,M05
+even,10000,9900,9925,25,25,sets,M05
+scarce,10000,9900,10000,100,100,sets,M05
+test cap,9940,9900,9940,40,40,sets,M05
+senior claim,10000,9900,9900,0,0,sets,M05

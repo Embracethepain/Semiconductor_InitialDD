@@ -1,0 +1,10 @@
+﻿test,proposition,verdict,scope,evidence_IDs,reversal_or_boundary
+V01,Issuer reports shipped 1.6T DR8 and differentiates orders from guidance,supported,Disclosure only,P02 P06,Would change on issuer correction. T01 for actual line.
+V02,Q17 confirmed an installed 100 mW CW specification,contradicted,Answer withheld the specification,P04,An authenticated correction to Q17. Actual grade requires T02.
+V03,The cited 2.1 dB is a DR8 transmitter allowance,contradicted,Receiver sensitivity experiment,P10 P07,Different signed Tx experiment and limit needed under T03.
+V04,A8 description guarantees >100 mW across all four colors,contradicted,Description specifies >100 at 1311 and >70 across grid,P11,An explicit all-bin guarantee plus T04. Does not assert other bins fail.
+V05,The >10 million figure documents use of 200G EMLs,contradicted,Issuer attributes it to 100G,P17,An issuer restatement. T06 for actual lots.
+V06,A3-09 arithmetic accounts for prior partial sets,supported,All eleven test controls only,C13,A counterexample in its defined homogeneous domain. T12 for live volumes.
+V07,Additional lasers necessarily increase accepted output,contradicted,Counterexamples at fixed capacity or surplus color,C15 M05 M06,Universal claim refuted. T05 and T12 can prove a particular increase.
+V08,A change from 70 to 100 mW alone pays the ideal cost of doubling the split,contradicted,1.549 dB increase versus 3.010 dB cost,C14 M02,Other margin or lower losses could make a specific path pass T03.
+V09,No actual case can be admitted from the supplied records,supported,Review population only,C01 C17,T01 then applicable T02–T12.

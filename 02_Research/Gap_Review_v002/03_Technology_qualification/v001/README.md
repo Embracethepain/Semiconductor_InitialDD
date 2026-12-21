@@ -1,0 +1,21 @@
+# Review 03 files
+
+Read Decision_memo.pdf first. REPORT.md gives the reasoning and the signed-record gaps. HANDOVER.md and EXHIBITS/Handover.csv are for Review 01 and PMO. No qualifying PO was available.
+
+## Data
+
+* CLAIM_TRACE.csv is the joined evidence ledger. A repeated claim has multiple references. Count each claim once. SOURCES.csv identifies documents, publication or record dates, event dates, periods, access, exact clauses and origin hashes. SHA256 refers to public bytes or local code. Git blob IDs refer to pinned project inputs. CLAIMS.csv and ASSUMPTIONS.csv provide compact keys. READ_LOG.csv and SEARCH_LOG.csv distinguish search and inspection scope.
+* EXHIBITS/Approval_matrix.csv lists alternative designs with actual revision, site and authorization unknown. Use screen to join Grades, Weekly_01, FR_masks and Optical_lanes. A row is a conditional route, never a case. DR single band is deliberately unassigned. The four wavelength centers in the grade table are candidate labels. The proposal windows apply only to the 200G comparator. Values of Unknown mean unsupported. n/a means inapplicable.
+* Optical_screen, FR_sets, Fixed_test, A309_replay and Calendar_screen contain only model checks. FR_sets distinguishes leftover material after matching from unused units after a cap. Fixed_test compares unchanged net productive tester time within each pair, reserving any new validation hours from that same envelope. Defect and timing scenarios carry no assigned probabilities.
+* Cohort_screen and Supply_bridge show what is missing between stock and final acceptance. Test_register has the controls, custodians and signed acceptance dependencies. Brief_verdicts and Method_verdicts separate the order decisions from method checks.
+* Laser_calculations.xlsx uses amber input cells. Optics, Sets and Weekly are independent calculators. The single-grade Weekly tab uses a common spare count and synchronized, fully consumed sets. Enter explicit zero only if evidenced. It does not allocate shared stock, select an architecture or validate customer authorization. The CSV schedules are the full review.
+
+## Reproduction
+
+In an extracted copy, run `python3 replay.py` with Python 3.10+ and the standard library. It regenerates the architecture, lane, wavelength, weekly, set, fixed-cap, regression and sector-calendar CSVs under EXHIBITS, overwriting only those generated views. Run `python3 timing.py` to print the original milestone calculation. No external connection or workbook is needed. The signed-record assessments, extracted evidence and input schedules remain separate.
+
+Qualification_path.csv defines the gates, responsible functions and missing inputs. Timing_inputs.csv is a conditional elapsed-hours graph for reuse. Its origin A requires an evidenced readiness time. X tracks execution of an existing right where applicable. C and D may run concurrently only with approval and available resources. Insert the actual dependencies, lab waits and work calendars before use. Represent queues as additional elapsed hours or fixed readiness timestamps. Include correction, fresh samples and repeats on the affected leg once. The repeated test field needs a supported zero if no repeat applies. For a known completed step use cleared with the actual timestamp and evidence. For an evidenced inapplicable step disconnect it from the graph and reconnect its successors to the correct predecessors. A step requiring work uses required. Keep rows topologically ordered, with all dependencies earlier in that route and timing basis. Use ISO timestamps with offsets. Pass a copy as `python3 timing.py path_to_copy.csv`. No example order, date or duration is embedded.
+
+Timing_results.csv is the untouched run. An upper bound on the latest common start cannot establish feasibility. Check every forward finish, fixed slot, approval window and signed constraint separately. Delays that move work into a different shift or holiday require a recalculated elapsed time. The script does not infer a site calendar, legal status, waiver, priority or delay distribution.
+
+Review date and access date are 21 December 2026. All base evidence is restricted to what was available through 19 December 2026. Working files were created separately from the shared project.

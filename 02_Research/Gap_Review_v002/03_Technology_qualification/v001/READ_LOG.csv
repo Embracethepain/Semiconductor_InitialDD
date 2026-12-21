@@ -1,0 +1,62 @@
+﻿ID,branch,commit,path,inspected,git_blob,accessed
+R01,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,AGENTS.md,§§1–7,f3485ea62b19d196917d922cbc6ed20cca490d99,2026-12-21
+R02,main,92ddbe31664241441e5e7beb47fbd20aaa161b28,05_Quality_Control/RESEARCH_GAP_REVIEW_v002/RESEARCH_QUEUE.csv,"lines 6,30–32 L02 L06 L07 L08",c12ff56a8d4e1a56621eae91bf4f77fea2999f29,2026-12-21
+R03,main,92ddbe31664241441e5e7beb47fbd20aaa161b28,05_Quality_Control/RESEARCH_GAP_REVIEW_v002/GAP_CROSSWALK.csv,"lines 31–35,50–51 A2-01…05 A3-08/09",71013991a0ef077f435e6c57655ca07a9cb9dc7f,2026-12-21
+R04,main,92ddbe31664241441e5e7beb47fbd20aaa161b28,05_Quality_Control/RESEARCH_GAP_REVIEW_v002/CONTROL_ACTIONS.csv,C01–07 with C01 C03 C04 C06 controlling,23f06007d6760b620ac9a456b020d44a99faa351,2026-12-21
+R05,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,01_Prompts/Gap_Review_v002/01_Laser_supply.txt,lines 13–19 tests 1–5,640c6952d9b119cd8f39dc0bf995c0917a582348,2026-12-21
+R06,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A2/v001/EXHIBITS/E3.4_data.csv,"A2-AR-02…11 and 25…27, lines 3–12,26–28. Other routes scope only",24a41b556e8b18106ca51d55e15539b60d5a21be,2026-12-21
+R07,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A2/v001/EXHIBITS/E3.4_substitution.csv,A2-SW-01…04 lines 2–5,880201f2e39eb5ad140afef0c65a9132e6823979,2026-12-21
+R08,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A2/v001/EXHIBITS/E3.5_data.csv,"CP01–04,06–07,09–10,20,22",192c358a9e13d209d1d51fd03bfa3645096ed6d2,2026-12-21
+R09,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A2/v001/EXHIBITS/E3.6_spec.md,"Count the matching unit §§1,5 and Two engineering tests lines 14–28",e15be4bed24eff079b57e27d474a1402b7b909cf,2026-12-21
+R10,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A2/v001/EXHIBITS/E3.6_split.csv,SPL-01…10,c6a2e6c5a3cc481920869f5f677fb2473e0dc002,2026-12-21
+R11,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A6/v001/EXHIBITS/E6.1_requirements.csv,RGT-01…08,de1acca5074c18360706e798a3487d926b1f2882,2026-12-21
+R12,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A6/v001/EXHIBITS/E6.1_controls.csv,CP01–22 actual_residual,d17d0ea64e851334e1d8e88d94b9d962480c5413,2026-12-21
+R13,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A7/v001/EXHIBITS/E7.1_order_file.csv,"ORD-01…16 all value, evidence_reference, signed_by, as_of fields",aa19624bd786d9bf0dd95cfc3c7eb4867819dad4,2026-12-21
+R14,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A7/v001/EXHIBITS/E7.2_qualification.csv,Q01–Q10 lines 2–11,dce13ae0bf0a077f0f0441fb065f8f65846063db,2026-12-21
+R15,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A7/v001/EXHIBITS/E7.1_decision_tests.csv,"T01…04,T08",c8f0f7ac85ae5cafb19f18d5fed30d5c2723bcae,2026-12-21
+R16,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/Interim_Gap_Closing/v001/InnoLight_workpapers/reproduce.py,"lines 52–66,80–93",6e11acd7021e391a542c325d21db6f4685f05eee,2026-12-21
+R17,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/Interim_Gap_Closing/v001/InnoLight_workpapers/control_tests.csv,lines 2–12,b1ea7fac8ac8072c40408d47eaf4d5ec516489af,2026-12-21
+R18,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A4/v001/EXHIBITS/E4.1_color.csv,lines 2–6 anonymous colors,beb72fc3e6d57ef140b70164b3fcb404c2e8ee7f,2026-12-21
+R19,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A6/v001/MODELS/extend.py,lines 46–62,8379e78098770125a8425adf399363eed3fa7934,2026-12-21
+R20,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A6/v001/REPORT.md,line 47 Quantity discipline,f2d1a725948a8b9426836446edd53f67b492c936,2026-12-21
+R21,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/Interim_Gap_Closing/v001/InnoLight_workpapers/Engineering/technical_checks.csv,"A2-02 lines 70–72,300",55a2ae34de13674e67e22f7c3492251dfbf80da2,2026-12-21
+R22,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,05_Quality_Control/TASK_TRACKER.csv,lines 3–10 A1 through A7,092f302db81f76c6f822f6442dbb10f7f377730a,2026-12-21
+R23,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,05_Quality_Control/GATE_LOG.csv,lines 2–5 G0 GA1 GA2 GA3,a60a46b92114bb0e96fbd2038cc53a25052d056d,2026-12-21
+R24,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,05_Quality_Control/WAVE8_REVIEW/REVIEW.md,§§1–2 W8-00 and W8-01,f7f39d43236b3ce13c9cff37e94625a6aef93631,2026-12-21
+R25,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,05_Quality_Control/WAVE8_REVIEW/FINDINGS.csv,W8-00 through W8-05,f2772de1f250bead06a8df16b4a2b37f5cc81b03,2026-12-21
+R26,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,05_Quality_Control/WAVE8_REVIEW/INTERIM_RECONCILIATION.csv,line 22 A3-09,8fd238b2183abedf73fa85976c057d25e552678f,2026-12-21
+R27,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A6/v002/HANDOVER.md,lines 3–14 mechanical correction only,1df05a77030ff7e8f586e93e4f77b4c732cf6d54,2026-12-21
+R28,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,05_Quality_Control/WAVE8_REVIEW/MODEL_RECONCILIATION.md,"§1, §4 A6 Access vs T08 and F5",5ef01ef43a1b1b954e1aa303966ca647d49a3632,2026-12-21
+R29,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A7/v001/EXHIBITS/E7.1_requirements.csv,rows 2–9,dd575d7e2b4eda929292b443a379335c16dba602,2026-12-21
+R30,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,01_Prompts/Gap_Review_v002/03_Technology_qualification.txt,"assignment, tests 1–5 and delivery rules",5a9b2abd87e104d7d1d085f82ac18a1311789841,2026-12-21
+R31,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A2/v001/EXHIBITS/E3.6_migration.csv,"A2-TX-02,04,06,08,10,25",a1eae894b183fc99c529aa7cc44bd581eb582340,2026-12-21
+R32,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A2/v001/EXHIBITS/E3.6_tree.csv,direct detection branches,b494579966b29619718b2b496e00e8b4eb0a119b,2026-12-21
+R33,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A7/v001/HANDOVER.md,"opening, conclusions 1–3",38c68258c71a3aac7e3ea1e4c4cc9438ee33efa3,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,01_Prompts/ZJI_DD_A2_architecture_specific_laser_requirements_and_technology_criticality.txt,"Prior assignment alignment, prerequisites and scope",3f033fdb975985a55312175fde0005da488e6952,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/00/v001/repository/data/Handover_Guide.csv,"Key, line 11",3f0d9d8eda3e14d07feb3f6f3bfc801d7b220129,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A1/v001/repository/A1_Handover_v2.0.md,Opening decision and scope,d8a6cd687f7f25a56601cc2a8aca302c6544fcbc,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A2/v001/EXHIBITS/E3.4_comparators.csv,"Opening comparator rows, no transfer",20fad54555fb39f775e8e6eb142dc66df1625d9f,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A2/v001/EXHIBITS/E3.4_spec.md,Opening scope and units,70d58c7a0b56ed5c1294be13946d43e7705d765f,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A2/v001/EXHIBITS/E3.5_spec.md,Opening scope and units,a1c776deed32840de720c2b1fd05b10c78f3e30c,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A2/v001/EXHIBITS/E3.6_annual.csv,AR09 2027 engineering rows,1024350f697a96460a946b46d9db8f6956c24302,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A2/v001/HANDOVER.md,Opening decision and scope,25ed3aae9f8f9682151b9ba0015b1e69e49ff686,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A2/v001/SOURCES.csv,Selected URL and date rows cross-referenced to public register,4fb2afb0270a9911acda95f8771a723f65a7f08c,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A3/v001/CORRECTIONS.csv,"Searched for A3-09, located correction in interim workpapers instead",3821ca7e36517d6ef2ef90324f8b2ad4f6d2d52d,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A3/v001/HANDOVER.md,Opening decision and scope,7ce5e92b489edb60e6c8ffd7593a71dd61a44d60,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A3/v001/SOURCES.csv,Selected URL and date rows cross-referenced to public register,652c8761666baa703b63d74b5b783aa8c82ea42c,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A4/v001/HANDOVER.md,Opening decision and scope,c3d864a593b9b5c89c6d8ef556c79187cb7588b6,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A5a/v001/HANDOVER.md,Opening decision and scope,bbfcb566fa3641cf52d9c1ffa4932bc17009e5c8,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A5b/v001/HANDOVER.md,Opening decision and scope,d0d399ed2fe0968d953057a83f66c57eb96daf49,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A6/v001/EXHIBITS/E6.1_regression.csv,Partial stock rows 2–5,a81bfc5b4b609bc5e495bdf726eba5160c2214b4,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A6/v001/HANDOVER.md,Opening decision and scope,ff3d9359acfa45248d25a8e30ed365bce59824eb,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/Interim_Gap_Closing/v001/InnoLight_workpapers/Engineering/checks.md,Engineering A2-01/02 lines 7–8,6b13fd519a1bcbd74d7ca50ef8b2ae1c55058565,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/Interim_Gap_Closing/v001/InnoLight_workpapers/Engineering/technical_sources.csv,Selected URL and date rows cross-referenced to public register,36ff8837a9c67ac0de0ca28541ae642f8c3b677a,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,05_Quality_Control/PMO_STATUS.md,Opening and queue status,473053146855c36bd71cd07e9820d6b2a75b53c6,2026-12-21
+context,main,92ddbe31664241441e5e7beb47fbd20aaa161b28,05_Quality_Control/RESEARCH_GAP_REVIEW_v002/REVIEW.md,Opening and L01 sequence,21edb0d13f94935d83fa1f4ccd6bb94b563f140a,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,05_Quality_Control/WAVE6_REVIEW/INTERIM_RECONCILIATION.csv,A3-09,b10993f241427fd32150a23332e497e64b4b0785,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,05_Quality_Control/WAVE7_REVIEW/INTERIM_RECONCILIATION.csv,A3-09,2791502e96d0a7cc596178517cdc8e291cae145c,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,PROJECT_BRIEF.md,Executive mandate,c82bc60290f834bcd6ae2b5cf14948f2fce13ce6,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,RESEARCH_PLAN.md,A2 dependencies and readiness,3c0fa1e845f832568bab29a477ad6e3588b6c495,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,SLIDE_BLUEPRINT.md,Slide 3,61cb9314f48a23309d6d7308c641d92c5ef4312c,2026-12-21
+context,main,7a0d054c291e8e376e3708d9ccfc0e8e3a40ed5d,02_Research/A7/v001/SOURCES.csv,"A7-SRC-08, duplicated A3-SRC-105",see pinned path,2026-12-21
+snapshot,work,55e12874f28eee770d422b8400943acb3d7f0a87,Local checkout,"Revision, clean status, QC and prompt listings. Predates gap review. Superseded for controls.",n/a,2026-12-21

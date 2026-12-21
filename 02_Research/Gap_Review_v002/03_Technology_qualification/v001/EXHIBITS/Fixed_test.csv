@@ -1,0 +1,29 @@
+﻿fixed_slots,route,net_eligible_A_add,B_surrendered,incremental_test_slots_consumed,stock_output,capped_output,delta_vs_stock,delta_vs_feasible_swap,claims
+10000,stock,0,0,0,9900,9900,0,-100,M06
+10000,eligible +100 A,100,0,0,9900,10000,100,0,M06
+10000,permitted swap,100,100,0,9900,10000,100,0,M06
+10000,alternate misses freeze,0,0,0,9900,9900,0,-100,M06
+10000,redesign misses freeze,0,0,0,9900,9900,0,-100,M06
+10000,"redesign timely, equal conversion",100,0,0,9900,10000,100,0,M06
+10000,"redesign timely, retest load",100,0,100,9900,9900,0,-100,M06
+9950,stock,0,0,0,9900,9900,0,-50,M06
+9950,eligible +100 A,100,0,0,9900,9950,50,0,M06
+9950,permitted swap,100,100,0,9900,9950,50,0,M06
+9950,alternate misses freeze,0,0,0,9900,9900,0,-50,M06
+9950,redesign misses freeze,0,0,0,9900,9900,0,-50,M06
+9950,"redesign timely, equal conversion",100,0,0,9900,9950,50,0,M06
+9950,"redesign timely, retest load",100,0,100,9900,9850,-50,-100,M06
+9940,stock,0,0,0,9900,9900,0,-40,M06
+9940,eligible +100 A,100,0,0,9900,9940,40,0,M06
+9940,permitted swap,100,100,0,9900,9940,40,0,M06
+9940,alternate misses freeze,0,0,0,9900,9900,0,-40,M06
+9940,redesign misses freeze,0,0,0,9900,9900,0,-40,M06
+9940,"redesign timely, equal conversion",100,0,0,9900,9940,40,0,M06
+9940,"redesign timely, retest load",100,0,100,9900,9840,-60,-100,M06
+9900,stock,0,0,0,9900,9900,0,0,M06
+9900,eligible +100 A,100,0,0,9900,9900,0,0,M06
+9900,permitted swap,100,100,0,9900,9900,0,0,M06
+9900,alternate misses freeze,0,0,0,9900,9900,0,0,M06
+9900,redesign misses freeze,0,0,0,9900,9900,0,0,M06
+9900,"redesign timely, equal conversion",100,0,0,9900,9900,0,0,M06
+9900,"redesign timely, retest load",100,0,100,9900,9800,-100,-100,M06

@@ -1,0 +1,9 @@
+﻿sector_example,months,hypothetical_origin,qualification_only_finish,quarter_edge,latest_origin_if_zero_other_time,gross_slack_days,limitation,claims
+general,6,2026-12-19,2027-06-19,2027-03-31,2026-09-30,-80,Calendar ceiling only. Omitted stages consume slack.,P15 M07
+general,6,2026-12-19,2027-06-19,2027-06-30,2026-12-31,11,Calendar ceiling only. Omitted stages consume slack.,P15 M07
+general,18,2026-12-19,2028-06-19,2027-03-31,2025-09-30,-446,Calendar ceiling only. Omitted stages consume slack.,P15 M07
+general,18,2026-12-19,2028-06-19,2027-06-30,2025-12-31,-355,Calendar ceiling only. Omitted stages consume slack.,P15 M07
+high end,12,2026-12-19,2027-12-19,2027-03-31,2026-03-31,-263,Calendar ceiling only. Omitted stages consume slack.,P15 M07
+high end,12,2026-12-19,2027-12-19,2027-06-30,2026-06-30,-172,Calendar ceiling only. Omitted stages consume slack.,P15 M07
+high end,24,2026-12-19,2028-12-19,2027-03-31,2025-03-31,-629,Calendar ceiling only. Omitted stages consume slack.,P15 M07
+high end,24,2026-12-19,2028-12-19,2027-06-30,2025-06-30,-538,Calendar ceiling only. Omitted stages consume slack.,P15 M07

@@ -1,0 +1,13 @@
+﻿population,observed_basis,stage,evidence_IDs,exclusion,unique_starts,rejects,rework_recovered,censored,final_pass,net_yield,conservative_lower_bound,verdict
+He et al. DR and FR4-500,"86 units × 8 × 3, 2064 measurements","Rx sensitivity, mixed DSP population",P10,"Repeated conditions, no tracked conversion or net consumption",Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved
+Fan and Bernier 2×DR4,"32 units × 8 × 3, 768 readings by design",Rx OMA sensitivity,P07,"Cannot pool with He, common population unknown",Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved
+Shijia 100 mW CW,Unknown,Issuer batch statement,P21,No matched stages or lot genealogy,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved
+Source Photonics 200G,Unknown,Volume production statement,P17,100G cumulative use excluded,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved
+Yuanjie 200G,Unknown,Customer validation statement,P16,No closed production cohort,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved
+Order-linked cohort unavailable,Unknown,Incoming good grade,C09 R14,"No same-serial counts, denominator, timing or agreed confidence",Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved
+Order-linked cohort unavailable,Unknown,Post-attach,C09 R14,"No same-serial counts, denominator, timing or agreed confidence",Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved
+Order-linked cohort unavailable,Unknown,Both banks jointly,C09 R14,"No same-serial counts, denominator, timing or agreed confidence",Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved
+Order-linked cohort unavailable,Unknown,Burn-in and environment,C09 R14,"No same-serial counts, denominator, timing or agreed confidence",Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved
+Order-linked cohort unavailable,Unknown,Final test,C09 R14,"No same-serial counts, denominator, timing or agreed confidence",Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved
+Order-linked cohort unavailable,Unknown,Approved rework,C09 R14,"No same-serial counts, denominator, timing or agreed confidence",Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved
+Order-linked cohort unavailable,Unknown,Buyer acceptance,C09 R14,"No same-serial counts, denominator, timing or agreed confidence",Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved

@@ -1,0 +1,5 @@
+﻿review,case_ID,decision_as_of,review_date,order_line,buyer,revision,site,acceptance_week,shared_identifiers,metric,unit,value,evidence_IDs,verdict,limitation,receiver
+03,Unassigned,2026-12-19,2026-12-21,Unknown,Unknown,Unknown,Unknown,Unknown,A-LAS-001 / A-REQ-001 / L02 / A2-01,Nlo and Nhi,good units per bin per week,Unknown,C01 C02 C03 C04,unresolved,No active or purchased count assignable.,01 Laser supply and PMO
+03,Unassigned,2026-12-19,2026-12-21,Unknown,Unknown,Unknown,Unknown,Unknown,A-LAS-001 / A-REQ-001 / L06 / A2-02,Minimum lane margin,dB,Unknown,C06 C14,unresolved,"No 1:1, 1:2 or 1:4 production credit.",01 Laser supply and PMO
+03,Unassigned,2026-12-19,2026-12-21,Unknown,Unknown,Unknown,Unknown,Unknown,A-LAS-001 / A-REQ-001 / L07 / A2-03,Incremental accepted output,modules per week,Unknown,C07 C15,unresolved,No binding color or extra accepted set identified.,01 Laser supply and PMO
+03,Unassigned,2026-12-19,2026-12-21,Unknown,Unknown,Unknown,Unknown,Unknown,A-LAS-001 / A-REQ-001 / L08 / A2-04 A2-05 A3-08,Earliest and stressed usable arrival,ISO date,Unknown,C08 C09 C10 C16,unresolved,No backup date or timely accepted quantity.,01 Laser supply and PMO

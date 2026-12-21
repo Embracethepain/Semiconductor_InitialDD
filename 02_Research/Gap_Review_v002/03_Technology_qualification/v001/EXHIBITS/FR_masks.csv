@@ -1,0 +1,33 @@
+﻿screen,example_center_nm,banks,active_per_color,topology,proposal_min_nm,proposal_max_nm,signed_min_nm,signed_max_nm,min_observed_hot_cold_EOL_nm,max_observed_hot_cold_EOL_nm,measurement_uncertainty_nm,SMSR_dB,mux_loss_dB,crosstalk_dB,compatibility_group,joint_pass_n_over_N,verdict,claims
+AR06-K1,1271,1,1,Independent banks,1264.5,1277.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR06-K1,1291,1,1,Independent banks,1284.5,1297.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR06-K1,1311,1,1,Independent banks,1304.5,1317.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR06-K1,1331,1,1,Independent banks,1324.5,1337.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR07-K1,1271,1,1,Independent banks,1264.5,1277.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR07-K1,1291,1,1,Independent banks,1284.5,1297.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR07-K1,1311,1,1,Independent banks,1304.5,1317.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR07-K1,1331,1,1,Independent banks,1324.5,1337.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR25-K1,1271,2,2,Independent banks,n/a,n/a,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR25-K1,1291,2,2,Independent banks,n/a,n/a,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR25-K1,1311,2,2,Independent banks,n/a,n/a,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR25-K1,1331,2,2,Independent banks,n/a,n/a,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR26-K1,1271,2,2,Independent banks,n/a,n/a,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR26-K1,1291,2,2,Independent banks,n/a,n/a,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR26-K1,1311,2,2,Independent banks,n/a,n/a,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR26-K1,1331,2,2,Independent banks,n/a,n/a,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR26-K2,1271,2,1,Shared color pair,n/a,n/a,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR26-K2,1291,2,1,Shared color pair,n/a,n/a,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR26-K2,1311,2,1,Shared color pair,n/a,n/a,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR26-K2,1331,2,1,Shared color pair,n/a,n/a,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR10-K1,1271,2,2,Independent banks,1264.5,1277.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR10-K1,1291,2,2,Independent banks,1284.5,1297.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR10-K1,1311,2,2,Independent banks,1304.5,1317.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR10-K1,1331,2,2,Independent banks,1324.5,1337.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR11-K1,1271,2,2,Independent banks,1264.5,1277.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR11-K1,1291,2,2,Independent banks,1284.5,1297.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR11-K1,1311,2,2,Independent banks,1304.5,1317.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR11-K1,1331,2,2,Independent banks,1324.5,1337.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR11-K2,1271,2,1,Shared color pair,1264.5,1277.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR11-K2,1291,2,1,Shared color pair,1284.5,1297.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR11-K2,1311,2,1,Shared color pair,1304.5,1317.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
+AR11-K2,1331,2,1,Shared color pair,1324.5,1337.5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,unresolved,C07 M01 P09
