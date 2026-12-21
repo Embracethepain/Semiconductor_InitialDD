@@ -1,0 +1,13 @@
+﻿assumption_id,input_name,value,unit,upstream,proposed_treatment,pmo_limit,partner_status
+C2-ASM-001,Existing teams,O1 or no extra work,categorical,GC1-D01,Design,D0 until permission. Compare full control by one business unit.,PENDING
+C2-ASM-002,A limit,40,person-hours,A7-ASM-001–003,Ceiling only,A only. Include R09 once and account explicitly for A7-ORD-02. Stop earlier if required.,PENDING
+C2-ASM-003,B limit,24,person-hours,B7-ASM-001/003,Ceiling only,B only. Show F06 and F10 within the separate cap or narrow.,PENDING
+C2-ASM-004,Initial permission boundary,0,CNY new spend and liability,A7-D01 and B7-DEC-001,Limit only,Zero new cash and liability per check. Staff time can displace paid work.,PENDING
+C2-ASM-005,Staff and authority,Unknown,"hours, signers and CNY displacement",W9-03,Unknown,Block operational scheduling until signed slots and authority exist.,PENDING
+C2-ASM-006,Diagnostic PV cost K,1,CNY million at entry,C1-ASM-004,Diagnostic,CNY 1m present value normalizes parity. No wage or budget.,PENDING
+C2-ASM-007,Discount grid,8 / 10 / 12 / 15,percent per annum nominal CNY,C1-ASM-001/002/009,Diagnostic,Four independent rates. No corporate hurdle.,PENDING
+C2-ASM-008,Receipt shift,10,calendar days,C1-ASM-005,Diagnostic,Move the identical receipt and reverse the later one. Verify actual settlement.,PENDING
+C2-ASM-009,Live mandate delta,Unknown,nominal CNY million FCFF,C1-M01 v002,Unknown,"No live C1-M01 delta. Require matched paths, signed funding and downside.",PENDING
+C2-ASM-010,Recurrence,2 independent recurring buying chains or binding equivalent,buying chains,B7-ASM-011,Proposed hurdle,B7-ASM-011. Repeated independent demand plus causal loss before reopening. No automatic role.,PENDING
+C2-ASM-011,Candidate attribution,Unknown,individual evidence,C1-REV-07,Unknown,"No attribution of contacts, technical skills, outcomes or public identity.",PENDING
+C2-ASM-012,Escalation trigger,Ready file faces avoidable deadline loss,event,C1 Q13–15,Trigger only,Real expiry after complete file and avoidable delay. Escalate within delegation only.,PENDING

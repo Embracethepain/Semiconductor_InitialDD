@@ -1,0 +1,2 @@
+source_id,path,sha256,reviewed_base,row,linkage,use,qualification
+C2-P13,03_Registers/GAP_REVIEW_STATUS.csv,78d475b78079298b8b79cbb9739d2951f434314a789e6fc2d4f9b8b5c7a56451,beb2ff9db43dfd2c0f3bc25ae607a232838c8558,X05,C1-X03 / G-ORG-001,CONTEXT_ONLY,Outside C2 release and specialist log. Administrative cross-reference only. No causal evidence.

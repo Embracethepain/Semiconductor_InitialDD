@@ -1,0 +1,16 @@
+case,A_total,A_margin,A_test,B_total,B_margin,B_test
+missing,Unknown,Unknown,Hold,Unknown,Unknown,Hold
+A_over,41,-1,Over cap,Unknown,Unknown,Hold
+both_over,41,-1,Over cap,26,-2,Over cap
+B_over,40,0,Hold,26,-2,Over cap
+unsigned,40,0,Hold,24,0,Hold
+signed,40,0,Review only,24,0,Review only
+collision,40,0,Review only,24,0,Hold
+expiry,40,0,Hold,24,0,Review only
+duplicate,40,0,Hold,24,0,Hold
+excess_overlap,40,0,Review only,Unknown,Unknown,Hold
+negative,Unknown,Unknown,Hold,24,0,Review only
+zero,40,0,Review only,24,0,Review only
+missing_proof,40,0,Hold,24,0,Review only
+revoked,40,0,Review only,24,0,Hold
+double_claim,40,0,Review only,Unknown,Unknown,Hold

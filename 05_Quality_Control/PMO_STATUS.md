@@ -1,8 +1,10 @@
 # PMO — InnoLight Research Manager
 
-**21 December 2026 · Confidential · GC1 approved · C2 ready for research**
+**21 December 2026 · Confidential · GC1 retained · C2 conditionally accepted · C3 ready for research**
 
-[Current partner record](Partner_Release_v004/README.md) · [C2 launch](Partner_Release_v004/LAUNCH.md) · [Approvals](Partner_Release_v004/APPROVALS.csv) · [Tracker](TASK_TRACKER.csv) · [Gate log](GATE_LOG.csv)
+[Current partner record](Partner_Release_v005/README.md) · [C3 launch](Partner_Release_v005/LAUNCH.md) · [Approvals](Partner_Release_v005/APPROVALS.csv) · [Tracker](TASK_TRACKER.csv) · [Gate log](GATE_LOG.csv)
+
+**C2 v001 is accepted conditionally.** [Release v005](Partner_Release_v005/README.md) supersedes pending status in the [Wave 10 review](WAVE10_REVIEW/REVIEW.md). C3-SCOPE-01 releases [seven inputs](Partner_Release_v005/C3_SCOPE.csv) for sequencing and resource research. Apply [corrected hour tests](../04_Financial_Models/Controls_v005/HANDOVER.md), [decision routes](Partner_Release_v005/E14.5_routes_v002.csv) and [separate powers](Partner_Release_v005/RIGHTS_v002.csv). PMO-035 stays open. GC2 awaits C3 and C4. No company work or appointment is approved.
 
 **Keep existing functional ownership.** C1 and C5 are conditionally accepted. GC1 retains ordinary escalation and defers a dedicated mandate. Use the [corrected C1 model](../04_Financial_Models/Controls_v004/HANDOVER.md) and [C5 reader](Partner_Release_v004/C5_review_v002.html) only for diagnostics. Keep C5 on public monitoring. W9-03 and W9-05 remain open. [Wave 9](WAVE9_REVIEW/REVIEW.md) is the original pre-approval record. Its status and the submitted handovers are superseded by [v004](Partner_Release_v004/README.md) and the [continuing A and B limits](Partner_Release_v003/README.md).
 
@@ -16,13 +18,13 @@ Use [B6 v003 with B7 v002](../04_Financial_Models/Controls_v003/B6_v003_B7_v002.
 
 | Control | Result | Implication |
 | --- | --- | --- |
-| Assignment queue | 19 conditionally accepted, 1 ready and 5 blocked | C2 alone is ready. GC2, GD1 and GD2 await future deliverables. |
+| Assignment queue | 20 conditionally accepted, 1 ready and 4 blocked | C3 alone is ready. GC2, GD1 and GD2 await future deliverables. |
 | Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline, 4 public notices local | Original 14 inventory entries plus [four checked B2 notices](WAVE2_REVIEW/FEDERAL_REGISTER.csv). |
 | Scope and ownership | 25 v2.0 prompts, 14 slide leads, 79 unique exhibit requirements | All IDs map to the plan. No material conflict requiring a change to 00. |
 | Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. All 11 preliminary handover rows reconciled by PMO. |
-| Publication | Eight formal registers, 24 open issues and 13 closed | Current decision extracts are indexed separately. Review-only claims retain the original qualifications. |
+| Publication | Eight formal registers, 24 open issues and 17 closed | Current decision extracts are indexed separately. Review-only claims retain the original qualifications. |
 
-**Next step.** Run C2 in a separate thread for E14.4–6. Return to PMO before C3. No implementation, appointment or C5 activation follows.
+**Next step.** Run C3 only in a fresh thread for E14.7–9. Return to PMO before C4. No implementation, appointment or C5 activation follows.
 
 ## What was checked
 

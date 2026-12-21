@@ -1,0 +1,8 @@
+sequence,decision_id,assignment,decision,scope,status,approved_by,approval_date
+1,C2-D01,C2,"Retain O1 and ordinary executive escalation for design. Apply D0 until separately cleared. No role, file access or resources.",No new powers or approved work,ACCEPTED_CONDITIONAL,Franz,2026-12-21
+2,C2-D02,C2,"Keep A with Procurement and B with existing account coverage, if independently authorized. No bundled mandate. Check a single-unit alternative if the same unit controls the full decision.",A 40 and B 24 proposed person-hours separately. CNY 0 new spending and liability in each.,ACCEPTED_CONDITIONAL,Franz,2026-12-21
+3,C2-D03,C2,"Defer any dedicated mandate, permanence and direct reporting. Reconsider only on a demonstrated advantage over simpler remedies.","No office, employment or reporting change",ACCEPTED_CONDITIONAL,Franz,2026-12-21
+4,C2-D04,C2,Withhold personal recommendation. All capability evidence unknown here.,No appointment,ACCEPTED_CONDITIONAL,Franz,2026-12-21
+5,C2-PMO-01,C2,Accept C2 v001 conditionally under GC1-D01 with W10-01–04. Keep GC2 pending.,"Research only. No company work, hiring, outreach, signing, hours or capital.",ACCEPTED_CONDITIONAL,Franz,2026-12-21
+6,G0-D06,00,Extend 00 v001 conventions to C3 only within G0-D05 limits.,"Research only. No company work, hiring, outreach, signing, hours or capital.",ACCEPTED_CONDITIONAL,Franz,2026-12-21
+7,C3-SCOPE-01,C3,"Release 00, A6, A7, B6, B7, C1 and C2 for E14.7–9 research only. Maintain GC1 existing functions. GC2 follows C3 and C4.","Research only. No company work, hiring, outreach, signing, hours or capital.",ACCEPTED_CONDITIONAL,Franz,2026-12-21

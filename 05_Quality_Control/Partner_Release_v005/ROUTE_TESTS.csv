@@ -1,0 +1,11 @@
+case_id,case,events,terminal,expected
+T01,Neither review authorized or no eligible case,denied,D0,D0. Retain S0 and M0. End with no work.
+T02,Only A eligible and authorized in a future scenario,A_only|A_ready|separate|close,HAND_BACK,Only Procurement prepares one G1 return. Stop at earliest limit. B remains M0.
+T03,Only B eligible and authorized in a future scenario,B_only|B_ready|duplicate,HAND_BACK,Only account owner checks 019 versus 017. Duplicate means close and return. A remains S0.
+T04,Both otherwise eligible and calendars signed without overlap,both|separate|close,HAND_BACK,Use two separate returns. Deduplicate obligations and compare one-unit ownership. Neither review inherits the other’s approvals.
+T05,Shared bottleneck or cross-unit priority conflict,both|collision|outside_remit,HOLD,Protect mandatory work. Test backup and sequence against last safe starts. Resolve within remit before expiry or stop affected work.
+T06,"Ordinary close, expiry or missing evidence",A_only|A_ready|separate|hold,HOLD,Record disposition and outstanding duties. Hand records back to the line. No mandatory exception review.
+T07,"Request to move to G2, S1 or S2",B_only|B_ready|separate|request,NEW_REQUEST,"Terminate current scope. Request fresh authorization for the precise action. No automatic disclosure, commercial negotiation or binding instrument."
+T08,Access lawful but no approval to spend or sign,A_only|A_ready|separate|reserved,HOLD,"Keep all reserved decisions withheld. No inferred authority from relationship, threshold or sponsorship."
+T09,Repeated avoidable material loss despite ordinary remedies,both|collision|resolved|exception,GC1_REVIEW,Refer documented causal case for separate GC1 reconsideration. No automatic mandate or direct line.
+T10,Deadline lost to fixed qualification or external consent,A_only|A_ready|separate|fixed_wait,HAND_BACK,Reject attribution to organization unless an incremental feasible remedy changes outcome and cash.

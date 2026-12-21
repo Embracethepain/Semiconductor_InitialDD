@@ -8,9 +8,15 @@ This private repository is the shared record for the 25 assignments. Use the lat
 
 ## Current decision
 
-**[Wave 9 approvals and controls](05_Quality_Control/Partner_Release_v004/README.md) · [Launch C2](05_Quality_Control/Partner_Release_v004/LAUNCH.md) · 21 December 2026**
+**[Wave 10 approval and corrections](05_Quality_Control/Partner_Release_v005/README.md) · [Start C3](05_Quality_Control/Partner_Release_v005/LAUNCH.md) · 21 December 2026**
 
-C1 and C5 v001 are conditionally accepted. GC1 retains existing functions and ordinary escalation. C2 is ready for scoped research only. C5 remains on public monitoring. No staffing, operational checks or spending are approved. Apply [C1-M01 v002](04_Financial_Models/Controls_v004/HANDOVER.md) and [C5 reader v002](05_Quality_Control/Partner_Release_v004/C5_review_v002.html) to the [Wave 9 review](05_Quality_Control/WAVE9_REVIEW/REVIEW.md).
+C2 v001 is conditionally accepted. Keep Procurement and Sales accountable within existing functions under GC1. **C3 is the only ready assignment.** Use the [seven scoped inputs](05_Quality_Control/Partner_Release_v005/C3_SCOPE.csv) and [corrected hours control](04_Financial_Models/Controls_v005/HANDOVER.md). GC2 awaits C3 and C4. No staffing, file access or operational activity is approved.
+
+## Earlier C1, C5 and GC1 decisions
+
+**[Wave 9 approvals and controls](05_Quality_Control/Partner_Release_v004/README.md) · [Historical C2 launch](05_Quality_Control/Partner_Release_v004/LAUNCH.md) · 21 December 2026**
+
+C1 and C5 v001 are conditionally accepted. GC1 retains existing functions and ordinary escalation. The C2 launch is complete. C5 remains on public monitoring. No staffing, operational checks or spending are approved. Apply [C1-M01 v002](04_Financial_Models/Controls_v004/HANDOVER.md) and [C5 reader v002](05_Quality_Control/Partner_Release_v004/C5_review_v002.html) to the [Wave 9 review](05_Quality_Control/WAVE9_REVIEW/REVIEW.md).
 
 ## Continuing A and B limits
 

@@ -1,0 +1,5 @@
+finding,issue,state,owner,approved_treatment,remaining_test
+W10-01,PMO-038,CLOSED,PMO model owner,"Replace the hours subtotal for C3 with C2-H01 v002. Separate gross and embedded time per duty. Unknown holds, excess blocks, no transfer. PMO-035 remains open.","15 workbook tests. Confirm signed, disjoint allocations and real availability outside the model."
+W10-02,PMO-039,CLOSED,PMO,"Use E14.5_routes_v002.csv with separate denials, dispositions and exception conditions. Original graph excluded.",Trace T01–T10 on every change. Require a separate authority record before the next stage.
+W10-03,PMO-040,CLOSED,PMO,Use OPEN_QUESTIONS_v002.csv with Q11 required before the applicable step. Use RIGHTS_v002.csv for separate acts and E14.5_data only for proposed roles.,"Check entity, delegation, scope, validity and revocation per act. No authority established."
+W10-04,PMO-041,CLOSED,PMO,Pin C2-P13 to the reviewed digest for administrative context only. Preserve X05 and its original key.,Recheck on any change. Never rely on it as missed-decision evidence.

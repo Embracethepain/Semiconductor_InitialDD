@@ -1,0 +1,27 @@
+Partner release v005 • C2 acceptance and C3 launch verification • 21 December 2026 UTC
+
+Git base beb2ff9db43dfd2c0f3bc25ae607a232838c8558
+C2 head 48b55ae72f4e68cbf2ee51151b98ce50a9ebdac4
+C2 merge c6d6820259b8c5623b0624a8558aac047b53c0eb
+Merge tree 4301eb248359be0d12747546d938ee4d904d29d2 matches GitHub's test merge.
+45 original files unchanged, 42 manifest entries and 43 ZIP members checked.
+All 102 released inputs and six administrative checks match the C2 base. C2-P13 separate.
+16 parity levels and 112 cash rows independently recomputed.
+
+The project graph remains acyclic. 20 assignments conditionally accepted, C3 ready, four blocked.
+GC1 retains existing functions. GC2, GD1 and GD2 remain unapproved.
+7 decisions, 7 C3 scopes, 54 source aliases, 25 accepted conditional claims, 2 exclusions.
+12 assumptions including a limited recurrence test. 9 reconciliations and 4 scoped technical fixes.
+24 issues open, 17 closed. PMO-031, 035 and 037 remain open. No G09 admission.
+10 routing scenarios passed. 23 decision rights are mapped to 17 separately restricted acts.
+Q01 and relevant Q11 checks precede access. Actual powers and availability remain unknown.
+
+C2-H01 v002 • 15 synthetic tests including missing evidence, excess demand, revoked access, expiry,
+calendar conflict, invalid overlap, duplicate references and explicit zero. Both real files stay on hold.
+One unabsorbed hour per duty produced 41 and 26 hours with negative margins of one and two hours.
+All 288 formula results matched forced LibreOffice recomputation across the blank model and 15 cases.
+Native Excel was not tested. No human signatures or operating calendars were authenticated.
+
+231 scoped input hashes verified. Launch fingerprint c492a222fdd3fdbb269f3844d02805e14211041ea903fdd90a246875e397a8fd
+In an isolated tree, preflight rejected altered rights, a missing A7 handover, a stale fingerprint and
+an existing C3 output directory. Neither the tests nor the release start the assignment.

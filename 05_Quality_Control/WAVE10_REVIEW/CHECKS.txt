@@ -1,0 +1,50 @@
+C2 v001 • PMO review • 21 December 2026 UTC • confidential • no approval recorded
+
+Repository Embracethepain/InnoLight_InitialDD
+PR 25 OPEN and unmerged, base main beb2ff9db43dfd2c0f3bc25ae607a232838c8558
+Head assignment/C2-v001 48b55ae72f4e68cbf2ee51151b98ce50a9ebdac4
+GitHub PR head, remote branch and reviewed commit agreed at final check.
+GitHub synthetic merge tree 4301eb248359be0d12747546d938ee4d904d29d2 matched clean local merge-tree.
+Git diff --check passed at the two revisions. No push or merge performed.
+Remote scan 36 branch heads, 25 PR heads, 36 distinct revisions. One C2 submission.
+Full project index screening passed on 1,746 files at the head using an isolated index.
+Partner Release v004 preflight and review passed on the base. This does not reauthorize C2.
+C2 input fingerprint 44e1701d4f14573ebc15525c09a10d562feb4a2aae522907bd7707643834171c
+
+DELIVERY
+45 additions, 560681 bytes. 42 unique manifest entries matched size and SHA-256.
+43 ZIP members passed CRC and byte comparison, including the manifest. README and ZIP outside.
+Submitted ZIP SHA-256 218c180ab9d99f98e959046b5278372824a4988bdcda9c280e38a7a7d4089050
+No mandatory deliverable missing. All 102 scoped and 6 administrative inputs matched.
+Reviewed workbook SHA-256 a405143ce5c69053c0f1dcc0f1c3e61b6c03711aab6545555ae9a6ccda781e5d
+
+EVIDENCE
+All 34 internal paths resolve at base. 33 are on the release list. W10-04 records C2-P13.
+20 cited public PDFs opened. 17 matched original records and 2 matched issuer copies S081 and S034.
+B4a-SRC-C33 generated PDF bytes changed. Two retrievals agreed in layout text from pdftotext -layout.
+Text SHA-256 a004ef7ca8a6944fc81a6645fd7a0e357d387746373b8c9c697887f1e53796ac
+The original version's text was not independently reconstructed. Only reported award and term used.
+C2-CHECK-01 context-only PDF matched the original digest. Excluded from the 54 references.
+Confidential originals and live operating evidence were outside the handoff.
+
+REVIEW
+The submitted C2 verifier passed in an isolated tree with an independently recalculated workbook.
+21 activities, 26 fields, 15 functions, 6 economic mechanisms, 6 branches and 11 capabilities.
+23 decision rows, each with a single accountable role and at least one preparer.
+All five original brief pages rendered and checked. Local Markdown targets and PDF bounds passed.
+Data projection check against eight workbook sheets passed for 1,326 cells, comparing numbers numerically.
+Independent LibreOffice recalculation agreed on 51 formula results. Native Excel not tested.
+16 parity levels and 112 dated cash rows recomputed independently. Calculations are conditional.
+One synthetic extra hour per unitemized duty left displayed totals at 40 and 24. Gross test demand reached 41 and 26.
+Both states stayed Hold. Positive control adding one hour to D4 and D14 raised subtotals to 41 and 25.
+Four valid cost, discount and timing combinations and five invalid inputs passed. Original workbook unchanged.
+The routing cases are acceptance criteria for a future revision. They are not passed operational tests.
+
+REPLAY
+From the extracted package root, run python3 -B 05_Quality_Control/WAVE10_REVIEW/verify.py
+This checks original submission bytes, scope table coverage, subtotals and calendar-based parity.
+From a repository with both pinned commits, add --git to verify the revisions and the input files.
+For the in-memory workbook stress test, use Node with @oai/artifact-tool available and run
+node 05_Quality_Control/WAVE10_REVIEW/test_hours.mjs 02_Research/C2/v001/C2_Exhibits.xlsx
+The project source library, external downloads and restricted material are excluded from this package.
+The independent checks above do not determine company authority, commercial feasibility or legal enforceability.

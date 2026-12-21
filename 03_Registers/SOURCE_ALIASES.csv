@@ -707,3 +707,57 @@ C5,C5-SRC-093,C5-SRC-093,Same original under retained ID,YES
 C5,C5-SRC-094,C1-P04,Same URL or path. Use the local locator in C5/v001/SOURCES.csv.,YES
 C5,C5-SRC-095,C1-P01,Same URL or path. Use the local locator in C5/v001/SOURCES.csv.,YES
 C5,C5-SRC-096,C1-P06,Same URL or path. Use the local locator in C5/v001/SOURCES.csv.,YES
+C2,H82,H82,Same URL or path. Retain the C2 locator.,YES
+C2,H45,H45,Same URL or path. Retain the C2 locator.,YES
+C2,H78,H78,Same URL or path. Retain the C2 locator.,YES
+C2,S081,S081,Same URL or path. Retain the C2 locator.,YES
+C2,S034,S034,Same URL or path. Retain the C2 locator.,YES
+C2,S036,S036,Same URL or path. Retain the C2 locator.,YES
+C2,H23,H23,Same URL or path. Retain the C2 locator.,YES
+C2,B6-SRC-001,B1-S66,Same issuer record 2024-003. C2 cites Q2 on CNINFO. Count once with C1.,YES
+C2,S211,S211,Same URL or path. Retain the C2 locator.,YES
+C2,C1-SRC-01,C1-SRC-01,Same URL or path. Retain the C2 locator.,YES
+C2,C1-SRC-02,C1-SRC-02,Same URL or path. Retain the C2 locator.,YES
+C2,C1-SRC-03,C1-SRC-03,Same URL or path. Retain the C2 locator.,YES
+C2,S029,S029,Same URL or path. Retain the C2 locator.,YES
+C2,S024,S024,Same URL or path. Retain the C2 locator.,YES
+C2,B4a-SRC-C33,B4a-SRC-C33,Same URL or path. Retain the C2 locator.,YES
+C2,A7-SRC-08,A3-SRC-105,Same URL or path. Retain the C2 locator.,YES
+C2,C2-SRC-001,C2-SRC-001,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-SRC-002,C2-SRC-002,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-SRC-003,C2-SRC-003,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-SRC-004,C2-SRC-004,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-P01,C2-P01,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-P02,C2-P02,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-P03,C2-P03,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-P04,C2-P04,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-P05,C2-P05,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-P06,C2-P06,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-P07,C2-P07,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-P08,C2-P08,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-P09,C2-P09,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-P10,B2-SRC-015,Same URL or path. Retain the C2 locator.,YES
+C2,C2-P11,C1-P08,Same URL or path. Retain the C2 locator.,YES
+C2,C2-P12,C1-P14,Same URL or path. Retain the C2 locator.,YES
+C2,C2-P13,C2-P13,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-A1,C1-A1,Same URL or path. Retain the C2 locator.,YES
+C2,C2-A2,C1-A3,Same URL or path. Retain the C2 locator.,YES
+C2,C2-A3,C1-A2,Same URL or path. Retain the C2 locator.,YES
+C2,C2-A4,C1-A4,Same URL or path. Retain the C2 locator.,YES
+C2,C2-A5,C2-A5,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-A6,C2-A6,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-B1,C1-B1,Same URL or path. Retain the C2 locator.,YES
+C2,C2-B2,C1-B3,Same URL or path. Retain the C2 locator.,YES
+C2,C2-B3,C1-B2,Same URL or path. Retain the C2 locator.,YES
+C2,C2-B4,C1-B4,Same URL or path. Retain the C2 locator.,YES
+C2,C2-B5,C1-B12,Same URL or path. Retain the C2 locator.,YES
+C2,C2-B6,C2-B6,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-C1,C2-C1,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-C2,C2-C2,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-C3,C2-C3,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-C4,C2-C4,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-C5,C2-C5,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-C6,C2-C6,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-C7,C2-C7,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-C8,C2-C8,New source. Use C2 v001 locator and Wave 10 verification.,YES
+C2,C2-C9,C2-C9,New source. Use C2 v001 locator and Wave 10 verification.,YES

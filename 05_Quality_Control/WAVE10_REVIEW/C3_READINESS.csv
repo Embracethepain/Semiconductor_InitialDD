@@ -1,0 +1,8 @@
+﻿dependency,formal_status,as_reviewed,proposed_use,constraint
+00,ACCEPTED_CONDITIONAL,v001 with G0-D05,"Common dates, units and forward baseline only. Extend scope explicitly to C3.","PMO-031 June discrepancy, entity and funding unresolved."
+A6,ACCEPTED_CONDITIONAL,v001 with v002 diagnostics,E6.1–3 fixed sensitivities and deferral only.,"GA2 deferred. No live structure, quote or valuation."
+A7,ACCEPTED_CONDITIONAL,v001 with T08/F5 v002,"S0 plus hypothetical G1 order test, specialist dependencies and first stop.","GA3 deferred. No supplier outreach, rights purchase or authorized hours."
+B6,ACCEPTED_CONDITIONAL,v001 with v003 diagnostics,E11.1–4 frozen population and timing tests only.,Identity and route controls mandatory. No pipeline or margin.
+B7,ACCEPTED_CONDITIONAL,v001 with Pilot v002 using B6 v003,M0 with one internal duplication design and timing limits.,"GB3 narrowed. No G09, pilot, outreach or scale."
+C1,ACCEPTED_CONDITIONAL,v001 with C1-M01 v002,GC1-D01 existing functions and ordinary escalation. Fixed tests only.,PMO-035 open. No signed staffing or live value.
+C2,READY,v001 submitted in PR 25. PMO recommends ACCEPTED_CONDITIONAL.,Require partner acceptance and versioned scoped release. Apply W10-01–04.,"No direct reporting, delegated powers, staffing or personal fit conclusion."
