@@ -1,0 +1,21 @@
+﻿test,case_B23,funding_B24,decision_B25,plan_PV,alt_PV,lower,upper,SQ_ceiling,accepted_delta,interpretation,assessment
+Blank,Hold,Unknown,Hold,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Blank case holds as required.,AS EXPECTED
+Synthetic positive,Present,In bounds,Review only,0.006472911504592985,0.0032945823009185964,30,60,40,5,Synthetic only. Positive against both paths is a review screen.,AS EXPECTED
+PV tie,Present,In bounds,Stop,0.0031783292036743887,0,30,60,40,5,Strict positive edge required.,AS EXPECTED
+Early zero,Present,Stop,Stop,0.006472911504592985,0.0032945823009185964,30,60,40,5,Opening and weekly must be positive.,AS EXPECTED
+Missing cash,Present,In bounds,Hold,Unknown,Unknown,30,60,40,5,Incomplete path holds.,AS EXPECTED
+Late outflow,Present,In bounds,Stop,-0.001196372106139463,-0.004374701309813852,30,60,40,5,2033 loss destroys positive screen.,AS EXPECTED
+Loss cap,Present,Stop,Stop,0.006472911504592985,0.0032945823009185964,30,60,40,5,Separate loss cap binds.,AS EXPECTED
+Gross cap,Present,Stop,Stop,0.006472911504592985,0.0032945823009185964,30,60,40,5,Separate gross cap binds.,AS EXPECTED
+Negative cost,Present,In bounds,Hold,Unknown,Unknown,30,60,40,5,Negative cost rejected.,AS EXPECTED
+Unknown evidence,Hold,Unknown,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Unknown text held.,AS EXPECTED
+Monthly negative,Present,Stop,Stop,0.006472911504592985,0.0032945823009185964,30,60,40,5,Monthly floor breach stops.,AS EXPECTED
+Tail negative,Present,Stop,Stop,0.006472911504592985,0.0032945823009185964,30,60,40,5,Tail floor breach stops.,AS EXPECTED
+Missing literal,Present,In bounds,Review only,0.006472911504592985,0.0032945823009185964,30,60,40,5,MISSING passes the length test. Require matched reference.,LIMITATION
+No admission,Present,In bounds,Review only,0.006472911504592985,0.0032945823009185964,30,60,40,5,NO-G09 passes the length test. No evidence of admission.,LIMITATION
+Same plan,Hold,Unknown,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,M0 length is below three. This test does not validate comparator independence.,LIMITATION
+Loss above gross within cap,Present,In bounds,Review only,0.006472911504592985,0.0032945823009185964,30,60,40,5,Separate arithmetic caps only. Reconcile gross and loss perimeters externally.,LIMITATION
+A above delivered ceiling,Present,In bounds,Review only,0.006472911504592985,0.0032945823009185964,30,60,40,Unknown,Observed 46 above 45 ceiling. Delta withheld but financial screen is independent.,LIMITATION
+A fractional BOM,Present,In bounds,Review only,0.006472911504592985,0.0032945823009185964,30,60,53,5,Fractional BOM of 1.5 gives a 53 ceiling. Require whole pieces and verified mix.,LIMITATION
+A inverted range,Present,In bounds,Review only,0.006472911504592985,0.0032945823009185964,Unknown,Unknown,40,5,Inverted need yields unknown residual but the case remains arithmetically positive.,LIMITATION
+A absent units,Present,In bounds,Review only,0.006472911504592985,0.0032945823009185964,30,60,40,Unknown,Missing observed quantities cannot prove realization. Cash screen is independent.,LIMITATION

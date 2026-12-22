@@ -1,0 +1,19 @@
+﻿id,test,proposed_disposition,PMO_condition,submitted_measurement_owner
+T01,Counterfactual,QUALIFY,Run forward plans and the best eligible alternative for each authorized sequence. A missing comparator withholds both ranking and spend.,Controller
+T02,Physical supply,QUALIFY,"The one-bin example cannot allocate a shared lot across products. Validate integer BOM, unique serials, joint allocation and every binding production constraint.",Quality and Planning
+T03,Residual,RETAIN,"Eight A requirements and 22 controls stay unknown. Distinguish no remaining volume, unclear positive exposure and a firm lower bound above zero.",Operations
+T04,Realized vs exposure,QUALIFY,Record protection separately. The financial screen must never imply accepted delivery if observed units exceed feasible units or remain unknown.,Controller
+T05,Catch-up,RETAIN,"Compare the permanent shortfall, delayed receipt and cost of catch-up using identical dated scope. Reverse unsupported credit.",Account finance
+T06,Cost bridge,RETAIN,Net cost on common volume enters once. Charge lost contribution on displaced work only if absent from the paths.,Cost controller
+T07,Channel aliases,QUALIFY,Demonstrate the 019/017 collision check with M0 coverage. One parent per underlying decision. Scope and permission remain unknown.,Sales operations
+T08,Maturity,QUALIFY,Define S2 as commercial evidence only. Require S3 before S4. Match B03 and B04 and G01–08. Keep G09 separate.,Commercial controller
+T09,Transfer of control,RETAIN,Control transfer follows contractual evidence. Match revenue and reversals to the ledger. Warranty settlement cannot be charged twice.,Controller
+T10,Cash bridge,QUALIFY,"Use actual event and installment dates, payer, FX, bank reconciliation and tail. Reconcile source invoice to all installments before aggregation.",Controller
+T11,B6 transfer,RETAIN,Keep the historical B6 v003 to B7 v002 control. One CNY conversion and one trial charge. No admitted live transfer available for testing.,Independent Finance
+T12,Capital and cash,QUALIFY,Use strict early funding minima and separate gross and loss limits. Never pool payer cushions. A typed reference cannot validate a ladder.,Treasury
+T13,Ownership vs rights,RETAIN,"Separate subscription, distributions and exit from purchased-service cash. Eliminate transfers before attributing group value.",Corporate finance
+T14,Joint A/B and optionality,REVISE,Four-state algebra is sound. Add the six v006 sequences before combining results. Sum Both minus Neither once per chosen schedule.,Group controller
+T15,Coordinator causality,QUALIFY,"Match complexity, deadline, intervention, avoidable time and realized cash. Compare with O1 and the best simpler remedy. Apply the C2 recurrence threshold.",Sponsor and Finance
+T16,Authority,REVISE,"Join reserved acts, Q01, applicable Q11, responsible owner and independent veto. Pass negative G3 and S4 permission tests.",Secretariat and Legal
+T17,Resource efficiency,REVISE,Test signed file-specific calendars and the three unresolved duties. Normalize resource identity and reconcile displaced work before ranking.,Line managers
+T18,Risk of selection,RETAIN,"Carry open, rejected, lost and reversed records in the due cohort. Keep timing quality independent of booked savings.",Independent review

@@ -1,0 +1,7 @@
+sequence_id,state,test,net_value,ranking
+NONE,Neither,Existing operations only,UNKNOWN,WITHHELD
+A_ONLY,A,Only this file. Protect ordinary work.,UNKNOWN,WITHHELD
+B_ONLY,B,Only this file. Protect ordinary work.,UNKNOWN,WITHHELD
+A_THEN_B,AB,Finish A before B starts,UNKNOWN,WITHHELD
+B_THEN_A,AB,Finish B before A starts,UNKNOWN,WITHHELD
+JOINT,AB,Both eligible. Disjoint staff and asset intervals. Separate permissions and returns.,UNKNOWN,WITHHELD

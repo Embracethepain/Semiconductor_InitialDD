@@ -1,0 +1,29 @@
+C4 v002 conditional acceptance and D1 preparation | 22 December 2026 UTC | Confidential
+Operating data cutoff 19 December 2026. Project controls later than that date apply only to research governance.
+Original chat unavailable for messaging. Wave 12 commission fulfilled in the cloud workspace using the same scope and verified PR contents. No original-author signoff claimed.
+Main reviewed at 46fd87a9111b884e4ff215f4cbcd99ab5a3dd69f. Draft PR 27 reviewed at fe6c582c88d95167bce31fe897d3e47f3954f2c1.
+The original release v006 was checked on its dedicated clean base. Historical digests refer to that snapshot.
+C4 portfolio templates and tests have no operating authority. No controls in the B6/B7 legacy workbook were edited.
+D1 has a prepared input list only. The preflight must withhold launch until the partner records the gate and scope.
+
+PASS   36 shared files match manifest, 8 offline sources excluded, 12 schemas, 25 assignments, 11 gates
+PASS   14 slide leads, 3 integration maps, 79 unique prompt exhibits with exact line references
+PASS   Assignment and gate graph acyclic with or without C5 overlap. Sole starting ID = 00
+       One feasible order (does not grant releases)
+       00 G0 A1 B1 A2 B2 A3 B3 GA1 GB1 A4 B4a A5a B4b A5b GB2 GA2 B5 A6 B6 GA3 GB3 A7 B7 C5 C1 GC1 C2 C3 C4 GC2 D1 GD1 D2 GD2 D3
+PASS 90 synthetic checks, including all 24 prior challenges. Both scopes retain D0. No ranking or authority.
+85 admission and ownership checks. No authorized cases.
+W12-01 PASS. 271 frozen inputs, six handovers, ten deltas, all prior files unchanged.
+W12-02 PASS. 14 gates match v006, reserved acts withheld. S2 cannot earn B05.
+W12-03 PASS. Snapshot, stop and higher owner tests reproduced.
+W12-04 PASS. Six sequences, 54 comparison cells, 486 cash buckets. NONE has no new duty.
+W12-05 PASS for research design only. 240 formulas, 48 workbook outcomes, 9 Calc replays and 3 upstream exceptions held independently.
+All five findings retested. No external authority, realized value, GC2 approval or D1 release.
+PASS 1609 provisional input digests, 22 handovers, four exhibits, 14 slides. No released fingerprint.
+PASS C4 v002 package, all 50 payload files and 51 ZIP entries. Claims, sources, assumptions, decisions and issues agree.
+PASS expected negative gate test. HOLD: Tracker status BLOCKED / Missing recorded release at GC2
+No D1 work initiated. This held-state check does not authorize release.
+
+C4 archive SHA-256 9fc94afb27f92c1101af84cd1d20c47e093730a87484c104ac2b300464d515db
+D1 provisional input list SHA-256 59d0c55ec68c2240282f9e90e6b533951a506b6d0efb50f4abe2ff069771bec7
+This digest is not a launch token.

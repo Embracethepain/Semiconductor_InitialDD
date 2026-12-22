@@ -1,0 +1,27 @@
+# C4 v002 • E14.12 control checks
+
+**Research only.** The 90 synthetic checks in [the test ledger](sequence_tests.csv) all reproduced their expected results. Each PASS means the diagnostic reacted as designed. A PASS on a negative test can mean rejection. No case is approved, no individual is assigned and no value is ranked. D0 and existing ownership remain in force. PMO-031 and PMO-035 remain open.
+
+## Reproduce
+
+From the repository root, run `python3 -B 02_Research/C4/v002/MODELS/sequence_checks.py`. The [Python script](../MODELS/sequence_checks.py) uses the standard library and compares the stored results with a fresh replay. It requires no network access. The optional `--write` flag regenerates the synthetic CSV. In a project checkout it also checks the historical PMO case list when present, the v006 sequence keys and missed-freeze example, and the original C3 staffing subtotals. An isolated package contains the tests and expected results, but needs the project checkout for those additional source checks.
+
+## Interpretation for the review
+
+| Coverage | Observed result and restriction |
+|---|---|
+| C4-SEQ-001–024 | Matches all 24 prior test names in `05_Quality_Control/WAVE12_REVIEW/INTEGRATION_TESTS.csv`. IT-01 through IT-24 refer to the prior row order. Exactly two prior outcomes changed. IT-16 now produces CONFLICT for a staff alias with a trailing space. IT-22 withholds the CNY 20 subtotal when one entry uses a stale revision of the same obligation. |
+| C4-SEQ-025–033 | A07 or sponsorship cannot replace laser rights, G2, the Engineering lead or independent Quality. Q01 and applicable Q11 must be cleared in time. Commercial evaluation at S2 cannot earn B05. S4 requires signed S3 and fresh bench authority. A funded learning exception without G09 remains separate and can never confer admission. EVIDENCE_ONLY is a check on selected fields. |
+| C4-SEQ-034–042 | Report cleared S3 at day 90 and an S2 hold at day 100 where applicable. A six-month observation at day 182 on the sample calendar leaves an unexpired scope unchanged. Use six actual calendar months for a dated record. Revocation or a prior expiry controls. Test each file on a common time basis after subtracting its own downstream leads. In the example at hour 96 both A at 108 and B at 111 stop. Elapsed duration includes approval and external waits. It does not measure effort. |
+| C4-SEQ-043–048 | Charge A R09 once and exclude R10. A7-ORD-02, B7-F06 and B7-F10 require distinct proof of gross and embedded time. Unknowns hold. A fully embedded duty adds zero. One extra hour per duty raises G1 to 41 hours against 40 and S0 to 26 against 24. Both require rescoping. No pooling. |
+| C4-SEQ-049–065 | Distinguish neither, A only, B only, A then B, B then A and genuine concurrency. The JOINT example overlaps hours 2–4 using separate people, backups and facilities. Existing duties and C5 conflicts block. A reversed serial order fails. A serial schedule labeled JOINT needs reclassification. A repaired conflict requires fresh entry. SLOTS_ONLY conveys no staffing right. |
+| C4-SEQ-066–087 | Two installments of CNY 8 each tie to one source invoice of CNY 16. Two distinct uncharged displacement flows of CNY 2 each bring the illustrative residual deduction to CNY 20. Missing or repeated installments, duplicate invoices or events, invalid allocation weights, intragroup cash and prior charges withhold the subtotal. Different obligations can have different signed current revisions. None means unavailable, never zero. |
+| C4-SEQ-088–090 | Six sequences × DN/REF/UP × SQ/ALT/INIT produce 54 disjoint keys. The same test arithmetic is replayed separately in each. Never sum their amounts. A missing schedule produces no amount. For a common calendar and shock, values of 100, 110, 115 and 120 for neither, A, B and both imply a combined benefit of 20 and an interaction of −5. The interaction explains the gap from 25 and earns no further credit. |
+
+## Evidence boundary
+
+These are synthetic controls for C4-CLM-007–010, C4-ASM-001–007 and T07–08 / T14–17, using `04_Financial_Models/Controls_v006/HANDOVER.md`, its templates, `05_Quality_Control/Partner_Release_v006/E14.8_gates_v002.csv` and `E14.8_data_v002.csv`. The diagnostic leaves all upstream files intact.
+
+Use authoritative staff and facility tokens after resolving synonyms. The script canonicalizes Unicode compatibility variants, case and edge whitespace, and rejects malformed tokens. Only exact, controlled identifiers can establish identity. Resolve the effective revision for each economic obligation as of the signed comparison before calling the tests. Validate all source schedules, permissions, dates, backup coverage, cost ownership and displaced work independently. This script cannot authenticate signatures or establish completeness. The snapshot test assumes P04 disposition and P07 handback are independently applied.
+
+The cash function checks one complete frozen schedule of residual deductions at a time, already translated once to CNY. Reconcile invoices to exact events, installments, dates, owners and payers. Record any separately evidenced adaptation under a distinct event. Preserve the existing plan, all downside exposure and nonoverlapping later obligations. Do not equate this subtotal with enterprise cash, funding capacity or a realized benefit. A separate underwriting assessment must compare both feasible alternatives and test liquidity, caps and losses before any release decision.

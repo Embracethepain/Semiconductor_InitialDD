@@ -1,0 +1,49 @@
+﻿test,case_B23,funding_B24,decision_B25,plan_PV,alt_PV,lower,upper,SQ_ceiling,accepted_delta,arithmetic,technical,observations,authority,credit,expected,result
+Blank,Hold,Unknown,Hold,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Hold,Hold,Withheld,Withheld,Hold,PASS
+Synthetic positive,Matched inputs,In bounds,Diagnostic only,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Test only,Unverified,Withheld,Withheld,Diagnostic only,PASS
+PV tie,Matched inputs,In bounds,Stop,0.0031783292036743887,0,30,60,40,5,Nonpositive,Test only,Unverified,Withheld,Withheld,Stop,PASS
+Early zero,Matched inputs,Stop,Stop,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Test only,Unverified,Withheld,Withheld,Stop,PASS
+Missing cash,Matched inputs,In bounds,Hold,Unknown,Unknown,30,60,40,5,Unknown,Test only,Unverified,Withheld,Withheld,Hold,PASS
+Late outflow,Matched inputs,In bounds,Stop,-0.001196372106139463,-0.004374701309813852,30,60,40,5,Nonpositive,Test only,Unverified,Withheld,Withheld,Stop,PASS
+Loss cap,Matched inputs,Stop,Stop,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Test only,Unverified,Withheld,Withheld,Stop,PASS
+Gross cap,Matched inputs,Stop,Stop,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Test only,Unverified,Withheld,Withheld,Stop,PASS
+Negative cost,Matched inputs,In bounds,Hold,Unknown,Unknown,30,60,40,5,Unknown,Test only,Unverified,Withheld,Withheld,Hold,PASS
+Unknown evidence,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Monthly negative,Matched inputs,Stop,Stop,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Test only,Unverified,Withheld,Withheld,Stop,PASS
+Tail negative,Matched inputs,Stop,Stop,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Test only,Unverified,Withheld,Withheld,Stop,PASS
+Missing literal,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+No admission,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Same plan,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Loss above gross within cap,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+A above delivered ceiling,Matched inputs,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,Unknown,Positive,Test only,Hold,Withheld,Withheld,Hold,PASS
+A fractional BOM,Matched inputs,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,Unknown,Unknown,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+A inverted range,Matched inputs,In bounds,Hold,0.006472911504592985,0.0032945823009185964,Unknown,Unknown,40,5,Positive,Hold,Delta only,Withheld,Withheld,Hold,PASS
+A absent units,Matched inputs,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,Unknown,Positive,Test only,Hold,Withheld,Withheld,Hold,PASS
+A measured test,Matched inputs,In bounds,Diagnostic only,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Test only,Delta only,Withheld,Withheld,Diagnostic only,PASS
+A missing alternative,Matched inputs,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Test only,Hold,Withheld,Withheld,Hold,PASS
+A no residual,Matched inputs,In bounds,Hold,0.006472911504592985,0.0032945823009185964,0,60,40,5,Positive,Hold,Delta only,Withheld,Withheld,Hold,PASS
+A unmeasured cover,Matched inputs,In bounds,Hold,0.006472911504592985,0.0032945823009185964,Unknown,Unknown,40,5,Positive,Hold,Delta only,Withheld,Withheld,Hold,PASS
+A fractional accepted,Matched inputs,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,Unknown,Positive,Test only,Hold,Withheld,Withheld,Hold,PASS
+A invalid cover,Matched inputs,In bounds,Hold,0.006472911504592985,0.0032945823009185964,Unknown,Unknown,40,5,Positive,Hold,Delta only,Withheld,Withheld,Hold,PASS
+Mismatch row 5,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Mismatch row 8,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Mismatch row 9,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Mismatch row 10,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Mismatch row 11,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Mismatch row 12,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Mismatch row 29,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Mismatch row 30,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Mismatch row 31,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Mismatch row 32,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Mismatch row 33,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Mismatch row 34,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Mismatch row 35,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Matched placeholder,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Invalid approval,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Blank record,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Mismatched initiative,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Baseline masquerading as ALT,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Mapping absent,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Stale version,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Forbidden identity,Hold,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Hold,Hold,Withheld,Withheld,Hold,PASS
+Stress cannot qualify,Matched inputs,In bounds,Hold,0.006472911504592985,0.0032945823009185964,30,60,40,5,Positive,Test only,Delta only,Withheld,Withheld,Hold,PASS

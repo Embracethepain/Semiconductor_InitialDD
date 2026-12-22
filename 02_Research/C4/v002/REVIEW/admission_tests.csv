@@ -1,0 +1,86 @@
+﻿test,evidence,observed,expected,result,authority
+B4a-OPP-001,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-002,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-003,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-005,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-006,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-007,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-008,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-009,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-010,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-011,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-012,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-013,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-014,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-015,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-016,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-017,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-018,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-019,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-020,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-021,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-022,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-023,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-024,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-025,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-026,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-027,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-028,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-029,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-030,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-031,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-032,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-033,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-034,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-035,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-036,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-037,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-038,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-039,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-040,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-041,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-042,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-043,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-044,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-045,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+B4a-OPP-046,"Frozen screen, no G09",HOLD,HOLD,PASS,WITHHELD
+Synthetic complete package,Synthetic,CHECKED FOR REVIEW ONLY,CHECKED FOR REVIEW ONLY,PASS,WITHHELD
+Mismatch parent,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Mismatch revision,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Mismatch scenario,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Mismatch path,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Mismatch sequence,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Mismatch product,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Mismatch site,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Mismatch payer,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Mismatch comparator,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Mismatch funding,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Mismatch admission,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Mismatch mapping,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Mismatch protocol,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Mismatch index,Synthetic,HOLD,HOLD,PASS,WITHHELD
+missingLiteral,Synthetic,HOLD,HOLD,PASS,WITHHELD
+negativeAdmissionLiteral,Synthetic,HOLD,HOLD,PASS,WITHHELD
+missingEquivalenceLiteral,Synthetic,HOLD,HOLD,PASS,WITHHELD
+prefixedUnknown,Synthetic,HOLD,HOLD,PASS,WITHHELD
+missingKey,Synthetic,HOLD,HOLD,PASS,WITHHELD
+badSequence,Synthetic,HOLD,HOLD,PASS,WITHHELD
+matchedPlan,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Broken custodian_checked,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Broken current_revision,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Broken signed,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Broken G01_to_G08,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Broken independent_G09,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Broken mapping_verified,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Broken technical_release,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Broken funding_checked,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Broken revoked,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Duplicate active record,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Expired,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Single repeat,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Alias counted twice,Synthetic,HOLD,HOLD,PASS,WITHHELD
+No measured loss,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Alternative works,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Parity,Synthetic,HOLD,HOLD,PASS,WITHHELD
+Two recurring chains,Synthetic,RECONSIDER ONLY,RECONSIDER ONLY,PASS,WITHHELD
+Binding equivalent,Synthetic,RECONSIDER ONLY,RECONSIDER ONLY,PASS,WITHHELD

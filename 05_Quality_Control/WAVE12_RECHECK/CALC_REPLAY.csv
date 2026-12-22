@@ -1,0 +1,10 @@
+﻿test,formulas,value_differences,expected,decision,operating_authority,realized_credit
+A above delivered ceiling,240,0,Hold,Hold,Withheld,Withheld
+A fractional BOM,240,0,Hold,Hold,Withheld,Withheld
+A measured test,240,0,Diagnostic only,Diagnostic only,Withheld,Withheld
+Blank,240,0,Hold,Hold,Withheld,Withheld
+Early zero,240,0,Stop,Stop,Withheld,Withheld
+Matched placeholder,240,0,Hold,Hold,Withheld,Withheld
+No admission,240,0,Hold,Hold,Withheld,Withheld
+PV tie,240,0,Stop,Stop,Withheld,Withheld
+Synthetic positive,240,0,Diagnostic only,Diagnostic only,Withheld,Withheld

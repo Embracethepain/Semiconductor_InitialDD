@@ -1,0 +1,25 @@
+﻿test,observed,interpretation
+G3 missing G2,HOLD,Synthetic diagnostic only
+G3 missing laser_rights,HOLD,Synthetic diagnostic only
+G3 missing quality,HOLD,Synthetic diagnostic only
+G3 all selected conditions,EVIDENCE_ONLY,Synthetic diagnostic only
+S4 missing S3,HOLD,Synthetic diagnostic only
+S4 missing new_bench_authority,HOLD,Synthetic diagnostic only
+S4 missing G09,HOLD,Synthetic diagnostic only
+S4 all selected conditions,EVIDENCE_ONLY,Synthetic diagnostic only
+S4 learning without G09,SEPARATE_LEARNING_REVIEW,Synthetic diagnostic only
+"A/B finish hours (108, 111) vs 96",STOP_LATE|STOP_LATE,Separate clocks. Unknown holds. No averaging.
+"A/B finish hours (108, 90) vs 96",STOP_LATE|TIME_ONLY,Separate clocks. Unknown holds. No averaging.
+"A/B finish hours (90, 111) vs 96",TIME_ONLY|STOP_LATE,Separate clocks. Unknown holds. No averaging.
+"A/B finish hours (90, 90) vs 96",TIME_ONLY|TIME_ONLY,Separate clocks. Unknown holds. No averaging.
+"A/B finish hours (90, None) vs 96",TIME_ONLY|HOLD_UNKNOWN,Separate clocks. Unknown holds. No averaging.
+Staff key 'CTRL' vs CTRL,CONFLICT,Same person in two overlapping slots.
+Staff key 'CTRL ' vs CTRL,SLOTS_ONLY,Require canonical IDs before checking calendars.
+JOINT clean,20,Two hypothetical entries of CNY 8 each plus CNY 2 displacement each. None means withheld.
+JOINT duplicate invoice,None,Two hypothetical entries of CNY 8 each plus CNY 2 displacement each. None means withheld.
+JOINT duplicate event,None,Two hypothetical entries of CNY 8 each plus CNY 2 displacement each. None means withheld.
+JOINT duplicate displaced cash,None,Two hypothetical entries of CNY 8 each plus CNY 2 displacement each. None means withheld.
+JOINT weights 90 percent,None,Two hypothetical entries of CNY 8 each plus CNY 2 displacement each. None means withheld.
+JOINT different revision,20,Requires an external version manifest. A mixed revision subtotal cannot certify common scope.
+G1 with 1 extra hour on each unresolved duty,41,Exceeds separate design ceiling of 40 hours. No authorized staff time.
+S0 with 1 extra hour on each unresolved duty,26,Exceeds separate design ceiling of 24 hours. No authorized staff time.

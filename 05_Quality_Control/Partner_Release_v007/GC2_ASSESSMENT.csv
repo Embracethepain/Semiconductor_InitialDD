@@ -1,0 +1,8 @@
+﻿control,state,evidence,limit
+Ownership,DESIGN RECONCILED,"GC1-D01, C2 v005 and C4-D02",O1 through existing functions. D0. No role or reporting change.
+Execution and rights,DESIGN RECONCILED,C2 v005 and C3 v006 G1–G7 and S0–S6,Q01 and applicable Q11. Preserve independent vetoes. No operating authority.
+Capacity and cost,UNVERIFIED,"PMO-035, C3-Hours and E14.9",No assigned hours. Keep 40 and 24 hours separate. No portfolio ranking.
+Funding,UNVERIFIED,PMO-031 and E14.12 T12,Unverified payer capacity or advance value precludes live underwriting.
+KPI attribution,DESIGN RECONCILED,C4 v002 E14.10–12 and PMO-052,Separate admission and arithmetic. Exclude unsupported claims and repeat credits.
+Review and exit,DESIGN RECONCILED,C3 v006 P04–P07 and C4 v002 E14.11,No automatic horizon event. Review first binding stop independently.
+GC2,RECOMMEND RESEARCH ONLY,All 22 accepted inputs in D1_SCOPE.csv,"Partner approval pending. No D1 launch, implementation or GD1 decision."

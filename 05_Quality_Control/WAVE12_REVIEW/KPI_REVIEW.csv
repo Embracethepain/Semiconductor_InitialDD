@@ -1,0 +1,42 @@
+﻿metric,measure,declared_stage,gates_citing_metric,proposed_owner,baseline,requirement_before_use,claim_ids
+C4-A01,Latest safe start,G1,G1|G2,Procurement,Unknown,Use the first binding deadline less each lead. Date observations cannot extend it.,C4-CLM-003|C4-CLM-007
+C4-A02,Residual shortage interval,G1,G1,Planning,Unknown,Join the 22 A7 controls. Hold on missing rank or unit and on L = 0 below U. U = 0 ends volume.,C4-CLM-003|C4-CLM-007
+C4-A03,Incremental enforceable allocation,G2–G6,G2|G5,Procurement with Legal,Unknown,"Check priority, remedy and enforceability per grade. No allocation credit at inquiry.",C4-CLM-003|C4-CLM-007
+C4-A04,Qualification and availability,G3–G6,G3|G6,Quality,Unknown,G3 Engineering coordinates after G2. Quality signs independently. Passing tests alone cannot release.,C4-CLM-003|C4-CLM-007
+C4-A05,Delivered customer-qualified supply,G6–G7,G6,Site Quality,Unknown,"Count accepted lots only after actual site and customer clearance, net of returns.",C4-CLM-003|C4-CLM-007
+C4-A06,Effective supply and residual after action,G6–G7,G1|G3|G6,Operations,Unknown,Require integer validated BOM and joint serial allocation. Reject excess actuals and missing constraints.,C4-CLM-003|C4-CLM-007
+C4-A07,Expected contribution at risk,G4–G7,G4,Risk lead,Unknown,Keep probability-weighted protection outside realized cash. Use scenarios if probabilities lack support.,C4-CLM-003|C4-CLM-007
+C4-A08,Realized component savings,G7,G7,Cost controller,Unknown,"Match paid common pieces, net fees and exclude savings already in margins.",C4-CLM-003|C4-CLM-007
+C4-A09,Contribution on protected shipments,G7,G7,Account controller,Unknown,Reconcile incremental accepted sales after bottlenecks and catch-up. Do not book the protected estimate.,C4-CLM-003|C4-CLM-007
+C4-A10,Implementation variance,G3–G7,G3|G7,Program finance,Unknown,No approved budget exists. Label variance unavailable until a signed stage baseline exists.,C4-CLM-003|C4-CLM-007
+C4-A11,Attributable collections,G7,G7,Treasury,Unknown,Tie to bank and credit adjustments. Distinguish delayed proceeds from permanent loss.,C4-CLM-003|C4-CLM-007
+C4-B01,Research screens,S0,S0,Sales operations,45 screens / 38 conditional / 7 excluded,Research inventory only. Reconcile 46 projects to 45 decisions including 38 conditional and 7 excluded.,C4-CLM-004|C4-CLM-008
+C4-B02,Independently addressable purchase,S0–S2,S0|S1,Account director,Unknown,S0 can test overlap of 019 and 017 only. Deduct M0 and all channel aliases before any credit.,C4-CLM-004|C4-CLM-008
+C4-B03,Commercially qualified,S1–S2,S1|S2,Sales director,Unknown,At S2 measure commercial evidence only. A buyer interest record requires contact authority.,C4-CLM-004|C4-CLM-008
+C4-B04,Technically feasible,S3,S3,Coherent engineering,Unknown,"S3 needs S2 evidence and permitted planning. Check both endpoints, firmware and capacity. No sample.",C4-CLM-004|C4-CLM-008
+C4-B05,Qualified pipeline and underwriting admission,S3–S5,S2|S5,Commercial controller,0 G09 in reviewed set. Pipeline unknown,"Remove S2 achievement. Require B03, B04 and G01–08 on one revision. Separate G09 for live reliance.",C4-CLM-004|C4-CLM-008
+C4-B06,Critical path slack,S3–S4,S3,Quality,Unknown,Use first binding deadline less leads and permitted retests. Reject missed windows on each file.,C4-CLM-004|C4-CLM-008
+C4-B07,Approved pilot,S4,S4,Lab lead,Unknown,S4 needs signed S3 and fresh permissions. Separate funded learning exception from live G09.,C4-CLM-004|C4-CLM-008
+C4-B08,Customer qualification,S4,S4,Qualification lead,Unknown,Require full signed protocol and customer release. Failed tests and resets remain in denominator.,C4-CLM-004|C4-CLM-008
+C4-B09,Design-in,S4–S5,S4,Product manager,Unknown,Verify unique nomination and exact BOM. No volume or revenue inferred.,C4-CLM-004|C4-CLM-008
+C4-B10,Binding order,S5,S5,Order desk,Unknown,"Deduct cancellations, options and duplicate channel releases by obligation.",C4-CLM-004|C4-CLM-008
+C4-B11,Production and acceptance,S5,S5,Operations,Unknown,"Separate dispatched, accepted and returned serials. Count one economic decision once.",C4-CLM-004|C4-CLM-008
+C4-B12,Recognized incremental revenue,S5,S5,Controller,Unknown,Use contractual control transfer and the revenue journal. No inference from shipping or collection alone.,C4-CLM-004|C4-CLM-008
+C4-B13,Net cash collected,S5,S5,Treasury,Unknown,Reconcile cleared receipts to invoices and installments. Preserve credits and disputed items.,C4-CLM-004|C4-CLM-008
+C4-B14,Incremental contribution,S5–S6,S5,Business controller,Unknown,"Net displacement, support and returns once. Common orders earn only the margin difference.",C4-CLM-004|C4-CLM-008
+C4-B15,Acquisition and qualification burden,S0–S6,S4,Commercial finance,Unknown,Include failed cohorts and verify B6 v003 to B7 v002. Expense trial and retained presales once.,C4-CLM-004|C4-CLM-008
+C4-B16,Support and warranty burden,S5–S6,S6,Service lead,Unknown,Tie warranty estimate to actual claims. Do not charge provision and settlement twice.,C4-CLM-004|C4-CLM-008
+C4-B17,Replication,S6,S6,Unit GM,Unknown,Check collected profitable first lot and independent release. Apply separate higher C2 test for a new owner.,C4-CLM-004|C4-CLM-008
+C4-F01,Cash advantage,Before commitment and renewal,G4|G5|S3|S6,Finance,Unknown,"Use two full paths in each legal sequence, net of displacement and nonoverlapping later tails.",C4-CLM-006|C4-CLM-009
+C4-F02,Maximum independent payment,Pre-fee,G4|S3,Controller,Unknown,Separate payment only once. Zero or negative headroom blocks the spend case.,C4-CLM-006|C4-CLM-009
+C4-F03,Funding exposure,All funded stages,G4|G5|S4,Treasury,Unknown,Test commitments and full failure loss separately per entity. Neither is net PV.,C4-CLM-006|C4-CLM-009
+C4-F04,Minimum downside liquidity,All funded stages,G4|G5|S4,Treasury,Unknown,Require positive post-floor opening and weeks 1–13. Months 1–61 and tail must stay nonnegative.,C4-CLM-006|C4-CLM-009
+C4-F05,Incremental cash realized to date,Performance,G7|S6,Group controller,Unknown,"Only matched actuals, after reversals. Allocate one event once and keep disputed amounts out.",C4-CLM-006|C4-CLM-009
+C4-F06,Return per unit at risk,Approval and renewal,Cross-cutting,Finance,Unknown,Show denominator unavailable at zero risk capital. No efficiency ranking without both funded comparisons.,C4-CLM-006|C4-CLM-009
+C4-C01,Decision-ready files,Intake and disposition,Cross-cutting,Secretariat,Unknown,"Include due, overdue, rejected, transferred and reopened cases. Independent reviewer checks completeness.",C4-CLM-002|C4-CLM-010
+C4-C02,Resolved critical risks,Hypothesis review,Cross-cutting,Independent risk reviewer,Unknown,Pre-register decisive hypotheses. Number closed is not a benefit or quota.,C4-CLM-002|C4-CLM-010
+C4-C03,Evidence-backed progression,Stage review,Cross-cutting,Functional lead,Unknown,"Retain hold, expiry and reversal cohorts. No cumulative stage-count credit.",C4-CLM-002|C4-CLM-010
+C4-C04,Time to a meaningful disposition,Decision clock,Cross-cutting,Secretariat,Unknown,"Split ready time, controllable work, external wait, approvals and overdue cases. Keep each deadline separate.",C4-CLM-002|C4-CLM-010
+C4-C05,Use of scarce resources,Resources,S0,Functional managers,Unknown,"Join signed calendars, obligations, backup, C5 overlap and unpriced duties. Separate 40/24 hour caps.",C4-CLM-002|C4-CLM-010
+C4-C06,Cash attributable to coordination,Ownership review,Cross-cutting,Independent controller,Unknown,"Test incremental intervention versus O1 and best lighter remedy, with independent Finance review.",C4-CLM-002|C4-CLM-010
+C4-C07,Ownership gap after remedies,Review and transfer,S6,Executive sponsor,Unknown,Require P07 evidence and owner acceptance. A repeat alone cannot justify a role or direct reporting.,C4-CLM-002|C4-CLM-010

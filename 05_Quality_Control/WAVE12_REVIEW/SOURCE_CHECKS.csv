@@ -1,0 +1,30 @@
+﻿source_id,check,location,sha256,review
+C4-SRC-01,PROJECT,05_Quality_Control/TASK_TRACKER.csv,e699a9db48cb90045d504701dd10cdc731ad6ac15ce8ac30b4701419c4b7ef4a,CHANGED vs original snapshot. Apply the v006 control record.
+C4-SRC-02,PROJECT,03_Registers/DECISION_REGISTER.csv,d9ae1716e0c4670a36e4f0320b22c6c2dccd30c187848e057dcf0ea0c56aefac,CHANGED vs original snapshot. Apply the v006 control record.
+C4-SRC-03,PROJECT,04_Financial_Models/MODEL_DICTIONARY.md,5fe33b390b74db80338a551e3a163a32fa8480ba22fd9bd20e2609655b5d728a,UNCHANGED vs original snapshot. Subject to subsequent release limits.
+C4-SRC-04,PROJECT,02_Research/A6/v001/HANDOVER.md,cd65005eb0674c1bab4a635f00313b520a8e524c3e6f1a395b0f9b10f6ebdd45,UNCHANGED vs original snapshot. Subject to subsequent release limits.
+C4-SRC-05,PROJECT,02_Research/A7/v001/HANDOVER.md,b4b4e5c1f62780652926963501136c6639c7d7ab5ce2ee640d79da196bdd8eb9,UNCHANGED vs original snapshot. Subject to subsequent release limits.
+C4-SRC-06,PROJECT,04_Financial_Models/Controls_v003/HANDOVER.md,49b1aabd67a88b9c51054b550553522e4930e89cb8ed9b0472372b3f79316b1a,UNCHANGED vs original snapshot. Subject to subsequent release limits.
+C4-SRC-07,PROJECT,05_Quality_Control/Partner_Release_v003/GB2_POPULATION.csv,dcfa2865dfcf6e06507c1089a42b9d799b6712c738908ac7516426a2cffe8c3f,UNCHANGED vs original snapshot. Subject to subsequent release limits.
+C4-SRC-08,PROJECT,02_Research/B6/v001/HANDOVER.md,4e4efcffc4a80abd78aed00f00d26fc3af4b04de731c0ea8dd0105cef9c2159f,UNCHANGED vs original snapshot. Subject to subsequent release limits.
+C4-SRC-09,PROJECT,02_Research/B7/v001/HANDOVER.md,65f600a90b151e0f7a2793eb72e563d66519d05544d8a7cff09bc954612efdf7,UNCHANGED vs original snapshot. Subject to subsequent release limits.
+C4-SRC-10,PROJECT,02_Research/C1/v001/HANDOVER.md,8c134d85c6225c5eb939e1ba2f569321c7d9ec37a96bd0d9693b384c8c8bb77a,UNCHANGED vs original snapshot. Subject to subsequent release limits.
+C4-SRC-11,PROJECT,05_Quality_Control/Partner_Release_v004/README.md,74895c4f05127678b9468cfdd74f2eaa14d8a801c3b366ca150d275aefeba9c4,UNCHANGED vs original snapshot. Subject to subsequent release limits.
+C4-SRC-12,PROJECT,05_Quality_Control/Partner_Release_v003/README.md,8b8693933f66e601d026cdfe65fd193e778fa644c17ab5f90202ad10727c382c,UNCHANGED vs original snapshot. Subject to subsequent release limits.
+C4-SRC-13,PROJECT,03_Registers/MODEL_REGISTER.csv,bd54216eb0b231c6c92ff3b58fdecc5a7ca6c0cf942e443c8c240ce5571e0d6c,CHANGED vs original snapshot. Apply the v006 control record.
+C4-SRC-14,PROJECT,03_Registers/ISSUE_REGISTER.csv,424de7c16bf9402dd00e9d823d3045691774fac2c67aca702b2f7af3f72c02e0,CHANGED vs original snapshot. Apply the v006 control record.
+C4-SRC-15,PROJECT,02_Research/A6/v002/HANDOVER.md,7aef0e7bd82dc97e3530e3139f40d904d9cf7ff93742e85df015e149d6f219a7,UNCHANGED vs original snapshot. Subject to subsequent release limits.
+C4-SRC-16,PROJECT,02_Research/C4/v001/REVIEW/controls/README.md,27e910b0a9970bb5331a5ac588da63c3bbc30d02a0552ca6003216f0a95f5834,"Submission workpaper, derivative only."
+C4-SRC-17,PROJECT,02_Research/B4b/v001/EXHIBITS/E9.5_spec.md,0487242ea51d5871231449c28aa672c998ddf78968dc8468b8ac3aa2c79c5812,UNCHANGED vs original snapshot. Subject to subsequent release limits.
+A2-SRC-001,C4-PUB-001,p.12 §3 销售模式,0290f380253dde79613d43a1c6203674ae36cb89f849f063668ccde9a8789b5e,"Direct and agency channels, supplier then product-code approval. No named design-in."
+A2-SRC-001,C4-PUB-002,pp.131–132 §37 收入 (a)(i),0290f380253dde79613d43a1c6203674ae36cb89f849f063668ccde9a8789b5e,Control-transfer indicators and warranty policy. Journal entries require actual contract facts.
+S081,C4-PUB-003,p.12 §3 销售模式 and pp.89–90 §37 收入 (a)(i),e0ecd7c365c65e90b1fa4b4616ba3f4649449d64451e0ba0b1b78ba9ce3170bf,Same policy and two-year optical warranty. No evidence of collections.
+S081,C4-PUB-004,p.24 供应链体系不断优化 and product development paragraph,e0ecd7c365c65e90b1fa4b4616ba3f4649449d64451e0ba0b1b78ba9ce3170bf,Advance capacity measures and LR2 demonstration. No quantity of unencumbered sets.
+H82,C4-PUB-005,"pp.37 and 40, Risk factors (PDF 46 and 49)",ae233a173d2cf06a949013589191dabe5028036b9e793e0da061ddfaf670437e,Customer commitment and supplier allocation risks. No specific loss.
+H82,C4-PUB-006,pp.172 and 229 (PDF 181 and 238),ae233a173d2cf06a949013589191dabe5028036b9e793e0da061ddfaf670437e,"400G production, coherent-lite demonstration and qualification effort. No new buyer."
+H82,C4-PUB-007,"pp.181–182 Sales, marketing and distribution (PDF 190–191)",ae233a173d2cf06a949013589191dabe5028036b9e793e0da061ddfaf670437e,Direct and distributor terms differ. Check the actual cancellation and return terms.
+H82,C4-PUB-008,"Appendix I pp.I-29–I-30 Note 5(c),(f) (PDF 364–365)",ae233a173d2cf06a949013589191dabe5028036b9e793e0da061ddfaf670437e,Delivery geography and recognition policy. No buyer authority or proof of collection.
+H45,C4-PUB-009,p.14 Management Discussion and Analysis (PDF 15),227d0aa6e49a9e4ccd485ef03a4d344d0a5630014bc24baa655f41d6a8470760,Consistent with S081. Count the issuer event once. No incremental sale.
+H45,C4-PUB-010,p.15 Future Outlook (PDF 16),227d0aa6e49a9e4ccd485ef03a4d344d0a5630014bc24baa655f41d6a8470760,Operating principles only. No baseline for time saved.
+H45,C4-PUB-011,p.56 Note 3(c) (PDF 57),227d0aa6e49a9e4ccd485ef03a4d344d0a5630014bc24baa655f41d6a8470760,Delivery geography cannot identify the purchasing decision.
+H45,C4-PUB-012,p.66 Note 13(a) (PDF 67),227d0aa6e49a9e4ccd485ef03a4d344d0a5630014bc24baa655f41d6a8470760,Mixed long-term asset categories do not establish specific enforceable capacity or liquid cash.

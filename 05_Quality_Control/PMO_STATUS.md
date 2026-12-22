@@ -1,10 +1,10 @@
 # PMO — InnoLight Research Manager
 
-**21 December 2026 · Confidential · GC1 retained · C3 conditionally accepted · C4 ready for research**
+**22 December 2026 · Confidential · C4 v002 conditionally accepted · GC2 pending · D1 prepared and held**
 
-[Current partner record](Partner_Release_v006/README.md) · [C4 launch](Partner_Release_v006/LAUNCH.md) · [Approvals](Partner_Release_v006/APPROVALS.csv) · [Tracker](TASK_TRACKER.csv) · [Gate log](GATE_LOG.csv)
+[Current PMO record](Partner_Release_v007/README.md) · [C4 re-review](WAVE12_RECHECK/REVIEW.md) · [GC2 assessment](Partner_Release_v007/GC2_ASSESSMENT.csv) · [D1 preparation](LAUNCH_D1_v001.md) · [Tracker](TASK_TRACKER.csv) · [Gates](GATE_LOG.csv)
 
-**C3 v001 is accepted conditionally.** [Release v006](Partner_Release_v006/README.md) supersedes pending language in the [Wave 11 review](WAVE11_REVIEW/REVIEW.md). C4-SCOPE-01 releases [six inputs](Partner_Release_v006/C4_SCOPE.csv) for measurement and attribution research. Use [corrected gates](Partner_Release_v006/E14.8_gates_v002.csv), [reporting horizons](Partner_Release_v006/E14.8_data_v002.csv) and [controlled models](../04_Financial_Models/Controls_v006/HANDOVER.md). D0 remains in force. GC2 awaits C4 review.
+**C4 v002 is conditionally accepted for measurement design.** The five Wave 12 findings passed targeted testing. Use 17 scoped entries, including one unknown. Exclude C4-CLM-014. Keep C3 v001 under v006 and C2 v001 under v005. Retain O1 and D0. PMO-031 and PMO-035 remain open. PMO-052 prevents a legacy Ready or Review message from standing in for signed G09 and equivalent-product evidence. No operating authority or financial credit.
 
 **C2 remains conditional.** [v005](Partner_Release_v005/README.md) governs hours, routes and separate powers. No signed staffing, authority or superior economics have been demonstrated. PMO-035 stays open.
 
@@ -20,13 +20,13 @@ Use [B6 v003 with B7 v002](../04_Financial_Models/Controls_v003/B6_v003_B7_v002.
 
 | Control | Result | Implication |
 | --- | --- | --- |
-| Assignment queue | 21 conditionally accepted, 1 ready and 3 blocked | C4 alone is ready. GC2, GD1 and GD2 await future deliverables. |
+| Assignment queue | 22 conditionally accepted and 3 blocked | GC2 decision pending. D1 prepared without release. D2 and D3 blocked. |
 | Source pack | 6 issuer PDFs in Git, 7 research PDFs and 1 proposal offline, 4 public notices local | Original 14 inventory entries plus [four checked B2 notices](WAVE2_REVIEW/FEDERAL_REGISTER.csv). |
 | Scope and ownership | 25 v2.0 prompts, 14 slide leads, 79 unique exhibit requirements | All IDs map to the plan. No material conflict requiring a change to 00. |
 | Dependencies | 25 assignments and 11 gates, no cycles | Both paths for conditional B1/B2 input to C5 pass. All 11 preliminary handover rows reconciled by PMO. |
-| Publication | Eight formal registers, 24 open issues and 17 closed | Current decision extracts are indexed separately. Review-only claims retain the original qualifications. |
+| Publication | 25 open and 27 closed issues | v007 is a local cloud record. Both GitHub repositories reported public visibility. Review distribution rights before publication. |
 
-**Next step.** Run C4 only in a fresh thread for E14.10–12. Return to PMO before GC2 and D1. No implementation, appointment or C5 activation follows.
+**Next decision.** Consider GC2 for a research-only release of the 22 scoped inputs to D1. No D1 launch, business action, role, access, funding or approval is implied by preparation.
 
 ## What was checked
 
@@ -61,7 +61,7 @@ Additional reconciliations preserve the prompts. The README’s abbreviated C se
 | Baseline | 00 → G0 | Approve the fact book, forward baseline, competing commitments, 2027–2031 planning window, scenario and financial dictionary, and unknowns. |
 | Laser control | A1 → A2 → A3 → GA1 (skipped for A4) → A4 → A5a → A5b → GA2 → A6 → GA3 → A7 | Revisit A4 at GA2 and A4/A5b at GA3. Stop or narrow where exposure, rights or economics fail. |
 | Commercial | B1 → B2 → B3 → GB1 → B4a → B4b → GB2 → B5 → B6 → GB3 → B7 | B3 informs B2 later. Revisit B2/B3 at GB2 and B2/B3/B4b/B5 at GB3. GB2 alone cannot release B6 without B5. |
-| Ownership | A7 and B7 → C1 → GC1 → C2 → C3 → C4 → GC2 | C4 uses A6/A7, B6/B7, C2/C3 and released registers. C2 remains provisional through GC2 and D1. |
+| Ownership | A7 and B7 → C1 → GC1 → C2 → C3 → C4 → GC2 | C4 uses A6/A7, B6/B7, C2/C3 and released registers. C2, C3 and C4 are conditionally accepted for design only. GC2 remains pending. |
 | Optionality | 00, A1–A4 and A7 → C5 | Add B1/B2 only for demonstrated overlap. C5 conditionally accepted for monitoring only. |
 | Integration | All 22 substantive dispositions → D1 → GD1 → fresh D2 → GD2 → D3 | Owners and D1 repair material findings before GD2 release. D3 cannot resolve disputes. Franz separately approves final publication. |
 
@@ -69,7 +69,7 @@ The tracker lists direct handovers and entry gates. All tasks inherit released 0
 
 ## Workspace and tools
 
-- The authoritative shared revision is `Embracethepain/InnoLight_InitialDD` on `main`. See the [GitHub workflow](THREAD_WORKFLOW.md). The empty `05_Quality Control` folder was renamed to `05_Quality_Control`. All 25 exact ID directories and both source subfolders exist. Version folders start with v001 on launch. Legacy `research/` and existing backups were left untouched.
+- GitHub main in Embracethepain/Semiconductor_InitialDD is the shared record. The current v007 files are local to the cloud workspace. New tasks must first obtain and verify the accepted version and the gate decision. See the [thread workflow](THREAD_WORKFLOW.md).
 - Each cloud task has its own files. The PMO name identifies this management thread and this durable record. The interface did not expose a thread rename control. Specialist thread names in the tracker are planned names. Separate thread files may require explicit transfer. Verify file visibility when opening each fresh thread.
 - Workspace-write permissions, temporary CSV round-trips and deterministic decimal checks passed in all 25 assignment directories. Codex CLI exposes model selection and optional search. Active reasoning effort and native live search could not be verified here. Use high effort where offered. Do not assume separate sessions share tools or files.
 - Public access tests used only generic pages. English [HKEX title search](https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=en) and Chinese [CNINFO](https://www.cninfo.com.cn/new/index) returned HTTP 200. The [SZSE notices index](https://www.szse.cn/disclosure/listed/notice/index.html) returned HTTP 503. These tests establish portal access only. This initialization test preceded the original-source checks in the integrated review.

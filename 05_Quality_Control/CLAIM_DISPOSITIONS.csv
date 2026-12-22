@@ -919,3 +919,21 @@ C3,v001,C3-CLM-021,ACCEPTED_CONDITIONAL,GAP ONLY. Do not rank opportunities. D1 
 C3,v001,C3-CLM-022,ACCEPTED_CONDITIONAL,BOUNDED USE. Incumbency and channel evidence only. No open purchase or alternative supplier access established.,02_Research/C3/v001/CLAIMS.csv
 C3,v001,C3-CLM-023,ACCEPTED_CONDITIONAL,BOUNDED USE. Implementation indicates existing coverage risk. Do not recognize residual open locations or apply a pipeline weight.,02_Research/C3/v001/CLAIMS.csv
 C3,v001,C3-CLM-024,ACCEPTED_CONDITIONAL,DESIGN ONLY. Keep both horizons as snapshots only. Correct W11-02 and W11-03 before KPI mapping.,02_Research/C3/v001/CLAIMS.csv
+C4,v002,C4-CLM-001,ACCEPTED_CONDITIONAL,Current release v006 at the input freeze. C2/C3 accepted conditionally. Supersedes only the prior snapshot statement.,02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-002,ACCEPTED_CONDITIONAL,GC1-D01 keeps ordinary line owners. D0 permits no new file.,02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-003,ACCEPTED_CONDITIONAL,Zero finance-eligible structures in this screen. All 22 A7 residuals unknown.,02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-004,ACCEPTED_CONDITIONAL,No G09 in 45 purchase hypotheses. No inference about unobserved demand.,02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-005,ACCEPTED_CONDITIONAL,"Accounting policy only. Apply actual terms, guarantees and reversals.",02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-006,ACCEPTED_CONDITIONAL,Per-payer strict opening and weeks 1–13. Months 1–61 and tail may reach zero after floors.,02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-007,ACCEPTED_CONDITIONAL,"Subject to A-specific G3 clearance, actual qualified lots and all physical bottlenecks.",02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-008,ACCEPTED_CONDITIONAL,Commercial S2 evidence alone cannot earn B05. Require signed S3 before S4. Match 019 and 017. No live G09.,02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-009,ACCEPTED_CONDITIONAL,"Six sequences, both edges and costs once. Require normalized resources, effective revisions and individual payer evidence.",02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-010,ACCEPTED_CONDITIONAL,"Observe day 100 and six months only. Separate first binding stop, actual expiry and O5 recurrence test.",02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-011,ACCEPTED_CONDITIONAL,"Timing only if amounts, costs, risks and downstream terms are unchanged. Reprice all differences otherwise.",02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-012,ACCEPTED_CONDITIONAL,"Unknown. Keep credit, affordability and mandate benefit unverified.",02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-013,ACCEPTED_CONDITIONAL,Mitigation and prior coherent activity belong in both baselines. Demonstrations are insufficient for adoption.,02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-014,CONTRADICTED,Exclude the claim that a completed deal automatically establishes realized performance.,02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-015,ACCEPTED_CONDITIONAL,All 24 detailed G06–08 observations unknown. Distinguish from a failed screen.,02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-016,ACCEPTED_CONDITIONAL,"Seven, three and two structures on REQ-01/02/03. No REQ-07 mapping. No cross-credit.",02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-017,ACCEPTED_CONDITIONAL,50.454141 at equality. 51 whole sets per year only within this five-year synthetic case.,02_Research/C4/v002/CLAIMS.csv
+C4,v002,C4-CLM-018,ACCEPTED_CONDITIONAL,103.897950 pairs per year at equality. Strict 104 exceeds a separate illustrative 100 limit.,02_Research/C4/v002/CLAIMS.csv

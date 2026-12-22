@@ -1,0 +1,87 @@
+# C2, C3 and C4 integrated PMO review
+
+**Wave 12 · 21 December 2026 · Confidential · Operating evidence through 19 December 2026**  
+**Recommendation for C4 v001 — REVISION_REQUIRED.** Keep C2 and C3 conditionally accepted. Retain the existing functions under GC1-D01. Hold GC2 and D1. This is a review recommendation for Franz, with no change to approvals or registers.
+
+C4 gives management a useful way to distinguish a sound decision, an operating result and incremental cash. Its original analysis preceded the approved C2 and C3 controls. The submission note explains the difference, but the decision, gate table and attribution records still implement parts of the earlier design. A targeted revision can preserve the research and arithmetic. The integration gaps affect who can act, when work stops and whether the same benefit can be counted twice.
+
+[Decision brief](DECISION_BRIEF.pdf) · [Five findings and retests](FINDINGS.csv) · [Revision instructions](C4_REVISION_BRIEF.md) · [Verification record](CHECKS.txt)
+
+## 1. What reached GitHub
+
+| Test | Result |
+|---|---|
+| Project identity | The cloud checkout is InnoLight_InitialDD. Its GitHub project is Embracethepain/Semiconductor_InitialDD. The Knowledge repository is a separate reference copy. |
+| Submission | [Draft PR #27](https://github.com/Embracethepain/Semiconductor_InitialDD/pull/27) on `assignment/C4-v001`, head `fe6c582`. [Open the verified folder](https://github.com/Embracethepain/Semiconductor_InitialDD/tree/fe6c582c88d95167bce31fe897d3e47f3954f2c1/02_Research/C4/v001). Only this head contained the submission in the references checked. |
+| Folder and completeness | 48 additions, all in `02_Research/C4/v001/`. No edits to other assignments. Report, handover, ledgers, questions, QA, E14.10–12 data and specifications, model, scripts, checks, editable slides, PDF and archive present. No missing or misplaced deliverable identified. |
+| File integrity | [All 48 paths](FILE_INVENTORY.csv) match the head. All 45 manifest entries match size and digest. The archive contains those 45 files and the manifest. The ZIP itself and the later submission record complete the 48. The original 47 files are unchanged since `9d1b35d`. |
+| Main branch | `46fd87a` contains C2 and C3 and only the placeholder under C4. All 45 C2 and 48 C3 files match the earlier PMO inventories. Merge preview was clean. Technical mergeability confers no approval. |
+| Visibility | GitHub reported **public** visibility for both the project and its Knowledge copy. Project materials identify this work as confidential. Confirm intended visibility, permitted distribution and source rights before further publication. If unintended, restrict both repositories and review history and copies. No visibility change or publication was made in this review. |
+
+**Why the branch looks current while the analysis is stale.** The branch descends from the current release. The analyst used `beb2ff9`, where C2 was ready and C3 and C4 were blocked. All 72 declared input hashes validate there. Against v006, 62 match and 10 changed across seven registers, the register guide, status and tracker. Of the 72 paths, 57 also occur in the 271-file release manifest. That intersection measures path overlap only. The decisive omission is the approved C2/C3 integration. All 271 released input hashes now verify independently. Treat C4-CLM-001 as history and replace the active status across the report, QA, handover, controls note and Slide 14. See [input comparison](INPUT_DELTA.csv).
+
+## 2. Integrated decision
+
+| Question | Existing evidence and challenge | PMO treatment |
+|---|---|---|
+| Who owns the work? | C2-CLM-001, 010–013, 021, 023, 025–027 and v005 retain existing functions. The 21 activities agree with C3. Twenty tie to the 14 operating gates. ACT-21 belongs to the separate organizational review at P07. The 23 proposed decisions and 17 reserved acts convey no actual permissions. | Retain O1 with ordinary escalation. C3-CLM-001 and C4-CLM-002 agree. Keep D0, with no newly authorized file or role. Continue to exclude the sponsorship and permanent-role propositions in C2-CLM-020/022 and C3-CLM-014. Individual fit is unknown. |
+| Could a laser intervention add value? | C4-CLM-003/007/016 map the 12 A6 structures to A3-REQ-01/02/03 in groups of 7/3/2. None reaches underwriting or maps to coherent REQ-07. Eight requirement profiles and 22 overlapping A7 residual controls remain unknown. An expiring supplier slot could still matter. | Keep current supply arrangements and forward M00. A separately permitted G1 would require a profitable, dated order, enforceable cover and alternatives by bin, site and week. If upper shortfall is zero, end the volume case. If only the upper bound is positive, withhold volume credit. Positive lower exposure still needs extra accepted whole modules after other constraints, remedy and net cash. |
+| Could an incremental purchase exist? | C4-CLM-004/008/015 tie 46 projects to 45 decisions. Projects 003/004 share one parent. There are 38 conditional and 7 excluded screens, zero G09 admissions. The 64 detailed observations match B6. For eight detailed files, all 24 G06–08 observations are unknown. This cannot establish zero market demand. | Retain M0. A separately authorized Sales S0 would compare B4a-OPP-019 against 017 for overlap only. Preserve 019's CCCPCUUU assessment. Deduct existing, committed and credibly planned channel coverage. Resolve B1-P03 versus B7 P02/M02 explicitly. Do not equate product M02 with route M2. No live pipeline, contact, sample or investment. |
+| Are the people and cash available? | All 26 C3 observation fields are unknown. The first proposed budgets already use 40 hours for G1 and 24 for S0. A7-ORD-02, B7-F06 and B7-F10 lack reconciled gross and embedded time. One uncovered hour each raises needs to 41 and 26. | Separate ceilings, no transfers. Count A R09 once and exclude R10. Require signed managers, backups, disjoint specialist and facility slots, C5 conflicts, displaced work and payer evidence. Zero proposed new cash and liability at entry says nothing about internal cost. PMO-035 stays open. |
+| What should management measure? | C4-D01 proposes three groups and seven causal branches. Of 41 definitions, 39 report Unknown. B01 and B05 quantify research screens and admission status only. The proposal correctly distinguishes timely rejection, deliverable outcomes and cash. | Keep this structure for revision. No numerical target, productivity claim, bonus, role score or realized benefit follows. Preserve negative results, refusals, overdue cases, reopenings and reversals. C4-CLM-012 remains unknown and C4-CLM-014 remains contradicted. |
+
+### Strongest alternative to ordinary ownership
+
+A profitable order could be lost while two functions wait for each other. A comparable independent buying chain could also recur. For a temporary O3 response, first reconstruct the time the file became complete, the first binding deadline, the earliest O1 response with backup, single-unit O2 feasibility and O3 setup time. Only an avoidable material loss that the temporary remedy can actually prevent justifies considering a bounded exception. A fixed technical wait, unavailable funding or an already missed deadline would defeat that argument.
+
+For dedicated O5 ownership, test repeated eligible A misses or the proposed B threshold of two independent recurring buying chains or a binding equivalent, plus an evidenced gap after lighter remedies. One collected first lot and a genuine repeat can test commercial scaling. They cannot establish an ownership case. Price O4, redeployment and specialist alternatives. Both incremental ownership comparisons must exceed zero and the signed materiality floor after overhead and displacement. Direct reporting requires its own incremental test. C2-ASM-010, C3-ASM-012 and B7-ASM-011 remain conditions, with no approved appointment.
+
+## 3. Five material findings
+
+The missing operational facts are legitimate unknowns. The defects below concern how to handle those unknowns. The [remediation log](FINDINGS.csv) assigns each correction and its acceptance test. These are proposed review IDs only.
+
+| ID | Evidence and consequence | Required correction |
+|---|---|---|
+| W12-01 | The repository addendum acknowledges the old snapshot. C4-CLM-001, QA, the controls note and executive material still describe C2/C3 as unavailable. | Reissue the analysis on the six v006 inputs and corrected v005/v006 tables. Preserve historical status separately. |
+| W12-02 | E14.11 G3 names two leads. S2 cites B05 before technical feasibility. S4 omits an explicit signed S3 prerequisite. The narrative already recognizes separate learning authority, but the table cannot enforce it. | Apply the [14-gate crosswalk](GATE_CROSSWALK.csv). Require Q01 and applicable Q11 in time. Engineering coordinates G3 after G2 with A-specific rights and independent Quality approval. A07 belongs to B S2. At S2 use B02/B03 only. Require signed S3, fresh sample authority, protocol, funding and capped loss for S4. Learning without G09 requires separate approval and cannot support live economics. |
+| W12-03 | C4-D02, ASM-007, REPORT §5 and E14.11 review prescribe default expiry at six months. C3-CLM-024 and v006 P05/P06 require observations. Ownership criteria also omit C2's stronger recurrence test. | Keep immediate escalation and weekly, monthly and quarterly reviews. Record actual status at day 100 and six months from a separately authorized start. Neither date starts, ends or extends authority. Apply the first binding stop and P04/P07 handback. No D0 clock. |
+| W12-04 | E14.12 T14 correctly measures interaction across four states. Its event and capacity records cannot distinguish both serial orders from concurrent execution or reconcile all costs and deadlines. | Carry NONE, A_ONLY, B_ONLY, A_THEN_B, B_THEN_A and JOINT independently under DN/REF/UP and SQ/ALT/INIT. Bind each revision, installment, payer, date and allocation to its original obligation. Preserve a single owner per benefit and one displacement charge. |
+| W12-05 | C4-M01 explicitly limits its purpose to diagnostics. Case B23 nevertheless accepts placeholders as evidence. B25 can remain positive when the physical result is unknown. | Separate arithmetic from authenticated evidence, technical readiness and realization. Reject invalid quantities and unmatched references. Keep the model diagnostic until these states are separated and challenged. |
+
+**Exit and transfer.** P04 requires a disposition at the first stop and no later than day 100 if a review occurred. Close, hold to a dated trigger or request one further step. Return capacity immediately. P05/P06 report the last evidenced stage. P07 requires an accepting owner, outstanding claims and warranties, expiry and next dates, with access closed. This preserves the first-check handback without imposing a target stage or a new clock.
+
+## 4. Evidence and model validation
+
+**What survives challenge.** Of the [18 measurement tests](ATTRIBUTION_TESTS.csv), seven can be retained as design rules, eight need qualification and three need revision. The six competing hypotheses are appropriately skeptical. H01, H03, H04 and H05 lack sufficient evidence for protection, new demand, scaling and owner acceleration. H02 depends on whether the lost order can be recovered. H06 is contradicted because completion alone does not establish value. In a synthetic example with values of 100 for neither, 110 for A, 115 for B and 120 for both, the combined gain is 20. The interaction of −5 explains why the standalone gains total 25. Adding the interaction to 20 a second time would understate the gain. Compare each feasible sequence on its own dates and constraints before applying that identity.
+
+**Source quality.** The [source checks](SOURCE_CHECKS.csv) cover 17 project references and 12 locators in four original issuer filings. The underlying PDF hashes matched. FY2025 pages 12 and 131–132 and H1 2026 pages 12 and 89–90 support qualification and control-transfer policies. H82 pages 37, 40, 172, 181–182 and 229 support risk, existing products and channels. H82 Appendix I and H45 pages 14–15, 56 and 66 support delivery geography, prior mitigation and mixed prepayment categories. Overlapping annual, interim and prospectus narratives are a single issuer's evidence. They cannot prove specific allocation rights, customer switching, cash collections or additional mandate value.
+
+**PMO-031 stays open.** The June advance ageing difference of CNY 808,647,872.93 and top-five excess over the broad proxy of CNY 446,129,845.77 require the Controller's scope and ledger reconciliation. Do not sum those differences or infer protected units, recoverable amounts or available liquidity. No new internal records were obtained in this review.
+
+**Numerical checks.** All 202 formula results across seven sheets agreed with independent LibreOffice recalculation after normalizing 104 blank-string results and allowing rounding. Metrics and Screens matched all 41 and 45 source rows. Five rerendered pages matched the submitted PDF in text and pixels in this environment. No native Excel or PowerPoint test was performed.
+
+| Recalculation | Result | Permitted interpretation |
+|---|---|---|
+| C2-CLM-024 | At illustrative 10%, CNY 422.027m of unchanged end-2027 cash brought forward ten days offsets CNY 1m today. | Timing alone rarely supports a role premium. A genuinely prevented loss requires separate evidence. |
+| C3-CLM-013 and C4-CLM-011 | Delaying first annual receipt from 2028 to 2029 raises 2031-horizon annual parity per CNY 1m entry from CNY 348,197.88 to 488,213.40, up 40.2%. | A delay sensitivity, without a view on achievable sales. |
+| C4-CLM-017 | Five annual periods at 10% give equality at 50.454141 sets, so 51 whole sets strictly beat a single first-year exchange. | Synthetic exchange case only. Reprice a renewable or equivalent incumbent cure. |
+| C4-CLM-018 | Strict 104 pairs per year exceed the independent 100-pair pool. Full capture gives negative CNY 37,517.10 in the illustration. | Reject this combination. No order size, sales target or real price is implied. |
+
+All 40 parity rows and 168 dated flows were recomputed using ACT/365 at 8%, 10%, 12% and 15%. They are isolated examples. For an actual decision require both full-path net present value differences, a signed threshold, separate gross and no-recovery loss limits, strictly positive post-floor payer liquidity at opening and through week 13, then nonnegative monthly lows through month 61 and the tail. Preserve B6 v003 to B7 Pilot v002 identity, retained presales, trial split, exact schedule, one CNY-million conversion and the absolute PV difference below CNY 0.005 on each comparison. No admitted case exists to validate a live transfer.
+
+**Adversarial tests.** [Twenty workbook cases](MODEL_TESTS.csv) include a blank Hold, a strict tie Stop, zero early liquidity Stop, zero later floors allowed, missing cash Hold and a late outflow Stop. Synthetic positive cash still returns “Review only” when Case B10 is MISSING or NO-G09. In an A example, 46 observed modules above a 45 ceiling make the delta unknown while the financial screen still says “Review only”. A 1.5-piece bill of materials yields a spurious 53-module ceiling from 80 pieces. Do not treat the financial message as authorization. An unknown observed quantity can coexist with a prospective calculation but can never earn realized credit.
+
+[Twenty-four integration checks](INTEGRATION_TESTS.csv) confirm independent authority and clock rules. In MISSED_FREEZE, A finishes at hour 108 and B at 111 against hour 96. Both stop. A trailing space in an otherwise identical resource identifier bypasses the v006 conflict comparison. The cash helper rejects duplicate events and invalid weights but accepts a mixed-revision batch of distinct entries for arithmetic. Different obligations can legitimately have different revisions. Normalize staff and asset IDs and require an independently matched active version for each obligation before relying on any subtotal. These are input safeguards for downstream use. They do not reverse the C3 design decision.
+
+## 5. Release position
+
+| Item | Disposition |
+|---|---|
+| C2 v001 under v005 | Retain ACCEPTED_CONDITIONAL for design, corrected rights and alternatives. |
+| C3 v001 under v006 | Retain ACCEPTED_CONDITIONAL with C3-M01/M02 v002. Keep O1, D0, separate files and no ranking. |
+| C4 v001 | Recommend REVISION_REQUIRED. Preserve the verified submission. No approved target, handover or downstream reliance. |
+| GC2 and D1 | GC2 remains NOT_STARTED in the gate log. D1 remains BLOCKED, as do D2 and D3. Reconsider GC2 after the five retests, corrected C4 acceptance and a separate partner decision. |
+
+**Next action.** Return the [targeted v002 instructions](C4_REVISION_BRIEF.md) to the same C4 thread. No new market study is needed for these corrections. An eventual research-only release can preserve unknown company facts as explicit holds. No company access, outreach, funding, staffing, pilot or new position follows.
+
+The [claim scope](CLAIM_SCOPE.csv), [assumptions, decisions and corrections](ASSUMPTION_AND_DECISION_SCOPE.csv) and [41 KPI reviews](KPI_REVIEW.csv) are review proposals. The approved register set, gate log, tracker, research originals, GitHub branches and repository settings were left unchanged.

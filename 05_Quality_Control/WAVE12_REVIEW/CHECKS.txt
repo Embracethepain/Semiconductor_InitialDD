@@ -1,0 +1,36 @@
+WAVE 12  |  PMO REVIEW RECORD  |  21 DEC 2026  |  CONFIDENTIAL
+Review-only deliverable. The proposed treatments do not amend any decision record.
+
+Repository       Embracethepain/Semiconductor_InitialDD   ID 1503641263
+Remote base      46fd87a9111b884e4ff215f4cbcd99ab5a3dd69f
+Draft PR 27      fe6c582c88d95167bce31fe897d3e47f3954f2c1
+First payload    9d1b35d0c582b93b526d0617f75075775a24dda0
+Original study   beb2ff9db43dfd2c0f3bc25ae607a232838c8558
+Preview tree     4dfeeca49dd3864e43d674302b1e13c9d80b04ba
+Archive SHA256   546bf4bbee59d2e17a615594ee701e67851c199b97317962bf394edb16833d3d
+Reference copy   Embracethepain/Semiconductor_InitialDD_Knowledge   ID 1505964379
+
+Remote and custody checks
+- Connector and Git references confirmed open draft, unmerged, full head and base above. References matched on the final repeat check. The project main branch still has only 02_Research/C4/.gitkeep.
+- Scanned 38 distinct tips excluding merge previews for the C4 path or key filenames. Only the PR head contained this package. The separate Knowledge copy was not treated as an assignment submission location.
+- All changes were additions under 02_Research/C4/v001/. No misplaced C4 change or modification to an existing file. Git diff whitespace and isolated merge-tree checks passed. The repository screen passed 1,917 indexed files on the PR snapshot. This is a limited file screen and gives no assurance of authorization to publish.
+- Both repositories reported public visibility. The project labels confidential merit a separate distribution and rights check. No publishing or visibility change by PMO.
+- All 48 Git blobs checked, 45 manifest files verified, 46 ZIP members matched, no corruption. No external OOXML relationships in the workbook or deck. No links, annotations or embedded files in the C4 PDF. Five rendered pages matched the supplied PDF. Native Office was not run.
+- Rechecked C2 45/45 and C3 48/48 against the PMO inventories and reviewed main commit.
+- Main setup and v006 verification passed. 21 conditionally accepted, C4 ready for research, three blocked. 271 of 271 release hashes agreed. The release checker runs against the clean release base before any C4 files exist.
+- 72/72 specialist inputs verified at the historical commit. Against current release 62 match and 10 differ. No fresh certification of the original snapshot as the current release.
+- 17 local references tied to project or submission files. Four original public PDF hashes matched. Reviewed 12 source locators. No private customer files, authorization or current accounting schedules were obtained or inferred.
+
+Analytical checks
+- 18 claims, 21 sources, eight assumptions, eight proposed corrections, two decisions. Internal ID references and local Markdown links tested.
+- All 21 C2 activities agree on common activity fields with C3. 20 map to the 14 v006 operating gates. ACT-21 stays separate. G3 is the sole lead-label mismatch. Other rights, prerequisites and timing conditions require independent checks.
+- Seven KPI trees, 41 definitions, three executive groups, 14 gates, six review checkpoints, seven dispositions. 14 funnel stages, eight record designs, 18 measurement tests and six hypotheses.
+- Entries for 12 structures and eight requirements checked. 22 A7 controls unknown. 46 B projects, 45 decisions, 38 conditional, seven excluded, no G09. 64 detailed rows matched B6 including 24 unknowns across G06–08.
+- 40 thresholds, 168 dated flows in 28 cases and the illustrative pool limit independently reproduced with ACT/365. The timing and loss comparisons are synthetic.
+- All 202 workbook formula values matched after LibreOffice recomputation. 104 empty results normalized from omitted strings to empty strings. Numerical tolerance 1e-10 relative or 1e-11 absolute. Checked all 41 Metrics and 45 Screens rows. Five pages reproduced with matching text and pixels locally.
+- Twenty in-memory workbook cases and 24 cross-assignment checks executed. See the two test CSVs for observed results. Reproduction of a limitation is not a pass of a release condition.
+- No operational case, company result, funding approval, signed schedule or authority was authenticated.
+
+Replay
+Use the review folder in 05_Quality_Control/WAVE12_REVIEW on the reviewed release checkout with the original and submission commits available locally. Run python3 -B 05_Quality_Control/WAVE12_REVIEW/verify.py with PyMuPDF and LibreOffice available. This reads Git objects into an isolated temporary folder. It compares previously verified files and replays the arithmetic, model, slide, gate and integration checks. Remote status, visibility and source interpretation are separate time-specific checks.
+For the in-memory workbook challenges use Node with @oai/artifact-tool. Run node test_model.mjs /path/to/PR/02_Research/C4/v001/MODELS/C4_measurement.xlsx from the review folder. Compare the output with the first ten columns of MODEL_TESTS.csv. Use only a diagnostic copy. No synthetic data was saved to the original model.
